@@ -52,7 +52,7 @@ GnollHack in numbers:
 - **Engine:** About 500,000 lines of C99, forked from NetHack 3.6.2 in July 2019.
 - **Client:** About 180,000 lines of C# and XAML in one shared codebase.
 - **UI backends:** .NET MAUI for Android, iOS, and Windows; `Avalonia.Controls.Maui` for Linux, macOS, and the Steam Deck.
-- **Content:** Over 23,000 base tiles of 64×96 pixels, over 1,100 sound effects, 37 music tracks, and over 5,000 voiceover lines recorded by 96 voice actors in 111 roles. All of it was made by artists, composers, and voice actors, not by generative AI.
+- **Content:** Over 23,000 base tiles of 64×96 pixels, over 1,100 sound effects, 38 music tracks, and over 5,000 voiceover lines recorded by 96 voice actors in 111 roles. All of it was made by artists, composers, and voice actors, not by generative AI.
 - **Project:** Over 11,000 commits, about 4,000 monthly players (most of them on mobile), and a 4.6★ rating on Google Play. The game is free, with no ads or microtransactions.
 
 ## Gnoll Overseer: Free Frontier AI Inside a Game Client

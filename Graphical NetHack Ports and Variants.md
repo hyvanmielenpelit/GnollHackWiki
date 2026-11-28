@@ -317,7 +317,7 @@ The other projects on this page, including NetHack 3D, VoxHack, DartHack, and th
 
 Counting only the work on the graphical interface itself, not gameplay changes or server hosting, these projects are the furthest along:
 
-- **GnollHack** — Over 23,000 animated tiles, 37 music tracks, over 1,100 sound effects, and over 5,000 voiced lines, in a custom interface built for touch, mouse, keyboard, and game controllers. The interface has been developed since 2019 and runs on Android, iOS, Linux, macOS, Windows, and the Steam Deck.
+- **GnollHack** — Over 23,000 animated tiles, 38 music tracks, over 1,100 sound effects, and over 5,000 voiced lines, in a custom interface built for touch, mouse, keyboard, and game controllers. The interface has been developed since 2019 and runs on Android, iOS, Linux, macOS, Windows, and the Steam Deck.
 - **NetHack 3D** — A full 3D renderer with overhead, first-person, and virtual reality views, several built-in tile sets, and sound effects, developed since 2025. It runs in web browsers and on Android, Linux, macOS, Windows, and Meta Quest, and has frequent releases.
 
 ## 💡 Which One to Pick?

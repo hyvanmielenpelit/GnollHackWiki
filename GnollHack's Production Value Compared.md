@@ -21,7 +21,7 @@ Three phrases in the tables have a fixed meaning. **Not published** means that t
 | :--- | :--- | :--- |
 | **Graphics** | 23,264 tiles of 64×96 pixels, animated for characters, spells, and traps. See [[Features]] and [[Animations]]. | The tile set is compiled from 6,551 images drawn for the game, nearly all of them by the 24 artists in its credits, and 3,319 of the images are animation frames. About 20,100 tiles are cut directly from the images, and one image often covers several tiles, as a large monster or an attack frame does. About 2,700 tiles are derived from other tiles by the Tile Set Compiler: statues from monsters, colored variants from templates, flying missiles from item pictures, and plain copies. The rest are interface tiles and empty placeholders. None of the game's art is AI-generated. |
 | **Sound effects** | Over 1,100 game sounds with spatial playback. See [[Advanced Sound System]]. | Built from about 700 sound effect recordings and played with the FMOD sound engine. The game's credits name the Zapsplat sound library as the source of the sound effects. |
-| **Music** | 37 tracks in the game, and one more on the Gnoll Overseer screen. See [[Music]]. | 14 tracks, 45 minutes in all, were composed for GnollHack by Avalkis. 22 tracks are by Eric Matyas and are in common use on the internet. One is used with the permission of its composer, Yolanda Mott. |
+| **Music** | 38 tracks, one of them on the Gnoll Overseer screen. See [[Music]]. | 14 tracks, 45 minutes in all, were composed for GnollHack by Avalkis. 23 tracks are by Eric Matyas and are in common use on the internet. One is used with the permission of its composer, Yolanda Mott. |
 | **Voice acting** | 96 voice actors in 111 roles, with over 5,000 recorded lines in English. See [[Voiceovers]]. | 5,704 voice files recorded for the game, of which 923 belong to the monster voice sets, mostly those of the playable and monster races. Four people are credited with editing the recordings. None of the voices is AI-generated. |
 | **AI advisor** | The [[Gnoll Overseer]], a free and optional advisor that answers questions about the game in progress with models from Anthropic, Google, and OpenAI. | The Overseer and [[GnollBench]], the benchmark that tests its models, are about 890,000 lines of source together, counting tests, templates, style sheets, and blank lines. About 365,000 of the lines are automated tests, and more than half of the total belongs to the benchmark. The code is written with the help of generative AI, as the [[AI Usage Policy]] describes. The Overseer needs a [[GnollHack Account]] and an internet connection. |
 
@@ -54,7 +54,7 @@ The five most-installed free traditional roguelikes found on Google Play range f
 
 | Game | Price and Monetization | Graphics | Sound and Music | Voice Acting | AI Advisor |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[GnollHack](https://play.google.com/store/apps/details?id=com.soundmindentertainment.gnollhack)** | Free on both stores. No ads or purchases | Hand-drawn 2D tiles, animated | Over 1,100 sounds. 37 music tracks, 14 composed for the game | 96 actors, over 5,000 lines | [[Gnoll Overseer]] |
+| **[GnollHack](https://play.google.com/store/apps/details?id=com.soundmindentertainment.gnollhack)** | Free on both stores. No ads or purchases | Hand-drawn 2D tiles, animated | Over 1,100 sounds. 38 music tracks, 14 composed for the game | 96 actors, over 5,000 lines | [[Gnoll Overseer]] |
 | **[Shattered Pixel Dungeon](https://play.google.com/store/apps/details?id=com.shatteredpixel.shatteredpixeldungeon)** | Free on Google Play with optional supporter purchases<sup>1</sup>. $4.99 on the App Store | Pixel art | 20-track soundtrack composed for the game. 67 sound effects by a credited sound designer and from free sample libraries | None<sup>2</sup> | None listed |
 | **[Pixel Dungeon ML](https://play.google.com/store/apps/details?id=br.com.rodriformiga.pixeldungeon)** | Free. No ads or purchases | Pixel art from the original Pixel Dungeon | 3 music tracks and 46 sound effects from the original Pixel Dungeon | None<sup>2</sup> | None listed |
 | **[Skillful Pixel Dungeon](https://play.google.com/store/apps/details?id=com.bilboldev.pixeldungeonskills)** | Free with optional supporter purchases<sup>1</sup> | Pixel art, with optional 2.5D and first-person views | Two sets of music: the tracks of the original Pixel Dungeon and a new set by the developer | None listed | None listed |
@@ -77,7 +77,7 @@ The five most-installed paid traditional roguelikes found on Google Play range f
 
 | Game | Price and Monetization | Graphics | Sound and Music | Voice Acting | AI Advisor |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **GnollHack** (free, for reference) | Free on both stores. No ads or purchases | Hand-drawn 2D tiles, animated | Over 1,100 sounds. 37 music tracks, 14 composed for the game | 96 actors, over 5,000 lines | [[Gnoll Overseer]] |
+| **GnollHack** (free, for reference) | Free on both stores. No ads or purchases | Hand-drawn 2D tiles, animated | Over 1,100 sounds. 38 music tracks, 14 composed for the game | 96 actors, over 5,000 lines | [[Gnoll Overseer]] |
 | **[OneBit Adventure](https://play.google.com/store/apps/details?id=com.GalacticSlice.OneBitAdventure)**<sup>1</sup> | Free with ads. Purchases of up to $49.99 sell currency, which buys revives and cosmetic skins | One-bit pixel art | 9 music tracks commissioned for the game | None listed | None listed |
 | **[Hoplite](https://play.google.com/store/apps/details?id=com.magmafortress.hoplite)** | Free on Google Play, where a one-time purchase unlocks deeper levels and a challenge mode. That purchase and the App Store edition each cost $3.99 | Pixel art | Music by Matt Mcfarland. Track count not published | None listed | None listed |
 | **[Caves (Roguelike)](https://play.google.com/store/apps/details?id=thirty.six.dev.underworld)** | Free with ads. Purchases of up to $4.99 | Pixel art | Not published | Not published | None listed |
@@ -95,7 +95,7 @@ The five most-installed games that were found range from over 100 million instal
 
 | Game | Price and Monetization | Graphics | Sound and Music | Voice Acting | AI Advisor |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **GnollHack** (free, for reference) | Free on both stores. No ads or purchases | Hand-drawn 2D tiles, animated | Over 1,100 sounds. 37 music tracks, 14 composed for the game | 96 actors, over 5,000 lines | [[Gnoll Overseer]] |
+| **GnollHack** (free, for reference) | Free on both stores. No ads or purchases | Hand-drawn 2D tiles, animated | Over 1,100 sounds. 38 music tracks, 14 composed for the game | 96 actors, over 5,000 lines | [[Gnoll Overseer]] |
 | **[Soul Knight](https://play.google.com/store/apps/details?id=com.ChillyRoom.DungeonShooter)** | Free with ads. Purchases of up to $25.99 sell currency and heroes | 2D pixel art | Not published | Not published | None listed |
 | **[Survivor.io](https://play.google.com/store/apps/details?id=com.dxx.firenow)** | Free with ads. Purchases of up to $199.99 sell currency, resource packs, and monthly cards | 3D cartoon style<sup>1</sup> | Not published | Not published | None listed |
 | **[Legends of Runeterra](https://play.google.com/store/apps/details?id=com.riotgames.legendsofruneterra)** | Free. Purchases of up to $99.99 sell currency | Illustrated cards | Not published | Voice lines for its champions and cards. Cast not published<sup>2</sup> | None listed |
@@ -115,7 +115,7 @@ Steam lists 29 free games with user reviews under the Traditional Roguelike tag.
 
 | Game | Price and Monetization | Graphics | Sound and Music | Voice Acting | AI Advisor |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[GnollHack](https://store.steampowered.com/app/3558190/GnollHack/)** | Free. No ads or purchases | Hand-drawn 2D tiles, animated | Over 1,100 sounds. 37 music tracks, 14 composed for the game | 96 actors, over 5,000 lines | [[Gnoll Overseer]] |
+| **[GnollHack](https://store.steampowered.com/app/3558190/GnollHack/)** | Free. No ads or purchases | Hand-drawn 2D tiles, animated | Over 1,100 sounds. 38 music tracks, 14 composed for the game | 96 actors, over 5,000 lines | [[Gnoll Overseer]] |
 | **[Touhou Crawl](https://store.steampowered.com/app/3601130/)** | Free | Pixel-art tiles | 14 background tracks from a free music library, and 62 sound effects | None listed | None listed |
 | **[The Red Prison](https://store.steampowered.com/app/1074040/)** | Free, in Early Access | Tiles of 24×24 pixels, or ASCII text | Not published | None listed | None listed |
 | **[不思議の大冒険 チルノ見参!](https://store.steampowered.com/app/2056110/)**<sup>1</sup> | Free | Pixel art with 50 characters | 60 music tracks, fan arrangements of Touhou Project music<sup>2</sup> | None listed | None listed |
@@ -134,7 +134,7 @@ In the wider field, most of the best-known free games sell in-app purchases or p
 
 | Game | Price and Monetization | Graphics | Sound and Music | Voice Acting | AI Advisor |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[GnollHack](https://store.steampowered.com/app/3558190/GnollHack/)** | Free. No ads or purchases | Hand-drawn 2D tiles, animated | Over 1,100 sounds. 37 music tracks, 14 composed for the game | 96 actors, over 5,000 lines | [[Gnoll Overseer]] |
+| **[GnollHack](https://store.steampowered.com/app/3558190/GnollHack/)** | Free. No ads or purchases | Hand-drawn 2D tiles, animated | Over 1,100 sounds. 38 music tracks, 14 composed for the game | 96 actors, over 5,000 lines | [[Gnoll Overseer]] |
 | **[Muck](https://store.steampowered.com/app/1625450/)** | Free | 3D | Not published | None listed | None listed |
 | **[瘟疫清零计划 Project Zero](https://store.steampowered.com/app/2088250/)** | Free | 3D, with assets bought from the Unreal Marketplace<sup>1</sup> | Not published<sup>1</sup> | None listed | None listed |
 | **[群侠传：幸存者](https://store.steampowered.com/app/4957110/)** (Qunxia Survivor) | Free, in Early Access | 2.5D pixel style, partly made with AI image tools<sup>2</sup> | 15-track soundtrack and sound effects, both AI-generated<sup>2</sup> | AI-generated Chinese voices for some lines<sup>2</sup> | None listed |
@@ -152,7 +152,7 @@ The five most-reviewed paid games tagged Traditional Roguelike that fit the defi
 
 | Game | Price and Monetization | Graphics | Sound and Music | Voice Acting | AI Advisor |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **GnollHack** (free, for reference) | Free. No ads or purchases | Hand-drawn 2D tiles, animated | Over 1,100 sounds. 37 music tracks, 14 composed for the game | 96 actors, over 5,000 lines | [[Gnoll Overseer]] |
+| **GnollHack** (free, for reference) | Free. No ads or purchases | Hand-drawn 2D tiles, animated | Over 1,100 sounds. 38 music tracks, 14 composed for the game | 96 actors, over 5,000 lines | [[Gnoll Overseer]] |
 | **[Caves of Qud](https://store.steampowered.com/app/333640/)** | $29.99, with a paid companion pack | Pixel-art tiles | 32-track soundtrack composed for the game. Sound design by an audio studio | None listed | None listed |
 | **[Tales of Maj'Eyal](https://store.steampowered.com/app/259680/)** | $6.99, with paid expansions and cosmetic purchases<sup>1</sup> | 2D tiles | Licensed music. Track count not published | None listed | None listed |
 | **[Dungeons of Dredmor](https://store.steampowered.com/app/98800/)** | $7.99, with paid expansions | Pixel art with hand-animated monsters | 28-track soundtrack by Matthew Steele | Short announcer lines and monster noises<sup>2</sup> | None listed |
@@ -171,7 +171,7 @@ The five most-reviewed paid games range from about 431,000 user reviews to about
 
 | Game | Price and Monetization | Graphics | Sound and Music | Voice Acting | AI Advisor |
 | :--- | :--- | :--- | :--- | :--- | :--- |
-| **GnollHack** (free, for reference) | Free. No ads or purchases | Hand-drawn 2D tiles, animated | Over 1,100 sounds. 37 music tracks, 14 composed for the game | 96 actors, over 5,000 lines | [[Gnoll Overseer]] |
+| **GnollHack** (free, for reference) | Free. No ads or purchases | Hand-drawn 2D tiles, animated | Over 1,100 sounds. 38 music tracks, 14 composed for the game | 96 actors, over 5,000 lines | [[Gnoll Overseer]] |
 | **[The Binding of Isaac: Rebirth](https://store.steampowered.com/app/250900/)** | $14.99, with paid expansions | Hand-drawn pixel-style art with dynamic lighting and animated endings | 65-track soundtrack by Ridiculon, who also made the sound design | A narrator<sup>1</sup> | None listed |
 | **[Hades](https://store.steampowered.com/app/1145360/)** | $24.99 | Hand-painted environments | 30-track soundtrack by Darren Korb | Fully voiced: 21,020 lines for 30 characters<sup>2</sup> | None listed |
 | **[Vampire Survivors](https://store.steampowered.com/app/1794680/)** | $4.99, with paid expansions | Pixel art | 134-track soundtrack, 48 of the tracks bonus tracks from its Castlevania expansion, under license | Two named actors in a paid expansion<sup>3</sup> | None listed |
@@ -202,7 +202,7 @@ The five most-reviewed free games with full controller support that fit the defi
 
 | Game | Price and Monetization | Graphics | Sound and Music | Voice Acting | AI Advisor | Valve's Rating |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **[GnollHack](https://store.steampowered.com/app/3558190/GnollHack/)** | Free. No ads or purchases | Hand-drawn 2D tiles, animated | Over 1,100 sounds. 37 music tracks, 14 composed for the game | 96 actors, over 5,000 lines | [[Gnoll Overseer]] | Unknown |
+| **[GnollHack](https://store.steampowered.com/app/3558190/GnollHack/)** | Free. No ads or purchases | Hand-drawn 2D tiles, animated | Over 1,100 sounds. 38 music tracks, 14 composed for the game | 96 actors, over 5,000 lines | [[Gnoll Overseer]] | Unknown |
 | **[Mad Adventures](https://store.steampowered.com/app/1840660/)** | Free, with a cosmetic item store | 3D cartoon style | Not published | Not published<sup>1</sup> | None listed | Unknown |
 | **[Death Skid Marks](https://store.steampowered.com/app/326150/)** | Free since August 2022 | 2D sprites | 51-track soundtrack | Not published<sup>1</sup> | None listed | Playable |
 | **[FROM ASHES, BLOOM](https://store.steampowered.com/app/2335130/)** | Free, with an optional supporter pack | Minimalist, with procedural animation | Not published | None listed | None listed | Verified |
@@ -220,7 +220,7 @@ The five most-reviewed paid games tagged Traditional Roguelike with full control
 
 | Game | Price and Monetization | Graphics | Sound and Music | Voice Acting | AI Advisor | Valve's Rating |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
-| **GnollHack** (free, for reference) | Free. No ads or purchases | Hand-drawn 2D tiles, animated | Over 1,100 sounds. 37 music tracks, 14 composed for the game | 96 actors, over 5,000 lines | [[Gnoll Overseer]] | Unknown |
+| **GnollHack** (free, for reference) | Free. No ads or purchases | Hand-drawn 2D tiles, animated | Over 1,100 sounds. 38 music tracks, 14 composed for the game | 96 actors, over 5,000 lines | [[Gnoll Overseer]] | Unknown |
 | **[Caves of Qud](https://store.steampowered.com/app/333640/)** | $29.99, with a paid companion pack | Pixel-art tiles | 32-track soundtrack composed for the game. Sound design by an audio studio | None listed | None listed | Verified |
 | **[Soulash 2](https://store.steampowered.com/app/2399160/)** | $18.99, in Early Access<sup>1</sup> | Pixel art | 13-track soundtrack of 95 minutes by Artur Samociuk | Not published<sup>2</sup> | None listed | Verified |
 | **[Shattered Pixel Dungeon](https://store.steampowered.com/app/1769170/)** | $9.99 | Pixel art | 20-track soundtrack composed for the game. 67 sound effects by a credited sound designer and from free sample libraries | None<sup>3</sup> | None listed | Verified |
@@ -272,11 +272,11 @@ None of the 43 games lists an in-game AI advisor. A separate search for roguelik
 
 Several free games have art and music made for them, as GnollHack has, among them Shattered Pixel Dungeon, Gumballs & Dungeons, and Death Skid Marks. The soundtrack of Shattered Pixel Dungeon is about as long as GnollHack's composed music.
 
-Reusing existing material is common on both sides. GnollHack takes its sound effects from a sound library, and 23 of the 37 music tracks in the game were not written for it. Among the compared games, Tales of Maj'Eyal uses licensed music, Touhou Crawl uses a free music library, Ashnar's Lair uses a free tile set, and two games are built from purchased or franchise assets.
+Reusing existing material is common on both sides. GnollHack takes its sound effects from a sound library, and 24 of its 38 music tracks were not written for it. Among the compared games, Tales of Maj'Eyal uses licensed music, Touhou Crawl uses a free music library, Ashnar's Lair uses a free tile set, and two games are built from purchased or franchise assets.
 
 ### Where It Is Behind
 
-In music, many games have more. Twelve of the compared games list more than 14 music tracks made for them, and five of those list more than GnollHack's whole soundtrack of 37 tracks: Touhou Genso Wanderer -Reloaded- (167), Vampire Survivors (134), The Binding of Isaac: Rebirth (65), the Touhou fan game on Steam (60), and Death Skid Marks (51). Soulash 2 has fewer tracks than GnollHack's 14 but about twice their running time.
+In music, many games have more. Twelve of the compared games list more than 14 music tracks made for them, and five of those list more than GnollHack's whole soundtrack of 38 tracks: Touhou Genso Wanderer -Reloaded- (167), Vampire Survivors (134), The Binding of Isaac: Rebirth (65), the Touhou fan game on Steam (60), and Death Skid Marks (51). Soulash 2 has fewer tracks than GnollHack's 14 but about twice their running time.
 
 Hades has 21,020 voiced lines, about four times GnollHack's, and it is fully voiced, while GnollHack voices part of its text. Only English is spoken in GnollHack.
 

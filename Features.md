@@ -24,7 +24,7 @@ See [[Advanced Sound System]].
 
 ## 🎵 Music
 
-- A soundtrack of 37 music tracks that changes with the dungeon branch, special level, and situation. 14 of the tracks were composed specifically for GnollHack.
+- A soundtrack of 38 music tracks that changes with the dungeon branch, special level, and situation. 14 of the tracks were composed specifically for GnollHack.
 
 See [[Music]].
 
