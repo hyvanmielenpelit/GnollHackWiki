@@ -4,13 +4,26 @@
 
 <small>*Disclaimer: GnollHack doesn't use AI art in the game. It's only used on the wiki as illustrations. Please see our [[AI Usage Policy]].*</small>
 
-GnollHack is the modern way to play [NetHack](https://www.nethack.org/), one of the deepest and greatest roguelikes ever created. It takes the limitless depth and emergent gameplay of the original and elevates them with a modern UI, animated tile graphics, sound effects, music, and voiceovers, while preserving most of NetHack's core mechanics and complexity. This makes it an ideal choice for NetHack veterans seeking a graphical upgrade with expanded mechanics. Its modern interface and cross-platform support also help newcomers experience traditional roguelike gameplay with minimal friction.
+GnollHack is the modern way to play [NetHack](https://www.nethack.org/), one of the deepest and greatest roguelikes ever created. It takes the limitless depth and emergent gameplay of the original and elevates them with:
+
+- **Modern UI** — Cross-platform graphical UI with artist-drawn UI graphics
+- **Animated tile graphics** — Over 23,000 base tiles with artist-drawn graphics
+- **Sound effects and music** — Over 1,100 sound effects and 38 music tracks
+- **Voiceovers** — Fully voice acted, 96 voice actors and over 5,000 voiceover lines
+
+It achieves all this while preserving most of NetHack's core mechanics and complexity. 
+
+This makes GnollHack an ideal choice for NetHack veterans seeking a graphical upgrade with expanded mechanics. Its modern interface and cross-platform support also help newcomers experience traditional roguelike gameplay with minimal friction.
+
+### Other Highlights
 
 - **Play anywhere:** Windows, macOS, Linux, iOS, Android, and Steam Deck
 - **Switch devices:** Move your saved games between supported devices (e.g., from a phone to the Steam Deck)
 - **Play your way:** Full touch, mouse, keyboard, and gamepad support, including Steam Deck controls
 
-Developed and funded by [[Sound Mind Games|Developer]], a Finnish nonprofit, GnollHack embraces a rare and generous pricing model: It is **100% free on Steam, Google Play, and the App Store with no monetization at all** — something no other roguelike, and very few games in general, can afford to do.
+Developed and funded by [[Sound Mind Games|Developer]], a Finnish nonprofit, GnollHack embraces a rare and generous pricing model:
+
+- **100% free on Steam, Google Play, and the App Store with no monetization at all** — Unique among games of equal production value
 
 > ### ⭐⭐⭐⭐⭐
 >
