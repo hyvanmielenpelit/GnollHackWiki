@@ -16,4 +16,4 @@
 
 ## Description
 
-Summons a permanent nightmare
+Summons a permanent nightmare, saddled and ready to ride

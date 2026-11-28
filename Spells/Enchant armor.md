@@ -16,4 +16,4 @@
 
 ## Description
 
-Increases the enchantment on a piece of armor
+Enchants and uncurses a piece of armor. Over-enchanted armor may vanish

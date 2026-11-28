@@ -18,4 +18,4 @@
 
 ## Description
 
-Grants immunity to charm
+The caster becomes immune to charm

@@ -16,4 +16,4 @@
 
 ## Description
 
-Summons a permanent bison
+Summons a permanent bison, rideable once saddled

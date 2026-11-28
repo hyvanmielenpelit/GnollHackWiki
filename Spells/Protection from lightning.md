@@ -18,4 +18,4 @@
 
 ## Description
 
-Grants immunity to lightning attacks
+The caster becomes immune to lightning attacks

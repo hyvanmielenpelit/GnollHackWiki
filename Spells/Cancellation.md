@@ -19,4 +19,4 @@
 
 ## Description
 
-Prohibits the target from using magic or magical attacks
+Cancels the target's magic, magical attacks, and temporary buffs. Items hit are cancelled. The target then briefly resists cancellation. Cast at yourself, it cancels your inventory

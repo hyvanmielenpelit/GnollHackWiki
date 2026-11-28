@@ -20,4 +20,4 @@
 
 ## Description
 
-Heals a target for 12d6 hit points
+Heals a living target. Cast at yourself, also cures hallucination

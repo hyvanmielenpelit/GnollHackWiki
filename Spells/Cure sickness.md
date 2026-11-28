@@ -17,4 +17,4 @@
 
 ## Description
 
-Cures sickness, terminal illness, and sliming
+Cures terminal illness, food poisoning, mummy rot, and sliming

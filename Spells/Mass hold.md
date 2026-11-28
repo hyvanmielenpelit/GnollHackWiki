@@ -24,4 +24,4 @@
 
 ## Description
 
-Paralyzes the targets within the area of effect
+Paralyzes the target and all monsters near it

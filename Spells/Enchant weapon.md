@@ -16,4 +16,4 @@
 
 ## Description
 
-Increases the enchantment on a weapon
+Enchants a weapon or a stack. An over-enchanted weapon may evaporate

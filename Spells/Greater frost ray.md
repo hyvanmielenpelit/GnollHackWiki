@@ -21,4 +21,4 @@
 
 ## Description
 
-Shoots a great ray of cold
+Shoots a great ray of cold that also freezes water and lava. May shatter potions

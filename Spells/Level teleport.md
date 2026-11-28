@@ -16,4 +16,4 @@
 
 ## Description
 
-Teleports the caster to another level
+Teleports the caster to a random level, or a chosen one if controlled

@@ -16,4 +16,4 @@
 
 ## Description
 
-Gives hints about your praying and luck status
+Tells if you can pray safely, how angry your god is, and what your Luck is

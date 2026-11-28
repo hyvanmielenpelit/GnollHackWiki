@@ -19,4 +19,4 @@
 
 ## Description
 
-Petrifies the target instantly
+Petrifies the target instantly, unless it is blind or reflects the gaze

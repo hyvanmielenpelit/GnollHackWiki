@@ -21,4 +21,4 @@
 
 ## Description
 
-Conjures a storm of arcane energy
+Shoots a bolt that bursts into a storm of arcane energy around its impact. The caster is hit too when standing next to the impact

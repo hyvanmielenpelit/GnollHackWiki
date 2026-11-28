@@ -18,4 +18,4 @@
 
 ## Description
 
-Grants immunity to death magic
+The caster becomes immune to death magic

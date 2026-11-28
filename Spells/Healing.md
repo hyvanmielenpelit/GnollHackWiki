@@ -19,4 +19,4 @@
 
 ## Description
 
-Heals a target for 6d6 hit points
+Heals a living target

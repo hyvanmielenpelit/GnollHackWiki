@@ -18,4 +18,4 @@
 
 ## Description
 
-Grants immunity to life draining
+The caster becomes immune to life draining

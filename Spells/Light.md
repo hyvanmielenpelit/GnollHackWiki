@@ -16,4 +16,4 @@
 
 ## Description
 
-Lights up the nearby area
+Lights up the nearby area permanently

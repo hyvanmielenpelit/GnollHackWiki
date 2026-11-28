@@ -17,4 +17,4 @@
 
 ## Description
 
-Blesses one object
+Turns a cursed item uncursed, or an uncursed item blessed

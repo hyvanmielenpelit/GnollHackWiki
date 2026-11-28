@@ -18,4 +18,4 @@
 
 ## Description
 
-Teleports the monsters around the caster to random locations on the level
+Teleports the monsters around the caster to random locations on the level. Peaceful monsters teleported this way become hostile

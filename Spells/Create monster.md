@@ -16,4 +16,4 @@
 
 ## Description
 
-Creates a permanent random monster
+Creates a random monster that is not tame and is often hostile. Occasionally creates several monsters

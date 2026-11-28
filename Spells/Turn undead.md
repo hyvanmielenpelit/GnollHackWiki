@@ -19,4 +19,4 @@
 
 ## Description
 
-Damages undead creatures and makes them flee
+Damages and scares undead and minor demons, more strongly at higher levels. High-level casters may destroy the target, or control it if chaotic

@@ -18,4 +18,4 @@
 
 ## Description
 
-Makes a giant or ettin corpse into a permanent mummy
+Makes any mummifiable corpse, even a giant's, into a permanent mummy

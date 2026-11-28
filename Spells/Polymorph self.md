@@ -17,4 +17,4 @@
 
 ## Description
 
-The caster undergoes a controlled restricted polymorph
+The caster safely polymorphs into a chosen form of limited power. A form too powerful for the caster's level may fail, giving a random one

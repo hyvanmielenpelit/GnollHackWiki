@@ -18,4 +18,4 @@
 
 ## Description
 
-Raises zombifiable corpses into permanent zombies
+Raises visible zombifiable corpses into permanent zombies

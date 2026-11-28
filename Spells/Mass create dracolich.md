@@ -19,4 +19,4 @@
 
 ## Description
 
-Raises dragon corpses into permanent dracoliches or elder dracoliches
+Raises visible dragon corpses into permanent dracoliches. Ancient dragon corpses become elder dracoliches

@@ -19,4 +19,4 @@
 
 ## Description
 
-The caster can confuse monsters on hit
+The caster's next melee hit may confuse the monster struck. Each casting adds one such hit

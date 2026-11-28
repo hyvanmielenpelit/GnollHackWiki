@@ -20,4 +20,4 @@
 
 ## Description
 
-Causes all monsters on the level to flee
+Causes all monsters in view to flee, including your pets

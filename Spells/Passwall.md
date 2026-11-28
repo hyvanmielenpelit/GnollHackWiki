@@ -18,4 +18,4 @@
 
 ## Description
 
-Grants the caster ability to walk through walls
+The caster becomes able to walk through walls

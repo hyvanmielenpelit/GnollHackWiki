@@ -20,4 +20,4 @@
 
 ## Description
 
-Takes the control of target undead creature permanently
+Takes control of the target undead creature permanently

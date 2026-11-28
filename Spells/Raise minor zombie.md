@@ -17,4 +17,4 @@
 
 ## Description
 
-Raises a zombifiable non-giant corpse into a permanent zombie
+Raises a human, elf, dwarf, gnome, gnoll, orc, or kobold corpse into a permanent zombie

@@ -20,5 +20,4 @@
 
 ## Description
 
-Kills all creatures on the level.
-Must be worded carefully or else also kills the caster.
+Kills all creatures on the level, possibly also pets and the caster

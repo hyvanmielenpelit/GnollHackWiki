@@ -16,4 +16,4 @@
 
 ## Description
 
-Magically teleports your pets and allies to you.
+Teleports all your pets on the level to you

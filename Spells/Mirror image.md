@@ -18,4 +18,4 @@
 
 ## Description
 
-A displaced mirror image appears beside the caster
+Creates a displaced image of the caster that enemies sometimes attack

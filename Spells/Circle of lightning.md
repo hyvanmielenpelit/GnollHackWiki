@@ -21,4 +21,4 @@
 
 ## Description
 
-Damages the monsters around you with lightning
+Damages all monsters around the caster with lightning, pets included. Peaceful monsters hit by it become hostile

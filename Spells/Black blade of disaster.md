@@ -18,4 +18,4 @@
 
 ## Description
 
-Summons a blade that disintegrates targets on hit
+Summons a temporary two-handed blade that disintegrates targets on hit. It appears in your inventory. Its enchantment grows with your skill

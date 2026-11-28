@@ -18,4 +18,4 @@
 
 ## Description
 
-Grants immunity to disintegration
+The caster becomes immune to disintegration

@@ -18,4 +18,4 @@
 
 ## Description
 
-Calls the Platinum Dragon from its heavenly abode
+Calls the Platinum Dragon from its heavenly abode as a permanent ally. Fails if Bahamut has already appeared in the game

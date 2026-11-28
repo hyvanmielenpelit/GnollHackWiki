@@ -18,4 +18,4 @@
 
 ## Description
 
-Grants immunity to acid attacks
+The caster becomes immune to acid attacks

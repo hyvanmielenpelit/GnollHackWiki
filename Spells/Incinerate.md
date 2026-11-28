@@ -21,4 +21,4 @@
 
 ## Description
 
-Causes the target to suffer fire damage
+Causes the target to suffer fire damage, halved by magic resistance

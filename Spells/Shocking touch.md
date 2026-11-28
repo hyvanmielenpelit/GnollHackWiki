@@ -20,4 +20,4 @@
 
 ## Description
 
-Causes the target to be jolted with electricity
+Jolts the target with electricity. Magic resistance halves the damage

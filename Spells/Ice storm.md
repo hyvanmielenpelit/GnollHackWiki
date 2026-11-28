@@ -21,4 +21,4 @@
 
 ## Description
 
-Conjures a storm of cold
+Shoots a bolt that bursts into a storm of cold around its impact. The caster is hit too when standing next to the impact

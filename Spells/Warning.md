@@ -18,4 +18,4 @@
 
 ## Description
 
-Grants the caster warning
+Hostile monsters within 10 squares are marked with their danger level

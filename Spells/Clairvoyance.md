@@ -16,4 +16,4 @@
 
 ## Description
 
-Maps and reveals an area of 19x11 squares around the caster
+Maps and reveals an area of 19x11 squares around the caster. At Skilled or better, also reveals monsters and objects there

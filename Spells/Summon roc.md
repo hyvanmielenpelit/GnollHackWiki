@@ -17,4 +17,4 @@
 
 ## Description
 
-Summons a permanent roc
+Summons a permanent roc, rideable once saddled

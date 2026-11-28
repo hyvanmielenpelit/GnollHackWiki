@@ -23,4 +23,4 @@
 
 ## Description
 
-Slows down monsters with 15' radius
+Slows down the target and all monsters near it

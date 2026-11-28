@@ -17,4 +17,4 @@
 
 ## Description
 
-Turns a statue back to a living being
+Brings statues to life. Cast at yourself, cures stoning

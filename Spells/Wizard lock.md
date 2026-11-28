@@ -17,4 +17,4 @@
 
 ## Description
 
-Locks the target door
+Closes and locks the target door or box, or raises a drawbridge

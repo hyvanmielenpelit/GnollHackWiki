@@ -16,4 +16,4 @@
 
 ## Description
 
-Provides enlightenment about your statistics
+Reveals the caster's intrinsic abilities, current status, and any lost levels and lowered ability scores

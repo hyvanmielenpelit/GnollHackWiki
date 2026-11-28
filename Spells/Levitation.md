@@ -17,4 +17,4 @@
 
 ## Description
 
-Raises the caster off the ground
+Raises the caster off the ground. It cannot be ended at will
