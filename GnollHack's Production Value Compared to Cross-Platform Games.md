@@ -12,6 +12,7 @@ The main result is that few well-known games qualify, 10 of the 40 best-known ex
 
 - **Few games qualify**: 10 of the 40 best-known games examined pass all six requirements, and 10 of the 45 best-known roguelikes and roguelites. Of 70 free games examined, one passes.
 - **Ahead in price, voice cast, and AI advisor**: All 17 games in the two main lists are paid, and GnollHack is free on every platform. The largest voice cast found is that of Blasphemous, with 41 roles in Spanish, against GnollHack's 96 actors in 111 roles. None of the games lists an in-game AI advisor.
+- **Ahead in save transfer**: GnollHack moves a saved game between any two of its platforms from inside the game. None of the 18 games compared was found to have a built-in way to do that between mobile and Steam, and Stardew Valley documents doing it by hand.
 - **Matched**: Life is Strange and Brotato use licensed music beside their own, as GnollHack does. Six of the 17 games publish controller support for both mobile stores, as GnollHack does.
 - **Behind in music**: 14 of the 17 games list more than GnollHack's 14 composed tracks, and four of them list more than its whole soundtrack of 38.
 - **Behind in voiced languages, sound, and Steam Deck rating**: Alien: Isolation has full audio in seven languages and Blasphemous in two, where GnollHack is voiced in English. Seven games name the people who made their sound, where GnollHack uses a sound library. Valve rates 15 of the 17 games Verified and GnollHack Unknown.
@@ -32,7 +33,7 @@ The [[Conclusions|#conclusions]] give the details.
 
 On a phone or tablet, GnollHack has a touch interface with on-screen buttons and context menus, so it needs no keyboard. On desktop, the whole game can be played from the keyboard, and the mouse buttons can be given quick actions; see [[Desktop Features]]. With a controller, the game shows radial menus and on-screen button hints, and the controls are the same on every platform as on the Steam Deck.
 
-GnollHack is free on all of these, with no ads or purchases. What it has in graphics, sound, music, voice acting, and its AI advisor is listed in [[GnollHack's Production Assets|GnollHack's Production Value Compared#gnollhacks-production-assets]].
+GnollHack is free on all of these, with no ads or purchases, and [[Save File Transfer]] moves a saved game from any one of them to another. What it has in graphics, sound, music, voice acting, and its AI advisor is listed in [[GnollHack's Production Assets|GnollHack's Production Value Compared#gnollhacks-production-assets]].
 
 ## 📋 Reading the Tables
 
@@ -154,6 +155,32 @@ Steam lists 736 free games with full controller support and a Linux build. The 7
 
 - <sup>1</sup> Steam lists full audio for the game in all of its languages, but no source that was found says what is voiced.
 
+## 💾 Carrying a Save Between Platforms
+
+None of the 18 games compared was found to have a built-in way to carry a saved game between its mobile and Steam versions. Stardew Valley comes closest: Its official wiki describes how to copy a save between Android, iOS, and a computer by hand. For Moonlighter, Netflix states that progress cannot be moved between its edition and other versions.
+
+GnollHack moves a save between any two of its platforms from inside the game. [[Save File Transfer]] uploads the save to the cloud on one device and downloads it on another, and it needs a [[GnollHack Account]]. It is a move and not a copy, so a save is on one device at a time.
+
+Steam lists Steam Cloud, which syncs saves between computers on Steam, for 17 of the 18 games, all but Don't Starve Together. The table shows what is published beyond that.
+
+| Game | Between Mobile and Steam | What Is Published |
+| :--- | :--- | :--- |
+| **GnollHack** | Built in | Save Transfer in the game moves a save through the cloud between Android, iOS, Windows, macOS, Linux, and the Steam Deck |
+| **Stardew Valley** | By hand | The game's official wiki describes copying the save folder between Android, iOS, and a computer. The receiving game must not be an older version than the save |
+| **Don't Starve Together** | Unlocks only | A linked account brings the skins and characters unlocked on a computer to mobile<sup>1</sup>. Whether a world can be moved is not published |
+| **Moonlighter** | No | Netflix states that progress cannot be moved between its editions and other versions of a game. On mobile, progress follows the Netflix profile |
+| **Dead Cells** | Not published | On mobile, saves sync through a Google Play account on Android and an Apple account on iOS, as its mobile publisher's help page says |
+| **Luck be a Landlord** | Not published | On mobile, cloud saves use Google Play on Android and iCloud on iOS, as its developer says |
+| **To the Moon** | Not published | The mobile edition can sync progress between devices with a QR code, as its App Store listing says |
+| **Alien: Isolation** | Not published | A review reports cloud saves through Google Drive on Android |
+| **Life is Strange** | Not published | The version notes of the iOS edition mention iCloud saves |
+| **Brotato** | Not published | Its App Store listings mention saving to the cloud |
+| **Dome Keeper** | Not published | The version notes of the iOS edition mention a cloud integration |
+
+- <sup>1</sup> From Pocket Gamer's report on the mobile launch, which also says that saves sync between a player's own Android and iOS devices.
+
+For the other eight games, nothing was found about moving a save between mobile and Steam: Slay the Spire, Blasphemous, Goat Simulator, Crypt of the NecroDancer, Dicey Dungeons, Shogun Showdown, Shotgun King: The Final Checkmate, and Please, Touch The Artwork 2.
+
 ## ❌ Well-Known Games That Do Not Qualify
 
 Each of these games fails at least the requirement named. They are in order of their number of user reviews on Steam.
@@ -199,6 +226,8 @@ No voice cast that was found is as large as GnollHack's 96 actors in 111 roles. 
 None of the 17 games lists an in-game AI advisor comparable to the [[Gnoll Overseer]], one that answers the player's questions about the game in progress.
 
 Three of the ten roguelikes, Crypt of the NecroDancer, Moonlighter, and Shogun Showdown, can be played on a phone or tablet only with a subscription to Crunchyroll or Netflix. GnollHack's mobile versions need no subscription.
+
+GnollHack moves a saved game between any two of its six platforms with [[Save File Transfer]]. No built-in way to carry a save between mobile and Steam was found for any of the 18 games compared, and for most of them nothing is published about it. [[Carrying a Save Between Platforms|#carrying-a-save-between-platforms]] has what was found.
 
 ### Where It Is Matched
 
@@ -246,7 +275,7 @@ The mobile version must be the same game as the desktop one. An edition under an
 - **Free**: No price, no ads, and no purchase that unlocks gameplay, on every store. An optional donation does not make a game paid.
 - **Paid**: A purchase price, or a free download with ads, in-app purchases, or paid content. A game that is free on one store and paid on another is paid.
 
-The descriptions of the touch controls come from the store listings, the developers' notes, and reviews of the mobile versions. The production facts describe the desktop version.
+The descriptions of the touch controls come from the store listings, the developers' notes, and reviews of the mobile versions. The production facts describe the desktop version. What is published about saves comes from the help pages of the developers and publishers, the store listings, the games' official wikis, and reviews.
 
 ## 📖 See Also
 
@@ -276,6 +305,12 @@ The descriptions of the touch controls come from the store listings, the develop
 - [Road to the IGF 2023: Dome Keeper](https://www.gamedeveloper.com/road-to-igf-2023/how-dome-keeper-focuses-on-systems-that-feed-into-one-another): Art and sound design.
 - [Moonlighter: Building pixel art](https://80.lv/articles/moonlighter-building-pixel-art-preparing-for-switch/): Its graphics.
 - [Dicey Dungeons press kit](https://terrycavanaghgames.com/dice/presskit/desktop): Credits.
+- [Stardew Valley Wiki, Saves](https://stardewvalleywiki.com/Saves): Copying a save between mobile and a computer.
+- [Netflix Help Center, How do game saves work on Netflix?](https://help.netflix.com/en/node/123943): Saves in the Netflix editions.
+- [Playdigious on transferring progress in Dead Cells](https://playdigious.helpshift.com/hc/en/7-dead-cells/faq/125-how-can-i-transfer-my-progress-from-one-device-to-another/): Its sync on mobile.
+- [TrampolineTales on cloud saves on mobile](https://blog.trampolinetales.com/trampolinetales-games-now-support-cloud-saves-on-mobile/): Luck be a Landlord.
+- [Pocket Gamer on the mobile launch of Don't Starve Together](https://www.pocketgamer.com/dont-starve-together/official-launch/): Linked accounts and saves.
+- [Android Police on Alien: Isolation for Android](https://www.androidpolice.com/alien-isolation-is-a-fantastic-example-of-how-to-properly-port-a-console-game-to-mobile/): Its cloud saves.
 - [Crunchyroll on its mobile edition of Shogun Showdown](https://help.crunchyroll.com/hc/en-us/articles/46068016427412-I-purchased-the-game-in-the-past-why-do-I-need-a-Premium-Crunchyroll-account-to-play-it): The membership it needs.
 - [PocketGamer.biz on Moonlighter and Netflix](https://www.pocketgamer.biz/moonlighter-first-non-exclusive-netflix-games/): The withdrawal of the editions sold on their own.
 
