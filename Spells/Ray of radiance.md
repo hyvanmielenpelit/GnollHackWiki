@@ -21,4 +21,4 @@
 
 ## Description
 
-Causes damage to demons, undead, lycanthropes, and light-vulnerable creatures
+Sears the target with celestial radiance if it is a demon, undead, lycanthrope, or light-vulnerable creature

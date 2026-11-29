@@ -18,4 +18,4 @@
 
 ## Description
 
-Immunity to petrification attacks
+The caster becomes immune to petrification attacks

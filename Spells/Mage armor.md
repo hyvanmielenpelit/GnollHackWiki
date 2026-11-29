@@ -17,4 +17,4 @@
 
 ## Description
 
-Summons a wizard-friendly magical armor
+Summons temporary force field body armor that does not hinder casting. You must put it on. Its enchantment grows with your skill and level

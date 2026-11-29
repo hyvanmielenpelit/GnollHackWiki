@@ -21,4 +21,4 @@
 
 ## Description
 
-Causes nearby monsters fall asleep
+Causes nearby monsters, except your pets, to fall asleep

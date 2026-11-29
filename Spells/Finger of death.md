@@ -18,4 +18,4 @@
 
 ## Description
 
-Shoots a death ray
+Shoots a death ray, which kills targets instantly on hit

@@ -18,4 +18,4 @@
 
 ## Description
 
-Grants the caster telepathy
+The caster detects non-mindless monsters within 8 squares, or all if blind

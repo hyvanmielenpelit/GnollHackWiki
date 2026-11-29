@@ -20,4 +20,4 @@
 
 ## Description
 
-Calls the Prince of Demons from the Abyss
+Calls the Prince of Demons from the Abyss for a duration. He serves only a chaotic caster and is hostile to anyone else. Fails if he has already appeared in the game

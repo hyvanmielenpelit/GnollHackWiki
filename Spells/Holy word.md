@@ -16,4 +16,4 @@
 
 ## Description
 
-Stuns, blinds, and kills nearby enemies
+Smites nearby hostile creatures according to their level. Those far below your level die. Others are paralyzed, blinded, or stunned

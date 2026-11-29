@@ -16,4 +16,4 @@
 
 ## Description
 
-Restores lost ability points
+Restores one lost ability score, and on a monster also a drained level

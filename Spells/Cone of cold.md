@@ -20,4 +20,4 @@
 
 ## Description
 
-Shoots a ray of cold
+Shoots a ray of cold that also freezes water and lava. May shatter potions

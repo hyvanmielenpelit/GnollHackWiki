@@ -16,4 +16,4 @@
 
 ## Description
 
-The caster senses the location of all objects on the level
+The caster senses all objects on the level, even buried or carried ones

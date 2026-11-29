@@ -18,4 +18,4 @@
 
 ## Description
 
-Makes the caster able to breathe underwater
+The caster needs no air, preventing drowning and strangulation

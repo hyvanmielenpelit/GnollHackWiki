@@ -17,4 +17,4 @@
 
 ## Description
 
-The caster undergoes a controlled unrestricted polymorph
+The caster safely polymorphs into any chosen form

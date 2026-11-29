@@ -18,4 +18,4 @@
 
 ## Description
 
-Grants immunity to lycanthropy
+The caster cannot catch lycanthropy, but an existing one is not cured

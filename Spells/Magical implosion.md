@@ -20,4 +20,4 @@
 
 ## Description
 
-Creates a magical implosion at the target
+Shoots a bolt that implodes on impact, hitting all adjacent squares. The caster is hit too when standing next to the impact

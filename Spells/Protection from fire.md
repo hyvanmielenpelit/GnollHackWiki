@@ -18,4 +18,4 @@
 
 ## Description
 
-Grants immunity to fire attacks
+The caster becomes immune to fire attacks

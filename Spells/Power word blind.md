@@ -16,4 +16,4 @@
 
 ## Description
 
-Blinds the target
+Blinds the target, unless it is eyeless or mindless

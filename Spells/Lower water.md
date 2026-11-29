@@ -19,4 +19,4 @@
 
 ## Description
 
-Evaporates water
+Shoots a beam that dries up water and kills watery creatures. Also destroys potions in its path. Cast downward, dries the water below

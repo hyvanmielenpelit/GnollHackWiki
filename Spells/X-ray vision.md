@@ -18,4 +18,4 @@
 
 ## Description
 
-Grants the caster X-ray vision
+The caster becomes able to see through walls within a radius of 3 squares

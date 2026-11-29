@@ -16,4 +16,4 @@
 
 ## Description
 
-Detects the location of all comestibles
+Detects all comestibles on the level, including those monsters carry

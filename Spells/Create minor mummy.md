@@ -17,4 +17,4 @@
 
 ## Description
 
-Makes a mummifiable non-giant corpse into a permanent mummy
+Makes a human, elf, dwarf, gnome, gnoll, orc, or kobold corpse into a permanent mummy

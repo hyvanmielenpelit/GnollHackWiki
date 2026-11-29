@@ -21,4 +21,4 @@
 
 ## Description
 
-Damages the monsters around you with fire
+Damages all monsters around the caster with fire, pets included. Peaceful monsters hit by it become hostile

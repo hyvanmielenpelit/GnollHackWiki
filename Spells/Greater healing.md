@@ -19,4 +19,4 @@
 
 ## Description
 
-Heals a target for 24d6 hit points
+Heals a living target. Cast at yourself, also cures blindness, deafness, and hallucination

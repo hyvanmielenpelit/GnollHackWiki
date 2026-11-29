@@ -16,4 +16,4 @@
 
 ## Description
 
-The caster gains the knowledge of traps on the level
+The caster learns of all traps on the level, including trapped containers

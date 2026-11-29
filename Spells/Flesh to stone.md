@@ -21,4 +21,4 @@
 
 ## Description
 
-Shoots a ray that causes petrification over a few rounds
+Shoots a ray that turns targets to stone in 5 turns unless cured. Stoning-resistant creatures are unaffected

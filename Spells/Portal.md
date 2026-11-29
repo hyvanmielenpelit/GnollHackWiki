@@ -18,4 +18,4 @@
 
 ## Description
 
-Teleports the caster to the chosen, previously visited branch of the dungeon
+Teleports the caster to a chosen, previously visited dungeon branch

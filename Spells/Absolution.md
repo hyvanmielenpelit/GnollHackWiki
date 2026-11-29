@@ -16,4 +16,4 @@
 
 ## Description
 
-Absolves your sins
+Clears prayer timeout, divine anger, and negative Luck and alignment

@@ -18,4 +18,4 @@
 
 ## Description
 
-Makes mummifiable corpses into permanent mummies
+Makes visible mummifiable corpses into permanent mummies

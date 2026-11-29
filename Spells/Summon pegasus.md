@@ -17,4 +17,4 @@
 
 ## Description
 
-Summons a permanent pegasus
+Summons a permanent pegasus, rideable once saddled

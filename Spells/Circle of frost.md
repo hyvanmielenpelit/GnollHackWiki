@@ -21,4 +21,4 @@
 
 ## Description
 
-Damages the monsters around you with cold
+Damages all monsters around the caster with cold, pets included. Peaceful monsters hit by it become hostile

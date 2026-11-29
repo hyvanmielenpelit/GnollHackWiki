@@ -16,4 +16,4 @@
 
 ## Description
 
-Makes a piece of armor rust- or burn-proof
+Makes a piece of armor erosion-proof and repairs its erosion

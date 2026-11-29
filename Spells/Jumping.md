@@ -16,4 +16,4 @@
 
 ## Description
 
-Enables the caster to jump
+Enables the caster to jump to a nearby square. Its range grows with skill. Works even when burdened or with wounded legs

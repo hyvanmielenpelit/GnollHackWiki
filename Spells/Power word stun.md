@@ -15,4 +15,4 @@
 
 ## Description
 
-Stuns the target
+Stuns the target for a duration, unless it is mindless

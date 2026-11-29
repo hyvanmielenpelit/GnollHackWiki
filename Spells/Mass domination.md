@@ -22,4 +22,4 @@
 
 ## Description
 
-Charms nearby monsters permanently
+Charms monsters around the chosen location permanently

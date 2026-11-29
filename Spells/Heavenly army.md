@@ -17,4 +17,4 @@
 
 ## Description
 
-Summons 2d4 angelic beings for a duration
+Summons 2d4 angels, archons, and ki-rin for a duration

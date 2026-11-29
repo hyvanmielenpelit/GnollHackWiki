@@ -21,4 +21,4 @@
 
 ## Description
 
-Shoots a great bolt of fire
+Shoots a great bolt of fire that also burns items, webs, and doors. May destroy potions, scrolls, and spellbooks. Also melts ice

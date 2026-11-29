@@ -22,4 +22,4 @@
 
 ## Description
 
-Causes all monsters to attack each other on the caster's dungeon level
+Monsters in view, including pets, attack each other and the caster

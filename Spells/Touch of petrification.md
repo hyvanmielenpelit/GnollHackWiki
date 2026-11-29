@@ -17,4 +17,4 @@
 
 ## Description
 
-Petrifies the target over a few rounds
+Turns the target to stone in 5 turns unless cured. Stoning-resistant creatures are unaffected

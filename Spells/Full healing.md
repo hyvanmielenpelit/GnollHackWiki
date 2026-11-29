@@ -21,4 +21,4 @@
 
 ## Description
 
-Heals a target to full hit points
+Heals a living target to full hit points. Cast at yourself, also cures sickness, blindness, stun, confusion, and more

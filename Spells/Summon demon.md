@@ -16,4 +16,4 @@
 
 ## Description
 
-Summons a permanent demon
+Summons a permanent demon, but never a demon lord or prince

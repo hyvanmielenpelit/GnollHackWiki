@@ -22,4 +22,4 @@
 
 ## Description
 
-Prohibits the target from making noises and casting spells
+Silences the target and those near it, preventing spellcasting

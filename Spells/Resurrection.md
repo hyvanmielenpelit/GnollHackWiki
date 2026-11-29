@@ -19,4 +19,4 @@
 
 ## Description
 
-Brings the target corpse back to life
+Revives the target corpse or egg. Only a former pet may come back tame

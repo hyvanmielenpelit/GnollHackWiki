@@ -17,4 +17,4 @@
 
 ## Description
 
-Curses one object
+Turns a blessed item uncursed, or an uncursed item cursed

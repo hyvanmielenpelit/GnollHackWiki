@@ -18,4 +18,4 @@
 
 ## Description
 
-Shoots a disintegration ray
+Shoots a disintegration ray. Armor and shields are destroyed first

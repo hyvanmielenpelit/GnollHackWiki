@@ -17,4 +17,4 @@
 
 ## Description
 
-Cures blindness
+Cures blindness. Cast at yourself, also cures deafness

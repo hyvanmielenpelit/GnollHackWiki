@@ -16,4 +16,4 @@
 
 ## Description
 
-You safely pray to your god
+Prays to your god even if your prayer timeout has not yet expired

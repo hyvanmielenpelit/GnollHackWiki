@@ -18,4 +18,4 @@
 
 ## Description
 
-Grants immunity to cold attacks
+The caster becomes immune to cold attacks

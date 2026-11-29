@@ -17,4 +17,4 @@
 
 ## Description
 
-Opens the target door
+Unlocks doors and boxes, opens drawbridges, and reveals secret doors. Locks that need a special key are unaffected

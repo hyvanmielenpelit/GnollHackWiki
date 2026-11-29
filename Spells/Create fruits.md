@@ -17,4 +17,4 @@
 
 ## Description
 
-Creates a random fruit
+Creates a stack of random fruit

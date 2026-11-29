@@ -19,4 +19,4 @@
 
 ## Description
 
-Kills the targets in the area of effect
+Kills all creatures in the area of effect, including pets and the caster

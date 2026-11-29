@@ -18,4 +18,4 @@
 
 ## Description
 
-Digs stone
+Shoots a beam that tunnels through rock, walls, and trees, or digs down. Undiggable walls are unaffected

@@ -18,4 +18,4 @@
 
 ## Description
 
-Grants reflection, which protects from rays
+The caster becomes protected from rays and gaze attacks

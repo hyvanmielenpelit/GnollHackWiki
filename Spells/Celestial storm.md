@@ -22,4 +22,4 @@
 
 ## Description
 
-Conjures a storm of celestial energy upon target, causing damage to demons, undead, lycanthropes, and light-vulnerable creatures within the area
+Shoots a bolt that bursts into a celestial storm around its impact, which damages demons, undead, lycanthropes, and light-vulnerable creatures

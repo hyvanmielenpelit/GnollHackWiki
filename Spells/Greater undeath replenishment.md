@@ -19,4 +19,4 @@
 
 ## Description
 
-Heals a target undead for 12d6 hit points
+Heals the target undead creature

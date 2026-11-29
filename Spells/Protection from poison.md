@@ -18,4 +18,4 @@
 
 ## Description
 
-Grants immunity to poison
+The caster becomes immune to poison

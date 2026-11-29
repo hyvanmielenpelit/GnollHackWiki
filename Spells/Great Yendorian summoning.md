@@ -16,4 +16,4 @@
 
 ## Description
 
-Summons 1d2 permanent nasties
+Summons 1d2 permanent nasty monsters

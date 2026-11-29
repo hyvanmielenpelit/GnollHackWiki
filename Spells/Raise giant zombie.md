@@ -17,4 +17,4 @@
 
 ## Description
 
-Raises a giant or ettin corpse into a permanent zombie
+Raises any zombifiable corpse, even a giant's, into a permanent zombie

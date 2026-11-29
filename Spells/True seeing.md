@@ -18,4 +18,4 @@
 
 ## Description
 
-The caster becomes able to see through invisibility, illusions, mimicry, and hallucinations.
+The caster sees through invisibility, illusions, mimicry, and hiding. Hallucinations no longer affect what the caster sees

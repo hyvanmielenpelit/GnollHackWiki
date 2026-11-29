@@ -21,4 +21,4 @@
 
 ## Description
 
-Conjures a storm of lightning
+Shoots a bolt that bursts into a storm of lightning around its impact. The caster is hit too when standing next to the impact

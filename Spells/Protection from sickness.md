@@ -18,4 +18,4 @@
 
 ## Description
 
-Grants immunity to sickness
+The caster becomes immune to terminal illness, mummy rot, and tainted food

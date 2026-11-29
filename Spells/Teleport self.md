@@ -16,4 +16,4 @@
 
 ## Description
 
-Teleports the caster to a random location on the level
+Teleports the caster to a random location, or a chosen one if controlled. Fails on levels where teleportation is blocked
