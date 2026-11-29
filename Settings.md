@@ -50,7 +50,7 @@ The Settings screen itself is a single scrolling page. The headings below are th
 | **Ignore Stopping Button** | On / Off | Off | Displays the ignore stopping toggle button in the top-right corner of the map. |
 | **Desktop Buttons** | On / Off | On *(Desktop)* / Off *(Mobile)* | Determines whether Stats and Equipment buttons are shown on the left and right side of command buttons. |
 | **Skill Context Button** | On / Off | On | Determines whether to show the skill context button on the left side of the screen. |
-| **Polearm Context Button** | On / Off | Off | Determines whether to show the polearm context button on the left side of the screen. |
+| **Polearm Context Button** | On / Off | On | Determines whether to show the polearm context button on the left side of the screen. |
 | **Single Commands Page** | On / Off | On *(Desktop)* / Off *(Mobile)* | Uses a single large commands page instead of several categorized pages. |
 
 ## 📊 Status Bar Settings
