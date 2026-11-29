@@ -70,7 +70,7 @@ purged by hand, so an image whose content changes gets a new name instead:
 | `steam-deck-top-back.html` | `steam-deck-top-back.webp`, with the back grips' defaults | `GHApp.cs`, `DefaultGamepadGripCommand` |
 | `map-controls.html` | `map-controls.webp`, `map-controls-l1-v2.webp`, `map-controls-r1-v2.webp` (`?layer=alone`, `l1`, `r1`) | The "Controls on the Map" table of `Steam Deck Controls.md`; `GHApp.cs`, `DefaultGamepadTriggerCommand` and `DefaultGamepadTriggerSecondaryCommand` |
 | `hint-strip.html` | `hint-strip-v2.webp` | `Pages\Game\GamePage.Gamepad.cs`, `BuildGamepadHints` |
-| `radial-actions.html` | `radial-actions.webp` | `GamePage.Gamepad.cs`, `BuildGamepadActionsRadial`; `GHApp.cs`, `InitializeMoreCommandButtons` (page count) |
+| `radial-actions.html` | `radial-actions-v2.webp` | `GamePage.Gamepad.cs`, `BuildGamepadActionsRadial`; `GHApp.cs`, `InitializeMoreCommandButtons` (page count) |
 | `radial-toggles.html` | `radial-toggles.webp` | `GamePage.Gamepad.cs`, `BuildGamepadTogglesRadial`; `Pages\Game\GamePage.Radial.cs`, `DrawRadialOrbIcon` |
 | `radial-quick.html` | `radial-quick.webp` | `GamePage.Gamepad.cs`, `BuildGamepadQuickRadial`; `GHApp.cs`, `_defaultGamepadLTSlots`, `_defaultGamepadRTSlots`, `SelectableShortcutButtons` |
 | `radial-direction.html` | `radial-direction.webp` | `GamePage.Gamepad.cs`, `BuildGamepadDirectionRadial` |
@@ -98,7 +98,4 @@ purged by hand, so an image whose content changes gets a new name instead:
 - A rebuild of the images that were not changed must be byte-identical to the files in
   `uploads/`. A difference means the toolchain or the game's assets changed; find out which
   before copying anything.
-- Known exception: `radial-actions.webp`, a lossy render, rebuilt on November 19, 2026 with a
-  44-byte difference from the uploaded file (151 pixels, at most 29 of 255 per channel), with no
-  change to its template or to the game icons it uses. The uploaded file was kept.
 - No `.md` file references an image name that no longer exists under `uploads/`.

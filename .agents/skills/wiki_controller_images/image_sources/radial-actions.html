@@ -9,8 +9,9 @@
 </head>
 <body>
 <!-- The Actions radial on its Quick Commands page (GamePage.Gamepad.cs, BuildGamepadActionsRadial)
-     with Rest highlighted, and callouts naming its parts. Quick Command 1 and 2 are None, their
-     default, so the west and northwest slots are empty. The page dots count the Quick Commands page
+     with Rest highlighted, and callouts naming its parts. The hero is not polymorphed or riding and
+     has no spell effect to control, so the Monster and Effects slots, southeast and southwest, are
+     empty. The page dots count the Quick Commands page
      and the nine Commands pages of the default command layout. -->
 <svg id="figure" xmlns="http://www.w3.org/2000/svg"></svg>
 <script>
@@ -20,8 +21,9 @@ GH.mount(860, 450, () => {
     id: "actions", accent: "gold", title: "Quick Commands", highlight: 0,
     slots: [
       { label: "Rest", icon: "rest.png" }, { label: "Search 20", icon: "search20.png" },
-      { label: "Extended", icon: "extended.png" }, { label: "Skills", icon: "skill.png" },
-      { label: "Polearm", icon: "polearm.png" }, { label: "Wield Last", icon: "wield.png" }, null, null
+      { label: "Extended", icon: "extended.png" }, null,
+      { label: "Polearm", icon: "polearm.png" }, null,
+      { label: "Wield Last", icon: "wield.png" }, { label: "Skills", icon: "skill.png" }
     ],
     dots: { count: 10, current: 0 },
     chips: { prev: "Context", next: "Commands 1/9" },
@@ -53,10 +55,10 @@ GH.mount(860, 450, () => {
 
   callout("Page title", "left", titleY, [g.cx - titleW / 2 - 10, titleY]);
   const nw = at(315, g.ro);
-  callout("Empty slot", "left", nw[1], nw);
+  callout("Slot", "left", nw[1], nw);
   callout("Previous page", "left", chipY, [g.cx - g.chipOffsetX - bw / 2, chipY]);
   const sw = at(225, g.ro);
-  callout("Slot", "left", sw[1], sw);
+  callout("Empty slot", "left", sw[1], sw);
   callout("Hint bar", "left", g.hintY, [g.cx - hintTotal / 2 - 10, g.hintY]);
 
   const lastDot = g.cx + 4.5 * g.dotSpacing + g.dotR + 6;

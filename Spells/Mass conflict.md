@@ -22,4 +22,4 @@
 
 ## Description
 
-Monsters in view, including pets, attack each other and the caster
+Monsters in view, including pets, attack each other and the caster. It can be ended early with the 'effects' command

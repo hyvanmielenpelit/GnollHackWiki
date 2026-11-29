@@ -145,6 +145,7 @@
 | Alt+Shift+t | Empty a container (Tip) | Tip/empty a container to dump all of its contents onto the floor. | |
 | Alt+Shift+w | Wield a previously wielded weapon | Wield the weapon you previously had wielded (useful after using a tool). | New in GnollHack. |
 | Alt+Shift+x | Apply a pick-axe or cutting tool quick | Quickly apply a pick-axe, mattock, or other cutting tool to dig/cut in a direction. | New in GnollHack. |
+| Alt+Shift+z | Effects | Pause, resume, or end your spell effects, such as levitation from a spell. | New in GnollHack. |
 
 - <sup>1</sup> The polearm can also be a swap weapon.
 
@@ -158,8 +159,8 @@
 | . | Wait | Rest/wait for one turn (does nothing). | |
 | : | Near look (at the ground) | Look at the ground/items present at your current tile. | |
 | _ | Travel | Travel automatically to a selected position on the level using a shortest-path algorithm. | |
-| < | Go up | Go up a staircase or ladder to the previous level. | |
-| > | Go down | Go down a staircase or ladder to the next level. | |
+| < | Go up | Go up a staircase or ladder to the previous level. | Away from up stairs, resumes a paused levitation spell. |
+| > | Go down | Go down a staircase or ladder to the next level. | While you levitate by a spell, pauses it and lands you, unless something else keeps you up. |
 | / | Far look | Look at a distant tile on the map to identify what symbol represents. | |
 | _*_ | Equipment (worn items) | Show a list of all your equipped items (combining armor, weapons, rings, amulets, and tools). | |
 | " | Show worn amulet | Display details of the amulet you are currently wearing. | |

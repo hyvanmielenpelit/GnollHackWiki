@@ -147,15 +147,6 @@ These settings appear on the Steam Deck, and on desktop Linux, macOS, and Window
 | **Back Grip R4** | Command | Cast Quick Spell | Configures the command bound to the R4 back grip. Needs GnollHack's Steam Input layout. Appears only when the controller has back grips. |
 | **Back Grip R5** | Command | Zap Quick Wand | Configures the command bound to the R5 back grip. Needs GnollHack's Steam Input layout. Appears only when the controller has back grips. |
 
-## 🎯 Actions Radial Settings
-
-This section appears together with the Controller section. Its two commands go on the Quick Commands page of the Actions radial menu, which L1 + A opens during a game. They come after Rest, Search 20, Extended, Skills, Polearm and Wield Last. **None** leaves the place empty.
-
-| Setting Name | Options / Values | Default | Description |
-| :----------- | :--------------: | :-----: | :---------- |
-| **Quick Command 1** | Command | None | Sits in the west slot. |
-| **Quick Command 2** | Command | None | Sits in the northwest slot. |
-
 ## 🔘 Quick Radials Settings
 
 When the Controller section is shown and **Use Controller** is on, this section sets the eight actions of the Right Quick and Left Quick radial menus, in **Right Quick 1** to **Right Quick 8** and **Left Quick 1** to **Left Quick 8**. See [[Steam Deck Controls]].

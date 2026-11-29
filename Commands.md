@@ -86,8 +86,8 @@ Commands to navigate the dungeon, climb stairs, travel, and jump.
 
 | Command | Icon | Hotkey | Description | Notes |
 | :--- | :---: | :---: | :--- | :--- |
-| **Go Down** | ![Go Down](/uploads/Commands/stairs-down.webp) | `>` | Go down a staircase or ladder to the next level. | |
-| **Go Up** | ![Go Up](/uploads/Commands/stairs-up.webp) | `<` | Go up a staircase or ladder to the previous level. | |
+| **Go Down** | ![Go Down](/uploads/Commands/stairs-down.webp) | `>` | Go down a staircase or ladder to the next level. | While you levitate by the [[/Spells/Levitation]] spell and nothing else keeps you up, it pauses the spell and you land. |
+| **Go Up** | ![Go Up](/uploads/Commands/stairs-up.webp) | `<` | Go up a staircase or ladder to the previous level. | Away from an up staircase or ladder, it resumes a paused [[/Spells/Levitation]] spell. |
 | **Travel** | ![Travel](/uploads/Commands/travel.webp) | `_` | Automatically travel to a selected map tile using a pathfinding algorithm. | |
 | **Jump** | ![Jump](/uploads/Commands/jump.webp) | `j` | Jump to a nearby tile (requires jumping ability). | Alternate hotkey: `Alt+j`. |
 
@@ -151,14 +151,15 @@ Commands to pray to your deity for intervention or offer sacrifices at altars.
 
 ## 🧩 Other Commands
 
-Miscellaneous utility commands for resting, naming, sitting, using polymorphed monster abilities, wiping your face, and viewing help.
+Miscellaneous utility commands for resting, naming, sitting, using polymorphed monster abilities, controlling spell effects, wiping your face, and viewing help.
 
 | Command | Icon | Hotkey | Description | Notes |
 | :--- | :---: | :---: | :--- | :--- |
 | **Wait** | ![Wait](/uploads/Commands/wait.webp) | `.` | Rest or wait for one turn (does nothing; useful to let monsters approach or to pass the time). | |
 | **Name** | ![Name](/uploads/Commands/name.webp) | `Shift+n` | Name a specific monster, individual item, or category of items. | |
 | **Sit** | ![Sit](/uploads/Commands/sit.webp) | `Ctrl+s` | Sit down on the floor, a throne, or another seat (sitting on a throne can trigger magical effects). | |
-| **Use Monster Ability** | ![Monster Ability](/uploads/Commands/monster.webp) | `Alt+Shift+m` | Use a special ability of your current monster form (if polymorphed). | |
+| **Use Monster Ability** | ![Monster Ability](/uploads/Commands/monster.webp) | `Alt+Shift+m` | Use a special ability of your current monster form (if polymorphed). | A Monster button appears on the left side of the screen while you have a monster ability to use. |
+| **Effects** | ![Effects](/uploads/Commands/effects.webp) | `Alt+Shift+z` | Pause, resume, or end your spell effects. [[/Spells/Levitation]] and [[/Spells/Passwall]] can be paused and resumed while their spell lasts; [[/Spells/Invisibility]] and the conflict of [[/Spells/Mass conflict]] or a [[/Items/scroll of conflict]] can be ended early. | New in GnollHack. An Effects button appears on the left side of the screen while you have an effect to control, and **Abilities** (`Shift+a`) lists it as Spell effects. |
 | **Wipe Face** | ![Wipe](/uploads/Commands/wipe.webp) | `Alt+e` | Wipe off dirt, grease, slime, or other substances from your face. | |
 | **Help** | ![Help](/uploads/Commands/help.webp) | `h` | Display the help menu with game information and commands. | Alternate hotkey: `?`. |
 
