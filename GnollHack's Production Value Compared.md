@@ -174,7 +174,7 @@ The five most-reviewed paid games range from about 431,000 user reviews to about
 | **[Slay the Spire](https://store.steampowered.com/app/646570/)** | $24.99 | 2D | 25-track soundtrack by Clark Aboud | None listed | None listed |
 
 - <sup>1</sup> One voice is credited in credits databases, for the narration.
-- <sup>2</sup> Figures published by the developer, Supergiant Games, in December 2020. The game's credits name its voice actors, several of whom voice more than one character; a count of them was not found.
+- <sup>2</sup> Figures published by the developer, Supergiant Games, in December 2020. Steam lists full audio for Hades in English only, so the count includes no lines in other languages. The game's credits name its voice actors, several of whom voice more than one character; a count of them was not found.
 - <sup>3</sup> Neil Newbon and SungWon Cho are credited in the description of the trailer for the Ode to Castlevania expansion, and players report hearing them in the expansion. Voice acting in the base game is not published.
 
 ## 🎮 Steam Deck with Full Controller Support
@@ -271,7 +271,7 @@ Reusing existing material is common on both sides. GnollHack takes its sound eff
 
 In music, many games have more. Twelve of the compared games list more than 14 music tracks made for them, and five of those list more than GnollHack's whole soundtrack of 38 tracks: Touhou Genso Wanderer -Reloaded- (167), Vampire Survivors (134), The Binding of Isaac: Rebirth (65), the Touhou fan game on Steam (60), and Death Skid Marks (51).
 
-Hades has 21,020 voiced lines, about four times GnollHack's, and it is fully voiced, while GnollHack voices part of its text. Only English is spoken in GnollHack.
+Hades has 21,020 voiced lines, about four times GnollHack's, and it is fully voiced, while GnollHack voices part of its text. Both games are voiced in English only, so the two counts compare like with like.
 
 In sound, at least four of the compared games credit a sound designer or an audio studio for their sound: The Binding of Isaac: Rebirth, Caves of Qud, Jupiter Hell, and Shattered Pixel Dungeon. GnollHack's sound effects come from a library.
 
