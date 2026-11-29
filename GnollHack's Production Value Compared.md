@@ -320,6 +320,7 @@ The estimate shows an order of magnitude and is not a budget. Budgets of the com
 ## 📖 See Also
 
 - **[[Comparisons to Other Games]]**
+- **[[GnollHack's Production Value Compared to Cross-Platform Games]]**
 
 ## 📖 References
 
