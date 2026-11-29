@@ -49,7 +49,7 @@ FIGURES = [
     ("map-controls.html", "layer=l1", 860, 300, "map-controls-l1-v2.webp", True),
     ("map-controls.html", "layer=r1", 860, 300, "map-controls-r1-v2.webp", True),
     ("hint-strip.html", "", 860, 198, "hint-strip-v2.webp", True),
-    ("radial-actions.html", "", 860, 450, "radial-actions.webp", False),
+    ("radial-actions.html", "", 860, 450, "radial-actions-v2.webp", False),
     ("radial-toggles.html", "", 600, 600, "radial-toggles.webp", False),
     ("radial-quick.html", "", 860, 450, "radial-quick.webp", False),
     ("radial-direction.html", "", 600, 600, "radial-direction.webp", False),

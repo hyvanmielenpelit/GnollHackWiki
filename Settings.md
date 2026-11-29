@@ -50,7 +50,7 @@ The Settings screen itself is a single scrolling page. The headings below are th
 | **Ignore Stopping Button** | On / Off | Off | Displays the ignore stopping toggle button in the top-right corner of the map. |
 | **Desktop Buttons** | On / Off | On *(Desktop)* / Off *(Mobile)* | Determines whether Stats and Equipment buttons are shown on the left and right side of command buttons. |
 | **Skill Context Button** | On / Off | On | Determines whether to show the skill context button on the left side of the screen. |
-| **Polearm Context Button** | On / Off | Off | Determines whether to show the polearm context button on the left side of the screen. |
+| **Polearm Context Button** | On / Off | On | Determines whether to show the polearm context button on the left side of the screen. |
 | **Single Commands Page** | On / Off | On *(Desktop)* / Off *(Mobile)* | Uses a single large commands page instead of several categorized pages. |
 
 ## 📊 Status Bar Settings
@@ -146,15 +146,6 @@ These settings appear on the Steam Deck, and on desktop Linux, macOS, and Window
 | **Back Grip L5** | Command | Polearm | Configures the command bound to the L5 back grip. Needs GnollHack's Steam Input layout. Appears only when the controller has back grips. |
 | **Back Grip R4** | Command | Cast Quick Spell | Configures the command bound to the R4 back grip. Needs GnollHack's Steam Input layout. Appears only when the controller has back grips. |
 | **Back Grip R5** | Command | Zap Quick Wand | Configures the command bound to the R5 back grip. Needs GnollHack's Steam Input layout. Appears only when the controller has back grips. |
-
-## 🎯 Actions Radial Settings
-
-This section appears together with the Controller section. Its two commands go on the Quick Commands page of the Actions radial menu, which L1 + A opens during a game. They come after Rest, Search 20, Extended, Skills, Polearm and Wield Last. **None** leaves the place empty.
-
-| Setting Name | Options / Values | Default | Description |
-| :----------- | :--------------: | :-----: | :---------- |
-| **Quick Command 1** | Command | None | Sits in the west slot. |
-| **Quick Command 2** | Command | None | Sits in the northwest slot. |
 
 ## 🔘 Quick Radials Settings
 

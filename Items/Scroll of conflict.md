@@ -10,3 +10,4 @@
 ## Description
 
 Makes creatures on the dungeon level attack each other for a duration.
+It can be ended early with the 'effects' command.

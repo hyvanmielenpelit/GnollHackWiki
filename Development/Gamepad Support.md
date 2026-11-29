@@ -83,7 +83,7 @@ L1 and R1 are hold modifiers, and neither does anything on its own. L1 changes t
 
 Radial menus stay open until an item is chosen or they are closed, except for the direction radial while its trigger is held. Either stick selects, or D-pad Left/Right step and Up/Down jump to the top and bottom slots. The center hub describes the highlighted command. A activates, B closes, Menu closes the radial and opens the game menu, and L1/R1 change the page. In a Quick radial, the shoulder pressed second to open it closes it.
 
-- **Actions radial**: the current context commands, followed by the commands pages, eight slots per page. The first is the **Quick Commands** page: Rest, Search 20 and Extended, then Skills, Polearm and Wield Last or Unwield when their buttons would show, each in its own slot, and Quick Command 1 and 2 in the West and Northwest slots. The other commands of the commands page follow in alphabetical order. This is how commands without a button of their own are reached. On the map it has all of them except Back to Game, the count pad and, outside wizard mode, the wizard commands. X switches between the context page and the Quick Commands page. In position prompts, L3 opens it without the commands.
+- **Actions radial**: the current context commands, followed by the commands pages, eight slots per page. The first is the **Quick Commands** page: Rest, Search 20 and Extended, then, from Southeast to Northwest, Monster, Polearm, Effects, Wield Last or Unwield, and Skills, in the order of the buttons on the left side of the screen. Each sits in its own slot when its button would show, whether or not the others do. The other commands of the commands page follow in alphabetical order. This is how commands without a button of their own are reached. On the map it has all of them except Back to Game, the count pad and, outside wizard mode, the wizard commands. X switches between the context page and the Quick Commands page. In position prompts, L3 opens it without the commands.
 - **Toggles radial**: More Messages, Status Screen, Auto-Center, Look Mode, Auto-Dig, Ignore Stopping, Max Hit Points and Max Mana.
 - **Quick radials**: Holding L1 and pressing R1 opens Right Quick, and holding R1 and pressing L1 opens Left Quick, when a shoulder is released. Pressing the second shoulder again closes them. Each has eight actions, set in Settings, and runs the chosen one at once, with the direction radial if it asks for a direction.
 - **Trigger commands**: R2 and L2 alone run their own commands, set with the R2 Action and L2 Action settings. With the other side's shoulder held, each runs a secondary command, set with L1 + R2 Action and R1 + L2 Action. When a trigger's command is Cast Quick, its hint names the quick spell, and while R2 is Cast Quick, the hint strip also shows L1 + R2's command.
@@ -139,8 +139,7 @@ The **Controller** section of Settings appears only when a controller can be use
 - **R2 Action and L2 Action** set what the triggers run when pressed alone, to any command the bar buttons can hold, None, or **By Role**, R2's default, which runs Cast Quick for Healers, Monks, Priests and Wizards, Polearm for Knights, and Fire for the others.
 - **L1 + R2 Action and R1 + L2 Action** set each trigger's secondary command, run with the other side's shoulder held, by default Cast (`Shift+z`) and Throw (`t`). They take the same choices as R2 Action and L2 Action.
 - **Back Grip L4, L5, R4 and R5** set the grips' commands, and appear only when the controller has grips.
-- **Actions Radial** is a section of its own, with **Quick Command 1 and 2**. They set the commands in the West and Northwest slots of the Actions radial's Quick Commands page, to any command the bar buttons can hold or None, the default, and run as a Quick radial's action does. The section follows Controller and is shown whenever Controller is.
-- **Quick Radials** is a section of its own, between Actions Radial and Bar Commands, setting the eight actions of each Quick radial to any command the bar buttons can hold. It appears while the Controller section is shown and Use Controller is on. Bar Commands is then hidden if Hide Command Bar is on, and shown next to it if off.
+- **Quick Radials** is a section of its own, between Controller and Bar Commands, setting the eight actions of each Quick radial to any command the bar buttons can hold. It appears while the Controller section is shown and Use Controller is on. Bar Commands is then hidden if Hide Command Bar is on, and shown next to it if off.
 
 ## ❌ What Is Not Covered
 
@@ -169,7 +168,7 @@ By default, only the Steam Deck in Gaming Mode, Android and iOS open an on-scree
 
 ### 🎛️ Customization
 
-There is no free button remapping. Only the trigger actions, the Quick radials' slots, the two quick commands and the back grips can be changed in the game. Everything else is fixed, although Steam Input's own remapping can change what the buttons send on Steam.
+There is no free button remapping. Only the trigger actions, the Quick radials' slots and the back grips can be changed in the game. Everything else is fixed, although Steam Input's own remapping can change what the buttons send on Steam.
 
 ### 🚂 Steam Input
 

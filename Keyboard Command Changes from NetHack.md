@@ -44,6 +44,7 @@ If you lack a number pad on your keyboard, you can use the following keys for mo
 - Break (`Ctrl+b`)
 - Commands menu (`Alt+c`)
 - Dig (`Ctrl+g`) (useful in garden rooms for finding roots)
+- Effects (`Alt+Shift+z`) (pause, resume, or end spell effects)
 - Character details (`}`)
 - Mix spells (`Shift+x`)
 - Examine (`Alt+x`)
@@ -54,6 +55,7 @@ If you lack a number pad on your keyboard, you can use the following keys for mo
 ## ⚙️ Command Behaviors Changed in GnollHack
 
 - **Apply wand (`a` + wand)**: Does not break the wand but applies the effect of the wand to an item. Use Break (`Ctrl+b`) to break a wand.
+- **Go down (`>`) and go up (`<`)**: While you levitate by a spell, Go down pauses the spell and lands you, unless something else keeps you up. Away from up stairs, Go up resumes the paused spell.
 
 ## 🎒 New Item/Inventory Menu Commands
 

@@ -155,7 +155,7 @@ If you hold L2 or R2, alone or with a shoulder button, and its command asks for 
 
 A radial menu stays open until you choose an item or close it. The exception is the Direction radial menu while its trigger is held, described in [[Choosing a Direction|#choosing-a-direction]].
 
-![The Actions radial menu on its Quick Commands page, with Rest selected and its parts labeled](/uploads/Steam%20Deck%20Controls/radial-actions.webp)
+![The Actions radial menu on its Quick Commands page, with Rest selected and its parts labeled](/uploads/Steam%20Deck%20Controls/radial-actions-v2.webp)
 
 - Select an item with either stick, or step between items with D-pad Left and Right. D-pad Up and Down jump to the top and bottom items. The center of the menu describes what the selected command does.
 - A activates the item, and B closes the menu. Menu closes the menu and opens the game menu. In a Quick radial menu, the shoulder button that you pressed second to open it also closes it.
@@ -163,7 +163,7 @@ A radial menu stays open until you choose an item or close it. The exception is 
 
 The radial menus on the map are:
 
-- **Actions:** The actions available on your square, followed by pages of commands. The first of them is the **Quick Commands** page: Rest, Search 20, Extended, and Skills, Polearm, and Wield Last or Unwield when they are available. Its west and northwest slots hold Quick Command 1 and Quick Command 2, which you can set in [[Settings]], under Actions Radial. The other commands follow in alphabetical order. X switches between the actions on your square and the Quick Commands page.
+- **Actions:** The actions available on your square, followed by pages of commands. The first of them is the **Quick Commands** page: Rest, Search 20, and Extended, followed by the buttons on the left side of the screen when they are available: Monster, Polearm, Effects, Wield Last or Unwield, and Skills. Each of these keeps its own slot, so a slot is empty while its button is not shown. Monster uses an ability of your polymorphed form or your steed, and Effects pauses, resumes, or ends your spell effects. The other commands follow in alphabetical order. X switches between the actions on your square and the Quick Commands page.
 - **Toggles:** More Messages, Status Screen, Auto-Center, Look Mode, Auto-Dig, Ignore Stopping, Max Hit Points, and Max Mana.
 
   <img src="/uploads/Steam%20Deck%20Controls/radial-toggles.webp" alt="The Toggles radial menu, with Auto-Center selected" width="600" />
