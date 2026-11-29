@@ -1,54 +1,49 @@
-> 👉 **None of the 43 games compared here lists a larger voice cast than GnollHack's 96 actors or an in-game AI advisor, while several of the most popular paid games have more music, and one of them, Hades, has about four times the voiced lines.**
+> 👉 **GnollHack's graphics, sound effects, music, voice acting, and AI advisor are compared with those of 43 of the best-known free and paid roguelikes and roguelites on mobile, on Steam, and on the Steam Deck.**
 
-## 📏 What Is Compared
+## ℹ️ Introduction
 
 Production value means five things here that a player can see or hear: the graphics, the sound effects, the music, the voice acting, and an in-game AI advisor. How good a game is to play, how deep it is, how popular it is, and how it is reviewed are left out on purpose. A game can be excellent with none of the five.
 
-GnollHack is compared with up to five of the best-known games in each of twelve categories: free and paid games, traditional roguelikes and the wider field of roguelikes and roguelites, on mobile, on Steam, and on the Steam Deck with full controller support. Best-known means the most user reviews on Steam, counted in all languages, or the most installs and ratings on Google Play. That measures popularity, not quality, and it favors old and cheap games. By the same measure GnollHack is small: 63 reviews on Steam and over 10,000 installs on Google Play.
+GnollHack is free, with no ads or purchases. It is compared with up to five of the best-known games in each of twelve lists: free and paid games, traditional roguelikes and the wider field of roguelikes and roguelites, on mobile, on Steam, and on the Steam Deck with full controller support. The comparison counts what is published about each game, such as its music tracks and voice actors, and does not judge how good any of it is.
 
-- **Traditional roguelike**: A turn-based, grid-based game with procedurally generated levels, played one run at a time, where death ends the run in the default or the original mode. This is how [[Overview]] describes GnollHack, which fits the definition through its [[Classic Mode]]; in the default [[Modern Mode]], the character is resurrected. On Steam, the candidates are the games tagged Traditional Roguelike, each checked against this definition.
-- **Roguelike or roguelite**: The store page itself uses one of the two words about the game as a whole, even if only as "roguelike elements". A tag alone is not enough, and neither is the word used for a single mode or feature. This leaves out some well-known games, such as Risk of Rain 2, Deep Rock Galactic, and HoloCure on Steam and Archero on Google Play.
-- **Free**: No price, no ads, and no purchase that unlocks gameplay. An optional supporter pack or soundtrack does not make a game paid.
-- **Paid**: A purchase price, or a free download with ads, in-app purchases, or paid content.
+The main result is that none of the 43 compared games lists a larger voice cast than GnollHack's 96 actors or an in-game AI advisor, while several have more music and Hades has about four times the voiced lines.
 
-Demos, prologues, and unreleased games are left out. The Steam lists come from Steam's own search listings for the tags Roguelike, Roguelite, Action Roguelike, Roguelike Deckbuilder, and Traditional Roguelike. Google Play and the App Store have no public listing that can be filtered and sorted in the same way, so the mobile lists are the best-known games found by searching both stores and recurring recommendation lists. They are not a store ranking.
+## 💡 Summary
 
-Three phrases in the tables have a fixed meaning. **Not published** means that the developer or the store does not state the fact; it does not mean none. In the Voice Acting column, **None listed** means that the store page lists no language with full audio and that no credits or developer statement that was found names a voice actor; it does not rule out short voiced sounds. In the AI Advisor column, **None listed** means that the store page and the developer's pages mention no such feature.
+- **Ahead in voice cast and AI advisor**: The largest cast listed by any of the 43 games is 34, against GnollHack's 96 actors, and none of the 20 free games lists a voice cast at all. None of the 43 lists an in-game AI advisor.
+- **Matched**: Several free games also have art and music made for them, and reusing existing music and sound effects is common on both sides.
+- **Behind in music and voiced lines**: Twelve games list more than GnollHack's 14 composed tracks, and five of them list more than its whole soundtrack of 38. Hades has 21,020 voiced lines, about four times GnollHack's.
+- **Behind in sound, graphics, and Steam Deck rating**: At least four games credit a sound designer or an audio studio, where GnollHack uses a sound library. Some paid games have dynamic lighting, hand-painted environments, or 3D graphics. Valve rates 11 of the 15 compared Steam Deck games Verified and GnollHack Unknown.
+- **Closest peer**: Touhou Genso Wanderer -Reloaded-, a turn-based dungeon game for $34.99 with 34 voice actors and a 167-song soundtrack.
+- **Cost estimate**: GnollHack's composed music and voice recordings would cost an estimated $47,000 to $93,000 to commission at non-union rates. See [[Appendix: Production Cost Estimate|#appendix-production-cost-estimate]].
+
+The [[Conclusions|#conclusions]] give the details.
 
 ## 🐺 GnollHack's Production Assets
 
 | Component | What GnollHack Has | What It Consists Of |
 | :--- | :--- | :--- |
-| **Graphics** | 23,264 tiles of 64×96 pixels, animated for characters, spells, and traps. See [[Features]] and [[Animations]]. | The tile set is compiled from 6,551 images drawn for the game, nearly all of them by the 24 artists in its credits, and 3,319 of the images are animation frames. About 20,100 tiles are cut directly from the images, and one image often covers several tiles, as a large monster or an attack frame does. About 2,700 tiles are derived from other tiles by the Tile Set Compiler: statues from monsters, colored variants from templates, flying missiles from item pictures, and plain copies. The rest are interface tiles and empty placeholders. None of the game's art is AI-generated. |
+| **Graphics** | 23,264 tiles of 64×96 pixels, animated for characters, spells, and traps. See [[Features]] and [[Animations]]. | Compiled from 6,551 images drawn for the game, nearly all of them by the 24 artists in its credits. 3,319 of the images are animation frames. None of the game's art is AI-generated. |
 | **Sound effects** | Over 1,100 game sounds with spatial playback. See [[Advanced Sound System]]. | Built from about 700 sound effect recordings and played with the FMOD sound engine. The game's credits name the Zapsplat sound library as the source of the sound effects. |
 | **Music** | 38 tracks, one of them on the Gnoll Overseer screen. See [[Music]]. | 14 tracks, 45 minutes in all, were composed for GnollHack by Avalkis. 23 tracks are by Eric Matyas and are in common use on the internet. One is used with the permission of its composer, Yolanda Mott. |
 | **Voice acting** | 96 voice actors in 111 roles, with over 5,000 recorded lines in English. See [[Voiceovers]]. | 5,704 voice files recorded for the game, of which 923 belong to the monster voice sets, mostly those of the playable and monster races. Four people are credited with editing the recordings. None of the voices is AI-generated. |
-| **AI advisor** | The [[Gnoll Overseer]], a free and optional advisor that answers questions about the game in progress with models from Anthropic, Google, and OpenAI. | The Overseer and [[GnollBench]], the benchmark that tests its models, are about 890,000 lines of source together, counting tests, templates, style sheets, and blank lines. About 365,000 of the lines are automated tests, and more than half of the total belongs to the benchmark. The code is written with the help of generative AI, as the [[AI Usage Policy]] describes. The Overseer needs a [[GnollHack Account]] and an internet connection. |
+| **AI advisor** | The [[Gnoll Overseer]], a free and optional advisor that answers questions about the game in progress with models from Anthropic, Google, and OpenAI. | About 890,000 lines of source together with [[GnollBench]], the benchmark that tests its models. Needs a [[GnollHack Account]] and an internet connection. |
 
-## 💰 What the Assets Would Cost
+About 20,100 of the tiles are cut directly from the drawn images, and one image often covers several tiles, as a large monster or an attack frame does. About 2,700 tiles are derived from other tiles by the Tile Set Compiler: statues from monsters, colored variants from templates, flying missiles from item pictures, and plain copies. The rest are interface tiles and empty placeholders.
 
-The table estimates what it would cost to commission the same amount of work at published rates, most of them from the United States. It is not a statement of what was spent on GnollHack, and it says nothing about quality.
+The line count of the Overseer and GnollBench includes tests, templates, style sheets, and blank lines. About 365,000 of the lines are automated tests, and more than half of the total belongs to the benchmark. The code is written with the help of generative AI, as the [[AI Usage Policy]] describes.
 
-| Asset | Amount | Published Rate | Estimate |
-| :--- | :--- | :--- | :--- |
-| **Composed music, at the indie rate** | 14 tracks, 45 minutes | $407 per finished minute<sup>1</sup> | $18,000 |
-| **Composed music, at the mid-core rate** | 14 tracks, 45 minutes | $1,000 per finished minute<sup>1</sup> | $45,000 |
-| **Voice acting, non-union, by the line** | 5,704 recorded files | $5 per line<sup>2</sup> | $29,000 |
-| **Voice acting, non-union, by the hour** | 96 actors, two hours each | $250 per hour, with a two-hour minimum<sup>2</sup> | $48,000 |
-| **Voice acting, union scale** | 96 actors, one session each | $1,169 per four-hour session, plus 17.5% in health and retirement contributions<sup>3</sup> | $132,000 |
-| **Tile graphics** | 6,551 drawn images | No published rate found<sup>4</sup> | None |
-| **Sound effects** | About 700 recordings | Licensed from a sound library, not commissioned | Not applicable |
+## 📋 Reading the Tables
 
-- <sup>1</sup> The median rates that composers reported for indie games and for mid-core games, the survey's tier between indie and AAA games, in the GameSoundCon Game Audio Industry Survey 2025.
-- <sup>2</sup> The Voice Acting Club's Indie Rate Guide: Its suggested rate per line, and the rate it gives as the Los Angeles standard for non-union game work. The guide also suggests a minimum of $200 for each actor at the per-line rate, which is not applied here.
-- <sup>3</sup> The off-camera day performer rate of the SAG-AFTRA Interactive Media Agreement from November 1, 2026, for a session of up to three voices. The union's own wage table could not be opened directly, so the rate was read from search excerpts and published copies of it, and the contribution rate from a law firm's summary of the agreement.
-- <sup>4</sup> Wage statistics exist, such as a median of $49.06 per hour for special effects artists and animators in the United States, but no published figure says how many tiles an hour of work produces. Studio price lists quote prices for each prop, icon, or character, not for tiles.
+Each list starts with its result, followed by the way its games were picked and, where the list has games of its own, a table with GnollHack in the first row. A game counts as free only if it has no price, no ads, and no purchase that unlocks gameplay; every other game counts as paid. [[Selection and Definitions|#selection-and-definitions]] has the full definitions and the way the lists were put together.
 
-At non-union rates, the two components with a published rate come to between **$47,000** and **$93,000**. With every actor paid at full union scale, the upper figure rises to $177,000; the union also has an agreement with lower rates for games with small budgets. The estimate leaves out the studio time, casting, direction, and editing of the voice recordings, and it gives no figure for the tile graphics. The Gnoll Overseer has no dollar figure either; its size is given above in lines of source instead.
+Three phrases in the tables have a fixed meaning. **Not published** means that the developer or the store does not state the fact; it does not mean none. In the Voice Acting column, **None listed** means that the store page lists no language with full audio and that no credits or developer statement that was found names a voice actor; it does not rule out short voiced sounds. In the AI Advisor column, **None listed** means that the store page and the developer's pages mention no such feature.
 
 ## 📱 Mobile
 
 ### Free Traditional Roguelikes on Mobile
+
+None of the five games compared lists a voice cast. Shattered Pixel Dungeon comes closest to GnollHack in the rest: It credits three artists, a composer, and a sound designer, and its 20-track soundtrack is about as long as GnollHack's 14 composed tracks, at 42 minutes against 45. At least two of the other four reuse the art and the music of the original Pixel Dungeon.
 
 The five most-installed free traditional roguelikes found on Google Play range from over 5 million installs to over 100,000. Four of the five descend from the open-source Pixel Dungeon.
 
@@ -65,13 +60,13 @@ The five most-installed free traditional roguelikes found on Google Play range f
 - <sup>2</sup> The game's credits list no voice actors, and its published source code contains no voice files. Steam lists full audio for Shattered Pixel Dungeon all the same.
 - <sup>3</sup> Death is permanent, with an option to resurrect and continue.
 
-None of the five lists a voice cast. Shattered Pixel Dungeon comes closest to GnollHack in the rest: It credits three artists, a composer, and a sound designer, and its 20-track soundtrack is about as long as GnollHack's 14 composed tracks, at 42 minutes against 45. At least two of the other four reuse the art and the music of the original Pixel Dungeon.
-
 ### Free Roguelikes and Roguelites on Mobile
 
 The list is the same as the one above. Four of its five games call themselves a roguelike on Google Play, and Pathos does so on the App Store. Free games without ads or gameplay purchases are rare on mobile: The ones that were found are all traditional roguelikes, and four of these five are open source. No free action roguelite without ads or gameplay purchases was found; the better-known ones are in the paid lists below.
 
 ### Paid Traditional Roguelikes on Mobile
+
+None of the five games compared lists a voice cast or more than 14 music tracks made for it, and two name the authors of their music. One of the five is drawn entirely in text characters.
 
 The five most-installed paid traditional roguelikes found on Google Play range from over 1 million installs to over 50,000. None of them has a purchase price there: They earn their money from ads, from in-app purchases, or from a one-time unlock.
 
@@ -87,11 +82,11 @@ The five most-installed paid traditional roguelikes found on Google Play range f
 - <sup>1</sup> Its Classic mode lets a dead character resurrect, and its Hardcore mode has permanent death. Which of the two is the default was not established.
 - <sup>2</sup> The game's published source code contains no voice files.
 
-Two of the five name the authors of their music, and none lists a voice cast or more than 14 music tracks made for it. One of the five is drawn entirely in text characters.
-
 ### Paid Roguelikes and Roguelites on Mobile
 
-The five most-installed games that were found range from over 100 million installs to over 10 million. All five are free to download and sell in-app purchases, and four of them also show ads. Four are real-time action games and one is a card game.
+The five games compared are the most popular in the whole comparison, and their store pages say the least about their production. None of the five publishes a voice cast, a line count, or a soundtrack listing.
+
+The five most-installed games that were found range from over 100 million installs to over 10 million. All five are free to download and sell in-app purchases, and four of them also show ads. Four are real-time action games and one is a card game. Guardian Tales, with over 10 million installs, uses the word roguelite for one of its modes only and is left out.
 
 | Game | Price and Monetization | Graphics | Sound and Music | Voice Acting | AI Advisor |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -105,11 +100,11 @@ The five most-installed games that were found range from over 100 million instal
 - <sup>1</sup> As seen in the screenshots of its store listing, which does not describe the graphics in words.
 - <sup>2</sup> From news coverage and from one voice actor's own statement, not from the store listing.
 
-These are the most popular games in the whole comparison, and their store pages say the least about their production. None of the five publishes a voice cast, a line count, or a soundtrack listing. Guardian Tales, with over 10 million installs, uses the word roguelite for one of its modes only and is left out.
-
 ## 🖥️ Desktop on Steam
 
 ### Free Traditional Roguelikes on Steam
+
+None of the five games compared lists a voice cast or an AI advisor. The closest in amount of content is the Touhou fan game in the Mystery Dungeon style, whose store page credits 99 collaborators and 60 music tracks. Two of the five reuse free art or free music, which GnollHack does too for most of its music and for its sound effects.
 
 Steam lists 29 free games with user reviews under the Traditional Roguelike tag. Most of them are not traditional roguelikes, or they sell in-app purchases or paid content. The five most-reviewed of those that remain have between 80 and 20 user reviews, next to GnollHack's 63.
 
@@ -126,9 +121,9 @@ Steam lists 29 free games with user reviews under the Traditional Roguelike tag.
 - <sup>2</sup> The track count is from the store page. The origin of the music is from the game's fan wiki and a Touhou music database.
 - <sup>3</sup> The game's published source code contains no music, sound, or voice files.
 
-None of the five lists a voice cast or an AI advisor. The closest in amount of content is the Touhou fan game, whose store page credits 99 collaborators and 60 music tracks. Two of the five reuse free art or free music, which GnollHack does too for most of its music and for its sound effects.
-
 ### Free Roguelikes and Roguelites on Steam
+
+None of the five games compared lists a human voice cast. Two have a soundtrack listing, and one of those soundtracks is AI-generated, as are most of that game's art and its voices. None of GnollHack's game art, music, or voices is AI-generated; see [[AI Usage Policy]].
 
 In the wider field, most of the best-known free games sell in-app purchases or paid expansions and so belong to the paid lists. The five most-reviewed of those that remain range from about 208,500 user reviews to about 2,000.
 
@@ -144,11 +139,11 @@ In the wider field, most of the best-known free games sell in-app purchases or p
 - <sup>1</sup> The store page says that all in-game resources were bought from the Unreal Marketplace.
 - <sup>2</sup> From the game's own AI disclosure and soundtrack page on Steam. It is made by one developer.
 
-None of the five lists a human voice cast. Two have a soundtrack listing, and one of those soundtracks is AI-generated, as are most of that game's art and its voices. None of GnollHack's game art, music, or voices is AI-generated; see [[AI Usage Policy]].
-
 ### Paid Traditional Roguelikes on Steam
 
-The five most-reviewed paid games tagged Traditional Roguelike that fit the definition range from about 12,200 user reviews to about 3,200.
+None of the five games compared lists a voice cast. Two have more tracks composed for them than GnollHack's 14, and Caves of Qud has a dedicated sound designer where GnollHack uses a sound library.
+
+The five most-reviewed paid games tagged Traditional Roguelike that fit the definition range from about 12,200 user reviews to about 3,200. Three games with more reviews are left out: Elin, where permanent death is an optional challenge, and ZED ZONE and Low Magic Age, whose store pages do not describe a roguelike.
 
 | Game | Price and Monetization | Graphics | Sound and Music | Voice Acting | AI Advisor |
 | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -163,9 +158,9 @@ The five most-reviewed paid games tagged Traditional Roguelike that fit the defi
 - <sup>2</sup> From a thread on the game's official forum, where players describe the announcer and a developer discusses the monster sounds. Permanent death is an option chosen at the start of a game.
 - <sup>3</sup> Steam lists full audio in English, but no source that was found says what is voiced.
 
-Two of the five have more tracks composed for them than GnollHack's 14, and Caves of Qud has a dedicated sound designer where GnollHack uses a sound library. None of the five lists a voice cast. Three games with more reviews are left out: Elin, where permanent death is an optional challenge, and ZED ZONE and Low Magic Age, whose store pages do not describe a roguelike.
-
 ### Paid Roguelikes and Roguelites on Steam
+
+This is the list where GnollHack is furthest behind. Hades has about four times as many voiced lines, and four of the five games have more music composed for them. In graphics, these games offer things that tile graphics do not, such as dynamic lighting and hand-painted scenes. GnollHack's cast of 96 actors is larger than any cast listed for these games, and none of them has an AI advisor.
 
 The five most-reviewed paid games range from about 431,000 user reviews to about 195,000.
 
@@ -182,8 +177,6 @@ The five most-reviewed paid games range from about 431,000 user reviews to about
 - <sup>2</sup> Figures published by the developer, Supergiant Games, in December 2020. The game's credits name its voice actors, several of whom voice more than one character; a count of them was not found.
 - <sup>3</sup> Neil Newbon and SungWon Cho are credited in the description of the trailer for the Ode to Castlevania expansion, and players report hearing them in the expansion. Voice acting in the base game is not published.
 
-This is the list where GnollHack is furthest behind. Hades has about four times as many voiced lines, and four of the five have more music composed for them. In graphics, these games offer things that tile graphics do not, such as dynamic lighting and hand-painted scenes. GnollHack's cast of 96 actors is larger than any cast listed for these games, and none of them has an AI advisor.
-
 ## 🎮 Steam Deck with Full Controller Support
 
 > ℹ️ **Note:** Valve rates GnollHack as Unknown on the Steam Deck, which means that Valve has not tested it. According to the developer, Sound Mind Games, it has asked Valve to review the game on the Steam Deck, and Valve has declined because the game is free. In the developer's view, the game meets Valve's criteria for Verified. Whatever the rating, GnollHack has a native Linux build and a controller interface made for the Deck, described in [[Steam Deck Controls]]. The developer's own compatibility notes are in [a post on Steam](https://steamcommunity.com/app/3558190/discussions/0/591766608276434799/).
@@ -194,11 +187,13 @@ The games in this section are the ones for which Steam lists full controller sup
 
 ### Free Traditional Roguelikes on the Steam Deck
 
-Steam's search lists five free games that are tagged Traditional Roguelike and have full controller support. Two of them are unreleased, and two are not traditional roguelikes by their own store text: a fighting roguelite and a pinball deckbuilder. That leaves GnollHack, with nothing to compare it with in this list.
+GnollHack has nothing to compare it with in this list. Steam's search lists five free games that are tagged Traditional Roguelike and have full controller support. Two of them are unreleased, and two are not traditional roguelikes by their own store text: a fighting roguelite and a pinball deckbuilder. The fifth is GnollHack.
 
 ### Free Roguelikes and Roguelites on the Steam Deck
 
-The five most-reviewed free games with full controller support that fit the definitions range from about 1,200 user reviews to about 430. Valve has rated 22 of the 25 most-reviewed free games in this field, counted before the screening for purchases and store wording.
+None of the five games compared publishes a voice cast, and one has a soundtrack listing. Two of the five were released as paid games and one is a fan project, and two of the five have Valve's Verified rating, which GnollHack does not have.
+
+The five most-reviewed free games with full controller support that fit the definitions range from about 1,200 user reviews to about 430. Valve has rated 22 of the 25 most-reviewed free games in this field, counted before the screening for purchases and store wording. Further down the ranking, Outcast Tales has a narrator named by its developer, Samuel Barnett.
 
 | Game | Price and Monetization | Graphics | Sound and Music | Voice Acting | AI Advisor | Valve's Rating |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -212,11 +207,11 @@ The five most-reviewed free games with full controller support that fit the defi
 - <sup>1</sup> Steam lists full audio for the game, but no source that was found says what is voiced.
 - <sup>2</sup> A fan game made under Microsoft's Game Content Usage Rules, as its store page says.
 
-None of these five publishes a voice cast, and one has a soundtrack listing. Further down the ranking, Outcast Tales has a narrator named by its developer, Samuel Barnett. Two of the five were released as paid games and one is a fan project, and two of the five have Valve's Verified rating, which GnollHack does not have.
-
 ### Paid Traditional Roguelikes on the Steam Deck
 
-The five most-reviewed paid games tagged Traditional Roguelike with full controller support that fit the definition range from about 12,200 user reviews to about 1,700.
+This is the list closest to GnollHack in kind, and the one with its nearest peer: Touhou Genso Wanderer -Reloaded- has 34 voice actors and the largest soundtrack in the comparison. Three of the five games have more tracks made for them than GnollHack's 14, and a fourth, Soulash 2, has fewer tracks but about twice the running time. Three credit a sound designer or an audio studio for their sound. Four of the five are Verified on the Steam Deck.
+
+The five most-reviewed paid games tagged Traditional Roguelike with full controller support that fit the definition range from about 12,200 user reviews to about 1,700. ZED ZONE is left out, as it is on Steam.
 
 | Game | Price and Monetization | Graphics | Sound and Music | Voice Acting | AI Advisor | Valve's Rating |
 | :--- | :--- | :--- | :--- | :--- | :--- | :--- |
@@ -233,30 +228,28 @@ The five most-reviewed paid games tagged Traditional Roguelike with full control
 - <sup>4</sup> A defeat ends the dungeon attempt, but the character keeps its items.
 - <sup>5</sup> The cast is listed on the developer's page for the console edition.
 
-This is the list closest to GnollHack in kind, and the one with its nearest peer: Touhou Genso Wanderer -Reloaded- has 34 voice actors and the largest soundtrack in the comparison. Three of the five have more tracks made for them than GnollHack's 14, and a fourth, Soulash 2, has fewer tracks but about twice the running time. Three credit a sound designer or an audio studio for their sound. Four of the five are Verified on the Steam Deck. ZED ZONE, which has more reviews than four of these, is left out because its store page does not describe a roguelike.
-
 ### Paid Roguelikes and Roguelites on the Steam Deck
 
 The five games are the same as in [[Paid Roguelikes and Roguelites on Steam|#paid-roguelikes-and-roguelites-on-steam]]: The Binding of Isaac: Rebirth, Hades, Vampire Survivors, Slay the Spire 2, and Slay the Spire. Steam lists full controller support for all five, and Valve rates all five Verified.
 
 ## 💡 Conclusions
 
-The table counts, for each list, how many of the compared games name a voice actor, list a larger voice cast than GnollHack's, list more music tracks made for them than GnollHack's 14, or list an AI advisor. Graphics and sound effects are not in the table, because few games publish a figure for them. Where a game's source is public, its number of sound effect files is in the tables above: between 46 and about 230, against about 700 recordings in GnollHack.
+The table counts the compared games in each list; 14 is the number of tracks composed for GnollHack. Graphics and sound effects are not in it, because few games publish a figure for them. Where a game's source is public, its number of sound effect files is in the tables above: between 46 and about 230, against about 700 recordings in GnollHack.
 
-| List | Named Voice Actors | Voice Cast Larger Than 96 | More Than 14 Music Tracks Made for the Game | AI Advisor |
-| :--- | :---: | :---: | :---: | :---: |
-| **Mobile, free traditional** | 0 of 5 | 0 of 5 | 1 of 5 | 0 of 5 |
-| **Mobile, free roguelikes and roguelites** | 0 of 5 | 0 of 5 | 1 of 5 | 0 of 5 |
-| **Mobile, paid traditional** | 0 of 5 | 0 of 5 | 0 of 5 | 0 of 5 |
-| **Mobile, paid roguelikes and roguelites** | 1 of 5 | 0 of 5 | 0 of 5 | 0 of 5 |
-| **Steam, free traditional** | 0 of 5 | 0 of 5 | 1 of 5 | 0 of 5 |
-| **Steam, free roguelikes and roguelites** | 0 of 5 | 0 of 5 | 2 of 5<sup>1</sup> | 0 of 5 |
-| **Steam, paid traditional** | 0 of 5 | 0 of 5 | 2 of 5 | 0 of 5 |
-| **Steam, paid roguelikes and roguelites** | 3 of 5 | 0 of 5 | 4 of 5 | 0 of 5 |
-| **Steam Deck, free traditional** | None to compare | None to compare | None to compare | None to compare |
-| **Steam Deck, free roguelikes and roguelites** | 0 of 5 | 0 of 5 | 1 of 5 | 0 of 5 |
-| **Steam Deck, paid traditional** | 2 of 5 | 0 of 5 | 3 of 5 | 0 of 5 |
-| **Steam Deck, paid roguelikes and roguelites** | 3 of 5 | 0 of 5 | 4 of 5 | 0 of 5 |
+| List | Named Voice Actors | More Than 14 Music Tracks Made for the Game |
+| :--- | :---: | :---: |
+| **Mobile, free traditional** | 0 of 5 | 1 of 5 |
+| **Mobile, free roguelikes and roguelites** | 0 of 5 | 1 of 5 |
+| **Mobile, paid traditional** | 0 of 5 | 0 of 5 |
+| **Mobile, paid roguelikes and roguelites** | 1 of 5 | 0 of 5 |
+| **Steam, free traditional** | 0 of 5 | 1 of 5 |
+| **Steam, free roguelikes and roguelites** | 0 of 5 | 2 of 5<sup>1</sup> |
+| **Steam, paid traditional** | 0 of 5 | 2 of 5 |
+| **Steam, paid roguelikes and roguelites** | 3 of 5 | 4 of 5 |
+| **Steam Deck, free traditional** | None to compare | None to compare |
+| **Steam Deck, free roguelikes and roguelites** | 0 of 5 | 1 of 5 |
+| **Steam Deck, paid traditional** | 2 of 5 | 3 of 5 |
+| **Steam Deck, paid roguelikes and roguelites** | 3 of 5 | 4 of 5 |
 
 - <sup>1</sup> One of the two soundtracks is AI-generated.
 
@@ -270,13 +263,13 @@ None of the 43 games lists an in-game AI advisor. A separate search for roguelik
 
 ### Where It Is Matched
 
-Several free games have art and music made for them, as GnollHack has, among them Shattered Pixel Dungeon, Gumballs & Dungeons, and Death Skid Marks. The soundtrack of Shattered Pixel Dungeon is about as long as GnollHack's composed music.
+Several free games have art and music made for them, as GnollHack has, among them Shattered Pixel Dungeon, Gumballs & Dungeons, and Death Skid Marks.
 
 Reusing existing material is common on both sides. GnollHack takes its sound effects from a sound library, and 24 of its 38 music tracks were not written for it. Among the compared games, Tales of Maj'Eyal uses licensed music, Touhou Crawl uses a free music library, Ashnar's Lair uses a free tile set, and two games are built from purchased or franchise assets.
 
 ### Where It Is Behind
 
-In music, many games have more. Twelve of the compared games list more than 14 music tracks made for them, and five of those list more than GnollHack's whole soundtrack of 38 tracks: Touhou Genso Wanderer -Reloaded- (167), Vampire Survivors (134), The Binding of Isaac: Rebirth (65), the Touhou fan game on Steam (60), and Death Skid Marks (51). Soulash 2 has fewer tracks than GnollHack's 14 but about twice their running time.
+In music, many games have more. Twelve of the compared games list more than 14 music tracks made for them, and five of those list more than GnollHack's whole soundtrack of 38 tracks: Touhou Genso Wanderer -Reloaded- (167), Vampire Survivors (134), The Binding of Isaac: Rebirth (65), the Touhou fan game on Steam (60), and Death Skid Marks (51).
 
 Hades has 21,020 voiced lines, about four times GnollHack's, and it is fully voiced, while GnollHack voices part of its text. Only English is spoken in GnollHack.
 
@@ -288,13 +281,41 @@ On the Steam Deck, nine of the ten paid games compared and two of the five free 
 
 ### The Closest Peers
 
-Inside the genre, the closest peer is **Touhou Genso Wanderer -Reloaded-**, a turn-based dungeon game with 34 voice actors and a 167-song soundtrack. It costs $34.99, with paid characters on top. **Hades** is the nearest in voice acting, with fewer characters than GnollHack has roles and about four times the lines, at $24.99. **Jupiter Hell**, at the same price as Hades, is the other traditional roguelike with a named voice actor, for one character.
+The closest peer is **Touhou Genso Wanderer -Reloaded-**, a turn-based dungeon game with 34 voice actors and a 167-song soundtrack. It costs $34.99, with paid characters on top. **Hades** is the nearest in voice acting, with fewer characters than GnollHack has roles and about four times the lines, at $24.99. **Jupiter Hell**, at the same price as Hades, is the other traditional roguelike with a named voice actor, for one character.
 
-Three commercial games from outside the genre show what a comparable amount of music or voice acting looks like there. **Blasphemous II** ($29.99) has a soundtrack of 37 tracks and voice acting in English and Spanish. **Octopath Traveler II** ($59.99) has a soundtrack of 131 tracks. **Pillars of Eternity II: Deadfire** ($49.99 at its launch in 2018, and less than half of that today) voices all of its dialogue, though not its narration.
+## 📏 Selection and Definitions
 
-### What the Cost Estimate Shows
+Each list holds up to five games, the best-known ones that fit the definitions below. Best-known means the most user reviews on Steam, counted in all languages, or the most installs and ratings on Google Play. That measures popularity, not quality, and it favors old and cheap games. By the same measure GnollHack is small: 63 reviews on Steam and over 10,000 installs on Google Play.
 
-The estimate covers two of GnollHack's five components: the composed music and the voice recordings. At non-union rates it comes to between **$47,000** and **$93,000**, and to $177,000 with every actor paid at full union scale. It shows an order of magnitude and nothing more. It gives no figure for the tile graphics or for the Gnoll Overseer, and it is not a budget. Budgets of the compared games are rarely published; one figure that is public is the £70,067 that Jupiter Hell raised on Kickstarter.
+- **Traditional roguelike**: A turn-based, grid-based game with procedurally generated levels, played one run at a time, where death ends the run in the default or the original mode. This is how [[Overview]] describes GnollHack, which fits the definition through its [[Classic Mode]]; in the default [[Modern Mode]], the character is resurrected. On Steam, the candidates are the games tagged Traditional Roguelike, each checked against this definition.
+- **Roguelike or roguelite**: The store page itself uses one of the two words about the game as a whole, even if only as "roguelike elements". A tag alone is not enough, and neither is the word used for a single mode or feature. This leaves out some well-known games, such as Risk of Rain 2, Deep Rock Galactic, and HoloCure on Steam and Archero on Google Play.
+- **Free**: No price, no ads, and no purchase that unlocks gameplay. An optional supporter pack or soundtrack does not make a game paid.
+- **Paid**: A purchase price, or a free download with ads, in-app purchases, or paid content.
+
+Demos, prologues, and unreleased games are left out. The Steam lists come from Steam's own search listings for the tags Roguelike, Roguelite, Action Roguelike, Roguelike Deckbuilder, and Traditional Roguelike. Google Play and the App Store have no public listing that can be filtered and sorted in the same way, so the mobile lists are the best-known games found by searching both stores and recurring recommendation lists. They are not a store ranking.
+
+## 💰 Appendix: Production Cost Estimate
+
+The table estimates what GnollHack's assets would cost to commission at published rates, most of them from the United States. It is not a statement of what was spent on GnollHack, and it says nothing about quality.
+
+| Asset | Amount | Published Rate | Estimate |
+| :--- | :--- | :--- | :--- |
+| **Composed music, at the indie rate** | 14 tracks, 45 minutes | $407 per finished minute<sup>1</sup> | $18,000 |
+| **Composed music, at the mid-core rate** | 14 tracks, 45 minutes | $1,000 per finished minute<sup>1</sup> | $45,000 |
+| **Voice acting, non-union, by the line** | 5,704 recorded files | $5 per line<sup>2</sup> | $29,000 |
+| **Voice acting, non-union, by the hour** | 96 actors, two hours each | $250 per hour, with a two-hour minimum<sup>2</sup> | $48,000 |
+| **Voice acting, union scale** | 96 actors, one session each | $1,169 per four-hour session, plus 17.5% in health and retirement contributions<sup>3</sup> | $132,000 |
+| **Tile graphics** | 6,551 drawn images | No published rate found<sup>4</sup> | None |
+| **Sound effects** | About 700 recordings | Licensed from a sound library, not commissioned | Not applicable |
+
+- <sup>1</sup> The median rates that composers reported for indie games and for mid-core games, the survey's tier between indie and AAA games, in the GameSoundCon Game Audio Industry Survey 2025.
+- <sup>2</sup> The Voice Acting Club's Indie Rate Guide: Its suggested rate per line, and the rate it gives as the Los Angeles standard for non-union game work. The guide also suggests a minimum of $200 for each actor at the per-line rate, which is not applied here.
+- <sup>3</sup> The off-camera day performer rate of the SAG-AFTRA Interactive Media Agreement from November 1, 2026, for a session of up to three voices. The union's own wage table could not be opened directly, so the rate was read from search excerpts and published copies of it, and the contribution rate from a law firm's summary of the agreement.
+- <sup>4</sup> Wage statistics exist, such as a median of $49.06 per hour for special effects artists and animators in the United States, but no published figure says how many tiles an hour of work produces. Studio price lists quote prices for each prop, icon, or character, not for tiles.
+
+At non-union rates, the two components with a published rate come to between **$47,000** and **$93,000**. With every actor paid at full union scale, the upper figure rises to $177,000; the union also has an agreement with lower rates for games with small budgets. The estimate leaves out the studio time, casting, direction, and editing of the voice recordings, and it gives no figure for the tile graphics or for the Gnoll Overseer, whose size is given in lines of source in the table of GnollHack's production assets.
+
+The estimate shows an order of magnitude and is not a budget. Budgets of the compared games are rarely published; one figure that is public is the £70,067 that Jupiter Hell raised on Kickstarter.
 
 ## 📖 See Also
 
