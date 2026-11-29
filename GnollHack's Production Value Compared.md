@@ -15,7 +15,7 @@ The main result is that none of the 43 compared games lists a larger voice cast 
 - **Behind in music and voiced lines**: Twelve games list more than GnollHack's 14 composed tracks, and five of them list more than its whole soundtrack of 38. Hades has 21,020 voiced lines, about four times GnollHack's.
 - **Behind in sound, graphics, and Steam Deck rating**: At least four games credit a sound designer or an audio studio, where GnollHack uses a sound library. Some paid games have dynamic lighting, hand-painted environments, or 3D graphics. Valve rates 11 of the 15 compared Steam Deck games Verified and GnollHack Unknown.
 - **Closest peer**: Touhou Genso Wanderer -Reloaded-, a turn-based dungeon game for $34.99 with 34 voice actors and a 167-song soundtrack.
-- **Cost estimate**: GnollHack's composed music and voice recordings would cost an estimated $47,000 to $93,000 to commission at non-union rates. See [[Appendix: Production Cost Estimate|#appendix-production-cost-estimate]].
+- **Cost estimate**: GnollHack's composed music and voice recordings would cost an estimated <span>$</span>47,000 to $93,000 to commission at non-union rates. See [[Appendix: Production Cost Estimate|#appendix-production-cost-estimate]].
 
 The [[Conclusions|#conclusions]] give the details.
 
