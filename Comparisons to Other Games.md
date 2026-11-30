@@ -16,9 +16,10 @@
 - **[[Roguelike Comparison]]** — NetHack, GnollHack, Pathos, Shattered Pixel Dungeon, and Dungeon Crawl Stone Soup.
 - **[[GnollHack's Production Value Compared]]** — GnollHack's graphics, sound, music, voice acting, and AI advisor next to the best-known free and paid roguelikes on mobile, Steam, and the Steam Deck.
 
-### 🎮 To Other Cross-Platform Games
+### 🎮 To Other Games
 
 - **[[GnollHack's Production Value Compared to Cross-Platform Games]]** — GnollHack's graphics, sound, music, voice acting, and AI advisor next to the best-known games that ship on all six of GnollHack's platforms.
+- **[[What Makes GnollHack Unique]]** — A short summary of what sets GnollHack apart from all games, from roguelikes and roguelites, from traditional roguelikes, and from free games.
 
 ## 🕹️ Game Reference Lists
 

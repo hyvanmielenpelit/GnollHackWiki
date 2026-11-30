@@ -15,7 +15,6 @@ The main result is that none of the 43 compared games lists a larger voice cast 
 - **Behind in music and voiced lines**: Twelve games list more than GnollHack's 14 composed tracks, and five of them list more than its whole soundtrack of 38. Hades has 21,020 voiced lines, about four times GnollHack's.
 - **Behind in sound, graphics, and Steam Deck rating**: At least four games credit a sound designer or an audio studio, where GnollHack uses a sound library. Some paid games have dynamic lighting, hand-painted environments, or 3D graphics. Valve rates 11 of the 15 compared Steam Deck games Verified and GnollHack Unknown.
 - **Closest peer**: Touhou Genso Wanderer -Reloaded-, a turn-based dungeon game for $34.99 with 34 voice actors and a 167-song soundtrack.
-- **Cost estimate**: GnollHack's composed music and voice recordings would cost an estimated <span>$</span>47,000 to $93,000 to commission at non-union rates. See [[Appendix: Production Cost Estimate|#appendix-production-cost-estimate]].
 
 The [[Conclusions|#conclusions]] give the details.
 
@@ -294,31 +293,9 @@ Each list holds up to five games, the best-known ones that fit the definitions b
 
 Demos, prologues, and unreleased games are left out. The Steam lists come from Steam's own search listings for the tags Roguelike, Roguelite, Action Roguelike, Roguelike Deckbuilder, and Traditional Roguelike. Google Play and the App Store have no public listing that can be filtered and sorted in the same way, so the mobile lists are the best-known games found by searching both stores and recurring recommendation lists. They are not a store ranking.
 
-## 💰 Appendix: Production Cost Estimate
-
-The table estimates what GnollHack's assets would cost to commission at published rates, most of them from the United States. It is not a statement of what was spent on GnollHack, and it says nothing about quality.
-
-| Asset | Amount | Published Rate | Estimate |
-| :--- | :--- | :--- | :--- |
-| **Composed music, at the indie rate** | 14 tracks, 45 minutes | $407 per finished minute<sup>1</sup> | $18,000 |
-| **Composed music, at the mid-core rate** | 14 tracks, 45 minutes | $1,000 per finished minute<sup>1</sup> | $45,000 |
-| **Voice acting, non-union, by the line** | 5,704 recorded files | $5 per line<sup>2</sup> | $29,000 |
-| **Voice acting, non-union, by the hour** | 96 actors, two hours each | $250 per hour, with a two-hour minimum<sup>2</sup> | $48,000 |
-| **Voice acting, union scale** | 96 actors, one session each | $1,169 per four-hour session, plus 17.5% in health and retirement contributions<sup>3</sup> | $132,000 |
-| **Tile graphics** | 6,551 drawn images | No published rate found<sup>4</sup> | None |
-| **Sound effects** | About 700 recordings | Licensed from a sound library, not commissioned | Not applicable |
-
-- <sup>1</sup> The median rates that composers reported for indie games and for mid-core games, the survey's tier between indie and AAA games, in the GameSoundCon Game Audio Industry Survey 2025.
-- <sup>2</sup> The Voice Acting Club's Indie Rate Guide: Its suggested rate per line, and the rate it gives as the Los Angeles standard for non-union game work. The guide also suggests a minimum of $200 for each actor at the per-line rate, which is not applied here.
-- <sup>3</sup> The off-camera day performer rate of the SAG-AFTRA Interactive Media Agreement from November 1, 2026, for a session of up to three voices. The union's own wage table could not be opened directly, so the rate was read from search excerpts and published copies of it, and the contribution rate from a law firm's summary of the agreement.
-- <sup>4</sup> Wage statistics exist, such as a median of $49.06 per hour for special effects artists and animators in the United States, but no published figure says how many tiles an hour of work produces. Studio price lists quote prices for each prop, icon, or character, not for tiles.
-
-At non-union rates, the two components with a published rate come to between **$47,000** and **$93,000**. With every actor paid at full union scale, the upper figure rises to $177,000; the union also has an agreement with lower rates for games with small budgets. The estimate leaves out the studio time, casting, direction, and editing of the voice recordings, and it gives no figure for the tile graphics or for the Gnoll Overseer, whose size is given in lines of source in the table of GnollHack's production assets.
-
-The estimate shows an order of magnitude and is not a budget. Budgets of the compared games are rarely published; one figure that is public is the £70,067 that Jupiter Hell raised on Kickstarter.
-
 ## 📖 See Also
 
+- **[[What Makes GnollHack Unique]]**
 - **[[Comparisons to Other Games]]**
 - **[[GnollHack's Production Value Compared to Cross-Platform Games]]**
 
@@ -333,7 +310,6 @@ The estimate shows an order of magnitude and is not a budget. Budgets of the com
 - [Supergiant Games on the voice lines of Hades](https://twitter.com/SupergiantGames/status/1343986323007238144): The developer's figures of December 29, 2020, also reported by [Nintendo Life](https://www.nintendolife.com/news/2020/12/supergiant_shares_hades_voiceover_stats_charon_hardly_gets_a_word_in).
 - [Touhou Genso Wanderer -Reloaded-, official product page](https://www.aquastyle.org/fushigentod_r/product.html): The voice cast.
 - [Jupiter Hell press kit](https://chaosforge.org/presskit/jupiter_hell): Credits, voice acting, and music.
-- [Jupiter Hell on Kickstarter](https://www.kickstarter.com/projects/2020043306/jupiter-hell-a-modern-turn-based-sci-fi-roguelike): The amount raised.
 
 ## 📅 Validity
 

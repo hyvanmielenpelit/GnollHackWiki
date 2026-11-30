@@ -279,6 +279,7 @@ The descriptions of the touch controls come from the store listings, the develop
 
 ## 📖 See Also
 
+- **[[What Makes GnollHack Unique]]**
 - **[[GnollHack's Production Value Compared]]**
 - **[[Comparisons to Other Games]]**
 
