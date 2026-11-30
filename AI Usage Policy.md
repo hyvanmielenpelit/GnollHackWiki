@@ -17,7 +17,7 @@
 
 - <sup>1</sup> This includes store page assets and other assets in stores, such as the Google Play Store.
 - <sup>2</sup> This includes, but is not limited to, advertising and the wiki.
-- <sup>3</sup> AI tools may be used to draft, edit, and proofread texts.
+- <sup>3</sup> AI tools are used to help draft, edit, and proofread texts, all of which are reviewed and edited by the developers.
 
 ## 💻 AI Programming
 
