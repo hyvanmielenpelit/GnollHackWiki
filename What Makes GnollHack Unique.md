@@ -53,7 +53,37 @@ One other free game was found on all six platforms, and no free game compared li
 - **Music**: Many games have more. GnollHack has 38 tracks, 14 of them composed for it. Stardew Valley lists 100, and Touhou Genso Wanderer -Reloaded- lists 167.
 - **Voiced lines and languages**: Hades has 21,020 voiced lines, about four times GnollHack's, and Alien: Isolation has full audio in seven languages. GnollHack voices part of its text, in English.
 - **Steam Deck rating**: Valve rates 15 of the 17 cross-platform games compared Verified. It has not tested GnollHack, whose rating is Unknown.
-- **Audience**: GnollHack is small, with 63 user reviews on Steam and over 10,000 installs on Google Play.
+- **Audience**: Every game named on this page has more user reviews on Steam than GnollHack; see [[Audience Size|#audience-size]].
+
+## 👥 Audience Size
+
+GnollHack has 63 user reviews on Steam and over 10,000 installs on Google Play. Every game named on this page has more reviews on Steam, from about 5 times as many, for Sproggiwood, to over 14,000 times as many, for Stardew Valley. On Google Play, GnollHack is in the same install bracket as Quest of Dungeons and below the other games that are sold there.
+
+The table counts user reviews on Steam in all languages, and the installs that Google Play shows, which are a lower bound. The App Store publishes no install figure. Both figures measure how many people a game has reached, not how good it is, and they favor old and cheap games.
+
+| Game | Why It Is Compared Here | User Reviews on Steam | Installs on Google Play |
+| :--- | :--- | ---: | :--- |
+| **GnollHack** | For reference | 63 | Over 10,000 |
+| **Stardew Valley** | On all six platforms, with a 100-track soundtrack | 908,858 | Over 5 million |
+| **Hades** | 21,020 voiced lines | 288,564 | Not on Google Play |
+| **Blasphemous** | The largest voice cast among the games on all six platforms | 56,040 | Over 50,000 |
+| **Alien: Isolation** | On all six platforms, with full audio in seven languages | 49,232 | Over 500,000 |
+| **Mindustry** | Built from one code base | 25,531 | Over 5 million |
+| **Please, Touch The Artwork 2** | The other free game on all six platforms | About 6,600<sup>1</sup> | Over 50,000 |
+| **Shattered Pixel Dungeon** | A traditional roguelike on all three stores, built from one code base | 2,226 | Over 5 million |
+| **Jupiter Hell** | A traditional roguelike with a named voice actor | 1,810 | Not on Google Play |
+| **Touhou Genso Wanderer -Reloaded-** | The largest voice cast among the roguelikes | 1,737 | Not on Google Play |
+| **Quest of Dungeons** | A traditional roguelike on all three stores | 482 | Over 10,000 |
+| **Sproggiwood** | A traditional roguelike on all three stores | 327 | Over 50,000 |
+
+- <sup>1</sup> Added up from the review chart on the game's Steam page, because Steam gives no total in all languages for it. Of these reviews, 2,461 are in English.
+
+By group:
+
+- **Games on all six platforms**: The ten best-known have from about 909,000 reviews on Steam to about 49,000, and the ten best-known roguelikes and roguelites from about 195,000 to about 6,000. See [[GnollHack's Production Value Compared to Cross-Platform Games]].
+- **Closest in voice acting**: Touhou Genso Wanderer -Reloaded- has about 28 times GnollHack's reviews, and Blasphemous about 890 times.
+- **Paid traditional roguelikes**: The five most-reviewed on Steam have from about 12,200 reviews to about 3,200.
+- **Free traditional roguelikes**: Here GnollHack is of ordinary size on Steam, where the five most-reviewed others have between 80 and 20 reviews. On Google Play, the five most-installed have from over 5 million installs to over 100,000. See [[GnollHack's Production Value Compared]].
 
 ## 📖 References
 
