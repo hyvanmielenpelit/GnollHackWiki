@@ -96,7 +96,7 @@ See [[Steam Deck and Controller Support|Steam Deck Controls]].
 - macOS
 - Windows
 
-Game controllers are supported on the Steam Deck, Linux, macOS, and Windows. See [[Steam Deck Controls]].
+Game controllers are supported on all platforms: Android, iOS, Linux, the Steam Deck, macOS, and Windows. See [[Steam Deck Controls]].
 
 ## 🖱️ Desktop and Technology
 
