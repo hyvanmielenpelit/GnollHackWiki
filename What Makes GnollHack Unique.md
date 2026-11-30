@@ -2,7 +2,7 @@
 
 ## ℹ️ Introduction
 
-No single feature of GnollHack is unique: Other games are free, run on phones and computers, have voice acting, or support a controller. The main result is that no other game was found that has all six of the features below, in any of the four groups.
+No kind of feature in GnollHack is unique: Other games are free, run on phones and computers, have voice acting, support a controller, or have an AI assistant built in by their developer. The Gnoll Overseer comes closest: No game compared here lists an in-game AI advisor, and [[/Guides/What Makes Gnoll Overseer Special]] found no other that reads the whole game state, checks its answers against the game's source code, and holds back spoilers. The main result is that no other game was found that has all six of the features below, in any of the four groups.
 
 The figures come from [[GnollHack's Production Value Compared]], from [[GnollHack's Production Value Compared to Cross-Platform Games]], and from a check of Steam, Google Play, the App Store, and public source code. They count what stores and developers publish and do not judge how good a game is. Such a check cannot prove that no other game like it exists.
 
