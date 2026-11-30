@@ -2,6 +2,10 @@
 
 ## 🐺 GnollHack Compared
 
+### 💡 Summary Articles
+
+- **[[What Makes GnollHack Unique]]** — A short summary of what sets GnollHack apart from all games, from roguelikes and roguelites, from traditional roguelikes, and from free games.
+
 ### 🧙‍♂️ To NetHack and Its Variants
 
 - **[[NetHack 5.0 vs. GnollHack Release 3]]** — Which of the two current releases to play, and where to get each.
@@ -19,7 +23,6 @@
 ### 🎮 To Other Games
 
 - **[[GnollHack's Production Value Compared to Cross-Platform Games]]** — GnollHack's graphics, sound, music, voice acting, and AI advisor next to the best-known games that ship on all six of GnollHack's platforms.
-- **[[What Makes GnollHack Unique]]** — A short summary of what sets GnollHack apart from all games, from roguelikes and roguelites, from traditional roguelikes, and from free games.
 
 ## 🕹️ Game Reference Lists
 
