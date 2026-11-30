@@ -61,22 +61,27 @@ GnollHack has 63 user reviews on Steam and over 10,000 installs on Google Play. 
 
 The table counts user reviews on Steam in all languages, and the installs that Google Play shows, which are a lower bound. The App Store publishes no install figure. Both figures measure how many people a game has reached, not how good it is, and they favor old and cheap games.
 
-| Game | Why It Is Compared Here | User Reviews on Steam | Installs on Google Play |
-| :--- | :--- | ---: | :--- |
-| **GnollHack** | For reference | 63 | Over 10,000 |
-| **Stardew Valley** | On all six platforms, with a 100-track soundtrack | 908,858 | Over 5 million |
-| **Hades** | 21,020 voiced lines | 288,564 | Not on Google Play |
-| **Blasphemous** | The largest voice cast among the games on all six platforms | 56,040 | Over 50,000 |
-| **Alien: Isolation** | On all six platforms, with full audio in seven languages | 49,232 | Over 500,000 |
-| **Mindustry** | Built from one code base | 25,531 | Over 5 million |
-| **Please, Touch The Artwork 2** | The other free game on all six platforms | About 6,600<sup>1</sup> | Over 50,000 |
-| **Shattered Pixel Dungeon** | A traditional roguelike on all three stores, built from one code base | 2,226 | Over 5 million |
-| **Jupiter Hell** | A traditional roguelike with a named voice actor | 1,810 | Not on Google Play |
-| **Touhou Genso Wanderer -Reloaded-** | The largest voice cast among the roguelikes | 1,737 | Not on Google Play |
-| **Quest of Dungeons** | A traditional roguelike on all three stores | 482 | Over 10,000 |
-| **Sproggiwood** | A traditional roguelike on all three stores | 327 | Over 50,000 |
+GnollHack came to Steam on April 29, 2025, and is the newest game in the table. The others came to Steam between 2014 and 2024, and ten of the eleven are paid there. The prices are regular prices in US dollars.
 
-- <sup>1</sup> Added up from the review chart on the game's Steam page, because Steam gives no total in all languages for it. Of these reviews, 2,461 are in English.
+| Game | Why It Is Compared Here | On Steam Since | Price on Steam | User Reviews on Steam | Installs on Google Play |
+| :--- | :--- | :--- | :--- | ---: | :--- |
+| **GnollHack** | For reference | 2025 | Free | 63 | Over 10,000 |
+| **Stardew Valley** | On all six platforms, with a 100-track soundtrack | 2016 | $14.99 | 908,858 | Over 5 million |
+| **Hades** | 21,020 voiced lines | 2019<sup>1</sup> | $24.99 | 288,564 | Not on Google Play |
+| **Blasphemous** | The largest voice cast among the games on all six platforms | 2019 | $24.99 | 56,040 | Over 50,000 |
+| **Alien: Isolation** | On all six platforms, with full audio in seven languages | 2014 | $39.99 | 49,232 | Over 500,000 |
+| **Mindustry** | Built from one code base | 2019 | $9.99 | 25,531 | Over 5 million |
+| **Please, Touch The Artwork 2** | The other free game on all six platforms | 2024 | Free | About 6,600<sup>2</sup> | Over 50,000 |
+| **Shattered Pixel Dungeon** | A traditional roguelike on all three stores, built from one code base | 2022 | $9.99 | 2,226 | Over 5 million |
+| **Jupiter Hell** | A traditional roguelike with a named voice actor | 2019<sup>1</sup> | $24.99 | 1,810 | Not on Google Play |
+| **Touhou Genso Wanderer -Reloaded-** | The largest voice cast among the roguelikes | 2018 | $34.99 | 1,737 | Not on Google Play |
+| **Quest of Dungeons** | A traditional roguelike on all three stores | 2014 | $4.99 | 482 | Over 10,000 |
+| **Sproggiwood** | A traditional roguelike on all three stores | 2014 | $14.99 | 327 | Over 50,000 |
+
+- <sup>1</sup> The year the game came to Steam in Early Access. Hades left Early Access in 2020, and Jupiter Hell in 2021.
+- <sup>2</sup> Added up from the review chart on the game's Steam page, because Steam gives no total in all languages for it. Of these reviews, 2,461 are in English.
+
+Of the three games with over 5 million installs on Google Play, Mindustry and Shattered Pixel Dungeon are free to download there, and Stardew Valley is paid.
 
 By group:
 
