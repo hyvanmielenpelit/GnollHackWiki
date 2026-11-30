@@ -6,6 +6,12 @@ No kind of feature in GnollHack is unique: Other games are free, run on phones a
 
 The figures come from [[GnollHack's Production Value Compared]], from [[GnollHack's Production Value Compared to Cross-Platform Games]], and from a check of Steam, Google Play, the App Store, and public source code. They count what stores and developers publish and do not judge how good a game is. Such a check cannot prove that no other game like it exists.
 
+## 💡 Quick Summary
+
+No other game was found with GnollHack's whole package: free, on six platforms with touch, keyboard and mouse, and controller play, with save transfer between them, 96 voice actors, and an AI advisor. The games that come closest cost <span>$</span>4.99 to $39.99 on Steam, and none of them lists an AI advisor or was found to move a saved game between phone and computer.
+
+There is no hidden cost. The catch is that GnollHack is new and small: It came to Steam in April 2025 and has 63 user reviews there, fewer than every other game named here. Some of those games also have more music and more voiced lines; see [[Where It Is Not Ahead|#where-it-is-not-ahead]].
+
 ## 🐺 What GnollHack Combines
 
 - **Free**: No price, no ads, and no purchases on Google Play, the App Store, or Steam.
