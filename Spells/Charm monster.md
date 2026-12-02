@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** One target in selected direction
-- **Range:** 40'
+- **Range:** 8 squares
 - **Duration:** 10d10+50 rounds
 - **Saving throw:** Against wisdom — see [[/Saving Throws]]
 - **Save adjustment:** +0

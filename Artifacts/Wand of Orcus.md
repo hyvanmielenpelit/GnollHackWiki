@@ -5,7 +5,7 @@
 - **Material:**               Bone
 - **Hands to use:**           Single-handed
 - **Skill:**                  Bludgeoning weapon
-- **Throw distance:**         5'
+- **Throw distance:**         1 square
 - **Quality:**                Elite (triple base damage)
 - **Base damage - Small:**    3d6+3 (avg 13.5)
 - **Base damage - Large:**    3d6 (avg 10.5)

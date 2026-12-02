@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Touch
-- **Range:** 5'
+- **Range:** 1 square
 - **Damage:** 24d6
 - **Level bonus:** 1d6 per caster level
 - **Damage type:** Cold

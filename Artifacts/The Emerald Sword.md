@@ -5,7 +5,7 @@
 - **Material:**               Gemstone
 - **Hands to use:**           Two-handed
 - **Skill:**                  Sword
-- **Throw distance:**         5'
+- **Throw distance:**         1 square
 - **Quality:**                Exceptional (double base damage)
 - **Base damage - Small:**    4d6 (avg 14.0)
 - **Base damage - Large:**    6d6 (avg 21.0)

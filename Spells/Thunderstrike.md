@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray in selected direction
-- **Range:** 70'
+- **Range:** 14 squares
 - **Damage:** 16d6
 - **Level bonus:** 2d6 per 3 caster levels
 - **Damage type:** Electrical

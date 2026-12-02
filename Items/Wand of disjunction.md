@@ -5,7 +5,7 @@
 - **Base material:** Metal
 - **Skill:** Wand
 - **Wand effect duration:** 4d4+4 rounds
-- **Wand effect range:** 60'
+- **Wand effect range:** 12 squares
 - **Other:** Bypasses magic resistance for all monsters
 - **Charges:** Yes
 - **Maximum charges:** 5

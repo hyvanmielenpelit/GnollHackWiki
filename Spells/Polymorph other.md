@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** 1/4/7 targets in selected direction depending on blessedness
-- **Range:** 40'
+- **Range:** 8 squares
 - **Train chance:** 100%
 - **Base write cost:** 80 charges
 - **Write cost:** From half the base cost to one charge less than the base cost

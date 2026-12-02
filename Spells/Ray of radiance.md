@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** One target in selected direction
-- **Range:** 90'
+- **Range:** 18 squares
 - **Damage:** 24d6
 - **Level bonus:** 1d6 per caster level
 - **Damage type:** Celestial

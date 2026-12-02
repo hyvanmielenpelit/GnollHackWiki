@@ -5,7 +5,7 @@
 - **Material:** Wooden
 - **Hands to use:** Two-handed
 - **Skill:**   Quarterstaff
-- **Throw distance:**    10'
+- **Throw distance:**    2 squares
 - **Quality:** Elite (triple base damage)
 - **Base damage - Small:**    6d4 (avg 15.0, x2)
 - **Base damage - Large:**    6d4 (avg 15.0, x2)

@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray in selected direction
-- **Range:** 50'
+- **Range:** 10 squares
 - **Damage:** 6d6
 - **Effect type:** Evaporates water
 - **Train chance:** 100%

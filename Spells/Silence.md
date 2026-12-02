@@ -5,8 +5,8 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** One target in selected direction
-- **Range:** 60'
-- **Radius:** 15'
+- **Range:** 12 squares
+- **Radius:** 3 squares
 - **Duration:** 1d20+30 rounds
 - **Saving throw:** Against charisma — see [[/Saving Throws]]
 - **Save adjustment:** +0

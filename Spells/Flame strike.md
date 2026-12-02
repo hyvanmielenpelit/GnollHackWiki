@@ -5,8 +5,8 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Target selected on screen
-- **Range:** 50'
-- **Radius:** 5'
+- **Range:** 10 squares
+- **Radius:** 1 square
 - **Damage:** 8d8+8
 - **Train chance:** 100%
 - **Base write cost:** 70 charges

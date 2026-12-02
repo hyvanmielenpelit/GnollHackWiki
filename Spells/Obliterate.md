@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Touch
-- **Range:** 5'
+- **Range:** 1 square
 - **Saving throw:** Against constitution — see [[/Saving Throws]]
 - **Save adjustment:** -10
 - **Train chance:** 100%

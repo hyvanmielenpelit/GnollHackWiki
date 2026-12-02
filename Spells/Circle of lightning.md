@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None
-- **Radius:** 5'
+- **Radius:** 1 square
 - **Damage:** 10d6
 - **Level bonus:** 1d10 per 4 caster levels
 - **Damage type:** Electrical

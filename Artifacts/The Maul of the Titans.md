@@ -5,7 +5,7 @@
 - **Material:**               Wood
 - **Skill:**                  Bludgeoning weapon
 - **Hands to use:**           Two-handed
-- **Throw distance:**         10'
+- **Throw distance:**         2 squares
 - **Weapon quality:**         Exceptional (double base damage)
 - **Base damage - Small:**    8d6+4 (avg 32.0)
 - **Base damage - Large:**    8d4+4 (avg 24.0)

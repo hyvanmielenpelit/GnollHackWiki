@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray that explodes on hit
-- **Range:** 70'
+- **Range:** 14 squares
 - **Damage:** 5d6
 - **Level bonus:** 1d10 per 8 caster levels
 - **Damage type:** Fire

@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray in selected direction
-- **Range:** 40'
+- **Range:** 8 squares
 - **Effect type:**
 - **Saving throw:** Against dexterity — see [[/Saving Throws]]
 - **Save adjustment:** +0

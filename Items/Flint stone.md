@@ -4,7 +4,7 @@
 - **Base value:** 1 gold
 - **Material:** Stone
 - **Ammunition for:** Sling
-- **Throw distance:** 45'
+- **Throw distance:** 9 squares
 - **Base damage - Small:** 1d8 (avg 4.5)
 - **Base damage - Large:** 1d8 (avg 4.5)
 - **Safe enchantable level:** +5 or below

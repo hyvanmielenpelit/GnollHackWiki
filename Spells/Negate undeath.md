@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** One target in selected direction
-- **Range:** 40'
+- **Range:** 8 squares
 - **Damage:** 24d6
 - **Damage type:** Celestial
 - **Duration:** 1d50+100 rounds

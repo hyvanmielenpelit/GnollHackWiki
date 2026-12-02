@@ -6,7 +6,7 @@
 - **Hands to use:**  Single-handed
 - **Skill:** Dagger
 - **Attacks per round:**      1+1/4 per skill level after expert when thrown
-- **Throw distance:** 10'
+- **Throw distance:** 2 squares
 - **Quality:**       Elite (triple base damage)
 - **Base damage - Small:**    3d5 (avg 9.0)
 - **Base damage - Large:**    3d3 (avg 6.0)

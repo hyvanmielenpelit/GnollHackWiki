@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray that explodes on hit
-- **Range:** 90'
+- **Range:** 18 squares
 - **Damage:** 36d6
 - **Level bonus:** 3d6 per 2 caster levels
 - **Damage type:** Celestial

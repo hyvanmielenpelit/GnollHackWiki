@@ -5,7 +5,7 @@
 - **Material:**               Iron
 - **Hands to use:**           Single-handed
 - **Skill:**                  Dagger
-- **Throw distance:**         10'
+- **Throw distance:**         2 squares
 - **Quality:**                Exceptional (double base damage)
 - **Base damage - Small:**    2d4 (avg 5.0)
 - **Base damage - Large:**    2d3 (avg 4.0)

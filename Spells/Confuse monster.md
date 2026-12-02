@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None
-- **Range:** 80'
+- **Range:** 16 squares
 - **Saving throw:** Against wisdom — see [[/Saving Throws]]
 - **Save adjustment:** +0
 - **Train chance:** 100%

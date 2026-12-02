@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** One target in selected direction
-- **Range:** 90'
+- **Range:** 18 squares
 - **Duration:** 1d6+10 rounds
 - **Saving throw:** Against wisdom — see [[/Saving Throws]]
 - **Extra skill penalty:** -10% per skill level above Unskilled — see [[/Saving Throws]]

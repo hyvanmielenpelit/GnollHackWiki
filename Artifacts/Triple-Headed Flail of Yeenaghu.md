@@ -6,7 +6,7 @@
 - **Hands to use:** Two-handed
 - **Skill:**        Flail
 - **Attacks per round:**      1 + 1/2 per skill level after basic in melee
-- **Throw distance:**         5'
+- **Throw distance:**         1 square
 - **Quality:**      Elite (triple base damage)
 - **Base damage - Small:**    3d6+3 (avg 13.5)
 - **Base damage - Large:**    6d4 (avg 15.0)

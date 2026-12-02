@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray in selected direction
-- **Range:** 50'
+- **Range:** 10 squares
 - **Effect type:** Digs stone
 - **Train chance:** 100%
 - **Base write cost:** 40 charges

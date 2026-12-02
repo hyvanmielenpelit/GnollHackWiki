@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray in selected direction
-- **Range:** 40'
+- **Range:** 8 squares
 - **Effect type:** Disintegration
 - **Train chance:** 100%
 - **Base write cost:** 120 charges

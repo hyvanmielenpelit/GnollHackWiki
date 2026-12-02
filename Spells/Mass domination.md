@@ -5,8 +5,8 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Target selected on screen
-- **Range:** 50'
-- **Radius:** 10'
+- **Range:** 10 squares
+- **Radius:** 2 squares
 - **Saving throw:** Against wisdom — see [[/Saving Throws]]
 - **Save adjustment:** -4
 - **Train chance:** 100%
