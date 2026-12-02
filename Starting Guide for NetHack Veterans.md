@@ -153,7 +153,7 @@ The Dungeons of Doom are slightly shorter. Gehennom is shorter too, and it has *
 
 - [[High priests|/Monsters/High priest]], such as the High Priest in the Sanctum, can cast the touch of death. Magic resistance no longer protects you from it. Death resistance makes you immune; without it, only a successful Magic Cancellation (MC) check saves you.
 - Liches and other high-level mage casters, including the [[/Monsters/Wizard of Yendor]], can no longer cast the touch of death, so you do not need death resistance against them.
-- Only the Wizard of Yendor is still covetous: no other monster teleports to you to steal artifacts or teleports to the stairs to heal. Boss monsters are generally easier in this respect, but they often have new abilities and more HP to make up for it.
+- Only the Wizard of Yendor is still covetous: no other monster teleports to you to steal artifacts or teleports to the stairs to heal. A few others, such as [[arch-liches|/Monsters/Arch-lich]], [[/Monsters/Asmodeus]], and [[/Monsters/Demogorgon]], still teleport next to you to attack. Boss monsters are generally easier in this respect, but they often have new abilities and more HP to make up for it.
 - Hitting a monster with a wielded [[/Monsters/cockatrice]] corpse petrifies it only if the effect gets past the monster's MC.
 - Undead and mindless monsters are immune to fear. Garlic, Elbereth and scrolls of scare monster still drive undead away.
 - The "summon nasties" monster spell has been heavily nerfed.

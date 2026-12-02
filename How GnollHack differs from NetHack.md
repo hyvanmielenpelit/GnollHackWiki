@@ -34,7 +34,7 @@ The spell menu can be sorted and reordered in either game, and GnollHack also le
 | **Skills** | Up to Expert; only martial arts and bare-handed combat reach Master and Grand Master | Up to Grand Master; weapon skills raise the critical hit chance |
 | **Magic Cancellation** | The highest MC of any one worn item, usually the cloak | Adds up across all worn gear and works as a saving throw against magical touch attacks; see [[Magic Cancellation]] |
 | **Instant Deaths** | Some deaths are instant, such as being drowned by an eel or the touch of death; stoning and sickness are delayed | Many are delayed by several turns, so you can react and save yourself; when you are drowning, for example, you have a few turns to get back to air |
-| **Covetous Bosses** | Bosses keep teleporting away to heal and may steal your quest artifact | Only a few monsters still teleport away to heal, such as the Wizard of Yendor, arch-liches, Asmodeus, and Demogorgon |
+| **Covetous Bosses** | Bosses keep teleporting away to heal and may steal your quest artifact | Only the Wizard of Yendor still teleports to the stairs to heal. A few others, such as arch-liches, Asmodeus, and Demogorgon, still teleport next to you, but not away to heal |
 
 ## 🛡️ Equipment and Items
 
