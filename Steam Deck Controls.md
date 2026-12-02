@@ -203,7 +203,7 @@ Add to Favorites and Move in Favorites show the Favorites pages with the spell. 
 
 ![The Known Spells tab of a character who knows more than 16 spells: the ring of spell schools, with Arcane selected](/uploads/Steam%20Deck%20Controls/radial-spells-known.webp)
 
-With **Add New Spells to Favorites** on in [[Settings]], under Controller, each spell you learn goes to the first empty Favorites slot, and the game tells you so. When all 24 slots are full, it tells you that the spell is in Known Spells. A new character's starting spells go to Favorites too. The setting is on by default and works only while Use Controller is on. Your favorites are saved with your character.
+With **New Spells to Favorites** on in [[Settings]], under Adventuring, each spell you learn goes to the first empty Favorites slot, and the game tells you so. When all 24 slots are full, it tells you that the spell is in Known Spells. **Initial Spells to Favorites**, also under Adventuring, does the same for a new character's starting spells. Both settings are on by default and work whether or not you play with a controller. Your favorites are saved with your character.
 
 Favorites also show in the spell lists. The Cast, Mix Spells, View Spells, and Set Quick Spell lists put your favorites first, under a Favorites heading in slot order, and the other spells under Spells. Hold A on a spell in the Cast list, or long-press it on a touch screen, for Mark as Favorite or Unmark as Favorite, and for a favorite, Move First and Move Last. A list that you open with the controller ends each favorite's row with its slot, from 1A to 3H.
 
