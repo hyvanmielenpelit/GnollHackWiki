@@ -6,7 +6,7 @@
 - **Skill:** Crossbow
 - **Hands to use:** Two-handed
 - **Shots per round:** 2 when firing
-- **Ammunition range:** 120'
+- **Ammunition range:** 24 squares
 - **Base damage - Small:** 1d8 (avg 4.5)
 - **Base damage - Large:** 1d8 (avg 4.5)
 - **Fixed damage bonus:** +7 (instead of strength)

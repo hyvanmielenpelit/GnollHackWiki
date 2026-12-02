@@ -3,7 +3,7 @@
 - **Base value:** 150 gold
 - **Skill:** Wand
 - **Wand effect duration:** 1d50+150 rounds
-- **Wand effect range:** 60'
+- **Wand effect range:** 12 squares
 - **Charges:** Yes
 - **Maximum charges:** 20
 - **Recharging type:** Rechargeable normally as wand

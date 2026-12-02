@@ -10,4 +10,4 @@
 
 ## Description
 
-Conjures a stinking cloud
+Conjures a lingering cloud of poison gas at a location in your line of sight. The cloud causes creatures inhaling it to become blinded and take poison damage each turn.

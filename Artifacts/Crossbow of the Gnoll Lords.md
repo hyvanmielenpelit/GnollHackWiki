@@ -6,8 +6,8 @@
 - **Hands to use:**           Two-handed
 - **Skill:**                  Crossbow
 - **Shots per round:**        2 when firing
-- **Ammunition range:**       120'
-- **Throw distance:**         5'
+- **Ammunition range:**       24 squares
+- **Throw distance:**         1 square
 - **Quality:**                Exceptional (double base damage)
 - **Base damage - Small:**    2d8 (avg 9.0)
 - **Base damage - Large:**    2d8 (avg 9.0)

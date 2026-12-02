@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray in selected direction
-- **Range:** 60'
+- **Range:** 12 squares
 - **Effect type:** Sleeping
 - **Duration:** 2d6+7 rounds
 - **Saving throw:** Against wisdom — see [[/Saving Throws]]

@@ -5,7 +5,7 @@
 - **Casting time:** 0 rounds
 - **Cooldown:** 2 rounds
 - **Targeting:** One target in selected direction
-- **Range:** 25'
+- **Range:** 5 squares
 - **Healing:** 6d6
 - **Damage type:** Healing
 - **Train chance:** 100%

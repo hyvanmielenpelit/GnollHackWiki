@@ -4,7 +4,7 @@
 - **Base material:** Metal
 - **Skill:** Wand
 - **Wand effect duration:** 1d10+100 rounds
-- **Wand effect range:** 60'
+- **Wand effect range:** 12 squares
 - **Saving throw:** Against wisdom
 - **Charges:** Yes
 - **Maximum charges:** 20

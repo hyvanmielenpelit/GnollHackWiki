@@ -5,7 +5,7 @@
 - **Material:**               Metal
 - **Hands to use:**           Two-handed
 - **Skill:**                  Sword
-- **Throw distance:**         15'
+- **Throw distance:**         3 squares
 - **Quality:**                Elite (triple base damage)
 - **Base damage - Small:**    6d8 (avg 27.0)
 - **Base damage - Large:**    9d8 (avg 40.5)

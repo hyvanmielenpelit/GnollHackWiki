@@ -4,7 +4,7 @@
 - **Base value:**             2500 gold
 - **Material:**               Stone
 - **Skill:**                  Stone
-- **Throw distance:**         45'
+- **Throw distance:**         9 squares
 - **Base damage - Small:**    1d3 (avg 2.0)
 - **Base damage - Large:**    1d3 (avg 2.0)
 

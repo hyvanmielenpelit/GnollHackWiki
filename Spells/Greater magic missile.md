@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray in selected direction
-- **Range:** 60'
+- **Range:** 12 squares
 - **Damage:** 10d6
 - **Level bonus:** 1d10 per 4 caster levels
 - **Damage type:** Magic

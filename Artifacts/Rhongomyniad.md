@@ -4,9 +4,9 @@
 - **Base value:**   2500 gold
 - **Material:**     Iron
 - **Hands to use:** Single-handed
-- **Appliable:**    Yes, for a ranged attack (min: 10', max: 10')
+- **Appliable:**    Yes, for a ranged attack (min: 2 squares, max: 2 squares)
 - **Skill:**        Spear
-- **Throw distance:**         5'
+- **Throw distance:**         1 square
 - **Quality:**      Exceptional (double base damage)
 - **Base damage - Small:**    2d6 (avg 7.0)
 - **Base damage - Large:**    2d8 (avg 9.0)

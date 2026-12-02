@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray in selected direction
-- **Range:** 50'
+- **Range:** 10 squares
 - **Damage:** 4d6
 - **Level bonus:** 1d6 per 6 caster levels
 - **Damage type:** Fire

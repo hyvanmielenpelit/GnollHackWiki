@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None
-- **Radius:** 5'
+- **Radius:** 1 square
 - **Damage:** 12d6
 - **Level bonus:** 1d6 per 2 caster levels
 - **Damage type:** Cold

@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** One target in selected direction
-- **Range:** 50'
+- **Range:** 10 squares
 - **Damage:** 3d6
 - **Level bonus:** 1d6 per 8 caster levels
 - **Damage type:** Magic

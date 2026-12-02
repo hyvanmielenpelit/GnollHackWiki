@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** 50 rounds
 - **Targeting:** None
-- **Radius:** 25'
+- **Radius:** 5 squares
 - **Train chance:** 100%
 - **Base write cost:** 140 charges
 - **Write cost:** From half the base cost to one charge less than the base cost

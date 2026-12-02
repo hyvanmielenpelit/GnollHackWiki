@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** One target in selected direction
-- **Range:** 5'
+- **Range:** 1 square
 - **Train chance:** 100%
 - **Base write cost:** 50 charges
 - **Write cost:** From half the base cost to one charge less than the base cost

@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** One target in selected direction
-- **Range:** 40'
+- **Range:** 8 squares
 - **Duration:** 4d4+4 rounds
 - **Train chance:** 100%
 - **Base write cost:** 120 charges

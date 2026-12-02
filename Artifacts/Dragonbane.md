@@ -5,7 +5,7 @@
 - **Material:**               Iron
 - **Hands to use:**           Single-handed
 - **Skill:**                  Sword
-- **Throw distance:**         5'
+- **Throw distance:**         1 square
 - **Quality:**                Elite (triple base damage)
 - **Base damage - Small:**    6d4 (avg 15.0)
 - **Base damage - Large:**    3d6+3 (avg 13.5)

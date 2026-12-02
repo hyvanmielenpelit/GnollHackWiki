@@ -6,7 +6,7 @@
 - **Hands to use:**           Two-handed
 - **Appliable:**              Yes, for chopping wood
 - **Skill:**                  Sword
-- **Throw distance:**         5'
+- **Throw distance:**         1 square
 - **Quality:**                Elite (triple base damage)
 - **Base damage - Small:**    6d8 (avg 27.0)
 - **Base damage - Large:**    9d8 (avg 40.5)

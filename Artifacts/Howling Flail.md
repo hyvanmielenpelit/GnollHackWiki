@@ -5,7 +5,7 @@
 - **Material:**               Iron
 - **Hands to use:**           Single-handed
 - **Skill:**                  Flail
-- **Throw distance:**         10'
+- **Throw distance:**         2 squares
 - **Quality:**                Elite (triple base damage)
 - **Base damage - Small:**    3d6+3 (avg 13.5)
 - **Base damage - Large:**    6d4 (avg 15.0)

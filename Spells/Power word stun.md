@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** 250 rounds
 - **Targeting:** One target in selected direction
-- **Range:** 50'
+- **Range:** 10 squares
 - **Saving throw:** Against constitution — see [[/Saving Throws]]
 - **Save adjustment:** -4
 - **Train chance:** 5%

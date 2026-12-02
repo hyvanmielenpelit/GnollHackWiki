@@ -6,8 +6,8 @@
 - **Hands to use:** Two-handed
 - **Skill:**        Bow
 - **Shots per round:**        1+1/4 per skill level after basic when firing
-- **Ammunition range:**       75'
-- **Throw distance:**         20'
+- **Ammunition range:**       15 squares
+- **Throw distance:**         4 squares
 - **Quality:**      Elite (triple base damage)
 - **Base damage - Small:**    3d4 (avg 7.5)
 - **Base damage - Large:**    3d6 (avg 10.5)

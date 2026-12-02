@@ -3,7 +3,7 @@
 - **Base value:** 200 gold
 - **Skill:** Wand
 - **Wand effect duration:** 2d4 rounds
-- **Wand effect range:** 50'
+- **Wand effect range:** 10 squares
 - **Other:** Bypasses magic resistance for non-unique monsters
 - **Charges:** Yes
 - **Maximum charges:** 8

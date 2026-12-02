@@ -5,7 +5,7 @@
 - **Material:**               Iron
 - **Hands to use:**           Single-handed
 - **Skill:**                  Sword
-- **Throw distance:**         5'
+- **Throw distance:**         1 square
 - **Quality:**                Exceptional (double base damage)
 - **Base damage - Small:**    2d10 (avg 11.0)
 - **Base damage - Large:**    2d12 (avg 13.0)

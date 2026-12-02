@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray that explodes on hit
-- **Range:** 70'
+- **Range:** 14 squares
 - **Damage:** 8d6
 - **Level bonus:** 1d6 per 3 caster levels
 - **Damage type:** Cold

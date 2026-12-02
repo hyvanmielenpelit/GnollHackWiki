@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Ray that explodes on hit
-- **Range:** 90'
+- **Range:** 18 squares
 - **Damage:** 12d6
 - **Level bonus:** 1d6 per 2 caster levels
 - **Damage type:** Electrical

@@ -8,7 +8,7 @@
 - **Appliable:**              Yes, for cutting rock
 - **Quality bonus:**          5% digging speed
 - **Material bonus:**         20% digging speed
-- **Throw distance:**         5'
+- **Throw distance:**         1 square
 - **Quality:**                Exceptional (double base damage)
 - **Base damage - Small:**    8d12 (avg 52.0)
 - **Base damage - Large:**    12d12+4 (avg 82.0)

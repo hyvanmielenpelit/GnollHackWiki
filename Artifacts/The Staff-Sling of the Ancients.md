@@ -6,8 +6,8 @@
 - **Hands to use:** Two-handed
 - **Skill:** Sling
 - **Shots per round:** 1/1.5/2 for basic/skilled/expert when firing
-- **Ammunition range:** 45'
-- **Throw distance:** 15'
+- **Ammunition range:** 9 squares
+- **Throw distance:** 3 squares
 - **Quality:** Elite (triple base damage)
 - **Base damage - Small:** 3d3 (avg 6.0)
 - **Base damage - Large:** 3d5 (avg 9.0)

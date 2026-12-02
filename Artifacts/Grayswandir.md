@@ -5,7 +5,7 @@
 - **Material:**               Silver
 - **Hands to use:**           Single-handed
 - **Skill:**                  Sword
-- **Throw distance:**         5'
+- **Throw distance:**         1 square
 - **Quality:**                Exceptional (double base damage)
 - **Base damage - Small:**    2d8 (avg 9.0)
 - **Base damage - Large:**    2d8 (avg 9.0)

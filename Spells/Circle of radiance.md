@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None
-- **Radius:** 5'
+- **Radius:** 1 square
 - **Damage:** 32d6
 - **Level bonus:** 4d6 per 3 caster levels
 - **Damage type:** Celestial

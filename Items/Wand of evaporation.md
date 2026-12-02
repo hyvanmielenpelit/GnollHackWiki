@@ -3,7 +3,7 @@
 - **Base value:** 150 gold
 - **Base material:** Wood
 - **Skill:** Wand
-- **Wand effect range:** 50'
+- **Wand effect range:** 10 squares
 - **Charges:** Yes
 - **Maximum charges:** 8
 - **Recharging type:** Rechargeable normally as wand

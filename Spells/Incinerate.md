@@ -5,7 +5,7 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** Touch
-- **Range:** 5'
+- **Range:** 1 square
 - **Damage:** 16d6
 - **Level bonus:** 2d6 per 3 caster levels
 - **Damage type:** Fire

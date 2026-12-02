@@ -3,7 +3,7 @@
 - **Base value:** 150 gold
 - **Skill:** Wand
 - **Wand effect damage:** 3d6
-- **Wand effect range:** 50'
+- **Wand effect range:** 10 squares
 - **Charges:** Yes
 - **Maximum charges:** 90
 - **Recharging type:** Rechargeable normally as wand

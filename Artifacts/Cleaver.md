@@ -6,7 +6,7 @@
 - **Hands to use:**           Two-handed
 - **Appliable:**              Yes, for chopping wood
 - **Skill:**                  Axe
-- **Throw distance:**         5'
+- **Throw distance:**         1 square
 - **Quality:**                Exceptional (double base damage)
 - **Base damage - Small:**    4d8 (avg 18.0)
 - **Base damage - Large:**    4d8 (avg 18.0)

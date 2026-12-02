@@ -3,7 +3,7 @@
 - **Base value:** 175 gold
 - **Skill:** Wand
 - **Wand effect duration:** 4d6 rounds
-- **Wand effect range:** 50'
+- **Wand effect range:** 10 squares
 - **Saving throw:** Against wisdom
 - **Charges:** Yes
 - **Maximum charges:** 8
