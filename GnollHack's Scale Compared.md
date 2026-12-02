@@ -8,14 +8,6 @@ The main result is that GnollHack has all eight layers of the package described 
 
 The comparison is about how much has been built, not about how good it is. A variant's worth is in its design, and a small game can be the better one. [[Where It Is Smaller|#where-it-is-smaller]] lists where GnollHack is behind.
 
-## 💡 Quick Summary
-
-- **GnollHack**: An engine, a client, graphics, sound and music, voice acting, store releases, online services, and an AI advisor, in about 1.1 million lines of code and nine repositories.
-- **NetHack variants**: One layer, the engine. As an engine, GnollHack is one large variant among others, and dNetHack has more commits of its own.
-- **NetHack 3D**: A client with graphics and sound for unmodified NetHack.
-- **Pathos**: Six layers, with no voice acting or AI advisor listed. It has more installs and languages than GnollHack, and co-op play.
-- **Indie games**: Five layers, and six in Hades, which has voice acting. They cost <span>$</span>9.99 to $29.99 on Steam and have far larger audiences.
-
 ## 🐺 The Whole Package
 
 GnollHack is about 1.1 million lines of code in nine repositories, with 15,861 commits since July 2019, released for six platforms on three stores.
