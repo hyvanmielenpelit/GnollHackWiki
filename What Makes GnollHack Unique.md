@@ -96,6 +96,14 @@ By group:
 - **Paid traditional roguelikes**: The five most-reviewed on Steam have from about 12,200 reviews to about 3,200.
 - **Free traditional roguelikes**: Here GnollHack is of ordinary size on Steam, where the five most-reviewed others have between 80 and 20 reviews. On Google Play, the five most-installed have from over 5 million installs to over 100,000. See [[GnollHack's Production Value Compared]].
 
+## 💡 Insights
+
+- **The combination is the unique part**: Each of the six features exists in other games. No other game was found with all six, in any of the four groups.
+- **Price thins out every group**: All ten games on the six platforms are paid, and so are all ten roguelikes and roguelites on them and the other three traditional roguelikes on all three stores. Of 70 free games, one other is on all six platforms.
+- **Save transfer and the AI advisor are the rarest features**: None of the games compared lists an in-game AI advisor, and none of the paid games on all six platforms was found to move a saved game between phone and computer.
+- **A voice cast of this size is rare at any price**: The largest casts found have 41 roles, in Blasphemous, and 34 actors, in Touhou Genso Wanderer -Reloaded-, against GnollHack's 96 actors in 111 roles. No free roguelike compared lists a cast. Hades has more voiced lines, about four times as many.
+- **The gap is in audience**: Every game named here has more user reviews on Steam than GnollHack's 63, from about 5 times to over 14,000 times as many, and GnollHack is the newest of them there. Only among free traditional roguelikes on Steam is its audience of ordinary size.
+
 ## 📖 References
 
 - [Shattered Pixel Dungeon on GitHub](https://github.com/00-Evan/shattered-pixel-dungeon): Its Android, iOS, and desktop builds from one code base.
