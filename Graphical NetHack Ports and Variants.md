@@ -6,7 +6,7 @@ Every entry runs on the NetHack code base, shows the game with graphics such as 
 
 Entries are in alphabetical order within each section. A project with a listing in an online store is under Online Stores, together with its other downloads. A project that has both an installable version and a browser version has an entry in each section.
 
-In the platform lists, macOS means a native Mac app. Apple silicon Mac means an iPhone and iPad app from the App Store, which Macs with Apple silicon can also run, and the 📱 icon marks a project that runs on a Mac only this way. For a browser version, desktop web browsers means that it is played with a keyboard or mouse, and mobile web browsers means that it can also be played by touch on a phone or tablet.
+In the platform lists, macOS means Macs with Apple silicon. A version that also has a native build for Intel Macs is listed as macOS (Apple silicon and Intel); every other Mac version runs on Apple silicon only. The 📱 icon marks a project that has no native Mac app and runs on a Mac only as its iPhone and iPad app from the App Store. For a browser version, desktop web browsers means that it is played with a keyboard or mouse, and mobile web browsers means that it can also be played by touch on a phone or tablet.
 
 ## 🔣 Icons Used on This Page
 
@@ -65,21 +65,21 @@ The icons are grouped by the column of the [[At a Glance|#at-a-glance]] table th
 | Port or Variant | Game | Get It | Status | Audio | Price | Runs On |
 | :-- | :-- | :-: | :-: | :-: | :-- | :-- |
 | [[Amphitere|#amphitere]] | Vanilla 5.0 ✅, 3.6.7 🕰️ | 💾 | 🧪 | 🔇 | Free | Android |
-| [[BlissHack|#blisshack]] | Vanilla 5.0 ✅ | 💾 [[🌍|#blisshack-web-version]] | 🧪 | 🔇 | Free | Windows, macOS (Apple silicon), desktop and mobile web browsers ⚠️ |
+| [[BlissHack|#blisshack]] | Vanilla 5.0 ✅ | 💾 [[🌍|#blisshack-web-version]] | 🧪 | 🔇 | Free | Windows, macOS, desktop and mobile web browsers ⚠️ |
 | [[DartHack|#darthack]] ⚡ | Vanilla 5.0 ✅ | 🏪 | 🧪 | 🔇 | Free, with ads | Android ⌨️ |
 | [[EvilHack|#evilhack]] | Variant | 💾 | 🟢 | 🔇 | Free | Windows |
 | [[GnollHack|#gnollhack]] ⭐ ⚡ | Variant | 🏪 💾 | 🟢 | 🎵 | Free | Windows, macOS, Linux, Steam Deck, Android, iPhone, iPad |
 | [[Hardfought web terminal|#hardfought-web-terminal]] | Vanilla 5.0 ✅, variants | 🌍 | 🟢 | 🔇 | Free | Desktop web browsers 🖥️ |
-| [[iNethack2|#inethack2]] ⚡ | Vanilla 3.6.7 🕰️ | 🏪 | 🟡 | 🔇 | Free | iPhone ⌨️, iPad ⌨️, Apple silicon Mac 📱 |
+| [[iNethack2|#inethack2]] ⚡ | Vanilla 3.6.7 🕰️ | 🏪 | 🟡 | 🔇 | Free | iPhone ⌨️, iPad ⌨️, macOS 📱 |
 | [[NAO web terminal|#nao-web-terminal]] | Vanilla 5.0 ✅, 3.6 🕰️ | 🌍 | 🟢 | 🔇 | Free | Desktop web browsers 🖥️ |
 | [[neohack|#neohack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | Free | Desktop and mobile web browsers ⌨️ ☁️ |
-| [[NetHack 3D|#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, SLASH'EM | 💾 [[🌍|#nethack-3d-web-version]] | 🟢 | 🔇 | Free | Windows, macOS, Linux, Steam Deck, Android, Meta Quest, desktop and mobile web browsers ⚠️ |
+| [[NetHack 3D|#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, SLASH'EM | 💾 [[🌍|#nethack-3d-web-version]] | 🟢 | 🔇 | Free | Windows, macOS (Apple silicon and Intel), Linux, Steam Deck, Android, Meta Quest, desktop and mobile web browsers ⚠️ |
 | [[NetHack 5.0 (official)|#nethack-5-0-official]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | Free | Windows, MS-DOS |
 | [[NetHack Android|#nethack-android]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | Free | Android ⌨️ ⚠️ |
 | [[NetHack Browser Edition|#nethack-browser-edition]] | Vanilla 3.6.7 🕰️ | 🌍 | 🟡 | 🔇 | Free | Desktop and mobile web browsers ☁️ |
-| [[NetHack Cocoa|#nethack-cocoa]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | Free | macOS 12 or later |
+| [[NetHack Cocoa|#nethack-cocoa]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | Free | macOS (Apple silicon and Intel) |
 | [[NetHack Modern|#nethack-modern]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🎵 | Free | Windows, Linux |
-| [[NetHack Tiles Client|#nethack-tiles-client]] | Vanilla 5.0 ✅, 3.6 🕰️ | 💾 | 🧪 | 🔇 | Free | Windows, macOS, Linux |
+| [[NetHack Tiles Client|#nethack-tiles-client]] | Vanilla 5.0 ✅, 3.6 🕰️ | 💾 | 🧪 | 🔇 | Free | Windows, macOS (Apple silicon and Intel), Linux |
 | [[nethack.app|#nethack-app]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | Free | Desktop web browsers 🖥️ ☁️ |
 | [[NetHackJP|#nethackjp]] | Vanilla 5.0 ✅ (Japanese) | 💾 | 🧪 | 🔇 | Free | Windows, Linux |
 | [[VectHack|#vecthack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | Free | Desktop web browsers 🖥️ ⚠️ |
@@ -106,7 +106,7 @@ A NetHack variant with an animated, high-resolution 2D interface, voice acting, 
 
 - [Steam](https://store.steampowered.com/app/3558190/GnollHack/?utm_source=wiki): Windows, macOS, Linux, Steam Deck
 - [Google Play](https://play.google.com/store/apps/details?id=com.soundmindentertainment.gnollhack): Android
-- [App Store](https://apps.apple.com/app/gnollhack/id1626979951): iPhone, iPad, Apple silicon Mac (the iOS version; the native macOS version is on Steam and GitHub)
+- [App Store](https://apps.apple.com/app/gnollhack/id1626979951): iPhone, iPad, macOS (as the iPhone and iPad app; the native macOS version is on Steam and GitHub)
 - [GitHub](https://github.com/hyvanmielenpelit/GnollHack/releases): Windows, macOS, Linux, with builds that do not need a store: an MSIX installer and a legacy version for Windows, and an AppImage and an archive for Linux
 
 ### iNethack2
@@ -115,7 +115,7 @@ A NetHack variant with an animated, high-resolution 2D interface, voice acting, 
 
 An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII mode. You move by tapping the map, and commands come from a shortcut bar and from the iOS keyboard, which the bar opens; a direction keypad appears when the game asks for a direction. It has no native macOS version; on a Mac with Apple silicon, it runs as the iPhone and iPad app. Last updated in March 2025.
 
-- [App Store](https://apps.apple.com/app/inethack2/id962114968): iPhone, iPad, Apple silicon Mac
+- [App Store](https://apps.apple.com/app/inethack2/id962114968): iPhone, iPad, macOS (as the iPhone and iPad app)
 
 ### VoxHack
 
@@ -150,7 +150,7 @@ An Android port of vanilla NetHack 5.0 ✅, built for touch screens, gamepads, a
 
 A newcomer-friendly version of vanilla NetHack 5.0 ✅, with the official tiles by default, an ASCII mode, a graphical status display, and a customizable action bar. In alpha.
 
-- [GitHub](https://github.com/lightmain/BlissHack/releases): Windows, macOS (Apple silicon)
+- [GitHub](https://github.com/lightmain/BlissHack/releases): Windows, macOS
 
 ### EvilHack
 
@@ -166,7 +166,7 @@ A challenging NetHack 3.6 variant. The Windows download includes a graphical ver
 
 A 3D interface for vanilla NetHack 5.0 ✅, NetHack 3.6.7 🕰️, and SLASH'EM, with overhead, first-person, and virtual reality views, several built-in tile sets, and sound effects but no music.
 
-- [GitHub](https://github.com/JamesIV4/nethack-3d/releases): Windows, macOS, Linux (including the Steam Deck), Android, Meta Quest
+- [GitHub](https://github.com/JamesIV4/nethack-3d/releases): Windows, macOS (Apple silicon and Intel), Linux (including the Steam Deck), Android, Meta Quest
 
 ### NetHack 5.0 (official)
 
@@ -191,9 +191,9 @@ A NetHack 5.0 ✅ update of the long-standing Android port of vanilla NetHack, w
 
 🟢 **In active development** · Free · 🔇
 
-A native Mac app for vanilla NetHack 5.0 ✅, with a painted tile set in 64- and 128-pixel sizes and the classic tiles.
+A native Mac app for vanilla NetHack 5.0 ✅, with a painted tile set in 64- and 128-pixel sizes and the classic tiles. Requires macOS 12 or later.
 
-- [GitHub](https://github.com/glorat/nethack-cocoa/releases): macOS 12 or later
+- [GitHub](https://github.com/glorat/nethack-cocoa/releases): macOS (Apple silicon and Intel)
 
 ### NetHack Modern
 
@@ -209,7 +209,7 @@ A fork of vanilla NetHack 5.0 ✅ that keeps the rules and saves unchanged and a
 
 A desktop client that connects to the NAO and Hardfought public servers and draws the game with tiles instead of text. It comes with tile sets only for vanilla NetHack 5.0 ✅ and 3.6.7 🕰️, so NetHack 3.4.3 and the variants on those servers are shown as text. Tiles need `OPTIONS=vt_tiledata` and `OPTIONS=windowtype:tty` in the options file on the server.
 
-- [GitHub](https://github.com/statico/nethack-tiles-client/releases): Windows, macOS, Linux
+- [GitHub](https://github.com/statico/nethack-tiles-client/releases): Windows, macOS (Apple silicon and Intel), Linux
 
 ### NetHackJP
 
@@ -362,14 +362,16 @@ A project carries the same signs in every list it appears in, except for the sig
 4. [[DartHack|#darthack]] ⚡ ✅ ⌨️
 5. [[NetHack Android|#nethack-android]] ✅ ⌨️ ⚠️
 
-**Mac (Apple silicon)**
+**Mac**
 
 1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵
-2. [[NetHack 3D|#nethack-3d]] ⭐ ✅ 🕰️
-3. [[NetHack Cocoa|#nethack-cocoa]] ✅
+2. [[NetHack 3D|#nethack-3d]] (also Intel Macs) ⭐ ✅ 🕰️
+3. [[NetHack Cocoa|#nethack-cocoa]] (also Intel Macs) ✅
 4. [[BlissHack|#blisshack]] ✅
-5. [[NetHack Tiles Client|#nethack-tiles-client]] ✅ 🕰️
+5. [[NetHack Tiles Client|#nethack-tiles-client]] (also Intel Macs) ✅ 🕰️
 6. [[iNethack2|#inethack2]] ⚡ 🕰️ 📱
+
+All of these run on Macs with Apple silicon. Only the projects noted as "also Intel Macs" have a build for Intel Macs.
 
 **Windows PC**
 

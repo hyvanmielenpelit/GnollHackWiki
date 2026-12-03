@@ -114,7 +114,7 @@ listed here.
 | 🟢 🟡 🧪 | In active development, Maintained, Experiment | Entry first line with the status name, Status cell. |
 | 🔴 | Unmaintained | Closing table only. |
 | 🎵 🔇 | Music and sound effects; anything less | Entry first line (third field), Audio cell. 🎵 also on list items. |
-| 📱 | Runs on a Mac only as the iPhone and iPad app | Entry first line marks, Runs On after `Apple silicon Mac`, the Mac list only. |
+| 📱 | Runs on a Mac only as the iPhone and iPad app | Entry first line marks, Runs On after `macOS`, the Mac list only. |
 | ⌨️ | Not a full mobile port: on-screen keypad or keyboard | Entry first line marks, Runs On after the platform, the phone, tablet, and mobile web browser lists only. |
 | 🖥️ | Browser version with no touch controls | Browser entry first line marks, Runs On after the platform, every list item that links to that browser entry. |
 | ☁️ | Browser saves can be lost, but a mode or setting keeps games on its server; replaces ⚠️ | Browser entry first line marks, Runs On after the platform, every list item that links to that entry. |
@@ -139,7 +139,7 @@ listed here.
 
 An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII mode. ...
 
-- [App Store](https://apps.apple.com/app/inethack2/id962114968): iPhone, iPad, Apple silicon Mac
+- [App Store](https://apps.apple.com/app/inethack2/id962114968): iPhone, iPad, macOS (as the iPhone and iPad app)
 ```
 
 - **Placement.** A project with a store listing goes in Online Stores, with its other
@@ -162,8 +162,14 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
   `> ⚠️ **Warning:**` callout after the description.
 - **Link list.** One line per place to get it: `- [Site](URL): Platforms`. Use the page's
   platform names exactly, because readers and the checker rely on them:
-  - `macOS` is a native Mac app, with `(Apple silicon)` when it runs only there.
-  - `Apple silicon Mac` is the iPhone and iPad app on a Mac.
+  - `macOS` is any Mac version and means Apple silicon only.
+  - `macOS (Apple silicon and Intel)` is a native Mac app that also has a build for Intel
+    Macs: a universal build, or a separate Intel download. Use it only on evidence from the
+    project's own pages.
+  - `macOS (as the iPhone and iPad app)` is the App Store app on a Mac; a project that also
+    has a native Mac app names where it is, as the GnollHack entry does.
+  - Never write `Apple silicon Mac`, `macOS (Apple silicon)`, or a version requirement as the
+    platform; a requirement such as "Requires macOS 12 or later." goes in the description.
   - `Desktop and mobile web browsers` means it can be played by touch on a phone.
   - `Desktop web browsers, tablets held sideways` means tablets but not phones.
   - `Desktop web browsers` means it needs a keyboard or mouse; such an entry is marked 🖥️.
@@ -193,7 +199,9 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
 - **Status** and **Audio.** The icon only, copied from the entry the row links to.
 - **Runs On.** The platforms of all the project's entries. Each platform whose version is
   marked gets its mark after it: ⌨️ or 🖥️, then ☁️ or ⚠️ last, such as `Android ⌨️ ⚠️`. 📱 follows
-  `Apple silicon Mac` only when the project has no native Mac app.
+  `macOS` only when the project has no native Mac app. `macOS` is written
+  `macOS (Apple silicon and Intel)` when any of the project's entries names it, and never with
+  the parenthesis `(as the iPhone and iPad app)`.
 
 ## Which One to Pick?
 
@@ -201,7 +209,7 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
 
 | List | Holds |
 | :-- | :-- |
-| iPhone or iPad, Android phone or tablet, Mac (Apple silicon), Windows PC, Linux PC, Steam Deck | Every installable entry whose link list names that platform. Never a browser entry. |
+| iPhone or iPad, Android phone or tablet, Mac, Windows PC, Linux PC, Steam Deck | Every installable entry whose link list names that platform. Never a browser entry. |
 | Desktop web browser | Every browser entry, the Hardfought and NAO web terminals included. |
 | Mobile web browser | Every browser entry whose platforms are `Desktop and mobile web browsers` or `Desktop web browsers, tablets held sideways`; the second kind adds the note `(tablets held sideways, not phones)`. |
 | The current-version list (now "Vanilla NetHack 5.0") | Every project that shows the current vanilla version with graphics. |
@@ -217,7 +225,13 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
   item links to the project's installable entry when it has one; a project that exists only in
   the browser links to its browser entry.
 - A note in parentheses is added only when the list needs it: a version in the older-version
-  list, a variant name, `(web version)`, or `(tablets held sideways, not phones)`.
+  list, a variant name, `(web version)`, `(tablets held sideways, not phones)`, or
+  `(also Intel Macs)`.
+- In the Mac list, an item whose entry names `macOS (Apple silicon and Intel)` gets the note
+  `(also Intel Macs)`, such as `3. [[NetHack Cocoa|#nethack-cocoa]] (also Intel Macs) ✅`. The
+  note appears in no other list. The sentence under the Mac list, which says that every item
+  runs on Macs with Apple silicon and that only the noted ones have a build for Intel Macs,
+  stays.
 
 ### Order
 
@@ -321,12 +335,16 @@ any problem. It checks:
 - Encoding: no BOM, CRLF only, a final CRLF, and U+FE0F after 🕰️, ⌨️, 🖥️, ☁️, and ⚠️.
 - Each entry's first line: fields, status icon and name, audio icon, marks and their order,
   🖥️ and ☁️ only on browser entries, never ☁️ with ⚠️, ⚡ only on store entries, and a link list.
+- The Mac platform names: no `Apple silicon Mac` or `macOS (Apple silicon)` in a link list or a
+  Runs On cell.
 - Alphabetical order of the entries in each section and of the At a Glance rows.
 - Each At a Glance row against its entries: ⭐, ⚡, 🏪, 💾, 🌍 and its link, Status, Audio, the
-  ✅ and 🕰️ in the Game cell against the entries' descriptions, and the Runs On marks and their
-  order.
+  ✅ and 🕰️ in the Game cell against the entries' descriptions, the Runs On marks and their
+  order, 📱 only after `macOS`, and `macOS (Apple silicon and Intel)` in Runs On against the
+  entries' link lists.
 - Every list item: its number, that it links to an existing entry, its icons against the
-  rules above, the older-version note, the tablet note, and the order of the list.
+  rules above, the older-version note, the tablet note, the `(also Intel Macs)` note against
+  the entry's link list, and the order of the list.
 - The membership of the device lists and the two web browser lists, from the entries' link
   lists.
 - That every `[[...|#anchor]]` link on the page matches a heading, and that the Last web scan

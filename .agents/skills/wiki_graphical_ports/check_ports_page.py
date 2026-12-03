@@ -59,7 +59,7 @@ ENTRY_SECTIONS = {
 DEVICE_LISTS = {
     "iPhone or iPad": r"\b(iPhone|iPad)\b",
     "Android phone or tablet": r"\bAndroid\b",
-    "Mac (Apple silicon)": r"\bmacOS\b|Apple silicon Mac",
+    "Mac": r"\bmacOS\b",
     "Windows PC": r"\bWindows\b",
     "Linux PC": r"\bLinux\b",
     "Steam Deck": r"Steam Deck",
@@ -67,7 +67,11 @@ DEVICE_LISTS = {
 DESKTOP_WEB_LIST = "Desktop web browser"
 MOBILE_WEB_LIST = "Mobile web browser"
 TABLET_NOTE = "tablets held sideways, not phones"
-MAC_LISTS = {"Mac (Apple silicon)"}
+MAC_LISTS = {"Mac"}
+# A bare macOS means Apple silicon only; a native build for Intel Macs is named.
+INTEL_PLATFORM = "macOS (Apple silicon and Intel)"
+INTEL_NOTE = "also Intel Macs"
+OBSOLETE_MAC_NAMES = ("Apple silicon Mac", "macOS (Apple silicon)")
 TOUCH_LISTS = {"iPhone or iPad", "Android phone or tablet", MOBILE_WEB_LIST}
 CURRENT_LIST = re.compile(r"^Vanilla NetHack \d")
 OLDER_LIST = "An older version of vanilla NetHack"
@@ -118,6 +122,13 @@ class Entry:
         self.marks = set()
         self.versions = set()
         self.platforms = []
+        self.intel = False
+
+
+def check_mac_names(line_no, where, text):
+    for old in OBSOLETE_MAC_NAMES:
+        if old in text:
+            problem(line_no, f"{where}: '{old}' is no longer a platform name; write 'macOS' or '{INTEL_PLATFORM}'.")
 
 
 def parse_entry(e):
@@ -157,6 +168,9 @@ def parse_entry(e):
     e.platforms = [m.group(1) for m in map(LINK_LINE.match, e.body) if m]
     if not e.platforms:
         problem(e.line_no, f"Entry '{e.name}' has no link list.")
+    e.intel = any(INTEL_PLATFORM in p for p in e.platforms)
+    for p in e.platforms:
+        check_mac_names(e.line_no, f"Entry '{e.name}', link list", p)
     if DESKTOP in e.marks and e.section != "web":
         problem(line_no, f"Entry '{e.name}': only a browser entry can be marked \U0001f5a5\ufe0f.")
     if CLOUD in e.marks and e.section != "web":
@@ -233,8 +247,11 @@ def check_table(rows, entries):
             problem(line_no, f"At a Glance row '{name}': the Runs On marks do not match the entries' marks.")
         if re.search(rf"({WARNING}|{CLOUD}) ({KEYPAD}|{DESKTOP})", plain(runs_on)):
             problem(line_no, f"At a Glance row '{name}': in Runs On, \u2601\ufe0f and \u26a0\ufe0f come after \u2328\ufe0f or \U0001f5a5\ufe0f.")
-        if MAC in plain(runs_on) and not re.search(rf"Apple silicon Mac {MAC}", plain(runs_on)):
-            problem(line_no, f"At a Glance row '{name}': \U0001f4f1 goes only after 'Apple silicon Mac'.")
+        if MAC in plain(runs_on) and not re.search(rf"macOS {MAC}", plain(runs_on)):
+            problem(line_no, f"At a Glance row '{name}': \U0001f4f1 goes only after 'macOS'.")
+        check_mac_names(line_no, f"At a Glance row '{name}', Runs On", runs_on)
+        if (INTEL_PLATFORM in runs_on) != any(p.intel for p in project):
+            problem(line_no, f"At a Glance row '{name}': '{INTEL_PLATFORM}' in Runs On does not match the entries' link lists.")
     for a, e in entries.items():
         if a not in covered:
             problem(e.line_no, f"Entry '{e.name}' has no At a Glance row.")
@@ -324,6 +341,11 @@ def check_list(title, items, entries):
             tablets = any("tablets held sideways" in p for p in e.platforms)
             if tablets and note != TABLET_NOTE:
                 problem(line_no, f"[{title}] '{name}' needs the note ({TABLET_NOTE}).")
+        intel = title in MAC_LISTS and e.intel
+        if intel and note != INTEL_NOTE:
+            problem(line_no, f"[{title}] '{name}' needs the note ({INTEL_NOTE}).")
+        if note == INTEL_NOTE and not intel:
+            problem(line_no, f"[{title}] '{name}': the note ({INTEL_NOTE}) goes only in the Mac list, on an entry whose links name '{INTEL_PLATFORM}'.")
         if title in DEVICE_LISTS and e.section == "web":
             problem(line_no, f"[{title}] '{name}' is a browser version; it belongs only in the web browser lists.")
         numbered.append((line_no, name, e))
