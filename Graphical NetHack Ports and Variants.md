@@ -58,6 +58,7 @@ The icons are grouped by the column of the [[At a Glance|#at-a-glance]] table th
 | ⌨️ | Not a full mobile port: On a phone or tablet, it shows an on-screen keypad for moving, or uses an on-screen keyboard for commands. Mobile ports without this icon are played by touch alone: You move by tapping the map and give commands from menus and buttons. |
 | 🖥️ | Desktop only: A browser version that is played with a keyboard or mouse and has no touch controls for phones or tablets. |
 | ⚠️ | Saved games can be lost: Safari can delete browser saves, as explained under [[Play in a Web Browser|#play-in-a-web-browser]], and NetHack Android can leave a save file that cannot be loaded; see [[NetHack Android|#nethack-android]]. |
+| ☁️ | Saved games can be kept on a server: A browser version that keeps saves in the browser, where Safari can delete them as with ⚠️, but that also has a mode or setting that keeps your games on its server, such as an online mode or cloud saves. |
 
 ## 📋 At a Glance
 
@@ -71,15 +72,15 @@ The icons are grouped by the column of the [[At a Glance|#at-a-glance]] table th
 | [[Hardfought web terminal|#hardfought-web-terminal]] | Vanilla 5.0 ✅, variants | 🌍 | 🟢 | 🔇 | Free | Desktop web browsers 🖥️ |
 | [[iNethack2|#inethack2]] ⚡ | Vanilla 3.6.7 🕰️ | 🏪 | 🟡 | 🔇 | Free | iPhone ⌨️, iPad ⌨️, Apple silicon Mac 📱 |
 | [[NAO web terminal|#nao-web-terminal]] | Vanilla 5.0 ✅, 3.6 🕰️ | 🌍 | 🟢 | 🔇 | Free | Desktop web browsers 🖥️ |
-| [[neohack|#neohack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | Free | Desktop and mobile web browsers ⌨️ ⚠️ |
+| [[neohack|#neohack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | Free | Desktop and mobile web browsers ⌨️ ☁️ |
 | [[NetHack 3D|#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, SLASH'EM | 💾 [[🌍|#nethack-3d-web-version]] | 🟢 | 🔇 | Free | Windows, macOS, Linux, Steam Deck, Android, Meta Quest, desktop and mobile web browsers ⚠️ |
 | [[NetHack 5.0 (official)|#nethack-5-0-official]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | Free | Windows, MS-DOS |
 | [[NetHack Android|#nethack-android]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | Free | Android ⌨️ ⚠️ |
-| [[NetHack Browser Edition|#nethack-browser-edition]] | Vanilla 3.6.7 🕰️ | 🌍 | 🟡 | 🔇 | Free | Desktop and mobile web browsers ⚠️ |
+| [[NetHack Browser Edition|#nethack-browser-edition]] | Vanilla 3.6.7 🕰️ | 🌍 | 🟡 | 🔇 | Free | Desktop and mobile web browsers ☁️ |
 | [[NetHack Cocoa|#nethack-cocoa]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | Free | macOS 12 or later |
 | [[NetHack Modern|#nethack-modern]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🎵 | Free | Windows, Linux |
 | [[NetHack Tiles Client|#nethack-tiles-client]] | Vanilla 5.0 ✅, 3.6 🕰️ | 💾 | 🧪 | 🔇 | Free | Windows, macOS, Linux |
-| [[nethack.app|#nethack-app]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | Free | Desktop web browsers, tablets held sideways ⚠️ |
+| [[nethack.app|#nethack-app]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | Free | Desktop web browsers 🖥️ ☁️ |
 | [[NetHackJP|#nethackjp]] | Vanilla 5.0 ✅ (Japanese) | 💾 | 🧪 | 🔇 | Free | Windows, Linux |
 | [[VectHack|#vecthack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | Free | Desktop web browsers 🖥️ ⚠️ |
 | [[VoxHack|#voxhack]] | Vanilla 3.7 🕰️ | 🏪 💾 | 🧪 | 🎵 | Free, or pay what you want | Windows |
@@ -228,7 +229,7 @@ A NetHack variant that refines and expands the vanilla game. The Windows downloa
 
 ## 🌍 Play in a Web Browser
 
-> ⚠️ **Warning:** Most of these ports keep your saved games only in the browser's own storage on your device. Safari, on iPhone, iPad, and Mac, deletes everything a site has stored after seven days of Safari use without you playing on that site, saved games included. A site added to the Home Screen on iPhone or iPad, or to the Dock on a Mac, and opened from there is exempt, but it does not see the saves made in a Safari tab. Other iPhone and iPad browsers use Safari's engine and may delete data the same way. In any browser, clearing the site's data deletes the saves, so export them where the port allows it. The Hardfought and NAO web terminals and WebHack keep games on their servers and are not affected.
+> ⚠️ **Warning:** Most of these ports keep your saved games only in the browser's own storage on your device. Safari, on iPhone, iPad, and Mac, deletes everything a site has stored after seven days of Safari use without you playing on that site, saved games included. A site added to the Home Screen on iPhone or iPad, or to the Dock on a Mac, and opened from there is exempt, but it does not see the saves made in a Safari tab. Other iPhone and iPad browsers use Safari's engine and may delete data the same way. In any browser, clearing the site's data deletes the saves, so export them where the port allows it. The Hardfought and NAO web terminals, WebHack, and the online mode of nethack.app keep games on their servers and are not affected. The versions marked ☁️ can keep your games on their servers too: the online mode of nethack.app, neohack's online saves, and NetHack Browser Edition's cloud saves once you sign in.
 
 ### BlissHack (web version)
 
@@ -256,7 +257,7 @@ Browser play on the nethack.alt.org (NAO) public server, with vanilla NetHack 5.
 
 ### neohack
 
-🧪 **Experiment** · Free · 🔇 · ⌨️ ⚠️
+🧪 **Experiment** · Free · 🔇 · ⌨️ ☁️
 
 Vanilla NetHack 5.0 ✅ in the web browser, drawn with animated pixel-art sprites, with a switch to classic NetHack symbols and touch controls for phones, which include an on-screen keypad for moving. It adds a few helpers that vanilla NetHack does not have, such as auto-explore and clicking a square to walk there, and AI agents and player-written bots can play it too. It can be installed as a web app for offline play. Saves are kept in the browser, and the game can also keep a copy on its server. In alpha.
 
@@ -272,7 +273,7 @@ The browser version of [[NetHack 3D|#nethack-3d]]. It plays vanilla NetHack 5.0 
 
 ### NetHack Browser Edition
 
-🟡 Maintained · Free · 🔇 · ⚠️
+🟡 Maintained · Free · 🔇 · ☁️
 
 Vanilla NetHack 3.6.7 🕰️ in the web browser, with several tile sets and a text mode. It has a few sound effects but no music. The site is made for desktop play and calls its mobile version a limited preview, but a phone can play it by touch: You move by tapping the map and give commands from a drawer of buttons. Saves are kept in the browser unless you sign in with a Google account to use cloud saves, and a save can be exported to a file.
 
@@ -280,11 +281,12 @@ Vanilla NetHack 3.6.7 🕰️ in the web browser, with several tile sets and a t
 
 ### nethack.app
 
-🧪 **Experiment** · Free · 🔇 · ⚠️
+🧪 **Experiment** · Free · 🔇 · 🖥️ ☁️
 
-An unofficial web port of vanilla NetHack 5.0 ✅ with the layout of NetHack Cocoa and a choice of painted 64-pixel tiles, the classic tiles, or ASCII. On a tablet held sideways, it can be played by touch alone, but phones are not supported. It works offline once loaded, and offline games are kept only in the browser, with no backup. An online mode, in beta, keeps your games on its server, available across devices once you sign in, and adds them to public high scores.
+An unofficial web port of vanilla NetHack 5.0 ✅ with the layout of NetHack Cocoa, hit and kill animations, and a choice of painted 64-pixel tiles, the classic tiles, or ASCII. It is made for a keyboard and a large screen, and phones are not supported. Touch play on a tablet held sideways is being worked on but is still unfinished. The game runs in the browser in both of its modes. The offline mode works without a connection once loaded and keeps its games only in the browser, with no backup. The online mode keeps each game on its server as you play, so a closed tab or a lost connection loses nothing. It can be played without an account; signing in, with Google or an email address, lets you continue your games on any device and choose a handle for the public high scores. Each finished online game gets a public page with its replay, and the site has player profiles and a board of who first earned each achievement. Watching games live and bones files are not available online yet.
 
-- [nethack.app](https://nethack.app/offline/): Desktop web browsers, tablets held sideways
+- [nethack.app (online)](https://nethack.app/online/): Desktop web browsers
+- [nethack.app (offline)](https://nethack.app/offline/): Desktop web browsers
 
 ### VectHack
 
@@ -341,6 +343,7 @@ The port lists below are ordered as follows:
 - 🌍 marks a browser version with nothing to install.
 - 🖥️ marks a browser version that needs a desktop computer (no touch support).
 - 🎵 marks a project with both sound effects and music.
+- ☁️ marks a browser version whose saves can be lost, but which can also keep your games on its server.
 
 A project carries the same signs in every list it appears in, except for the signs that matter only on some devices: 📱 appears only in the Mac list, and ⌨️ only in the lists for phones, tablets, and mobile web browsers. Projects are ordered by 📱 and ⌨️ only in the lists that show these signs. In the lists for one version of vanilla NetHack, a project that plays several versions shows only the sign for that version.
 
@@ -399,21 +402,20 @@ A project carries the same signs in every list it appears in, except for the sig
 
 1. [[Hardfought web terminal|#hardfought-web-terminal]] ✅ 🌍 🖥️
 2. [[NAO web terminal|#nao-web-terminal]] ✅ 🕰️ 🌍 🖥️
-3. [[WebHack|#webhack]] ✅ 🌍 🖥️
-4. [[NetHack 3D (web version)|#nethack-3d-web-version]] ⭐ ✅ 🕰️ 🌍 ⚠️
-5. [[NetHack Browser Edition|#nethack-browser-edition]] 🕰️ 🌍 ⚠️
-6. [[BlissHack (web version)|#blisshack-web-version]] ✅ 🌍 ⚠️
-7. [[neohack|#neohack]] ✅ 🌍 ⚠️
-8. [[nethack.app|#nethack-app]] ✅ 🌍 ⚠️
+3. [[NetHack Browser Edition|#nethack-browser-edition]] 🕰️ 🌍 ☁️
+4. [[neohack|#neohack]] ✅ 🌍 ☁️
+5. [[nethack.app|#nethack-app]] ✅ 🌍 🖥️ ☁️
+6. [[WebHack|#webhack]] ✅ 🌍 🖥️
+7. [[NetHack 3D (web version)|#nethack-3d-web-version]] ⭐ ✅ 🕰️ 🌍 ⚠️
+8. [[BlissHack (web version)|#blisshack-web-version]] ✅ 🌍 ⚠️
 9. [[VectHack|#vecthack]] ✅ 🌍 🖥️ ⚠️
 
 **Mobile web browser**
 
-1. [[NetHack 3D (web version)|#nethack-3d-web-version]] ⭐ ✅ 🕰️ 🌍 ⚠️
-2. [[NetHack Browser Edition|#nethack-browser-edition]] 🕰️ 🌍 ⚠️
-3. [[BlissHack (web version)|#blisshack-web-version]] ✅ 🌍 ⚠️
-4. [[neohack|#neohack]] ✅ 🌍 ⌨️ ⚠️
-5. [[nethack.app|#nethack-app]] (tablets held sideways, not phones) ✅ 🌍 ⚠️
+1. [[NetHack Browser Edition|#nethack-browser-edition]] 🕰️ 🌍 ☁️
+2. [[neohack|#neohack]] ✅ 🌍 ⌨️ ☁️
+3. [[NetHack 3D (web version)|#nethack-3d-web-version]] ⭐ ✅ 🕰️ 🌍 ⚠️
+4. [[BlissHack (web version)|#blisshack-web-version]] ✅ 🌍 ⚠️
 
 ### By Game and Language
 
@@ -427,12 +429,12 @@ A project carries the same signs in every list it appears in, except for the sig
 6. [[Amphitere|#amphitere]] ✅
 7. [[BlissHack|#blisshack]] ✅
 8. [[DartHack|#darthack]] ⚡ ✅
-9. [[NetHack Modern|#nethack-modern]] ✅ 🎵
-10. [[NetHack Tiles Client|#nethack-tiles-client]] ✅
-11. [[WebHack|#webhack]] ✅ 🌍 🖥️
-12. [[NetHack Android|#nethack-android]] ✅ ⚠️
-13. [[neohack|#neohack]] ✅ 🌍 ⚠️
-14. [[nethack.app|#nethack-app]] ✅ 🌍 ⚠️
+9. [[neohack|#neohack]] ✅ 🌍 ☁️
+10. [[NetHack Modern|#nethack-modern]] ✅ 🎵
+11. [[NetHack Tiles Client|#nethack-tiles-client]] ✅
+12. [[nethack.app|#nethack-app]] ✅ 🌍 🖥️ ☁️
+13. [[WebHack|#webhack]] ✅ 🌍 🖥️
+14. [[NetHack Android|#nethack-android]] ✅ ⚠️
 15. [[VectHack|#vecthack]] ✅ 🌍 🖥️ ⚠️
 
 **An older version of vanilla NetHack**
@@ -440,11 +442,11 @@ A project carries the same signs in every list it appears in, except for the sig
 1. [[NetHack 3D|#nethack-3d]] (NetHack 3.6.7) ⭐ 🕰️
 2. [[iNethack2|#inethack2]] (NetHack 3.6.7) ⚡ 🕰️
 3. [[NAO web terminal|#nao-web-terminal]] (NetHack 3.6) 🕰️ 🌍 🖥️
-4. [[ZeldHack for NetHack|#zeldhack-for-nethack]] (NetHack 3.6.7) 🕰️ 🎵
-5. [[Amphitere|#amphitere]] (Amphitere Classic, NetHack 3.6.7) 🕰️
-6. [[NetHack Tiles Client|#nethack-tiles-client]] (NetHack 3.6) 🕰️
-7. [[VoxHack|#voxhack]] (NetHack 3.7) 🕰️ 🎵
-8. [[NetHack Browser Edition|#nethack-browser-edition]] (NetHack 3.6.7) 🕰️ 🌍 ⚠️
+4. [[NetHack Browser Edition|#nethack-browser-edition]] (NetHack 3.6.7) 🕰️ 🌍 ☁️
+5. [[ZeldHack for NetHack|#zeldhack-for-nethack]] (NetHack 3.6.7) 🕰️ 🎵
+6. [[Amphitere|#amphitere]] (Amphitere Classic, NetHack 3.6.7) 🕰️
+7. [[NetHack Tiles Client|#nethack-tiles-client]] (NetHack 3.6) 🕰️
+8. [[VoxHack|#voxhack]] (NetHack 3.7) 🕰️ 🎵
 
 The [[Hardfought web terminal|#hardfought-web-terminal]] also hosts NetHack 3.6 and 3.4.3, but it has no tile sets for them and shows them as text only, so it is not listed here.
 
@@ -484,6 +486,8 @@ The [[Hardfought web terminal|#hardfought-web-terminal]] also hosts NetHack 3.6 
 1. [[Hardfought web terminal|#hardfought-web-terminal]] ✅ 🌍 🖥️
 2. [[NAO web terminal|#nao-web-terminal]] ✅ 🕰️ 🌍 🖥️
 3. [[NetHack Tiles Client|#nethack-tiles-client]] ✅ 🕰️
+
+Only servers whose games the [NetHack Scoreboard](https://nethackscoreboard.org/) reads, and the clients for them, are listed here. [[WebHack|#webhack]] and the online mode of [[nethack.app|#nethack-app]] keep their games on their own servers, which the Scoreboard does not read.
 
 **Competing on the NetHack Scoreboard or in Junethack**
 

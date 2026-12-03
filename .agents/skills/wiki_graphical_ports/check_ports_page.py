@@ -30,6 +30,7 @@ MUSIC = "\U0001f3b5"
 MUTED = "\U0001f507"
 MAC = "\U0001f4f1"
 KEYPAD = "\u2328"
+CLOUD = "\u2601"
 WARNING = "\u26a0"
 GREEN = "\U0001f7e2"
 YELLOW = "\U0001f7e1"
@@ -37,9 +38,9 @@ EXPERIMENT = "\U0001f9ea"
 STORE = "\U0001f3ea"
 DOWNLOAD = "\U0001f4be"
 
-NEEDS_VS16 = (OLDER, DESKTOP, KEYPAD, WARNING)
-ITEM_ICONS = (STAR, BOLT, CURRENT, OLDER, WEB, DESKTOP, MUSIC, MAC, KEYPAD, WARNING)
-MARK_ORDER = (MAC, KEYPAD, DESKTOP, WARNING)
+NEEDS_VS16 = (OLDER, DESKTOP, KEYPAD, CLOUD, WARNING)
+ITEM_ICONS = (STAR, BOLT, CURRENT, OLDER, WEB, DESKTOP, MUSIC, MAC, KEYPAD, CLOUD, WARNING)
+MARK_ORDER = (MAC, KEYPAD, DESKTOP, CLOUD, WARNING)
 STATUS_NAMES = {
     GREEN: "**In active development**",
     YELLOW: "Maintained",
@@ -149,7 +150,7 @@ def parse_entry(e):
             problem(line_no, f"Entry '{e.name}': the fourth field may hold only marks.")
         known = [m for m in marks if m in MARK_ORDER]
         if known != sorted(set(known), key=MARK_ORDER.index):
-            problem(line_no, f"Entry '{e.name}': marks must be in the order \U0001f4f1 \u2328\ufe0f \U0001f5a5\ufe0f \u26a0\ufe0f, once each.")
+            problem(line_no, f"Entry '{e.name}': marks must be in the order \U0001f4f1 \u2328\ufe0f \U0001f5a5\ufe0f \u2601\ufe0f \u26a0\ufe0f, once each.")
         e.marks = set(known)
     body = plain("\n".join(e.body))
     e.versions = {v for v in (CURRENT, OLDER) if v in body}
@@ -158,6 +159,10 @@ def parse_entry(e):
         problem(e.line_no, f"Entry '{e.name}' has no link list.")
     if DESKTOP in e.marks and e.section != "web":
         problem(line_no, f"Entry '{e.name}': only a browser entry can be marked \U0001f5a5\ufe0f.")
+    if CLOUD in e.marks and e.section != "web":
+        problem(line_no, f"Entry '{e.name}': only a browser entry can be marked \u2601\ufe0f.")
+    if CLOUD in e.marks and WARNING in e.marks:
+        problem(line_no, f"Entry '{e.name}': \u2601\ufe0f replaces \u26a0\ufe0f; an entry never has both.")
     if e.bolt and e.section != "store":
         problem(line_no, f"Entry '{e.name}': only an Online Stores entry can start with \u26a1.")
 
@@ -226,8 +231,8 @@ def check_table(rows, entries):
         cell_marks = {k for k in MARK_ORDER if k in plain(runs_on)}
         if cell_marks != marks:
             problem(line_no, f"At a Glance row '{name}': the Runs On marks do not match the entries' marks.")
-        if re.search(rf"{WARNING} ({KEYPAD}|{DESKTOP})", plain(runs_on)):
-            problem(line_no, f"At a Glance row '{name}': in Runs On, \u26a0\ufe0f comes after \u2328\ufe0f or \U0001f5a5\ufe0f.")
+        if re.search(rf"({WARNING}|{CLOUD}) ({KEYPAD}|{DESKTOP})", plain(runs_on)):
+            problem(line_no, f"At a Glance row '{name}': in Runs On, \u2601\ufe0f and \u26a0\ufe0f come after \u2328\ufe0f or \U0001f5a5\ufe0f.")
         if MAC in plain(runs_on) and not re.search(rf"Apple silicon Mac {MAC}", plain(runs_on)):
             problem(line_no, f"At a Glance row '{name}': \U0001f4f1 goes only after 'Apple silicon Mac'.")
     for a, e in entries.items():
@@ -261,6 +266,8 @@ def expected_icons(e, title):
         icons.append(MAC)
     if KEYPAD in e.marks and title in TOUCH_LISTS:
         icons.append(KEYPAD)
+    if CLOUD in e.marks:
+        icons.append(CLOUD)
     if WARNING in e.marks:
         icons.append(WARNING)
     return icons

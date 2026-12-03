@@ -117,9 +117,10 @@ listed here.
 | 📱 | Runs on a Mac only as the iPhone and iPad app | Entry first line marks, Runs On after `Apple silicon Mac`, the Mac list only. |
 | ⌨️ | Not a full mobile port: on-screen keypad or keyboard | Entry first line marks, Runs On after the platform, the phone, tablet, and mobile web browser lists only. |
 | 🖥️ | Browser version with no touch controls | Browser entry first line marks, Runs On after the platform, every list item that links to that browser entry. |
+| ☁️ | Browser saves can be lost, but a mode or setting keeps games on its server; replaces ⚠️ | Browser entry first line marks, Runs On after the platform, every list item that links to that entry. |
 | ⚠️ | Saved games can be lost | Entry first line marks, Runs On after the platform, every list item that links to that entry. |
 
-- 🕰️, ⌨️, 🖥️, and ⚠️ are always written with the emoji variation selector, U+FE0F, as they
+- 🕰️, ⌨️, 🖥️, ☁️, and ⚠️ are always written with the emoji variation selector, U+FE0F, as they
   appear on the page. Copy them from the page; the checker flags a bare one.
 - The definitions readers see are in the Icons Used on This Page tables and in "Additional
   Signs". When the meaning of an icon changes, change both.
@@ -150,9 +151,9 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
   - The status names are `**In active development**`, `Maintained`, and `**Experiment**`,
     each with its own icon.
   - ⚡ appears only on Online Stores entries.
-  - The marks are 📱, ⌨️, 🖥️, and ⚠️, in that order, each once, for this entry's own version
-    only: an installable entry does not get the ⚠️ of its browser version. 🖥️ is only for
-    browser entries.
+  - The marks are 📱, ⌨️, 🖥️, ☁️, and ⚠️, in that order, each once, for this entry's own
+    version only: an installable entry does not get the ⚠️ of its browser version. 🖥️ and ☁️
+    are only for browser entries, and an entry never has both ☁️ and ⚠️.
 - **Description.** One or two sentences on what the project is, which version or variant it
   plays, and what is special about its graphics. Each vanilla version it shows with graphics is
   followed by its icon, such as "vanilla NetHack 5.0 ✅, NetHack 3.6.7 🕰️, and SLASH'EM". A
@@ -191,7 +192,7 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
   and a browser entry, the 🌍 links to the browser entry: `[[🌍|#name-web-version]]`.
 - **Status** and **Audio.** The icon only, copied from the entry the row links to.
 - **Runs On.** The platforms of all the project's entries. Each platform whose version is
-  marked gets its mark after it: ⌨️ or 🖥️, then ⚠️ last, such as `Android ⌨️ ⚠️`. 📱 follows
+  marked gets its mark after it: ⌨️ or 🖥️, then ☁️ or ⚠️ last, such as `Android ⌨️ ⚠️`. 📱 follows
   `Apple silicon Mac` only when the project has no native Mac app.
 
 ## Which One to Pick?
@@ -209,7 +210,7 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
 | Japanese text | Every project with Japanese text. |
 | Both music and sound effects | Every entry with 🎵. |
 | Virtual reality or first-person 3D | Every project with such a view, with a note when only part of it qualifies. |
-| Playing on a public server | The public servers and the clients for them. |
+| Playing on a public server | The public servers whose games the NetHack Scoreboard reads (its Data Sources list on `https://nethackscoreboard.org/about.html`), and the clients for them. A project that keeps games on its own server that the Scoreboard does not read, such as WebHack, is left out and named in the sentence under the list. |
 | Competing on the NetHack Scoreboard or in Junethack | The projects in the Scoreboards and Tournaments list. |
 
 - A project appears at most once per list. In lists other than the two web browser lists, an
@@ -233,7 +234,7 @@ within each group:
    📱 or ⌨️.
 
 In a list that does not show 📱 or ⌨️, an item is placed as if it did not have that mark. ⚡,
-✅, 🕰️, 🌍, 🖥️, and 🎵 never change an item's place.
+✅, 🕰️, 🌍, 🖥️, 🎵, and ☁️ never change an item's place.
 
 Example, the Android list: GnollHack and NetHack 3D (⭐), Amphitere (Experiment), DartHack (⌨️),
 NetHack Android (⌨️ and ⚠️, so with the ⚠️ items).
@@ -241,7 +242,7 @@ NetHack Android (⌨️ and ⚠️, so with the ⚠️ items).
 ### Icons on an Item
 
 An item is `N. [[Name|#anchor]]`, then an optional note in parentheses, then its icons in this
-order, each preceded by one space: ⭐ ⚡ ✅ 🕰️ 🌍 🖥️ 🎵 📱 ⌨️ ⚠️. Which of them it carries:
+order, each preceded by one space: ⭐ ⚡ ✅ 🕰️ 🌍 🖥️ 🎵 📱 ⌨️ ☁️ ⚠️. Which of them it carries:
 
 - ⭐ and ⚡ when the linked entry has them.
 - ✅ and 🕰️:
@@ -256,6 +257,7 @@ order, each preceded by one space: ⭐ ⚡ ✅ 🕰️ 🌍 🖥️ 🎵 📱 �
 - 🎵 when the linked entry has 🎵.
 - 📱 only in the Mac list. ⌨️ only in the iPhone or iPad, Android phone or tablet, and Mobile
   web browser lists. These two matter only on those devices.
+- ☁️ when the linked entry is marked ☁️, in every list.
 - ⚠️ when the linked entry is marked ⚠️, in every list.
 
 Mark an item only for the version it links to. Examples from the page:
@@ -265,8 +267,9 @@ Mark an item only for the version it links to. Examples from the page:
 6. [[iNethack2|#inethack2]] ⚡ 🕰️ 📱                                  (Mac)
 2. [[iNethack2|#inethack2]] (NetHack 3.6.7) ⚡ 🕰️                     (older version)
 1. [[Hardfought web terminal|#hardfought-web-terminal]] ✅ 🌍 🖥️     (Desktop web browser)
-4. [[neohack|#neohack]] ✅ 🌍 ⌨️ ⚠️                                   (Mobile web browser)
-13. [[neohack|#neohack]] ✅ 🌍 ⚠️                                     (current version)
+2. [[neohack|#neohack]] ✅ 🌍 ⌨️ ☁️                                   (Mobile web browser)
+9. [[neohack|#neohack]] ✅ 🌍 ☁️                                      (current version)
+8. [[BlissHack (web version)|#blisshack-web-version]] ✅ 🌍 ⚠️       (Desktop web browser)
 ```
 
 ### The Page's Own Explanation
@@ -315,9 +318,9 @@ python -I .agents\skills\wiki_graphical_ports\check_ports_page.py
 It prints one line per problem, with the line number, and a summary; it exits 1 when there is
 any problem. It checks:
 
-- Encoding: no BOM, CRLF only, a final CRLF, and U+FE0F after 🕰️, ⌨️, 🖥️, and ⚠️.
+- Encoding: no BOM, CRLF only, a final CRLF, and U+FE0F after 🕰️, ⌨️, 🖥️, ☁️, and ⚠️.
 - Each entry's first line: fields, status icon and name, audio icon, marks and their order,
-  🖥️ only on browser entries, ⚡ only on store entries, and a link list.
+  🖥️ and ☁️ only on browser entries, never ☁️ with ⚠️, ⚡ only on store entries, and a link list.
 - Alphabetical order of the entries in each section and of the At a Glance rows.
 - Each At a Glance row against its entries: ⭐, ⚡, 🏪, 💾, 🌍 and its link, Status, Audio, the
   ✅ and 🕰️ in the Game cell against the entries' descriptions, and the Runs On marks and their
