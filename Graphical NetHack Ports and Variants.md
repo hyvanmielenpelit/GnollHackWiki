@@ -76,6 +76,7 @@ The icons are grouped by the column of the [[At a Glance|#at-a-glance]] table th
 | [[NetHack 3D|#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, SLASH'EM | 💾 [[🌍|#nethack-3d-web-version]] | 🟢 | 🔇 | Free | Windows, macOS (Apple silicon and Intel), Linux, Steam Deck, Android, Meta Quest, desktop and mobile web browsers ⚠️ |
 | [[NetHack 5.0 (official)|#nethack-5-0-official]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | Free | Windows, MS-DOS |
 | [[NetHack Android|#nethack-android]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | Free | Android ⌨️ ⚠️ |
+| [[NetHack Animated|#nethack-animated]] | Vanilla 3.6.7 🕰️ | 🏪 [[🌍|#nethack-animated-web-version]] | 🧪 | 🔇 | Free, or pay what you want | Windows, desktop and mobile web browsers ⌨️ ⚠️ |
 | [[NetHack Browser Edition|#nethack-browser-edition]] | Vanilla 3.6.7 🕰️ | 🌍 | 🟡 | 🔇 | Free | Desktop and mobile web browsers ☁️ |
 | [[NetHack Cocoa|#nethack-cocoa]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | Free | macOS (Apple silicon and Intel) |
 | [[NetHack Modern|#nethack-modern]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🎵 | Free | Windows, Linux |
@@ -116,6 +117,14 @@ A NetHack variant with an animated, high-resolution 2D interface, voice acting, 
 An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII mode. You move by tapping the map, and commands come from a shortcut bar and from the iOS keyboard, which the bar opens; a direction keypad appears when the game asks for a direction. It has no native macOS version; on a Mac with Apple silicon, it runs as the iPhone and iPad app. Last updated in March 2025.
 
 - [App Store](https://apps.apple.com/app/inethack2/id962114968): iPhone, iPad, macOS (as the iPhone and iPad app)
+
+### NetHack Animated
+
+🧪 **Experiment** · Free, or pay what you want · 🔇
+
+Vanilla NetHack 3.6.7 🕰️ with animated cartoon graphics, a paper-doll hero that shows the armor, cloak, and weapon you have on, and item art that does not give away unidentified items. It is made to be played with a game controller, in the style of Shiren the Wanderer, with an Interact button that does the most likely action; a keyboard also works. It has synthesized sound effects but no music. The Windows download is started with its Play.bat file. In alpha, with frequent new builds.
+
+- [itch.io](https://ishmokin.itch.io/nethack-animated-mystery-dungeon-style): Windows
 
 ### VoxHack
 
@@ -271,6 +280,14 @@ The browser version of [[NetHack 3D|#nethack-3d]]. It plays vanilla NetHack 5.0 
 
 - [NetHack 3D](https://jamesiv4.github.io/nethack-3d/): Desktop and mobile web browsers
 
+### NetHack Animated (web version)
+
+🧪 **Experiment** · Free · 🔇 · ⌨️ ⚠️
+
+The browser version of [[NetHack Animated|#nethack-animated]]. It plays vanilla NetHack 3.6.7 🕰️ on its itch.io page, with nothing to install. On a phone, touching the screen brings up an on-screen gamepad, with a direction pad on the left and the controller's buttons on the right. Saves, bones files, and high scores are kept in the browser.
+
+- [itch.io](https://ishmokin.itch.io/nethack-animated-mystery-dungeon-style): Desktop and mobile web browsers
+
 ### NetHack Browser Edition
 
 🟡 Maintained · Free · 🔇 · ☁️
@@ -382,10 +399,11 @@ All of these run on Macs with Apple silicon. Only the projects noted as "also In
 5. [[xNetHack|#xnethack]]
 6. [[ZeldHack for NetHack|#zeldhack-for-nethack]] 🕰️ 🎵
 7. [[BlissHack|#blisshack]] ✅
-8. [[NetHack Modern|#nethack-modern]] ✅ 🎵
-9. [[NetHack Tiles Client|#nethack-tiles-client]] ✅ 🕰️
-10. [[NetHackJP|#nethackjp]] ✅
-11. [[VoxHack|#voxhack]] 🕰️ 🎵
+8. [[NetHack Animated|#nethack-animated]] 🕰️
+9. [[NetHack Modern|#nethack-modern]] ✅ 🎵
+10. [[NetHack Tiles Client|#nethack-tiles-client]] ✅ 🕰️
+11. [[NetHackJP|#nethackjp]] ✅
+12. [[VoxHack|#voxhack]] 🕰️ 🎵
 
 **Linux PC**
 
@@ -410,7 +428,8 @@ All of these run on Macs with Apple silicon. Only the projects noted as "also In
 6. [[WebHack|#webhack]] ✅ 🌍 🖥️
 7. [[NetHack 3D (web version)|#nethack-3d-web-version]] ⭐ ✅ 🕰️ 🌍 ⚠️
 8. [[BlissHack (web version)|#blisshack-web-version]] ✅ 🌍 ⚠️
-9. [[VectHack|#vecthack]] ✅ 🌍 🖥️ ⚠️
+9. [[NetHack Animated (web version)|#nethack-animated-web-version]] 🕰️ 🌍 ⚠️
+10. [[VectHack|#vecthack]] ✅ 🌍 🖥️ ⚠️
 
 **Mobile web browser**
 
@@ -418,6 +437,7 @@ All of these run on Macs with Apple silicon. Only the projects noted as "also In
 2. [[neohack|#neohack]] ✅ 🌍 ⌨️ ☁️
 3. [[NetHack 3D (web version)|#nethack-3d-web-version]] ⭐ ✅ 🕰️ 🌍 ⚠️
 4. [[BlissHack (web version)|#blisshack-web-version]] ✅ 🌍 ⚠️
+5. [[NetHack Animated (web version)|#nethack-animated-web-version]] 🕰️ 🌍 ⌨️ ⚠️
 
 ### By Game and Language
 
@@ -447,8 +467,9 @@ All of these run on Macs with Apple silicon. Only the projects noted as "also In
 4. [[NetHack Browser Edition|#nethack-browser-edition]] (NetHack 3.6.7) 🕰️ 🌍 ☁️
 5. [[ZeldHack for NetHack|#zeldhack-for-nethack]] (NetHack 3.6.7) 🕰️ 🎵
 6. [[Amphitere|#amphitere]] (Amphitere Classic, NetHack 3.6.7) 🕰️
-7. [[NetHack Tiles Client|#nethack-tiles-client]] (NetHack 3.6) 🕰️
-8. [[VoxHack|#voxhack]] (NetHack 3.7) 🕰️ 🎵
+7. [[NetHack Animated|#nethack-animated]] (NetHack 3.6.7) 🕰️
+8. [[NetHack Tiles Client|#nethack-tiles-client]] (NetHack 3.6) 🕰️
+9. [[VoxHack|#voxhack]] (NetHack 3.7) 🕰️ 🎵
 
 The [[Hardfought web terminal|#hardfought-web-terminal]] also hosts NetHack 3.6 and 3.4.3, but it has no tile sets for them and shows them as text only, so it is not listed here.
 
