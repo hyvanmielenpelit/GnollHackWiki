@@ -57,7 +57,8 @@ headings without the user's request.
 7. **🏆 Most Developed Interfaces.** An editorial judgment. Never add or remove a project
    without the user; suggest it instead.
 8. **💡 Which One to Pick?** "Order and Signs", "Additional Signs", the paragraph after them,
-   and the lists under By Device, By Game and Language, By Look and Sound, and Online Play.
+   and the lists under By Device, By Game and Language, By Look and Sound, Online Play, and
+   Offline Play.
 9. **🔴 Unmaintained and Not Listed.** The closing table of projects that were checked and
    left out.
 10. **📖 Learn More.**
@@ -117,7 +118,7 @@ listed here.
 | 📱 | Runs on a Mac only as the iPhone and iPad app | Entry first line marks, Runs On after `macOS`, the Mac list only. |
 | ⌨️ | Not a full mobile port: on-screen keypad or keyboard | Entry first line marks, Runs On after the platform, the phone, tablet, and mobile web browser lists only. |
 | 🖥️ | Browser version with no touch controls | Browser entry first line marks, Runs On after the platform, every list item that links to that browser entry. |
-| ☁️ | Browser saves can be lost, but a mode or setting keeps games on its server; replaces ⚠️ | Browser entry first line marks, Runs On after the platform, every list item that links to that entry. |
+| ☁️ | Browser saves can be lost, but a mode or setting keeps games on its server; replaces ⚠️ | Browser entry first line marks, Runs On after the platform, every list item that links to that entry, except in the offline list, where it becomes ⚠️. |
 | ⚠️ | Saved games can be lost | Entry first line marks, Runs On after the platform, every list item that links to that entry. |
 
 - 🕰️, ⌨️, 🖥️, ☁️, and ⚠️ are always written with the emoji variation selector, U+FE0F, as they
@@ -220,13 +221,14 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
 | Virtual reality or first-person 3D | Every project with such a view, with a note when only part of it qualifies. |
 | Playing on a public server | The public servers whose games the NetHack Scoreboard reads (its Data Sources list on `https://nethackscoreboard.org/about.html`), and the clients for them. A project that keeps games on its own server that the Scoreboard does not read, such as WebHack, is left out and named in the sentence under the list. |
 | Competing on the NetHack Scoreboard or in Junethack | The projects in the Scoreboards and Tournaments list. |
+| Playing without an internet connection | Every installable entry except the clients in "Playing on a public server", and every browser entry whose description says it works without a connection, with a note naming how: `(after one visit online)`, `(offline mode)`. Check the site's service worker for what it stores, not only its own claims. The sentences under the list name the clients that are left out and say that a browser version must first be opened online. |
 
 - A project appears at most once per list. In lists other than the two web browser lists, an
   item links to the project's installable entry when it has one; a project that exists only in
   the browser links to its browser entry.
 - A note in parentheses is added only when the list needs it: a version in the older-version
-  list, a variant name, `(web version)`, `(tablets held sideways, not phones)`, or
-  `(also Intel Macs)`.
+  list, a variant name, `(web version)`, `(tablets held sideways, not phones)`,
+  `(also Intel Macs)`, or how a browser version plays offline in the offline list.
 - In the Mac list, an item whose entry names `macOS (Apple silicon and Intel)` gets the note
   `(also Intel Macs)`, such as `3. [[NetHack Cocoa|#nethack-cocoa]] (also Intel Macs) ✅`. The
   note appears in no other list. The sentence under the Mac list, which says that every item
@@ -245,7 +247,7 @@ within each group:
 5. Items marked ⌨️, **only in the phone, tablet, and mobile web browser lists**, in the same
    group order. An item with both 📱 and ⌨️ goes here.
 6. Items marked ⚠️, in every list, in the same group order, including items that also have
-   📱 or ⌨️.
+   📱 or ⌨️. In the offline list, the items whose entries are marked ☁️ go here too.
 
 In a list that does not show 📱 or ⌨️, an item is placed as if it did not have that mark. ⚡,
 ✅, 🕰️, 🌍, 🖥️, 🎵, and ☁️ never change an item's place.
@@ -271,8 +273,9 @@ order, each preceded by one space: ⭐ ⚡ ✅ 🕰️ 🌍 🖥️ 🎵 📱 �
 - 🎵 when the linked entry has 🎵.
 - 📱 only in the Mac list. ⌨️ only in the iPhone or iPad, Android phone or tablet, and Mobile
   web browser lists. These two matter only on those devices.
-- ☁️ when the linked entry is marked ☁️, in every list.
-- ⚠️ when the linked entry is marked ⚠️, in every list.
+- ☁️ when the linked entry is marked ☁️, in every list except the offline list.
+- ⚠️ when the linked entry is marked ⚠️, in every list. In the offline list, also when the
+  linked entry is marked ☁️, because its server cannot keep games played offline.
 
 Mark an item only for the version it links to. Examples from the page:
 
@@ -284,13 +287,14 @@ Mark an item only for the version it links to. Examples from the page:
 2. [[neohack|#neohack]] ✅ 🌍 ⌨️ ☁️                                   (Mobile web browser)
 9. [[neohack|#neohack]] ✅ 🌍 ☁️                                      (current version)
 8. [[BlissHack (web version)|#blisshack-web-version]] ✅ 🌍 ⚠️       (Desktop web browser)
+17. [[neohack|#neohack]] (after one visit online) ✅ 🌍 ⚠️            (Offline)
 ```
 
 ### The Page's Own Explanation
 
 "Order and Signs", "Additional Signs", and the paragraph after them tell readers these rules:
-the group order, what each sign means, which signs appear only in some lists, and that the
-version lists show only their own version's sign. Whenever a rule changes, rewrite that text
+the group order, what each sign means, which signs appear only in some lists, that the
+version lists show only their own version's sign, and that ☁️ becomes ⚠️ in the offline list. Whenever a rule changes, rewrite that text
 to match; it must never describe a rule the lists no longer follow.
 
 ## Other Places That Name Projects
@@ -346,7 +350,8 @@ any problem. It checks:
   rules above, the older-version note, the tablet note, the `(also Intel Macs)` note against
   the entry's link list, and the order of the list.
 - The membership of the device lists and the two web browser lists, from the entries' link
-  lists.
+  lists, and that the offline list holds every installable entry except the clients in the
+  public server list.
 - That every `[[...|#anchor]]` link on the page matches a heading, and that the Last web scan
   line exists.
 

@@ -76,6 +76,10 @@ TOUCH_LISTS = {"iPhone or iPad", "Android phone or tablet", MOBILE_WEB_LIST}
 CURRENT_LIST = re.compile(r"^Vanilla NetHack \d")
 OLDER_LIST = "An older version of vanilla NetHack"
 VARIANT_LIST = "A NetHack variant"
+PUBLIC_SERVER_LIST = "Playing on a public server"
+# Holds every installable entry except the clients in the public server list,
+# and the browser entries that say they work without a connection.
+OFFLINE_LIST = "Playing without an internet connection"
 
 LINK = re.compile(r"\[\[([^|\]]+)\|#([^\]]+)\]\]")
 ITEM = re.compile(r"^(\d+)\. \[\[([^|\]]+)\|#([^\]]+)\]\](.*)$")
@@ -283,16 +287,21 @@ def expected_icons(e, title):
         icons.append(MAC)
     if KEYPAD in e.marks and title in TOUCH_LISTS:
         icons.append(KEYPAD)
-    if CLOUD in e.marks:
+    if CLOUD in e.marks and title != OFFLINE_LIST:
         icons.append(CLOUD)
-    if WARNING in e.marks:
+    if warned(e, title):
         icons.append(WARNING)
     return icons
 
 
+def warned(e, title):
+    """Offline, a server cannot keep the games, so a cloud mark counts as a warning."""
+    return WARNING in e.marks or (CLOUD in e.marks and title == OFFLINE_LIST)
+
+
 def order_key(e, name, title):
     status = 0 if e.star else STATUS_GROUP.get(e.status, 2)
-    if WARNING in e.marks:
+    if warned(e, title):
         group = 5
     elif KEYPAD in e.marks and title in TOUCH_LISTS:
         group = 4
@@ -354,6 +363,14 @@ def check_list(title, items, entries):
         right = [n for _, n, _e in sorted(numbered, key=lambda x: order_key(x[2], x[1], title))]
         problem(numbered[0][0] if numbered else 0, f"[{title}] is out of order; expected: " + ", ".join(right))
     return {e.anchor for _, _, e in numbered}
+
+
+def check_offline(line_no, listed, clients, entries):
+    want = {a for a, e in entries.items() if e.section != "web"} - clients
+    for a in sorted(want - listed):
+        problem(line_no, f"[{OFFLINE_LIST}] is missing '{entries[a].name}', an installable version that is not a public server client.")
+    for a in sorted(listed & clients):
+        problem(line_no, f"[{OFFLINE_LIST}] lists '{entries[a].name}', which is in the public server list.")
 
 
 def check_membership(title, line_no, listed, entries):
@@ -452,17 +469,24 @@ def main():
     check_table(rows, entries)
 
     titles = {t for _, t, _ in lists}
-    required = set(DEVICE_LISTS) | {DESKTOP_WEB_LIST, MOBILE_WEB_LIST, OLDER_LIST, VARIANT_LIST}
+    required = set(DEVICE_LISTS) | {DESKTOP_WEB_LIST, MOBILE_WEB_LIST, OLDER_LIST, VARIANT_LIST,
+                                    PUBLIC_SERVER_LIST, OFFLINE_LIST}
     for t in sorted(required - titles):
         problem(0, f"List '{t}' was not found; update DEVICE_LISTS or the list names in this script.")
     if not any(CURRENT_LIST.match(t) for t in titles):
         problem(0, "The list for the current vanilla version was not found.")
+    listed_by_title = {}
     for line_no, title, items in lists:
         if not items:
             problem(line_no, f"[{title}] has no items.")
             continue
         listed = check_list(title, items, entries)
+        listed_by_title[title] = (line_no, listed)
         check_membership(title, line_no, listed, entries)
+    if OFFLINE_LIST in listed_by_title:
+        line_no, listed = listed_by_title[OFFLINE_LIST]
+        clients = listed_by_title.get(PUBLIC_SERVER_LIST, (0, set()))[1]
+        check_offline(line_no, listed, clients, entries)
 
     for n, line in enumerate(lines, 1):
         for m in LINK.finditer(line):

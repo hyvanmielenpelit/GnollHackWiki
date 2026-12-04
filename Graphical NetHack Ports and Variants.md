@@ -268,7 +268,7 @@ Browser play on the nethack.alt.org (NAO) public server, with vanilla NetHack 5.
 
 🧪 **Experiment** · Free · 🔇 · ⌨️ ☁️
 
-Vanilla NetHack 5.0 ✅ in the web browser, drawn with animated pixel-art sprites, with a switch to classic NetHack symbols and touch controls for phones, which include an on-screen keypad for moving. It adds a few helpers that vanilla NetHack does not have, such as auto-explore and clicking a square to walk there, and AI agents and player-written bots can play it too. It can be installed as a web app for offline play. Saves are kept in the browser, and the game can also keep a copy on its server. In alpha.
+Vanilla NetHack 5.0 ✅ in the web browser, drawn with animated pixel-art sprites, with a switch to classic NetHack symbols and touch controls for phones, which include an on-screen keypad for moving. It adds a few helpers that vanilla NetHack does not have, such as auto-explore and clicking a square to walk there, and AI agents and player-written bots can play it too. After one visit with a connection, it can be played offline, in the browser or installed as a web app. Saves are kept in the browser, and the game can also keep a copy on its server. In alpha.
 
 - [neohack.dev](https://neohack.dev/): Desktop and mobile web browsers
 
@@ -362,7 +362,7 @@ The port lists below are ordered as follows:
 - 🎵 marks a project with both sound effects and music.
 - ☁️ marks a browser version whose saves can be lost, but which can also keep your games on its server.
 
-A project carries the same signs in every list it appears in, except for the signs that matter only on some devices: 📱 appears only in the Mac list, and ⌨️ only in the lists for phones, tablets, and mobile web browsers. Projects are ordered by 📱 and ⌨️ only in the lists that show these signs. In the lists for one version of vanilla NetHack, a project that plays several versions shows only the sign for that version.
+A project carries the same signs in every list it appears in, except for the signs that matter only on some devices: 📱 appears only in the Mac list, and ⌨️ only in the lists for phones, tablets, and mobile web browsers. Projects are ordered by 📱 and ⌨️ only in the lists that show these signs. In the lists for one version of vanilla NetHack, a project that plays several versions shows only the sign for that version. In the offline list, a browser version marked ☁️ elsewhere is marked ⚠️ instead, because its server cannot keep games played offline.
 
 ### By Device
 
@@ -518,6 +518,31 @@ Only servers whose games the [NetHack Scoreboard](https://nethackscoreboard.org/
 2. [[Hardfought web terminal|#hardfought-web-terminal]] ✅ 🌍 🖥️
 3. [[NAO web terminal|#nao-web-terminal]] ✅ 🕰️ 🌍 🖥️
 4. [[NetHack Tiles Client|#nethack-tiles-client]] ✅ 🕰️
+
+### Offline Play
+
+**Playing without an internet connection**
+
+1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵
+2. [[NetHack 3D|#nethack-3d]] ⭐ ✅ 🕰️
+3. [[EvilHack|#evilhack]]
+4. [[iNethack2|#inethack2]] ⚡ 🕰️
+5. [[NetHack 5.0 (official)|#nethack-5-0-official]] ✅
+6. [[NetHack Cocoa|#nethack-cocoa]] ✅
+7. [[xNetHack|#xnethack]]
+8. [[ZeldHack for NetHack|#zeldhack-for-nethack]] 🕰️ 🎵
+9. [[Amphitere|#amphitere]] ✅ 🕰️
+10. [[BlissHack|#blisshack]] ✅
+11. [[DartHack|#darthack]] ⚡ ✅
+12. [[NetHack Animated|#nethack-animated]] 🕰️
+13. [[NetHack Modern|#nethack-modern]] ✅ 🎵
+14. [[NetHackJP|#nethackjp]] ✅
+15. [[VoxHack|#voxhack]] 🕰️ 🎵
+16. [[NetHack Android|#nethack-android]] ✅ ⚠️
+17. [[neohack|#neohack]] (after one visit online) ✅ 🌍 ⚠️
+18. [[nethack.app|#nethack-app]] (offline mode) ✅ 🌍 🖥️ ⚠️
+
+Every installable version plays without a connection except the [[NetHack Tiles Client|#nethack-tiles-client]], which plays on the public servers. Of the browser versions, only neohack and the offline mode of nethack.app work without one, and only after you have opened them once with a connection and let them finish downloading the game into the browser. On an iPhone or iPad, a site added to the Home Screen keeps its own copy, so open it from the Home Screen while you are still online. Played offline, they keep their games only in the browser, so they are marked ⚠️ here: Safari can delete the stored game along with the saves, as explained under [[Play in a Web Browser|#play-in-a-web-browser]].
 
 ## 🔴 Unmaintained and Not Listed
 
