@@ -59,7 +59,7 @@ The first icon is the look the game starts with, and further icons are for other
 | 🎨 | **Original artwork**: The graphics were made for this project by its developer or its artists. |
 | 🤖 | **AI-made artwork**: The graphics were made for this project with AI tools, as the project itself states. |
 | 🧩 | **Existing tile sets**: The stock NetHack tiles, or tile sets that others have drawn for NetHack, sometimes with tiles of the project's own added. |
-| 📦 | **Generic asset pack**: Art that was not made for NetHack, such as tiles from another roguelike or a sprite pack, used under its own license. |
+| 📦 | **Generic asset pack**: Art that was not made for NetHack, such as tiles from another roguelike, a sprite pack, or an icon library. As a later icon, it is for a tile set the project lets you select; see [[Tile Sets Shared by Several Projects|#tile-sets-shared-by-several-projects]]. |
 | ⚖️ | **Borrowed art**: The graphics were taken from another game or work, by their maker's own account, and no permission or license is stated. As a later icon, it is for a tile set the project lets you select, such as Nevanda, not for the project's own work; see [[Tile Sets Shared by Several Projects|#tile-sets-shared-by-several-projects]]. |
 | ❔ | **Not stated**: The project's pages do not say where its graphics come from or who made them. |
 
@@ -84,10 +84,10 @@ The first icon is the look the game starts with, and further icons are for other
 | [[GnollHack|#gnollhack]] ⭐ ⚡ | Variant | 🏪 💾 | 🟢 | 🎵 | 🎨 | Free | Windows, macOS, Linux, Steam Deck, Android, iPhone, iPad |
 | [[hack36.org web terminal|#hack36-org-web-terminal]] | Variant | 🌍 | 🧪 | 🔇 | 🧩 | Free | Desktop web browsers 🖥️ |
 | [[Hardfought web terminal|#hardfought-web-terminal]] | Vanilla 5.0 ✅, variants | 🌍 | 🟢 | 🔇 | 🧩 | Free | Desktop web browsers 🖥️ |
-| [[iNethack2|#inethack2]] ⚡ | Vanilla 3.6.7 🕰️ | 🏪 | 🟡 | 🔇 | 🧩 ⚖️ | Free | iPhone ⌨️, iPad ⌨️, macOS 📱 |
-| [[NAO web terminal|#nao-web-terminal]] | Vanilla 5.0 ✅, 3.6 🕰️ | 🌍 | 🟢 | 🔇 | 🧩 | Free | Desktop web browsers 🖥️ |
+| [[iNethack2|#inethack2]] ⚡ | Vanilla 3.6.7 🕰️ | 🏪 | 🟡 | 🔇 | 🧩 📦 ⚖️ | Free | iPhone ⌨️, iPad ⌨️, macOS 📱 |
+| [[NAO web terminal|#nao-web-terminal]] | Vanilla 5.0 ✅, 3.6 🕰️ | 🌍 | 🟢 | 🔇 | 🧩 📦 | Free | Desktop web browsers 🖥️ |
 | [[neohack|#neohack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | 🎨 | Free | Desktop and mobile web browsers ⌨️ ☁️ |
-| [[NetHack 3D|#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, SLASH'EM | 💾 [[🌍|#nethack-3d-web-version]] | 🟢 | 🔇 | 🧩 ⚖️ | Free | Windows, macOS (Apple silicon and Intel), Linux, Steam Deck, Android, Meta Quest, desktop and mobile web browsers ⚠️ |
+| [[NetHack 3D|#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, SLASH'EM | 💾 [[🌍|#nethack-3d-web-version]] | 🟢 | 🔇 | 🧩 📦 ⚖️ | Free | Windows, macOS (Apple silicon and Intel), Linux, Steam Deck, Android, Meta Quest, desktop and mobile web browsers ⚠️ |
 | [[NetHack 5.0 (official)|#nethack-5-0-official]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | 🎨 | Free | Windows, MS-DOS |
 | [[NetHack Android|#nethack-android]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | 🧩 ⚖️ | Free | Android ⌨️ ⚠️ |
 | [[NetHack Animated|#nethack-animated]] | Vanilla 3.6.7 🕰️ | 🏪 [[🌍|#nethack-animated-web-version]] | 🧪 | 🔇 | 🤖 | Free, or pay what you want | Windows, desktop and mobile web browsers ⌨️ ⚠️ |
@@ -127,9 +127,9 @@ A NetHack variant with an animated, high-resolution 2D interface, voice acting, 
 
 ### iNethack2
 
-⚡ 🟡 Maintained · Free · 🔇 · 🧩 ⚖️ · 📱 ⌨️
+⚡ 🟡 Maintained · Free · 🔇 · 🧩 📦 ⚖️ · 📱 ⌨️
 
-An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII mode. You move by tapping the map, and commands come from a shortcut bar and from the iOS keyboard, which the bar opens; a direction keypad appears when the game asks for a direction. It has no native macOS version; on a Mac with Apple silicon, it runs as the iPhone and iPad app. Last updated in March 2025. ⚖️ is for Nevanda, one of its tile sets; see [[Tile Sets Shared by Several Projects|#tile-sets-shared-by-several-projects]].
+An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII mode. You move by tapping the map, and commands come from a shortcut bar and from the iOS keyboard, which the bar opens; a direction keypad appears when the game asks for a direction. It has no native macOS version; on a Mac with Apple silicon, it runs as the iPhone and iPad app. Last updated in March 2025. 📦 is for the NetHack Modern tile set and ⚖️ for Nevanda, two of its tile sets; see [[Tile Sets Shared by Several Projects|#tile-sets-shared-by-several-projects]].
 
 - [App Store](https://apps.apple.com/app/inethack2/id962114968): iPhone, iPad, macOS (as the iPhone and iPad app)
 
@@ -186,9 +186,9 @@ A challenging NetHack 3.6 variant. The Windows download includes a graphical ver
 
 ### NetHack 3D
 
-⭐ 🟢 **In active development** · Free · 🔇 · 🧩 ⚖️
+⭐ 🟢 **In active development** · Free · 🔇 · 🧩 📦 ⚖️
 
-A 3D interface for vanilla NetHack 5.0 ✅, NetHack 3.6.7 🕰️, and SLASH'EM, with overhead, first-person, and virtual reality views, several built-in tile sets, and sound effects but no music. ⚖️ is for Nevanda, the tile set that NetHack 3.6.7 starts with, while NetHack 5.0 starts with PixelHack; see [[Tile Sets Shared by Several Projects|#tile-sets-shared-by-several-projects]].
+A 3D interface for vanilla NetHack 5.0 ✅, NetHack 3.6.7 🕰️, and SLASH'EM, with overhead, first-person, and virtual reality views, several built-in tile sets, and sound effects but no music. 📦 is for the NetHack Modern tile set, which can be selected for NetHack 3.6.7, and ⚖️ is for Nevanda, the tile set that NetHack 3.6.7 starts with, while NetHack 5.0 starts with PixelHack; see [[Tile Sets Shared by Several Projects|#tile-sets-shared-by-several-projects]].
 
 - [GitHub](https://github.com/JamesIV4/nethack-3d/releases): Windows, macOS (Apple silicon and Intel), Linux (including the Steam Deck), Android, Meta Quest
 
@@ -289,9 +289,9 @@ Browser play on the Hardfought public servers in North America, Europe, and Aust
 
 ### NAO web terminal
 
-🟢 **In active development** · Free · 🔇 · 🧩 · 🖥️
+🟢 **In active development** · Free · 🔇 · 🧩 📦 · 🖥️
 
-Browser play on the nethack.alt.org (NAO) public server, with vanilla NetHack 5.0 ✅ and 3.6 🕰️ and a choice of tile sets. It is a terminal played with a keyboard, with no touch controls. Requires a free account.
+Browser play on the nethack.alt.org (NAO) public server, with vanilla NetHack 5.0 ✅ and 3.6 🕰️ and a choice of tile sets. It is a terminal played with a keyboard, with no touch controls. Requires a free account. 📦 is for Tower Hufham's NetHack Modern tile set, one of the tile sets you can select; see [[Tile Sets Shared by Several Projects|#tile-sets-shared-by-several-projects]].
 
 - [NAO](https://alt.org/nethack/hterm/): Desktop web browsers
 
@@ -305,9 +305,9 @@ Vanilla NetHack 5.0 ✅ in the web browser, drawn with animated pixel-art sprite
 
 ### NetHack 3D (web version)
 
-⭐ 🟢 **In active development** · Free · 🔇 · 🧩 ⚖️ · ⚠️
+⭐ 🟢 **In active development** · Free · 🔇 · 🧩 📦 ⚖️ · ⚠️
 
-The browser version of [[NetHack 3D|#nethack-3d]]. It plays vanilla NetHack 5.0 ✅, NetHack 3.6.7 🕰️, or SLASH'EM in 3D without installing anything. On a phone or tablet, you move by tapping or swiping the map and give commands from a bar of buttons and an action menu. Saves are kept in the browser, and the save settings can export each save to a file and import it again. ⚖️ is for Nevanda, the tile set that NetHack 3.6.7 starts with, while NetHack 5.0 starts with PixelHack; see [[Tile Sets Shared by Several Projects|#tile-sets-shared-by-several-projects]].
+The browser version of [[NetHack 3D|#nethack-3d]]. It plays vanilla NetHack 5.0 ✅, NetHack 3.6.7 🕰️, or SLASH'EM in 3D without installing anything. On a phone or tablet, you move by tapping or swiping the map and give commands from a bar of buttons and an action menu. Saves are kept in the browser, and the save settings can export each save to a file and import it again. 📦 is for the NetHack Modern tile set, which can be selected for NetHack 3.6.7, and ⚖️ is for Nevanda, the tile set that NetHack 3.6.7 starts with, while NetHack 5.0 starts with PixelHack; see [[Tile Sets Shared by Several Projects|#tile-sets-shared-by-several-projects]].
 
 - [NetHack 3D](https://jamesiv4.github.io/nethack-3d/): Desktop and mobile web browsers
 
@@ -376,10 +376,10 @@ Most projects on this list show NetHack with tile sets that already existed, and
 | [[GnollHack|#gnollhack]] | 🎨 | Hand-drawn tiles and animations made for the game. | The GnollHack art team; see [[Credits]] | |
 | [[hack36.org web terminal|#hack36-org-web-terminal]] | 🧩 | The stock 16-pixel NetHack tiles. | Credited as tile art from NetHack | |
 | [[Hardfought web terminal|#hardfought-web-terminal]] | 🧩 | Tile sets for NetHack 5.0 and for EvilHack, SpliceHack, TNNT, UnNetHack, and xNetHack. | Not credited | It starts in text, so 🧩 is for the tile sets you can select. |
-| [[iNethack2|#inethack2]] | 🧩 ⚖️ | Nine tile sets, among them DawnHack in several versions, DuskHack, NetHack Modern, Nevanda, PixelHack, and Tiles32. Its App Store page does not say which one it starts with. | DragonDePlatino for DawnHack; the others are not credited on its App Store page | ⚖️ is for Nevanda, one of its tile sets. |
-| [[NAO web terminal|#nao-web-terminal]] | 🧩 | The stock tiles of NetHack 3.6.7 and 5.0, DawnHack, Geoduck, Nextstep, and Tower Hufham's NetHack Modern tile set. | Not credited | It starts in text, so 🧩 is for the tile sets you can select. |
+| [[iNethack2|#inethack2]] | 🧩 📦 ⚖️ | Nine tile sets, among them DawnHack in several versions, DuskHack, NetHack Modern, Nevanda, PixelHack, and Tiles32. Its App Store page does not say which one it starts with. | DragonDePlatino for DawnHack; the others are not credited on its App Store page | 📦 is for the NetHack Modern tile set and ⚖️ for Nevanda, two of its tile sets. |
+| [[NAO web terminal|#nao-web-terminal]] | 🧩 📦 | The stock tiles of NetHack 3.6.7 and 5.0, DawnHack, Geoduck, Nextstep, and Tower Hufham's NetHack Modern tile set. | Not credited | It starts in text, so the icons are for the tile sets you can select. 📦 is for the NetHack Modern tile set. |
 | [[neohack|#neohack]] | 🎨 | Pixel art made for the project: the dungeon, monsters, and items. The hero characters come from LimeZu's Modern Interiors asset pack. | The neohack project, and LimeZu for the hero characters | Most of what you see was made for the project, so it is marked 🎨. The hero sprites are from an asset pack that was not made for NetHack. |
-| [[NetHack 3D|#nethack-3d]] | 🧩 ⚖️ | A 3D scene built from tile sets. NetHack 5.0 starts with PixelHack, NetHack 3.6.7 with Nevanda, and SLASH'EM with Absurd. Depending on the game, Abigaba, Absurdly Evil, DawnHack, DuskHack, Geoduck, NetHack Modern, RZTiles, the stock tiles, and Vulture's isometric art can be selected. | clownmilk23 for DuskHack and Robert M. Cook for Geoduck; the others are not credited | ⚖️ is for Nevanda, which NetHack 3.6.7 starts with and which can be selected for NetHack 5.0. |
+| [[NetHack 3D|#nethack-3d]] | 🧩 📦 ⚖️ | A 3D scene built from tile sets. NetHack 5.0 starts with PixelHack, NetHack 3.6.7 with Nevanda, and SLASH'EM with Absurd. Depending on the game, Abigaba, Absurdly Evil, DawnHack, DuskHack, Geoduck, NetHack Modern, RZTiles, the stock tiles, and Vulture's isometric art can be selected. | clownmilk23 for DuskHack and Robert M. Cook for Geoduck; the others are not credited | 📦 is for the NetHack Modern tile set, which can be selected for NetHack 3.6.7. ⚖️ is for Nevanda, which NetHack 3.6.7 starts with and which can be selected for NetHack 5.0. |
 | [[NetHack 5.0 (official)|#nethack-5-0-official]] | 🎨 | The stock 16-pixel NetHack tiles, which are the game's own artwork. | Warwick Allison for the original tiles, and the NetHack DevTeam | |
 | [[NetHack Android|#nethack-android]] | 🧩 ⚖️ | The stock tiles, Geoduck, and Nevanda, or a tile sheet of your own. | Not credited | It starts in ASCII, so the icons are for the tile sets you can select. ⚖️ is for Nevanda. |
 | [[NetHack Animated|#nethack-animated]] | 🤖 | Animated cartoon graphics made for the game. | Design and direction by Ishmokin | Its itch.io page discloses the graphics as AI-assisted. |
@@ -410,7 +410,7 @@ A project that offers one of these tile sets carries the set's icon after its ow
 | **DuskHack** | 🧩 | clownmilk23 | Based on a tile set that DragonDePlatino left unfinished, as NetHack 3D's credits describe it. No license stated. |
 | **Geoduck** | 🧩 | Robert M. Cook | Drawn for NetHack. Its maker allows reposting with credit. |
 | **Kevin Tam's painted tiles** | 🧩 | Kevin Tam | Painted for NetHack Cocoa and derived from the NetHack tiles. NetHack General Public License. In Kevin Tam's own projects, they count as original artwork. |
-| **NetHack Modern** (the tile set) | 🧩 | Tower Hufham | Made for NetHack with icons from game-icons.net. No license stated. It is not related to the [[NetHack Modern|#nethack-modern]] project. |
+| **NetHack Modern** (the tile set) | 📦 | Tower Hufham | Put together for NetHack from the icons of game-icons.net, an icon library that was not made for NetHack, by its maker's description. No license stated. It is not related to the [[NetHack Modern|#nethack-modern]] project. |
 | **Nevanda** | ⚖️ | Nevanda | Put together from sprites found on the internet, by its maker's account. No license stated. |
 | **PixelHack** | 🧩 | Samuel, as the projects that include it credit the maker; its own blog names no one | Drawn for NetHack since 2009. No license stated. |
 | **ZeldHack** | ⚖️ | LSpixel | Selected from more than 250 NES game tile sets and mostly reworked, by its author's account, with some tiles from DuskHack. No license stated. |

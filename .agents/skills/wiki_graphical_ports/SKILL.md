@@ -145,9 +145,9 @@ listed here.
 ```markdown
 ### iNethack2
 
-⚡ 🟡 Maintained · Free · 🔇 · 🧩 ⚖️ · 📱 ⌨️
+⚡ 🟡 Maintained · Free · 🔇 · 🧩 📦 ⚖️ · 📱 ⌨️
 
-An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII mode. ... ⚖️ is for Nevanda, one of its tile sets; see [[Tile Sets Shared by Several Projects|#tile-sets-shared-by-several-projects]].
+An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII mode. ... 📦 is for the NetHack Modern tile set and ⚖️ for Nevanda, two of its tile sets; see [[Tile Sets Shared by Several Projects|#tile-sets-shared-by-several-projects]].
 
 - [App Store](https://apps.apple.com/app/inethack2/id962114968): iPhone, iPad, macOS (as the iPhone and iPad app)
 ```
@@ -200,7 +200,7 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
 
 ```markdown
 | Port or Variant | Game | Get It | Status | Audio | Art | Price | Runs On |
-| [[NetHack 3D|#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, SLASH'EM | 💾 [[🌍|#nethack-3d-web-version]] | 🟢 | 🔇 | 🧩 ⚖️ | Free | Windows, ..., desktop and mobile web browsers ⚠️ |
+| [[NetHack 3D|#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, SLASH'EM | 💾 [[🌍|#nethack-3d-web-version]] | 🟢 | 🔇 | 🧩 📦 ⚖️ | Free | Windows, ..., desktop and mobile web browsers ⚠️ |
 ```
 
 - **One row per project**, alphabetical by name, case-insensitively. A project with two
@@ -239,7 +239,7 @@ them rests on the project's or the maker's own pages, and the wording blames no 
 | 🎨 | Original artwork | The graphics were made for this project by its developer or its artists: drawn, painted, modeled, or drawn by the project's own code. Nothing on its pages says they were taken from another work or made with AI. |
 | 🤖 | AI-made artwork | Made for this project with AI tools, as the project itself states for its graphics (a store AI disclosure that names graphics, a credits file, a README). Not original artwork. |
 | 🧩 | Existing tile sets | The stock NetHack tiles, or community tile sets drawn for NetHack by others. Includes a project that adds some tiles or effects of its own on top; its row names the additions and who made them. |
-| 📦 | Generic asset pack | Third-party art that was not made for NetHack, such as tiles from another roguelike or a sprite pack, used under its own license. |
+| 📦 | Generic asset pack | Third-party art that was not made for NetHack, such as tiles from another roguelike, a sprite pack, or an icon library. Also a NetHack tile set that its maker put together mostly from such art, as the NetHack Modern tile set is from the icons of game-icons.net. |
 | ⚖️ | Borrowed art | Graphics taken from another game or work that the maker does not own, by the maker's own account, with no permission or license stated. |
 | ❔ | Not stated | The project's pages do not say where the default graphics come from or who made them, and its files do not settle it. Use it also when a project without public source names no maker for a look of its own, as WebHack does. |
 
@@ -252,8 +252,8 @@ them rests on the project's or the maker's own pages, and the wording blames no 
 - **The stock tiles are 🎨 only in the official NetHack entry**, whose own artwork they are.
 - **A reused tile set has its own class.** A tile set made by someone else adds 🧩 to a
   project that offers it, unless its maker's own account puts most of it in another class;
-  then it adds that class instead: ⚖️ for Nevanda and ZeldHack, and likewise 📦 or 🤖 for a
-  set that is mostly a generic asset pack or AI-made. The page's tile set table records each
+  then it adds that class instead: ⚖️ for Nevanda and ZeldHack, 📦 for the NetHack Modern
+  tile set, which is mostly a generic asset pack, and likewise 🤖 for a set that is AI-made. The page's tile set table records each
   reused tile set's class once, and every project that offers the set takes it from there.
   **Change a tile set's class in the tile set table and in every entry, At a Glance row, and
   Artwork and Credits row of the projects that offer it, together.** A tile set with no page
@@ -288,7 +288,8 @@ The Art field of an entry is one or more art icons separated by single spaces:
 
 Examples: `🎨`, `🧩`, `🎨 🧩` (own tiles by default, the stock tiles selectable), `🧩 ⚖️`
 (existing tile sets, one selectable set of borrowed art), `⚖️ 🧩` (a borrowed-art tile set by
-default, existing tile sets selectable).
+default, existing tile sets selectable), `🧩 📦 ⚖️` (existing tile sets, one selectable set
+made from a generic asset pack, and one of borrowed art).
 
 Only the first icon decides the highlight: 🎨 on list items and membership of the "Original
 artwork" list need 🎨 as the first icon.
@@ -329,7 +330,8 @@ artwork" list need 🎨 as the first icon.
 - **`### Tile Sets Shared by Several Projects`** has the table
   `| Tile Set | Art | Made By | Origin and License |`, with the stock tiles first and the
   other tile sets in alphabetical order. The Art cell is the class the set adds to a project
-  that offers it. "Origin and License" says in a few words how the set came about,
+  that offers it: 🧩 for most, 📦 for the NetHack Modern tile set, ⚖️ for Nevanda and
+  ZeldHack. "Origin and License" says in a few words how the set came about,
   attributed to its maker where it is ⚖️, and names the license or says "No license stated."
   A sentence under the table names the tile sets that are left out because no page by their
   makers was found, and the note callout follows it.
@@ -360,7 +362,9 @@ together with the icon they explain:
 
 A ⚖️, 📦, 🤖, or ❔, or a later icon, never appears without its explanation in the Notes
 column, and a ⚖️ never without the closing sentence in its entry. The same pattern applies
-to a later 📦 or 🤖 that comes from a reused tile set.
+to a later 📦 or 🤖 that comes from a reused tile set: the closing sentence names that tile
+set too, such as "📦 is for the NetHack Modern tile set and ⚖️ for Nevanda, two of its tile
+sets; see ...", and the 📦 meaning in the `### Art` icon table says what a later 📦 is for.
 
 ## Which One to Pick?
 
