@@ -50,6 +50,19 @@ The icons are grouped by the column of the [[At a Glance|#at-a-glance]] table th
 | 🎵 | Has both sound effects and music. |
 | 🔇 | Has only sound effects, only music, a few sound cues, or no audio at all. |
 
+### Art
+
+The first icon is the look the game starts with, and further icons are for other tile sets you can select. A project that starts in text shows the icons of its tile sets. [[Artwork and Credits|#artwork-and-credits]] says what each project's icons stand for.
+
+| Icon | Meaning |
+| :-: | :-- |
+| 🎨 | **Original artwork**: The graphics were made for this project by its developer or its artists. |
+| 🤖 | **AI-made artwork**: The graphics were made for this project with AI tools, as the project itself states. |
+| 🧩 | **Existing tile sets**: The stock NetHack tiles, or tile sets that others have drawn for NetHack, sometimes with tiles of the project's own added. |
+| 📦 | **Generic asset pack**: Art that was not made for NetHack, such as tiles from another roguelike or a sprite pack, used under its own license. |
+| ⚖️ | **Borrowed art**: The graphics were taken from another game or work, by their maker's own account, and no permission or license is stated. As a later icon, it is for a tile set the project lets you select, such as Nevanda, not for the project's own work; see [[Tile Sets Shared by Several Projects|#tile-sets-shared-by-several-projects]]. |
+| ❔ | **Not stated**: The project's pages do not say where its graphics come from or who made them. |
+
 ### Runs On
 
 | Icon | Meaning |
@@ -62,50 +75,50 @@ The icons are grouped by the column of the [[At a Glance|#at-a-glance]] table th
 
 ## 📋 At a Glance
 
-| Port or Variant | Game | Get It | Status | Audio | Price | Runs On |
-| :-- | :-- | :-: | :-: | :-: | :-- | :-- |
-| [[Amphitere|#amphitere]] | Vanilla 5.0 ✅, 3.6.7 🕰️ | 💾 | 🧪 | 🔇 | Free | Android |
-| [[BlissHack|#blisshack]] | Vanilla 5.0 ✅ | 💾 [[🌍|#blisshack-web-version]] | 🧪 | 🔇 | Free | Windows, macOS, desktop and mobile web browsers ⚠️ |
-| [[DartHack|#darthack]] ⚡ | Vanilla 5.0 ✅ | 🏪 | 🧪 | 🔇 | Free, with ads | Android ⌨️ |
-| [[EvilHack|#evilhack]] | Variant | 💾 | 🟢 | 🔇 | Free | Windows |
-| [[GnollHack|#gnollhack]] ⭐ ⚡ | Variant | 🏪 💾 | 🟢 | 🎵 | Free | Windows, macOS, Linux, Steam Deck, Android, iPhone, iPad |
-| [[hack36.org web terminal|#hack36-org-web-terminal]] | Variant | 🌍 | 🧪 | 🔇 | Free | Desktop web browsers 🖥️ |
-| [[Hardfought web terminal|#hardfought-web-terminal]] | Vanilla 5.0 ✅, variants | 🌍 | 🟢 | 🔇 | Free | Desktop web browsers 🖥️ |
-| [[iNethack2|#inethack2]] ⚡ | Vanilla 3.6.7 🕰️ | 🏪 | 🟡 | 🔇 | Free | iPhone ⌨️, iPad ⌨️, macOS 📱 |
-| [[NAO web terminal|#nao-web-terminal]] | Vanilla 5.0 ✅, 3.6 🕰️ | 🌍 | 🟢 | 🔇 | Free | Desktop web browsers 🖥️ |
-| [[neohack|#neohack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | Free | Desktop and mobile web browsers ⌨️ ☁️ |
-| [[NetHack 3D|#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, SLASH'EM | 💾 [[🌍|#nethack-3d-web-version]] | 🟢 | 🔇 | Free | Windows, macOS (Apple silicon and Intel), Linux, Steam Deck, Android, Meta Quest, desktop and mobile web browsers ⚠️ |
-| [[NetHack 5.0 (official)|#nethack-5-0-official]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | Free | Windows, MS-DOS |
-| [[NetHack Android|#nethack-android]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | Free | Android ⌨️ ⚠️ |
-| [[NetHack Animated|#nethack-animated]] | Vanilla 3.6.7 🕰️ | 🏪 [[🌍|#nethack-animated-web-version]] | 🧪 | 🔇 | Free, or pay what you want | Windows, desktop and mobile web browsers ⌨️ ⚠️ |
-| [[NetHack Browser Edition|#nethack-browser-edition]] | Vanilla 3.6.7 🕰️ | 🌍 | 🟡 | 🔇 | Free | Desktop and mobile web browsers ☁️ |
-| [[NetHack Cocoa|#nethack-cocoa]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | Free | macOS (Apple silicon and Intel) |
-| [[NetHack Modern|#nethack-modern]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🎵 | Free | Windows, Linux |
-| [[NetHack Modern Rebalance|#nethack-modern-rebalance]] | Variant | 💾 | 🧪 | 🎵 | Free | Windows, Linux |
-| [[NetHack Tiles Client|#nethack-tiles-client]] | Vanilla 5.0 ✅, 3.6 🕰️ | 💾 | 🧪 | 🔇 | Free | Windows, macOS (Apple silicon and Intel), Linux |
-| [[nethack.app|#nethack-app]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | Free | Desktop web browsers 🖥️ ☁️ |
-| [[NetHackJP|#nethackjp]] | Vanilla 5.0 ✅ (Japanese) | 💾 | 🧪 | 🔇 | Free | Windows, Linux |
-| [[VectHack|#vecthack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | Free | Desktop web browsers 🖥️ ⚠️ |
-| [[VoxHack|#voxhack]] | Vanilla 3.7 🕰️ | 🏪 💾 | 🧪 | 🎵 | Free, or pay what you want | Windows |
-| [[WebHack|#webhack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | Free | Desktop web browsers 🖥️ |
-| [[xNetHack|#xnethack]] | Variant | 💾 | 🟢 | 🔇 | Free | Windows |
-| [[ZeldHack for NetHack|#zeldhack-for-nethack]] | Vanilla 3.6.7 🕰️ | 🏪 | 🟡 | 🎵 | Free | Windows |
+| Port or Variant | Game | Get It | Status | Audio | Art | Price | Runs On |
+| :-- | :-- | :-: | :-: | :-: | :-: | :-- | :-- |
+| [[Amphitere|#amphitere]] | Vanilla 5.0 ✅, 3.6.7 🕰️ | 💾 | 🧪 | 🔇 | 🧩 ⚖️ | Free | Android |
+| [[BlissHack|#blisshack]] | Vanilla 5.0 ✅ | 💾 [[🌍|#blisshack-web-version]] | 🧪 | 🔇 | 🧩 | Free | Windows, macOS, desktop and mobile web browsers ⚠️ |
+| [[DartHack|#darthack]] ⚡ | Vanilla 5.0 ✅ | 🏪 | 🧪 | 🔇 | 🧩 ⚖️ | Free, with ads | Android ⌨️ |
+| [[EvilHack|#evilhack]] | Variant | 💾 | 🟢 | 🔇 | 🧩 | Free | Windows |
+| [[GnollHack|#gnollhack]] ⭐ ⚡ | Variant | 🏪 💾 | 🟢 | 🎵 | 🎨 | Free | Windows, macOS, Linux, Steam Deck, Android, iPhone, iPad |
+| [[hack36.org web terminal|#hack36-org-web-terminal]] | Variant | 🌍 | 🧪 | 🔇 | 🧩 | Free | Desktop web browsers 🖥️ |
+| [[Hardfought web terminal|#hardfought-web-terminal]] | Vanilla 5.0 ✅, variants | 🌍 | 🟢 | 🔇 | 🧩 | Free | Desktop web browsers 🖥️ |
+| [[iNethack2|#inethack2]] ⚡ | Vanilla 3.6.7 🕰️ | 🏪 | 🟡 | 🔇 | 🧩 ⚖️ | Free | iPhone ⌨️, iPad ⌨️, macOS 📱 |
+| [[NAO web terminal|#nao-web-terminal]] | Vanilla 5.0 ✅, 3.6 🕰️ | 🌍 | 🟢 | 🔇 | 🧩 | Free | Desktop web browsers 🖥️ |
+| [[neohack|#neohack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | 🎨 | Free | Desktop and mobile web browsers ⌨️ ☁️ |
+| [[NetHack 3D|#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, SLASH'EM | 💾 [[🌍|#nethack-3d-web-version]] | 🟢 | 🔇 | 🧩 ⚖️ | Free | Windows, macOS (Apple silicon and Intel), Linux, Steam Deck, Android, Meta Quest, desktop and mobile web browsers ⚠️ |
+| [[NetHack 5.0 (official)|#nethack-5-0-official]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | 🎨 | Free | Windows, MS-DOS |
+| [[NetHack Android|#nethack-android]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | 🧩 ⚖️ | Free | Android ⌨️ ⚠️ |
+| [[NetHack Animated|#nethack-animated]] | Vanilla 3.6.7 🕰️ | 🏪 [[🌍|#nethack-animated-web-version]] | 🧪 | 🔇 | 🤖 | Free, or pay what you want | Windows, desktop and mobile web browsers ⌨️ ⚠️ |
+| [[NetHack Browser Edition|#nethack-browser-edition]] | Vanilla 3.6.7 🕰️ | 🌍 | 🟡 | 🔇 | ⚖️ 🧩 | Free | Desktop and mobile web browsers ☁️ |
+| [[NetHack Cocoa|#nethack-cocoa]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | 🎨 🧩 | Free | macOS (Apple silicon and Intel) |
+| [[NetHack Modern|#nethack-modern]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🎵 | 🧩 | Free | Windows, Linux |
+| [[NetHack Modern Rebalance|#nethack-modern-rebalance]] | Variant | 💾 | 🧪 | 🎵 | 🧩 | Free | Windows, Linux |
+| [[NetHack Tiles Client|#nethack-tiles-client]] | Vanilla 5.0 ✅, 3.6 🕰️ | 💾 | 🧪 | 🔇 | 🧩 | Free | Windows, macOS (Apple silicon and Intel), Linux |
+| [[nethack.app|#nethack-app]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | 🎨 🧩 | Free | Desktop web browsers 🖥️ ☁️ |
+| [[NetHackJP|#nethackjp]] | Vanilla 5.0 ✅ (Japanese) | 💾 | 🧪 | 🔇 | 🧩 | Free | Windows, Linux |
+| [[VectHack|#vecthack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | 🎨 | Free | Desktop web browsers 🖥️ ⚠️ |
+| [[VoxHack|#voxhack]] | Vanilla 3.7 🕰️ | 🏪 💾 | 🧪 | 🎵 | 🧩 | Free, or pay what you want | Windows |
+| [[WebHack|#webhack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | ❔ | Free | Desktop web browsers 🖥️ |
+| [[xNetHack|#xnethack]] | Variant | 💾 | 🟢 | 🔇 | 🧩 | Free | Windows |
+| [[ZeldHack for NetHack|#zeldhack-for-nethack]] | Vanilla 5.0 ✅, 3.6.7 🕰️ | 🏪 | 🟡 | 🎵 | ⚖️ | Free | Windows |
 
 ## 🏪 Online Stores
 
 ### DartHack
 
-⚡ 🧪 **Experiment** · Free, with ads · 🔇 · ⌨️
+⚡ 🧪 **Experiment** · Free, with ads · 🔇 · 🧩 ⚖️ · ⌨️
 
-A touch-optimized Android port of vanilla NetHack 5.0 ✅ with support for custom tile sets, and English and Japanese text. Its customizable virtual gamepad is an on-screen direction pad with a shortcut keypad, shown by default, which can be switched to a full on-screen keyboard.
+A touch-optimized Android port of vanilla NetHack 5.0 ✅ with a choice of tile sets, support for custom ones, and English and Japanese text. Its customizable virtual gamepad is an on-screen direction pad with a shortcut keypad, shown by default, which can be switched to a full on-screen keyboard. ⚖️ is for Nevanda and ZeldHack, two of the tile sets you can select; see [[Tile Sets Shared by Several Projects|#tile-sets-shared-by-several-projects]].
 
 - [Google Play](https://play.google.com/store/apps/details?id=jp.satokiyo.darthack): Android
 
 ### GnollHack
 
-⭐ ⚡ 🟢 **In active development** · Free · 🎵
+⭐ ⚡ 🟢 **In active development** · Free · 🎵 · 🎨
 
-A NetHack variant with an animated, high-resolution 2D interface, voice acting, and support for touch, mouse, keyboard, and game controllers.
+A NetHack variant with an animated, high-resolution 2D interface, voice acting, and support for touch, mouse, keyboard, and game controllers. Its graphics are hand-drawn by the game's own team of artists; see [[Credits]].
 
 - [Steam](https://store.steampowered.com/app/3558190/GnollHack/?utm_source=wiki): Windows, macOS, Linux, Steam Deck
 - [Google Play](https://play.google.com/store/apps/details?id=com.soundmindentertainment.gnollhack): Android
@@ -114,23 +127,23 @@ A NetHack variant with an animated, high-resolution 2D interface, voice acting, 
 
 ### iNethack2
 
-⚡ 🟡 Maintained · Free · 🔇 · 📱 ⌨️
+⚡ 🟡 Maintained · Free · 🔇 · 🧩 ⚖️ · 📱 ⌨️
 
-An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII mode. You move by tapping the map, and commands come from a shortcut bar and from the iOS keyboard, which the bar opens; a direction keypad appears when the game asks for a direction. It has no native macOS version; on a Mac with Apple silicon, it runs as the iPhone and iPad app. Last updated in March 2025.
+An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII mode. You move by tapping the map, and commands come from a shortcut bar and from the iOS keyboard, which the bar opens; a direction keypad appears when the game asks for a direction. It has no native macOS version; on a Mac with Apple silicon, it runs as the iPhone and iPad app. Last updated in March 2025. ⚖️ is for Nevanda, one of its tile sets; see [[Tile Sets Shared by Several Projects|#tile-sets-shared-by-several-projects]].
 
 - [App Store](https://apps.apple.com/app/inethack2/id962114968): iPhone, iPad, macOS (as the iPhone and iPad app)
 
 ### NetHack Animated
 
-🧪 **Experiment** · Free, or pay what you want · 🔇
+🧪 **Experiment** · Free, or pay what you want · 🔇 · 🤖
 
-Vanilla NetHack 3.6.7 🕰️ with animated cartoon graphics, a paper-doll hero that shows the armor, cloak, and weapon you have on, and item art that does not give away unidentified items. It is made to be played with a game controller, in the style of Shiren the Wanderer, with an Interact button that does the most likely action; a keyboard also works. It has synthesized sound effects but no music. The Windows download is started with its Play.bat file. In alpha, with frequent new builds.
+Vanilla NetHack 3.6.7 🕰️ with animated cartoon graphics, a paper-doll hero that shows the armor, cloak, and weapon you have on, and item art that does not give away unidentified items. It is made to be played with a game controller, in the style of Shiren the Wanderer, with an Interact button that does the most likely action; a keyboard also works. It has synthesized sound effects but no music. Its itch.io page discloses that the graphics, like the code, sounds, and text, were made with AI assistance, with design and direction by Ishmokin. The Windows download is started with its Play.bat file. In alpha, with frequent new builds.
 
 - [itch.io](https://ishmokin.itch.io/nethack-animated-mystery-dungeon-style): Windows
 
 ### VoxHack
 
-🧪 **Experiment** · Pay what you want on itch.io, free on GitHub · 🎵
+🧪 **Experiment** · Pay what you want on itch.io, free on GitHub · 🎵 · 🧩
 
 NetHack 3.7 🕰️ in a first-person 3D voxel world, built on the Luanti engine. In early alpha, with frequent new builds.
 
@@ -139,9 +152,9 @@ NetHack 3.7 🕰️ in a first-person 3D voxel world, built on the Luanti engine
 
 ### ZeldHack for NetHack
 
-🟡 Maintained · Free · 🎵
+🟡 Maintained · Free · 🎵 · ⚖️
 
-A ready-to-play Windows package of vanilla NetHack 3.6.7 🕰️ with music, sound effects, and a 32×32 tile set inspired by the first Zelda game. It needs no setup beyond unzipping it.
+A ready-to-play Windows package of vanilla NetHack 5.0 ✅, also offered for NetHack 3.6.7 🕰️, with music, sound effects, and a 32×32 tile set inspired by the first Zelda game. It needs no setup beyond unzipping it. By its author's account, the tiles were selected from more than 250 NES game tile sets and mostly reworked; no license is stated.
 
 - [itch.io](https://lspixel.itch.io/zeldhack-for-nethack-ready-to-play): Windows
 
@@ -149,15 +162,15 @@ A ready-to-play Windows package of vanilla NetHack 3.6.7 🕰️ with music, sou
 
 ### Amphitere
 
-🧪 **Experiment** · Free · 🔇
+🧪 **Experiment** · Free · 🔇 · 🧩 ⚖️
 
-An Android port of vanilla NetHack 5.0 ✅, built for touch screens, gamepads, and dual-screen devices, with several tile sets and an ASCII mode. You move by tapping the map and give commands from a palette of buttons, and an overlay editor lets you move nearly every on-screen element, with separate layouts for portrait and landscape. Each release also includes Amphitere Classic, which plays NetHack 3.6.7 🕰️. Requires Android 13 or later. In alpha.
+An Android port of vanilla NetHack 5.0 ✅, built for touch screens, gamepads, and dual-screen devices, with several tile sets and an ASCII mode. You move by tapping the map and give commands from a palette of buttons, and an overlay editor lets you move nearly every on-screen element, with separate layouts for portrait and landscape. Each release also includes Amphitere Classic, which plays NetHack 3.6.7 🕰️. Requires Android 13 or later. In alpha. ⚖️ is for Nevanda, one of the tile sets you can select; see [[Tile Sets Shared by Several Projects|#tile-sets-shared-by-several-projects]].
 
 - [GitHub](https://github.com/fancypantalons/Amphitere/releases): Android
 
 ### BlissHack
 
-🧪 **Experiment** · Free · 🔇
+🧪 **Experiment** · Free · 🔇 · 🧩
 
 A newcomer-friendly version of vanilla NetHack 5.0 ✅, with the official tiles by default, an ASCII mode, a graphical status display, and a customizable action bar. In alpha.
 
@@ -165,7 +178,7 @@ A newcomer-friendly version of vanilla NetHack 5.0 ✅, with the official tiles 
 
 ### EvilHack
 
-🟢 **In active development** · Free · 🔇
+🟢 **In active development** · Free · 🔇 · 🧩
 
 A challenging NetHack 3.6 variant. The Windows download includes a graphical version with tiles, and a custom tile set is offered alongside it.
 
@@ -173,26 +186,26 @@ A challenging NetHack 3.6 variant. The Windows download includes a graphical ver
 
 ### NetHack 3D
 
-⭐ 🟢 **In active development** · Free · 🔇
+⭐ 🟢 **In active development** · Free · 🔇 · 🧩 ⚖️
 
-A 3D interface for vanilla NetHack 5.0 ✅, NetHack 3.6.7 🕰️, and SLASH'EM, with overhead, first-person, and virtual reality views, several built-in tile sets, and sound effects but no music.
+A 3D interface for vanilla NetHack 5.0 ✅, NetHack 3.6.7 🕰️, and SLASH'EM, with overhead, first-person, and virtual reality views, several built-in tile sets, and sound effects but no music. ⚖️ is for Nevanda, the tile set that NetHack 3.6.7 starts with, while NetHack 5.0 starts with PixelHack; see [[Tile Sets Shared by Several Projects|#tile-sets-shared-by-several-projects]].
 
 - [GitHub](https://github.com/JamesIV4/nethack-3d/releases): Windows, macOS (Apple silicon and Intel), Linux (including the Steam Deck), Android, Meta Quest
 
 ### NetHack 5.0 (official)
 
-🟢 **In active development** · Free · 🔇
+🟢 **In active development** · Free · 🔇 · 🎨
 
-The NetHack DevTeam's current release ✅, published in May 2026. The Windows download includes both a text version and a graphical version with tiles, which plays a few sound cues but no music. An MS-DOS build with an optional tiled display is also available.
+The NetHack DevTeam's current release ✅, published in May 2026. The Windows download includes both a text version and a graphical version with tiles, which plays a few sound cues but no music. The tiles are NetHack's own artwork; the original ones were provided by Warwick Allison. An MS-DOS build with an optional tiled display is also available.
 
 - [nethack.org](https://www.nethack.org/v500/ports/download-win.html): Windows (x64 and ARM64)
 - [nethack.org](https://www.nethack.org/v500/ports/download-msdos.html): MS-DOS
 
 ### NetHack Android
 
-🟢 **In active development** · Free · 🔇 · ⌨️ ⚠️
+🟢 **In active development** · Free · 🔇 · 🧩 ⚖️ · ⌨️ ⚠️
 
-A NetHack 5.0 ✅ update of the long-standing Android port of vanilla NetHack, with tile graphics. You move by tapping the map, and commands come from a row of buttons and from an on-screen keyboard that the row opens; a direction keypad appears when the game asks for a direction. Distributed as APK files.
+A NetHack 5.0 ✅ update of the long-standing Android port of vanilla NetHack, with tile graphics. You move by tapping the map, and commands come from a row of buttons and from an on-screen keyboard that the row opens; a direction keypad appears when the game asks for a direction. It starts in ASCII until you choose a tile set in its settings. Distributed as APK files. ⚖️ is for Nevanda, one of the tile sets you can select; see [[Tile Sets Shared by Several Projects|#tile-sets-shared-by-several-projects]].
 
 > ⚠️ **Warning:** Android can close an app in the background at any time, and this port writes its save file in place. If Android closes it in the middle of saving, the save file is cut short and cannot be loaded; players have lost games this way, and the original port by gurrhack has the same problem. The developer recommends setting the app's battery usage to Unrestricted in Android's app settings. The update also keeps a copy of the save, made when the game was last loaded, with the `.bak` extension.
 
@@ -200,15 +213,15 @@ A NetHack 5.0 ✅ update of the long-standing Android port of vanilla NetHack, w
 
 ### NetHack Cocoa
 
-🟢 **In active development** · Free · 🔇
+🟢 **In active development** · Free · 🔇 · 🎨 🧩
 
-A native Mac app for vanilla NetHack 5.0 ✅, with a painted tile set in 64- and 128-pixel sizes and the classic tiles. Requires macOS 12 or later.
+A native Mac app for vanilla NetHack 5.0 ✅, with a painted tile set by Kevin Tam in 64- and 128-pixel sizes and the classic tiles. Requires macOS 12 or later.
 
 - [GitHub](https://github.com/glorat/nethack-cocoa/releases): macOS (Apple silicon and Intel)
 
 ### NetHack Modern
 
-🧪 **Experiment** · Free · 🎵
+🧪 **Experiment** · Free · 🎵 · 🧩
 
 A fork of vanilla NetHack 5.0 ✅ that keeps the rules and saves unchanged and adds a dark interface, floating damage numbers, health bars, animations, particle effects, lighting, sound effects, level ambience, and music on the menu screens. It comes with a new GPU-drawn SDL window on Windows and Linux and a restyled version of NetHack's own Windows tiles interface.
 
@@ -216,7 +229,7 @@ A fork of vanilla NetHack 5.0 ✅ that keeps the rules and saves unchanged and a
 
 ### NetHack Modern Rebalance
 
-🧪 **Experiment** · Free · 🎵
+🧪 **Experiment** · Free · 🎵 · 🧩
 
 [[NetHack Modern|#nethack-modern]] with the rules of NetHack 5.0 Rebalance, the unofficial fork played on the [[hack36.org web terminal|#hack36-org-web-terminal]], which takes some of NetHack 5.0's changes back toward NetHack 3.6.7. It has the same dark interface, animations, effects, sound effects, level ambience, and menu music, in the GPU-drawn SDL window on Windows and Linux and in the restyled Windows tiles interface. Its saved games are kept apart from those of other NetHack builds. The Linux build is untested.
 
@@ -224,7 +237,7 @@ A fork of vanilla NetHack 5.0 ✅ that keeps the rules and saves unchanged and a
 
 ### NetHack Tiles Client
 
-🧪 **Experiment** · Free · 🔇
+🧪 **Experiment** · Free · 🔇 · 🧩
 
 A desktop client that connects to the NAO and Hardfought public servers and draws the game with tiles instead of text. It comes with tile sets only for vanilla NetHack 5.0 ✅ and 3.6.7 🕰️, so NetHack 3.4.3 and the variants on those servers are shown as text. Tiles need `OPTIONS=vt_tiledata` and `OPTIONS=windowtype:tty` in the options file on the server.
 
@@ -232,7 +245,7 @@ A desktop client that connects to the NAO and Hardfought public servers and draw
 
 ### NetHackJP
 
-🧪 **Experiment** · Free · 🔇
+🧪 **Experiment** · Free · 🔇 · 🧩
 
 An unofficial Japanese translation of NetHack 5.0 ✅, with a graphical interface on Windows and Qt and X11 interfaces on Linux.
 
@@ -240,7 +253,7 @@ An unofficial Japanese translation of NetHack 5.0 ✅, with a graphical interfac
 
 ### xNetHack
 
-🟢 **In active development** · Free · 🔇
+🟢 **In active development** · Free · 🔇 · 🧩
 
 A NetHack variant that refines and expands the vanilla game. The Windows download includes a graphical version with tiles.
 
@@ -252,7 +265,7 @@ A NetHack variant that refines and expands the vanilla game. The Windows downloa
 
 ### BlissHack (web version)
 
-🧪 **Experiment** · Free · 🔇 · ⚠️
+🧪 **Experiment** · Free · 🔇 · 🧩 · ⚠️
 
 The browser version of [[BlissHack|#blisshack]]. It plays vanilla NetHack 5.0 ✅ with tiles, and there is nothing to install. On a phone, you move by tapping the map and give commands from its action bar. Saves are kept in the browser, and a save can be exported to a file and imported again.
 
@@ -260,7 +273,7 @@ The browser version of [[BlissHack|#blisshack]]. It plays vanilla NetHack 5.0 �
 
 ### hack36.org web terminal
 
-🧪 **Experiment** · Free · 🔇 · 🖥️
+🧪 **Experiment** · Free · 🔇 · 🧩 · 🖥️
 
 Browser play on the hack36.org public server, which hosts one game: NetHack 5.0 Rebalance, an unofficial fork of vanilla NetHack 5.0 made for playtesting. It takes some of 5.0's changes back toward NetHack 3.6.7: for example, wands of wishing start with 1 to 3 charges, HP regeneration, sacrifice gifts, and potion odds work as in 3.6.7, and special levels are never flipped. The game is shown with tiles or in ASCII. It is a terminal played with a keyboard, with no touch controls. Requires a free account. The server has its own leaderboard, public dump logs and game recordings, and lets anyone watch games in progress. The same games can be played over SSH, or with tiles in a desktop app for Windows and Linux, a C++ port of the [[NetHack Tiles Client|#nethack-tiles-client]], by adding hack36.org as a server.
 
@@ -268,7 +281,7 @@ Browser play on the hack36.org public server, which hosts one game: NetHack 5.0 
 
 ### Hardfought web terminal
 
-🟢 **In active development** · Free · 🔇 · 🖥️
+🟢 **In active development** · Free · 🔇 · 🧩 · 🖥️
 
 Browser play on the Hardfought public servers in North America, Europe, and Australia, with vanilla NetHack 5.0 ✅ and many variants. Tile sets are offered for vanilla NetHack 5.0 and for EvilHack, SpliceHack, TNNT, UnNetHack, and xNetHack, when `OPTIONS=vt_tiledata` is set in the options file. The servers also host the older vanilla versions 3.6 and 3.4.3 and other variants, such as GnollHack, but the web terminal shows them as text only. It is a terminal played with a keyboard, with no touch controls. Requires a free account.
 
@@ -276,7 +289,7 @@ Browser play on the Hardfought public servers in North America, Europe, and Aust
 
 ### NAO web terminal
 
-🟢 **In active development** · Free · 🔇 · 🖥️
+🟢 **In active development** · Free · 🔇 · 🧩 · 🖥️
 
 Browser play on the nethack.alt.org (NAO) public server, with vanilla NetHack 5.0 ✅ and 3.6 🕰️ and a choice of tile sets. It is a terminal played with a keyboard, with no touch controls. Requires a free account.
 
@@ -284,23 +297,23 @@ Browser play on the nethack.alt.org (NAO) public server, with vanilla NetHack 5.
 
 ### neohack
 
-🧪 **Experiment** · Free · 🔇 · ⌨️ ☁️
+🧪 **Experiment** · Free · 🔇 · 🎨 · ⌨️ ☁️
 
-Vanilla NetHack 5.0 ✅ in the web browser, drawn with animated pixel-art sprites, with a switch to classic NetHack symbols and touch controls for phones, which include an on-screen keypad for moving. It adds a few helpers that vanilla NetHack does not have, such as auto-explore and clicking a square to walk there, and AI agents and player-written bots can play it too. After one visit with a connection, it can be played offline, in the browser or installed as a web app. Saves are kept in the browser, and the game can also keep a copy on its server. In alpha.
+Vanilla NetHack 5.0 ✅ in the web browser, drawn with animated pixel-art sprites, with a switch to classic NetHack symbols and touch controls for phones, which include an on-screen keypad for moving. The dungeon, monsters, and items are the project's own pixel art, and the hero characters come from LimeZu's Modern Interiors asset pack. It adds a few helpers that vanilla NetHack does not have, such as auto-explore and clicking a square to walk there, and AI agents and player-written bots can play it too. After one visit with a connection, it can be played offline, in the browser or installed as a web app. Saves are kept in the browser, and the game can also keep a copy on its server. In alpha.
 
 - [neohack.dev](https://neohack.dev/): Desktop and mobile web browsers
 
 ### NetHack 3D (web version)
 
-⭐ 🟢 **In active development** · Free · 🔇 · ⚠️
+⭐ 🟢 **In active development** · Free · 🔇 · 🧩 ⚖️ · ⚠️
 
-The browser version of [[NetHack 3D|#nethack-3d]]. It plays vanilla NetHack 5.0 ✅, NetHack 3.6.7 🕰️, or SLASH'EM in 3D without installing anything. On a phone or tablet, you move by tapping or swiping the map and give commands from a bar of buttons and an action menu. Saves are kept in the browser, and the save settings can export each save to a file and import it again.
+The browser version of [[NetHack 3D|#nethack-3d]]. It plays vanilla NetHack 5.0 ✅, NetHack 3.6.7 🕰️, or SLASH'EM in 3D without installing anything. On a phone or tablet, you move by tapping or swiping the map and give commands from a bar of buttons and an action menu. Saves are kept in the browser, and the save settings can export each save to a file and import it again. ⚖️ is for Nevanda, the tile set that NetHack 3.6.7 starts with, while NetHack 5.0 starts with PixelHack; see [[Tile Sets Shared by Several Projects|#tile-sets-shared-by-several-projects]].
 
 - [NetHack 3D](https://jamesiv4.github.io/nethack-3d/): Desktop and mobile web browsers
 
 ### NetHack Animated (web version)
 
-🧪 **Experiment** · Free · 🔇 · ⌨️ ⚠️
+🧪 **Experiment** · Free · 🔇 · 🤖 · ⌨️ ⚠️
 
 The browser version of [[NetHack Animated|#nethack-animated]]. It plays vanilla NetHack 3.6.7 🕰️ on its itch.io page, with nothing to install. On a phone, touching the screen brings up an on-screen gamepad, with a direction pad on the left and the controller's buttons on the right. Saves, bones files, and high scores are kept in the browser.
 
@@ -308,32 +321,32 @@ The browser version of [[NetHack Animated|#nethack-animated]]. It plays vanilla 
 
 ### NetHack Browser Edition
 
-🟡 Maintained · Free · 🔇 · ☁️
+🟡 Maintained · Free · 🔇 · ⚖️ 🧩 · ☁️
 
-Vanilla NetHack 3.6.7 🕰️ in the web browser, with several tile sets and a text mode. It has a few sound effects but no music. The site is made for desktop play and calls its mobile version a limited preview, but a phone can play it by touch: You move by tapping the map and give commands from a drawer of buttons. Saves are kept in the browser unless you sign in with a Google account to use cloud saves, and a save can be exported to a file.
+Vanilla NetHack 3.6.7 🕰️ in the web browser, with several tile sets and a text mode. It has a few sound effects but no music. The site is made for desktop play and calls its mobile version a limited preview, but a phone can play it by touch: You move by tapping the map and give commands from a drawer of buttons. Saves are kept in the browser unless you sign in with a Google account to use cloud saves, and a save can be exported to a file. ⚖️ is for Nevanda, the tile set it starts with; see [[Tile Sets Shared by Several Projects|#tile-sets-shared-by-several-projects]].
 
 - [roguelike.run](https://roguelike.run/): Desktop and mobile web browsers
 
 ### nethack.app
 
-🧪 **Experiment** · Free · 🔇 · 🖥️ ☁️
+🧪 **Experiment** · Free · 🔇 · 🎨 🧩 · 🖥️ ☁️
 
-An unofficial web port of vanilla NetHack 5.0 ✅ with the layout of NetHack Cocoa, hit and kill animations, and a choice of painted 64-pixel tiles, the classic tiles, or ASCII. It is made for a keyboard and a large screen, and phones are not supported. Touch play on a tablet held sideways is being worked on but is still unfinished. The game runs in the browser in both of its modes. The offline mode works without a connection once loaded and keeps its games only in the browser, with no backup. The online mode keeps each game on its server as you play, so a closed tab or a lost connection loses nothing. It can be played without an account; signing in, with Google or an email address, lets you continue your games on any device and choose a handle for the public high scores. Each finished online game gets a public page with its replay, and the site has player profiles and a board of who first earned each achievement. Watching games live and bones files are not available online yet.
+An unofficial web port of vanilla NetHack 5.0 ✅ with the layout of NetHack Cocoa, hit and kill animations, and a choice of Kevin Tam's painted 64-pixel tiles from NetHack Cocoa, the classic tiles, the Geoduck tiles, or ASCII. It is made for a keyboard and a large screen, and phones are not supported. Touch play on a tablet held sideways is being worked on but is still unfinished. The game runs in the browser in both of its modes. The offline mode works without a connection once loaded and keeps its games only in the browser, with no backup. The online mode keeps each game on its server as you play, so a closed tab or a lost connection loses nothing. It can be played without an account; signing in, with Google or an email address, lets you continue your games on any device and choose a handle for the public high scores. Each finished online game gets a public page with its replay, and the site has player profiles and a board of who first earned each achievement. Watching games live and bones files are not available online yet.
 
 - [nethack.app (online)](https://nethack.app/online/): Desktop web browsers
 - [nethack.app (offline)](https://nethack.app/offline/): Desktop web browsers
 
 ### VectHack
 
-🧪 **Experiment** · Free · 🔇 · 🖥️ ⚠️
+🧪 **Experiment** · Free · 🔇 · 🎨 · 🖥️ ⚠️
 
-Vanilla NetHack 5.0 ✅ in the web browser, drawn as glowing arcade vector graphics: monsters are rotating letterforms and dungeons are wireframe geometry, seen through an orbital or a first-person camera. The same site also plays Angband, Larn, and Moria. It is played with a keyboard and has no touch controls, so on a phone or tablet it can only show the game playing itself. Saves are kept in the browser, one per game, and the Saves button downloads a copy.
+Vanilla NetHack 5.0 ✅ in the web browser, drawn as glowing arcade vector graphics: monsters are rotating letterforms and dungeons are wireframe geometry, seen through an orbital or a first-person camera. The graphics and their stroke font were made for the project by its developer, Eric Mulvihill. The same site also plays Angband, Larn, and Moria. It is played with a keyboard and has no touch controls, so on a phone or tablet it can only show the game playing itself. Saves are kept in the browser, one per game, and the Saves button downloads a copy.
 
 - [vecthack.net](https://vecthack.net/): Desktop web browsers
 
 ### WebHack
 
-🧪 **Experiment** · Free · 🔇 · 🖥️
+🧪 **Experiment** · Free · 🔇 · ❔ · 🖥️
 
 A browser interface for vanilla NetHack 5.0 ✅ that reinterprets the classic ASCII art in first-person 3D. It is played with a keyboard, with no touch controls. The games run on its own server, which keeps a global high score ladder. In open beta.
 
@@ -349,6 +362,62 @@ The [NetHack Scoreboard](https://nethackscoreboard.org/) is the NetHack communit
 - **NetHack Tiles Client:** The games run on the NAO and Hardfought servers, so they count the same as games in their web terminals.
 
 The other projects on this page, including NetHack 3D, VoxHack, DartHack, and the official NetHack 5.0 download, keep their games on your own device, and neither site counts them. WebHack, the hack36.org web terminal, and the online mode of nethack.app keep their games on their own servers, with high score lists that the NetHack Scoreboard does not read, and neohack keeps its own public ledger of games, which neither site reads. EvilHack and xNetHack games count only when played on Hardfought, not in their Windows downloads.
+
+## 🎨 Artwork and Credits
+
+Most projects on this list show NetHack with tile sets that already existed, and a few have graphics that were made for them. The table says where each project's graphics come from and who made them, as the project's own pages state it. The icons are defined under Art in [[Icons Used on This Page|#icons-used-on-this-page]].
+
+| Port or Variant | Art | Graphics | Made By | Notes |
+| :-- | :-: | :-- | :-- | :-- |
+| [[Amphitere|#amphitere]] | 🧩 ⚖️ | The stock NetHack tiles by default. Absurd, Chozo, DawnHack, Geoduck, and Nevanda can be selected, or a tile sheet of your own. | John Shaw (Absurd), James Hogwood (Chozo), Andrew Rios (DawnHack), Robert M. Cook (Geoduck), and Nevanda (Nevanda) | ⚖️ is for Nevanda, one of the tile sets you can select. |
+| [[BlissHack|#blisshack]] | 🧩 | The official NetHack tiles. | Not credited | |
+| [[DartHack|#darthack]] | 🧩 ⚖️ | PixelHack by default. The stock tiles, Abigaba, Kevin Tam's painted tiles, Nevanda, and ZeldHack can be selected, or a tile sheet of your own. | samuel (Scunah) for PixelHack, the NetHack DevTeam, Abigaba, Kevin Tam, Nevanda, and LSpixel (ZeldHack) | ⚖️ is for Nevanda and ZeldHack, two of the tile sets you can select. |
+| [[EvilHack|#evilhack]] | 🧩 | The stock NetHack tiles, with tiles added for EvilHack's own monsters and items. The Absurdly Evil tile set is a separate download. | k21971 and other contributors for the added tiles, and lemrent for Absurdly Evil | |
+| [[GnollHack|#gnollhack]] | 🎨 | Hand-drawn tiles and animations made for the game. | The GnollHack art team; see [[Credits]] | |
+| [[hack36.org web terminal|#hack36-org-web-terminal]] | 🧩 | The stock 16-pixel NetHack tiles. | Credited as tile art from NetHack | |
+| [[Hardfought web terminal|#hardfought-web-terminal]] | 🧩 | Tile sets for NetHack 5.0 and for EvilHack, SpliceHack, TNNT, UnNetHack, and xNetHack. | Not credited | It starts in text, so 🧩 is for the tile sets you can select. |
+| [[iNethack2|#inethack2]] | 🧩 ⚖️ | Nine tile sets, among them DawnHack in several versions, DuskHack, NetHack Modern, Nevanda, PixelHack, and Tiles32. Its App Store page does not say which one it starts with. | DragonDePlatino for DawnHack; the others are not credited on its App Store page | ⚖️ is for Nevanda, one of its tile sets. |
+| [[NAO web terminal|#nao-web-terminal]] | 🧩 | The stock tiles of NetHack 3.6.7 and 5.0, DawnHack, Geoduck, Nextstep, and Tower Hufham's NetHack Modern tile set. | Not credited | It starts in text, so 🧩 is for the tile sets you can select. |
+| [[neohack|#neohack]] | 🎨 | Pixel art made for the project: the dungeon, monsters, and items. The hero characters come from LimeZu's Modern Interiors asset pack. | The neohack project, and LimeZu for the hero characters | Most of what you see was made for the project, so it is marked 🎨. The hero sprites are from an asset pack that was not made for NetHack. |
+| [[NetHack 3D|#nethack-3d]] | 🧩 ⚖️ | A 3D scene built from tile sets. NetHack 5.0 starts with PixelHack, NetHack 3.6.7 with Nevanda, and SLASH'EM with Absurd. Depending on the game, Abigaba, Absurdly Evil, DawnHack, DuskHack, Geoduck, NetHack Modern, RZTiles, the stock tiles, and Vulture's isometric art can be selected. | clownmilk23 for DuskHack and Robert M. Cook for Geoduck; the others are not credited | ⚖️ is for Nevanda, which NetHack 3.6.7 starts with and which can be selected for NetHack 5.0. |
+| [[NetHack 5.0 (official)|#nethack-5-0-official]] | 🎨 | The stock 16-pixel NetHack tiles, which are the game's own artwork. | Warwick Allison for the original tiles, and the NetHack DevTeam | |
+| [[NetHack Android|#nethack-android]] | 🧩 ⚖️ | The stock tiles, Geoduck, and Nevanda, or a tile sheet of your own. | Not credited | It starts in ASCII, so the icons are for the tile sets you can select. ⚖️ is for Nevanda. |
+| [[NetHack Animated|#nethack-animated]] | 🤖 | Animated cartoon graphics made for the game. | Design and direction by Ishmokin | Its itch.io page discloses the graphics as AI-assisted. |
+| [[NetHack Browser Edition|#nethack-browser-edition]] | ⚖️ 🧩 | Nevanda by default. The stock tiles, DawnHack, and PixelHack can be selected. | Nevanda, the NetHack DevTeam, dragondeplatino (DawnHack), and Samuel (PixelHack) | ⚖️ is for Nevanda, the tile set it starts with. 🧩 is for the other three, which you can switch to. |
+| [[NetHack Cocoa|#nethack-cocoa]] | 🎨 🧩 | A painted tile set made for the app, in 128-pixel size by default and also in 64. The classic tiles can be selected. | Kevin Tam for the painted tiles | 🧩 is for the classic tiles, which you can switch to. |
+| [[NetHack Modern|#nethack-modern]] | 🧩 | The stock NetHack 5.0 tiles, with effects drawn by the game's own code. | The NetHack DevTeam for the tiles | Its splash image is AI-generated, by the project's own credits, and is not part of the game's graphics. |
+| [[NetHack Modern Rebalance|#nethack-modern-rebalance]] | 🧩 | The same as in [[NetHack Modern|#nethack-modern]]. | The NetHack DevTeam for the tiles | The same splash image as NetHack Modern. |
+| [[NetHack Tiles Client|#nethack-tiles-client]] | 🧩 | The stock 16-pixel tiles of NetHack 3.6.7 and 5.0. | Credited as tile art from NetHack | |
+| [[nethack.app|#nethack-app]] | 🎨 🧩 | Kevin Tam's painted 64-pixel tiles from NetHack Cocoa by default. The classic tiles and Geoduck can be selected, or a tile sheet of your own. | Kevin Tam, who also made the port, and Robert M. Cook for Geoduck | 🎨 because the painted tiles are by the port's own developer. 🧩 is for the classic tiles and Geoduck. |
+| [[NetHackJP|#nethackjp]] | 🧩 | The stock NetHack tiles. | Not credited | |
+| [[VectHack|#vecthack]] | 🎨 | Vector graphics and a stroke font drawn by the project's own code. | Eric Mulvihill | |
+| [[VoxHack|#voxhack]] | 🧩 | NetHack's tiles for monsters, items, and the map, shown as sprites in a voxel world. The wall textures, buttons, and effects were made for the project, on top of the Luanti engine's base textures. | The NetHack DevTeam for the tiles, VoxHack's author for the project's own textures, and Luanti for the base textures | |
+| [[WebHack|#webhack]] | ❔ | NetHack's ASCII characters shown in first-person 3D. | Not stated | The site does not say who made its 3D look or how. |
+| [[xNetHack|#xnethack]] | 🧩 | The stock NetHack tiles, with tiles added for xNetHack's new and changed monsters. | copperwater for the added tiles | |
+| [[ZeldHack for NetHack|#zeldhack-for-nethack]] | ⚖️ | The ZeldHack tile set, in 32-pixel size. | LSpixel, with some tiles from clownmilk23's DuskHack | By its author's account, the tiles were selected from more than 250 NES game tile sets and mostly reworked. No license is stated. |
+
+### Tile Sets Shared by Several Projects
+
+A project that offers one of these tile sets carries the set's icon after its own, or as its first icon when the game starts with that set. Each maker is credited here once.
+
+| Tile Set | Art | Made By | Origin and License |
+| :-- | :-: | :-- | :-- |
+| **Stock NetHack tiles** | 🧩 | Warwick Allison for the original tiles, and the NetHack DevTeam | Part of NetHack, also called the default, classic, or vanilla tiles. NetHack General Public License. |
+| **Abigaba**, also called Chozo | 🧩 | James Hogwood | Drawn for NetHack and SLASH'EM. No license stated. |
+| **Absurd** | 🧩 | John Shaw | Drawn for NetHack. No license stated. |
+| **Absurdly Evil** | 🧩 | lemrent | A 64-pixel tile set for EvilHack. No license stated. |
+| **DawnHack** | 🧩 | DragonDePlatino | Drawn for NetHack with the DawnBringer palette. Creative Commons Attribution 3.0. |
+| **DuskHack** | 🧩 | clownmilk23 | Based on a tile set that DragonDePlatino left unfinished, as NetHack 3D's credits describe it. No license stated. |
+| **Geoduck** | 🧩 | Robert M. Cook | Drawn for NetHack. Its maker allows reposting with credit. |
+| **Kevin Tam's painted tiles** | 🧩 | Kevin Tam | Painted for NetHack Cocoa and derived from the NetHack tiles. NetHack General Public License. In Kevin Tam's own projects, they count as original artwork. |
+| **NetHack Modern** (the tile set) | 🧩 | Tower Hufham | Made for NetHack with icons from game-icons.net. No license stated. It is not related to the [[NetHack Modern|#nethack-modern]] project. |
+| **Nevanda** | ⚖️ | Nevanda | Put together from sprites found on the internet, by its maker's account. No license stated. |
+| **PixelHack** | 🧩 | Samuel, as the projects that include it credit the maker; its own blog names no one | Drawn for NetHack since 2009. No license stated. |
+| **ZeldHack** | ⚖️ | LSpixel | Selected from more than 250 NES game tile sets and mostly reworked, by its author's account, with some tiles from DuskHack. No license stated. |
+
+Nextstep, RZTiles, and Tiles32 are not in the table, because no page by their makers was found.
+
+> ℹ️ **Note:** Several projects on this page carry ⚖️ only because they include the Nevanda or ZeldHack tile set. Nevanda's maker describes the set as put together from sprites found on the internet, and ZeldHack's author describes selecting and reworking tiles from NES games; neither page states a license. The projects that offer these sets did not take that art from anywhere themselves, and each of them also lets you select the stock NetHack tiles or another tile set.
 
 ## 🏆 Most Developed Interfaces
 
@@ -378,6 +447,7 @@ The port lists below are ordered as follows:
 - 🌍 marks a browser version with nothing to install.
 - 🖥️ marks a browser version that needs a desktop computer (no touch support).
 - 🎵 marks a project with both sound effects and music.
+- 🎨 marks a project whose graphics were made for it; see [[Artwork and Credits|#artwork-and-credits]].
 - ☁️ marks a browser version whose saves can be lost, but which can also keep your games on its server.
 
 A project carries the same signs in every list it appears in, except for the signs that matter only on some devices: 📱 appears only in the Mac list, and ⌨️ only in the lists for phones, tablets, and mobile web browsers. Projects are ordered by 📱 and ⌨️ only in the lists that show these signs. In the lists for one version of vanilla NetHack, a project that plays several versions shows only the sign for that version. In the offline list, a browser version marked ☁️ elsewhere is marked ⚠️ instead, because its server cannot keep games played offline.
@@ -386,12 +456,12 @@ A project carries the same signs in every list it appears in, except for the sig
 
 **iPhone or iPad**
 
-1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵
+1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵 🎨
 2. [[iNethack2|#inethack2]] ⚡ 🕰️ ⌨️
 
 **Android phone or tablet**
 
-1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵
+1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵 🎨
 2. [[NetHack 3D|#nethack-3d]] ⭐ ✅ 🕰️
 3. [[Amphitere|#amphitere]] ✅ 🕰️
 4. [[DartHack|#darthack]] ⚡ ✅ ⌨️
@@ -399,9 +469,9 @@ A project carries the same signs in every list it appears in, except for the sig
 
 **Mac**
 
-1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵
+1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵 🎨
 2. [[NetHack 3D|#nethack-3d]] (also Intel Macs) ⭐ ✅ 🕰️
-3. [[NetHack Cocoa|#nethack-cocoa]] (also Intel Macs) ✅
+3. [[NetHack Cocoa|#nethack-cocoa]] (also Intel Macs) ✅ 🎨
 4. [[BlissHack|#blisshack]] ✅
 5. [[NetHack Tiles Client|#nethack-tiles-client]] (also Intel Macs) ✅ 🕰️
 6. [[iNethack2|#inethack2]] ⚡ 🕰️ 📱
@@ -410,12 +480,12 @@ All of these run on Macs with Apple silicon. Only the projects noted as "also In
 
 **Windows PC**
 
-1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵
+1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵 🎨
 2. [[NetHack 3D|#nethack-3d]] ⭐ ✅ 🕰️
 3. [[EvilHack|#evilhack]]
-4. [[NetHack 5.0 (official)|#nethack-5-0-official]] ✅
+4. [[NetHack 5.0 (official)|#nethack-5-0-official]] ✅ 🎨
 5. [[xNetHack|#xnethack]]
-6. [[ZeldHack for NetHack|#zeldhack-for-nethack]] 🕰️ 🎵
+6. [[ZeldHack for NetHack|#zeldhack-for-nethack]] ✅ 🕰️ 🎵
 7. [[BlissHack|#blisshack]] ✅
 8. [[NetHack Animated|#nethack-animated]] 🕰️
 9. [[NetHack Modern|#nethack-modern]] ✅ 🎵
@@ -426,7 +496,7 @@ All of these run on Macs with Apple silicon. Only the projects noted as "also In
 
 **Linux PC**
 
-1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵
+1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵 🎨
 2. [[NetHack 3D|#nethack-3d]] ⭐ ✅ 🕰️
 3. [[NetHack Modern|#nethack-modern]] ✅ 🎵
 4. [[NetHack Modern Rebalance|#nethack-modern-rebalance]] 🎵
@@ -435,7 +505,7 @@ All of these run on Macs with Apple silicon. Only the projects noted as "also In
 
 **Steam Deck**
 
-1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵
+1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵 🎨
 2. [[NetHack 3D|#nethack-3d]] ⭐ ✅ 🕰️
 
 **Desktop web browser**
@@ -444,18 +514,18 @@ All of these run on Macs with Apple silicon. Only the projects noted as "also In
 2. [[NAO web terminal|#nao-web-terminal]] ✅ 🕰️ 🌍 🖥️
 3. [[NetHack Browser Edition|#nethack-browser-edition]] 🕰️ 🌍 ☁️
 4. [[hack36.org web terminal|#hack36-org-web-terminal]] 🌍 🖥️
-5. [[neohack|#neohack]] ✅ 🌍 ☁️
-6. [[nethack.app|#nethack-app]] ✅ 🌍 🖥️ ☁️
+5. [[neohack|#neohack]] ✅ 🌍 🎨 ☁️
+6. [[nethack.app|#nethack-app]] ✅ 🌍 🖥️ 🎨 ☁️
 7. [[WebHack|#webhack]] ✅ 🌍 🖥️
 8. [[NetHack 3D (web version)|#nethack-3d-web-version]] ⭐ ✅ 🕰️ 🌍 ⚠️
 9. [[BlissHack (web version)|#blisshack-web-version]] ✅ 🌍 ⚠️
 10. [[NetHack Animated (web version)|#nethack-animated-web-version]] 🕰️ 🌍 ⚠️
-11. [[VectHack|#vecthack]] ✅ 🌍 🖥️ ⚠️
+11. [[VectHack|#vecthack]] ✅ 🌍 🖥️ 🎨 ⚠️
 
 **Mobile web browser**
 
 1. [[NetHack Browser Edition|#nethack-browser-edition]] 🕰️ 🌍 ☁️
-2. [[neohack|#neohack]] ✅ 🌍 ⌨️ ☁️
+2. [[neohack|#neohack]] ✅ 🌍 🎨 ⌨️ ☁️
 3. [[NetHack 3D (web version)|#nethack-3d-web-version]] ⭐ ✅ 🕰️ 🌍 ⚠️
 4. [[BlissHack (web version)|#blisshack-web-version]] ✅ 🌍 ⚠️
 5. [[NetHack Animated (web version)|#nethack-animated-web-version]] 🕰️ 🌍 ⌨️ ⚠️
@@ -467,18 +537,19 @@ All of these run on Macs with Apple silicon. Only the projects noted as "also In
 1. [[NetHack 3D|#nethack-3d]] ⭐ ✅
 2. [[Hardfought web terminal|#hardfought-web-terminal]] ✅ 🌍 🖥️
 3. [[NAO web terminal|#nao-web-terminal]] ✅ 🌍 🖥️
-4. [[NetHack 5.0 (official)|#nethack-5-0-official]] ✅
-5. [[NetHack Cocoa|#nethack-cocoa]] ✅
-6. [[Amphitere|#amphitere]] ✅
-7. [[BlissHack|#blisshack]] ✅
-8. [[DartHack|#darthack]] ⚡ ✅
-9. [[neohack|#neohack]] ✅ 🌍 ☁️
-10. [[NetHack Modern|#nethack-modern]] ✅ 🎵
-11. [[NetHack Tiles Client|#nethack-tiles-client]] ✅
-12. [[nethack.app|#nethack-app]] ✅ 🌍 🖥️ ☁️
-13. [[WebHack|#webhack]] ✅ 🌍 🖥️
-14. [[NetHack Android|#nethack-android]] ✅ ⚠️
-15. [[VectHack|#vecthack]] ✅ 🌍 🖥️ ⚠️
+4. [[NetHack 5.0 (official)|#nethack-5-0-official]] ✅ 🎨
+5. [[NetHack Cocoa|#nethack-cocoa]] ✅ 🎨
+6. [[ZeldHack for NetHack|#zeldhack-for-nethack]] ✅ 🎵
+7. [[Amphitere|#amphitere]] ✅
+8. [[BlissHack|#blisshack]] ✅
+9. [[DartHack|#darthack]] ⚡ ✅
+10. [[neohack|#neohack]] ✅ 🌍 🎨 ☁️
+11. [[NetHack Modern|#nethack-modern]] ✅ 🎵
+12. [[NetHack Tiles Client|#nethack-tiles-client]] ✅
+13. [[nethack.app|#nethack-app]] ✅ 🌍 🖥️ 🎨 ☁️
+14. [[WebHack|#webhack]] ✅ 🌍 🖥️
+15. [[NetHack Android|#nethack-android]] ✅ ⚠️
+16. [[VectHack|#vecthack]] ✅ 🌍 🖥️ 🎨 ⚠️
 
 **An older version of vanilla NetHack**
 
@@ -496,7 +567,7 @@ The [[Hardfought web terminal|#hardfought-web-terminal]] also hosts NetHack 3.6 
 
 **A NetHack variant**
 
-1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵
+1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵 🎨
 2. [[NetHack 3D|#nethack-3d]] (SLASH'EM) ⭐
 3. [[EvilHack|#evilhack]]
 4. [[Hardfought web terminal|#hardfought-web-terminal]] (EvilHack, SpliceHack, TNNT, UnNetHack, and xNetHack with tiles) 🌍 🖥️
@@ -513,18 +584,29 @@ The [[Hardfought web terminal|#hardfought-web-terminal]] also hosts NetHack 3.6 
 
 **Both music and sound effects**
 
-1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵
-2. [[ZeldHack for NetHack|#zeldhack-for-nethack]] 🕰️ 🎵
+1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵 🎨
+2. [[ZeldHack for NetHack|#zeldhack-for-nethack]] ✅ 🕰️ 🎵
 3. [[NetHack Modern|#nethack-modern]] ✅ 🎵
 4. [[NetHack Modern Rebalance|#nethack-modern-rebalance]] 🎵
 5. [[VoxHack|#voxhack]] 🕰️ 🎵
+
+**Original artwork**
+
+1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵 🎨
+2. [[NetHack 5.0 (official)|#nethack-5-0-official]] ✅ 🎨
+3. [[NetHack Cocoa|#nethack-cocoa]] ✅ 🎨
+4. [[neohack|#neohack]] ✅ 🌍 🎨 ☁️
+5. [[nethack.app|#nethack-app]] ✅ 🌍 🖥️ 🎨 ☁️
+6. [[VectHack|#vecthack]] ✅ 🌍 🖥️ 🎨 ⚠️
+
+These projects start with graphics that were made for them; [[Artwork and Credits|#artwork-and-credits]] names the makers.
 
 **Virtual reality or first-person 3D**
 
 1. [[NetHack 3D|#nethack-3d]] (virtual reality on Meta Quest) ⭐ ✅ 🕰️
 2. [[VoxHack|#voxhack]] 🕰️ 🎵
 3. [[WebHack|#webhack]] ✅ 🌍 🖥️
-4. [[VectHack|#vecthack]] ✅ 🌍 🖥️ ⚠️
+4. [[VectHack|#vecthack]] ✅ 🌍 🖥️ 🎨 ⚠️
 
 ### Online Play
 
@@ -538,7 +620,7 @@ Only servers whose games the [NetHack Scoreboard](https://nethackscoreboard.org/
 
 **Competing on the NetHack Scoreboard or in Junethack**
 
-1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵
+1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵 🎨
 2. [[Hardfought web terminal|#hardfought-web-terminal]] ✅ 🌍 🖥️
 3. [[NAO web terminal|#nao-web-terminal]] ✅ 🕰️ 🌍 🖥️
 4. [[NetHack Tiles Client|#nethack-tiles-client]] ✅ 🕰️
@@ -547,14 +629,14 @@ Only servers whose games the [NetHack Scoreboard](https://nethackscoreboard.org/
 
 **Playing without an internet connection**
 
-1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵
+1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵 🎨
 2. [[NetHack 3D|#nethack-3d]] ⭐ ✅ 🕰️
 3. [[EvilHack|#evilhack]]
 4. [[iNethack2|#inethack2]] ⚡ 🕰️
-5. [[NetHack 5.0 (official)|#nethack-5-0-official]] ✅
-6. [[NetHack Cocoa|#nethack-cocoa]] ✅
+5. [[NetHack 5.0 (official)|#nethack-5-0-official]] ✅ 🎨
+6. [[NetHack Cocoa|#nethack-cocoa]] ✅ 🎨
 7. [[xNetHack|#xnethack]]
-8. [[ZeldHack for NetHack|#zeldhack-for-nethack]] 🕰️ 🎵
+8. [[ZeldHack for NetHack|#zeldhack-for-nethack]] ✅ 🕰️ 🎵
 9. [[Amphitere|#amphitere]] ✅ 🕰️
 10. [[BlissHack|#blisshack]] ✅
 11. [[DartHack|#darthack]] ⚡ ✅
@@ -564,8 +646,8 @@ Only servers whose games the [NetHack Scoreboard](https://nethackscoreboard.org/
 15. [[NetHackJP|#nethackjp]] ✅
 16. [[VoxHack|#voxhack]] 🕰️ 🎵
 17. [[NetHack Android|#nethack-android]] ✅ ⚠️
-18. [[neohack|#neohack]] (after one visit online) ✅ 🌍 ⚠️
-19. [[nethack.app|#nethack-app]] (offline mode) ✅ 🌍 🖥️ ⚠️
+18. [[neohack|#neohack]] (after one visit online) ✅ 🌍 🎨 ⚠️
+19. [[nethack.app|#nethack-app]] (offline mode) ✅ 🌍 🖥️ 🎨 ⚠️
 
 Every installable version plays without a connection except the [[NetHack Tiles Client|#nethack-tiles-client]], which plays on the public servers. Of the browser versions, only neohack and the offline mode of nethack.app work without one, and only after you have opened them once with a connection and let them finish downloading the game into the browser. On an iPhone or iPad, a site added to the Home Screen keeps its own copy, so open it from the Home Screen while you are still online. Played offline, they keep their games only in the browser, so they are marked ⚠️ here: Safari can delete the stored game along with the saves, as explained under [[Play in a Web Browser|#play-in-a-web-browser]].
 

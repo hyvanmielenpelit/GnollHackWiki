@@ -7,8 +7,9 @@ Usage:
 The page defaults to "Graphical NetHack Ports and Variants.md" in the repository
 root, three directories above this file. Each problem is printed on its own line,
 and the exit code is 1 when there is any. The script checks the page's format and
-internal consistency: the entries' first lines, the At a Glance table, and the
-lists in "Which One to Pick?". It cannot check facts about the projects.
+internal consistency: the entries' first lines, the At a Glance table, the
+Artwork and Credits table, and the lists in "Which One to Pick?". It cannot
+check facts about the projects.
 
 The icons are written as escapes so that this file stays ASCII.
 """
@@ -37,10 +38,25 @@ YELLOW = "\U0001f7e1"
 EXPERIMENT = "\U0001f9ea"
 STORE = "\U0001f3ea"
 DOWNLOAD = "\U0001f4be"
+ART_ORIGINAL = "\U0001f3a8"
+ART_AI = "\U0001f916"
+ART_EXISTING = "\U0001f9e9"
+ART_GENERIC = "\U0001f4e6"
+ART_BORROWED = "\u2696"
+ART_UNSTATED = "\u2754"
+INFO = "\u2139"
 
-NEEDS_VS16 = (OLDER, DESKTOP, KEYPAD, CLOUD, WARNING)
-ITEM_ICONS = (STAR, BOLT, CURRENT, OLDER, WEB, DESKTOP, MUSIC, MAC, KEYPAD, CLOUD, WARNING)
+NEEDS_VS16 = (OLDER, DESKTOP, KEYPAD, CLOUD, WARNING, ART_BORROWED)
+ITEM_ICONS = (STAR, BOLT, CURRENT, OLDER, WEB, DESKTOP, MUSIC, ART_ORIGINAL, MAC, KEYPAD, CLOUD,
+              WARNING)
 MARK_ORDER = (MAC, KEYPAD, DESKTOP, CLOUD, WARNING)
+# The first art icon is the default look; the others, in this order, are for the
+# other tile sets a player can select.
+ART_ORDER = (ART_ORIGINAL, ART_AI, ART_EXISTING, ART_GENERIC, ART_BORROWED)
+ART_ICONS = ART_ORDER + (ART_UNSTATED,)
+# An art icon that needs an explanation in the Notes cell even when it stands alone.
+ART_NEEDS_NOTE = (ART_AI, ART_GENERIC, ART_BORROWED, ART_UNSTATED)
+ART_ORDER_TEXT = "\U0001f3a8 \U0001f916 \U0001f9e9 \U0001f4e6 \u2696\ufe0f"
 STATUS_NAMES = {
     GREEN: "**In active development**",
     YELLOW: "Maintained",
@@ -80,6 +96,12 @@ PUBLIC_SERVER_LIST = "Playing on a public server"
 # Holds every installable entry except the clients in the public server list,
 # and the browser entries that say they work without a connection.
 OFFLINE_LIST = "Playing without an internet connection"
+# Holds every project whose first art icon is the original-artwork icon.
+ORIGINAL_ART_LIST = "Original artwork"
+ART_SECTION = "Artwork and Credits"
+TILE_SET_HEADING = "Tile Sets Shared by Several Projects"
+TILE_SET_ANCHOR = "tile-sets-shared-by-several-projects"
+NOTE_CALLOUT = f"> {INFO}{VS16} **Note:**"
 
 LINK = re.compile(r"\[\[([^|\]]+)\|#([^\]]+)\]\]")
 ITEM = re.compile(r"^(\d+)\. \[\[([^|\]]+)\|#([^\]]+)\]\](.*)$")
@@ -123,6 +145,7 @@ class Entry:
         self.bolt = False
         self.status = None
         self.music = False
+        self.art = []
         self.marks = set()
         self.versions = set()
         self.platforms = []
@@ -141,8 +164,8 @@ def parse_entry(e):
         return
     line_no, first = e.first
     fields = first.split(MIDDLE_DOT)
-    if len(fields) not in (3, 4):
-        problem(line_no, f"Entry '{e.name}': the first line needs 3 or 4 fields separated by ' \u00b7 '.")
+    if len(fields) not in (4, 5):
+        problem(line_no, f"Entry '{e.name}': the first line needs 4 or 5 fields separated by ' \u00b7 '.")
         return
     head = re.match(
         rf"^(?:({STAR}) )?(?:({BOLT}) )?({GREEN}|{YELLOW}|{EXPERIMENT}) (.+)$", plain(fields[0])
@@ -159,10 +182,21 @@ def parse_entry(e):
     if audio not in (MUSIC, MUTED):
         problem(line_no, f"Entry '{e.name}': the third field must be the audio icon alone.")
     e.music = audio == MUSIC
-    if len(fields) == 4:
-        marks = plain(fields[3]).split()
+    art = plain(fields[3]).split()
+    if not art or any(a not in ART_ICONS for a in art):
+        problem(line_no, f"Entry '{e.name}': the fourth field must hold one or more art icons and nothing else.")
+    e.art = [a for a in art if a in ART_ICONS]
+    if len(set(e.art)) != len(e.art):
+        problem(line_no, f"Entry '{e.name}': an art icon is repeated.")
+    if ART_UNSTATED in e.art[1:]:
+        problem(line_no, f"Entry '{e.name}': \u2754 can only be the first art icon.")
+    later = [a for a in e.art[1:] if a in ART_ORDER]
+    if later != sorted(later, key=ART_ORDER.index):
+        problem(line_no, f"Entry '{e.name}': the art icons after the first must be in the order {ART_ORDER_TEXT}.")
+    if len(fields) == 5:
+        marks = plain(fields[4]).split()
         if any(m not in MARK_ORDER for m in marks):
-            problem(line_no, f"Entry '{e.name}': the fourth field may hold only marks.")
+            problem(line_no, f"Entry '{e.name}': the fifth field may hold only marks.")
         known = [m for m in marks if m in MARK_ORDER]
         if known != sorted(set(known), key=MARK_ORDER.index):
             problem(line_no, f"Entry '{e.name}': marks must be in the order \U0001f4f1 \u2328\ufe0f \U0001f5a5\ufe0f \u2601\ufe0f \u26a0\ufe0f, once each.")
@@ -183,6 +217,9 @@ def parse_entry(e):
         problem(line_no, f"Entry '{e.name}': \u2601\ufe0f replaces \u26a0\ufe0f; an entry never has both.")
     if e.bolt and e.section != "store":
         problem(line_no, f"Entry '{e.name}': only an Online Stores entry can start with \u26a1.")
+    if ART_BORROWED in e.art[1:] and f"#{TILE_SET_ANCHOR}]]" not in "\n".join(e.body):
+        problem(line_no, f"Entry '{e.name}': a later \u2696\ufe0f needs a sentence in the description that names "
+                         f"the tile set and links #{TILE_SET_ANCHOR}.")
 
 
 def split_row(line):
@@ -191,14 +228,16 @@ def split_row(line):
 
 
 def check_table(rows, entries):
+    """Check the At a Glance rows and return (line number, name, anchor) of each."""
     covered = {}
     names = []
+    linked = []
     for line_no, line in rows:
         cells = split_row(line)
-        if len(cells) != 7:
-            problem(line_no, "At a Glance row must have 7 cells.")
+        if len(cells) != 8:
+            problem(line_no, "At a Glance row must have 8 cells.")
             continue
-        first, game, get_it, status, audio, _price, runs_on = cells
+        first, game, get_it, status, audio, art, _price, runs_on = cells
         m = LINK.match(first)
         if not m:
             problem(line_no, "At a Glance row must start with a link to an entry.")
@@ -209,6 +248,7 @@ def check_table(rows, entries):
         if e is None:
             problem(line_no, f"At a Glance row '{name}' links to a missing entry #{anchor}.")
             continue
+        linked.append((line_no, name, anchor))
         project = [e]
         web_link = re.search(rf"\[\[{WEB}\|#([^\]]+)\]\]", plain(get_it))
         if web_link:
@@ -240,6 +280,11 @@ def check_table(rows, entries):
             problem(line_no, f"At a Glance row '{name}': the Status cell does not match the entry.")
         if (plain(audio) == MUSIC) != e.music:
             problem(line_no, f"At a Glance row '{name}': the Audio cell does not match the entry.")
+        if plain(art).split() != e.art:
+            problem(line_no, f"At a Glance row '{name}': the Art cell does not match the entry's art icons.")
+        for p in project[1:]:
+            if p.art != e.art:
+                problem(p.first[0], f"Entry '{p.name}': its art icons differ from those of '{e.name}', the same project.")
         versions = set().union(*(p.versions for p in project))
         gp = plain(game)
         for v in (CURRENT, OLDER):
@@ -263,6 +308,57 @@ def check_table(rows, entries):
     if names != sorted_names:
         problem(names[0][0] if names else 0, "At a Glance rows are not in alphabetical order: "
                 + ", ".join(n for _, n in sorted_names))
+    return linked
+
+
+def check_art_table(line_no, art_rows, linked, entries):
+    """Check the Artwork and Credits table against the At a Glance rows."""
+    if not art_rows:
+        problem(line_no, f"The {ART_SECTION} table was not found.")
+        return
+    targets = []
+    for row_no, line in art_rows:
+        cells = split_row(line)
+        if len(cells) != 5:
+            problem(row_no, f"{ART_SECTION} row must have 5 cells.")
+            continue
+        first, art, _graphics, _made_by, notes = cells
+        m = LINK.match(first)
+        if not m:
+            problem(row_no, f"{ART_SECTION} row must start with a link to an entry.")
+            continue
+        name, anchor = m.groups()
+        targets.append(anchor)
+        e = entries.get(anchor)
+        if e is None:
+            continue
+        icons = plain(art).split()
+        if icons != e.art:
+            problem(row_no, f"{ART_SECTION} row '{name}': the Art cell does not match the entry's art icons.")
+        if (len(icons) > 1 or any(i in ART_NEEDS_NOTE for i in icons)) and not notes:
+            problem(row_no, f"{ART_SECTION} row '{name}': the Notes cell must say what each icon is for.")
+    want = [a for _, _, a in linked]
+    if targets != want:
+        problem(art_rows[0][0], f"The {ART_SECTION} table must have one row per At a Glance row, in the same order "
+                                "and with the same links: " + ", ".join(n for _, n, _a in linked))
+
+
+def check_tile_set_note(lines):
+    """The tile set table is followed by a note callout before the next heading."""
+    start = next((n for n, line in enumerate(lines)
+                  if re.match(rf"^#{{2,6}} {re.escape(TILE_SET_HEADING)}$", line)), None)
+    if start is None:
+        problem(0, f"The heading '{TILE_SET_HEADING}' was not found.")
+        return
+    table = False
+    for line in lines[start + 1:]:
+        if re.match(r"^#{2,6} ", line):
+            break
+        if line.startswith("|"):
+            table = True
+        elif table and line.startswith(NOTE_CALLOUT):
+            return
+    problem(start + 1, f"'{TILE_SET_HEADING}' needs its table, and a '{NOTE_CALLOUT}' line after it.")
 
 
 def expected_icons(e, title):
@@ -283,6 +379,8 @@ def expected_icons(e, title):
             icons.append(DESKTOP)
     if e.music:
         icons.append(MUSIC)
+    if e.art[:1] == [ART_ORIGINAL]:
+        icons.append(ART_ORIGINAL)
     if MAC in e.marks and title in MAC_LISTS:
         icons.append(MAC)
     if KEYPAD in e.marks and title in TOUCH_LISTS:
@@ -373,6 +471,15 @@ def check_offline(line_no, listed, clients, entries):
         problem(line_no, f"[{OFFLINE_LIST}] lists '{entries[a].name}', which is in the public server list.")
 
 
+def check_original_art(line_no, listed, linked, entries):
+    want = {a for _, _, a in linked if entries[a].art[:1] == [ART_ORIGINAL]}
+    for a in sorted(want - listed):
+        problem(line_no, f"[{ORIGINAL_ART_LIST}] is missing '{entries[a].name}', whose first art icon is \U0001f3a8.")
+    for a in sorted(listed - want):
+        problem(line_no, f"[{ORIGINAL_ART_LIST}] lists '{entries[a].name}'; it holds the entries that the "
+                         "At a Glance rows link to and whose first art icon is \U0001f3a8.")
+
+
 def check_membership(title, line_no, listed, entries):
     if title in DEVICE_LISTS:
         pattern = re.compile(DEVICE_LISTS[title])
@@ -415,6 +522,9 @@ def main():
     entries = {}
     section_entries = {}
     rows = []
+    art_rows = []
+    art_section_line = 0
+    subsection = False
     lists = []
     section = None
     entry = None
@@ -430,7 +540,12 @@ def main():
             list_title = None
             if level == 2:
                 section = section_name(title)
-            elif level == 3 and section in ENTRY_SECTIONS:
+                subsection = False
+                if section == ART_SECTION:
+                    art_section_line = n
+            else:
+                subsection = True
+            if level == 3 and section in ENTRY_SECTIONS:
                 entry = Entry(title, ENTRY_SECTIONS[section], n)
                 if entry.anchor in entries:
                     problem(n, f"Two entries have the anchor #{entry.anchor}.")
@@ -445,6 +560,8 @@ def main():
                 entry.body.append(line)
         if section == "At a Glance" and line.startswith("| [["):
             rows.append((n, line))
+        if section == ART_SECTION and not subsection and line.startswith("| [["):
+            art_rows.append((n, line))
         if section == "Which One to Pick?":
             t = re.match(r"^\*\*(.+)\*\*$", line)
             if t:
@@ -466,11 +583,13 @@ def main():
             problem(es[0].line_no, f"Entries in {sec} are not in alphabetical order: "
                     + ", ".join(sorted(names, key=str.lower)))
 
-    check_table(rows, entries)
+    linked = check_table(rows, entries)
+    check_art_table(art_section_line, art_rows, linked, entries)
+    check_tile_set_note(lines)
 
     titles = {t for _, t, _ in lists}
     required = set(DEVICE_LISTS) | {DESKTOP_WEB_LIST, MOBILE_WEB_LIST, OLDER_LIST, VARIANT_LIST,
-                                    PUBLIC_SERVER_LIST, OFFLINE_LIST}
+                                    PUBLIC_SERVER_LIST, OFFLINE_LIST, ORIGINAL_ART_LIST}
     for t in sorted(required - titles):
         problem(0, f"List '{t}' was not found; update DEVICE_LISTS or the list names in this script.")
     if not any(CURRENT_LIST.match(t) for t in titles):
@@ -487,6 +606,9 @@ def main():
         line_no, listed = listed_by_title[OFFLINE_LIST]
         clients = listed_by_title.get(PUBLIC_SERVER_LIST, (0, set()))[1]
         check_offline(line_no, listed, clients, entries)
+    if ORIGINAL_ART_LIST in listed_by_title:
+        line_no, listed = listed_by_title[ORIGINAL_ART_LIST]
+        check_original_art(line_no, listed, linked, entries)
 
     for n, line in enumerate(lines, 1):
         for m in LINK.finditer(line):
