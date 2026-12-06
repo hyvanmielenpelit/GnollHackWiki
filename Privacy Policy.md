@@ -39,6 +39,8 @@ The following policies refer to the main application policy. They exist for plat
 
 Under the GDPR, you can ask for access to your data, its correction or deletion, a restriction of its use, or a copy of it, and you can object to its processing or withdraw your consent. You can also lodge a complaint with the [Office of the Data Protection Ombudsman](https://tietosuoja.fi/en) in Finland. The full policies above describe these rights and how to use them for each service.
 
+To delete your GnollHack account and the data connected to it, follow the steps on the [[GnollHack Account Deletion]] page, which also lists the data that is deleted and the data that is kept.
+
 ## Contact
 
 For questions about these policies or your data, email us at gnollhack@hyvanmielenpelit.fi.
