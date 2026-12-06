@@ -10,4 +10,4 @@
 
 ## Description
 
-Charms nearby monsters for a duration
+Charms monsters around a chosen location

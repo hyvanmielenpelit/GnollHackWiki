@@ -10,4 +10,4 @@
 
 ## Description
 
-Causes all monsters on the level to flee
+Makes all monsters in view flee

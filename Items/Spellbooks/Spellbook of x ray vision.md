@@ -10,4 +10,4 @@
 
 ## Description
 
-Grants the caster X-ray vision
+Lets the caster see through nearby walls

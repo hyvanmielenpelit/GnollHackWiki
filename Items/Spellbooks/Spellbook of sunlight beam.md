@@ -10,4 +10,4 @@
 
 ## Description
 
-Causes damage to demons, undead, lycanthropes, and light-vulnerable creatures
+Sears the target with sunlight

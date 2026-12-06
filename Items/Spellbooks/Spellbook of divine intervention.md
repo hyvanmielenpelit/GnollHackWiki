@@ -10,4 +10,4 @@
 
 ## Description
 
-The life of the caster will be saved
+Saves the caster's life once

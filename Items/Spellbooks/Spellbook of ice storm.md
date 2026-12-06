@@ -14,4 +14,4 @@
 
 ## Description
 
-Conjures a storm of cold
+Shoots an exploding storm of cold

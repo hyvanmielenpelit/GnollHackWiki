@@ -19,4 +19,4 @@
 
 ## Description
 
-Disintegrates all creatures around you, including pets and peacefuls
+Disintegrates all creatures around the caster

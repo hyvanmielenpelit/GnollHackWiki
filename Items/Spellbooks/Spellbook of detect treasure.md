@@ -10,4 +10,4 @@
 
 ## Description
 
-The caster senses the location of all objects on the level
+Lets the caster sense all objects on the level

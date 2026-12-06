@@ -10,4 +10,4 @@
 
 ## Description
 
-Enables the caster to see invisible monsters and secret doors
+Reveals invisible and hidden things

@@ -10,4 +10,4 @@
 
 ## Description
 
-Gives -12 bonus to AC and +4 to MC
+Grants a -12 bonus to AC and +4 to MC

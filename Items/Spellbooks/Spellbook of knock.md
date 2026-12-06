@@ -10,4 +10,4 @@
 
 ## Description
 
-Opens the target door
+Unlocks doors and boxes

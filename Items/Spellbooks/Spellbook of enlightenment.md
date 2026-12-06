@@ -10,4 +10,4 @@
 
 ## Description
 
-Provides enlightenment about your statistics
+Reveals the caster's attributes

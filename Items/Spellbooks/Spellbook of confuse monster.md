@@ -10,4 +10,4 @@
 
 ## Description
 
-The caster can confuse monsters on hit
+Next melee hit may confuse a foe

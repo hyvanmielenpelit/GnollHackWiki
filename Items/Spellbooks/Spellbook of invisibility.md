@@ -10,4 +10,4 @@
 
 ## Description
 
-The caster becomes invisible
+Makes the caster invisible

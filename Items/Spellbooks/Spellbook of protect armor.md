@@ -10,4 +10,4 @@
 
 ## Description
 
-Makes a piece of armor rust- or burn-proof
+Makes armor erosion-proof

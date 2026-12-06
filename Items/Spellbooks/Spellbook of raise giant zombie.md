@@ -10,4 +10,4 @@
 
 ## Description
 
-Raises a giant or ettin corpse into a permanent zombie
+Raises a permanent giant zombie

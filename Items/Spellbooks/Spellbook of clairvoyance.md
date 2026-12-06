@@ -10,4 +10,4 @@
 
 ## Description
 
-Grants clairvoyance
+Maps the area around the caster

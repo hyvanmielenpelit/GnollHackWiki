@@ -16,4 +16,4 @@
 
 ## Description
 
-Teleports all your pets on the level to you
+Teleports all pets on the level to the caster

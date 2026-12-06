@@ -20,4 +20,4 @@
 
 ## Description
 
-Shoots a bolt of fire that also burns items, webs, and wooden doors. May destroy potions, scrolls, and spellbooks. Also melts ice
+Shoots a bolt of fire that also burns items, webs, and wooden doors. May destroy potions, scrolls, and spellbooks

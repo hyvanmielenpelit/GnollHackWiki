@@ -10,4 +10,4 @@
 
 ## Description
 
-Creates a permanent random monster
+Creates a permanent untamed monster

@@ -19,4 +19,4 @@
 
 ## Description
 
-The caster can wish for an object, at the cost of a longer prayer timeout
+The caster can wish for an object

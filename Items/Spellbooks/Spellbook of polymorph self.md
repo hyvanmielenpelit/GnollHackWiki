@@ -10,4 +10,4 @@
 
 ## Description
 
-Undergoes a controlled restricted polymorph
+Polymorphs the caster into a chosen form

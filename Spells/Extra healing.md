@@ -20,4 +20,4 @@
 
 ## Description
 
-Heals a living target. Cast at yourself, also cures hallucination
+Heals a living target a lot. If targeting self, also cures hallucination

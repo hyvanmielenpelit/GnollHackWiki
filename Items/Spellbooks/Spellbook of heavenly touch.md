@@ -10,4 +10,4 @@
 
 ## Description
 
-Causes the target demon, undead, or lycanthrope to suffer celestial damage
+Causes celestial damage to the target

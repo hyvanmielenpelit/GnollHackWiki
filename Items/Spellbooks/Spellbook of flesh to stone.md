@@ -10,4 +10,4 @@
 
 ## Description
 
-Shoots a ray that causes petrification over a few rounds
+Shoots a ray that petrifies

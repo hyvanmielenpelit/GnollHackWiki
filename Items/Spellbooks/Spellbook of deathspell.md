@@ -10,4 +10,4 @@
 
 ## Description
 
-Kills the targets in the area of effect
+Kills all creatures in a chosen area

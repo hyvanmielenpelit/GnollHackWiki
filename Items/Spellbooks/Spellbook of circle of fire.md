@@ -14,4 +14,4 @@
 
 ## Description
 
-Damages the monsters around you with fire
+Causes fire damage around the caster

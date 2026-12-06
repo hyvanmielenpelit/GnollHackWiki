@@ -10,4 +10,4 @@
 
 ## Description
 
-You safely pray to your god
+Lets the caster pray without the timeout

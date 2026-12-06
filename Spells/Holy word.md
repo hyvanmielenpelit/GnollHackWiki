@@ -16,4 +16,4 @@
 
 ## Description
 
-Smites nearby hostile creatures according to their level. Those far below your level die. Others are paralyzed, blinded, or stunned
+Smites nearby hostile creatures according to their level. Those far below the caster's level die; others are paralyzed, blinded, or stunned

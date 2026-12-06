@@ -10,4 +10,4 @@
 
 ## Description
 
-Grants the caster ability to walk through walls
+Lets the caster walk through walls

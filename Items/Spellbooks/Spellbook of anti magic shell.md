@@ -10,4 +10,4 @@
 
 ## Description
 
-Grants resistance to magic
+Grants the caster magic resistance

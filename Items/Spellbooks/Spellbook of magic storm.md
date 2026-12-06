@@ -10,4 +10,4 @@
 
 ## Description
 
-Conjures a storm of arcane energy
+Shoots an exploding arcane storm

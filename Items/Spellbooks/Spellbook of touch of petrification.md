@@ -11,4 +11,4 @@
 
 ## Description
 
-Petrifies the target over a few rounds
+Petrifies the touched target

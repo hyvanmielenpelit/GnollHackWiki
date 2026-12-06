@@ -10,4 +10,4 @@
 
 ## Description
 
-Damages demons, undead, lycanthropes, and light-vulnerable creatures around you with celestial light
+Causes severe celestial damage around the caster

@@ -20,4 +20,4 @@
 
 ## Description
 
-Jolts the target with electricity. Magic resistance halves the damage
+Causes lightning damage to the target, halved by magic resistance

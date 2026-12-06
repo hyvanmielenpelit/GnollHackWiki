@@ -17,4 +17,4 @@
 
 ## Description
 
-Grants see invisible and reveals nearby secret doors, hidden traps, and hiding monsters
+Enables the caster to see invisible creatures and reveals nearby secret doors, hidden traps, and hiding monsters

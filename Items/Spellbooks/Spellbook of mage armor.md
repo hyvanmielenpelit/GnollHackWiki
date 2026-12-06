@@ -10,4 +10,4 @@
 
 ## Description
 
-Summons a wizard-friendly magical armor
+Summons a force field armor for a duration

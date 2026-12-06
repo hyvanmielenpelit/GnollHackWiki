@@ -14,4 +14,4 @@
 
 ## Description
 
-Conjures a storm of fire
+Shoots an exploding storm of fire

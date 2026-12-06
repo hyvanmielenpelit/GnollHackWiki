@@ -22,8 +22,6 @@
 - [[/Items/Spellbooks/Spellbook of call ghoul]]
 - [[/Items/Spellbooks/Spellbook of call hierarch modron]]
 - [[/Items/Spellbooks/Spellbook of cancellation]]
-- [[/Items/Spellbooks/Spellbook of celestial dove]]
-- [[/Items/Spellbooks/Spellbook of celestial eagle]]
 - [[/Items/Spellbooks/Spellbook of celestial storm]]
 - [[/Items/Spellbooks/Spellbook of charm monster]]
 - [[/Items/Spellbooks/Spellbook of circle of fire]]

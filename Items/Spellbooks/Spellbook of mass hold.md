@@ -10,4 +10,4 @@
 
 ## Description
 
-Paralyzes the targets within the area of effect
+Paralyzes monsters in an area

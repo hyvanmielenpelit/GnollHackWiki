@@ -10,4 +10,4 @@
 
 ## Description
 
-Raises zombifiable corpses into permanent zombies
+Raises nearby corpses into permanent zombies

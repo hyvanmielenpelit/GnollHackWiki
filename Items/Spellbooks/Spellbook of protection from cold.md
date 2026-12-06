@@ -14,4 +14,4 @@
 
 ## Description
 
-Grants immunity to cold attacks
+Grants immunity to cold

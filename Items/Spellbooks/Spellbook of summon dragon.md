@@ -10,4 +10,4 @@
 
 ## Description
 
-Summons a permanent dragon of random color
+Summons a permanent dragon

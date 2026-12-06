@@ -19,4 +19,4 @@
 
 ## Description
 
-Removes the target's magic resistance. Also gives -20 to its saving throws
+Removes the target's magic resistance and imposes -20 to its saving throws

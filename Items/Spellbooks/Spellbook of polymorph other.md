@@ -10,4 +10,4 @@
 
 ## Description
 
-Polymorphs monsters and items into something else
+Polymorphs monsters and items

@@ -10,4 +10,4 @@
 
 ## Description
 
-Grants the caster astral vision
+Lets the caster see far through walls

@@ -10,4 +10,4 @@
 
 ## Description
 
-Teleports the caster to the chosen location on the level
+Teleports the caster to a chosen spot

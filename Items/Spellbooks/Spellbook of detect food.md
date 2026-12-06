@@ -10,4 +10,4 @@
 
 ## Description
 
-Detects the location of all comestibles
+Detects all food on the level

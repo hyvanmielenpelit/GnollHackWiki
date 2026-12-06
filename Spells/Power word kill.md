@@ -15,4 +15,4 @@
 
 ## Description
 
-Kills the target
+Kills the target, unless it resists death magic

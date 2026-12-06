@@ -14,4 +14,4 @@
 
 ## Description
 
-Summons a blade that disintegrates targets on hit
+Summons a disintegrating blade for a duration

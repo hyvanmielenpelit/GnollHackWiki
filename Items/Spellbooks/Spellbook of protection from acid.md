@@ -10,4 +10,4 @@
 
 ## Description
 
-Grants immunity to acid attacks
+Grants immunity to acid

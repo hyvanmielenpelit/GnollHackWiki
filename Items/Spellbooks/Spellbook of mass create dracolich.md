@@ -10,4 +10,4 @@
 
 ## Description
 
-Raises dragon corpses into permanent dracoliches or elder dracoliches
+Raises nearby dragon corpses into permanent dracoliches

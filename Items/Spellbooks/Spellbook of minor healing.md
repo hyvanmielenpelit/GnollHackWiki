@@ -10,4 +10,4 @@
 
 ## Description
 
-Heals a target for 2d6 hit points
+Heals a target a little

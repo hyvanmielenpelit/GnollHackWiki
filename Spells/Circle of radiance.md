@@ -22,4 +22,4 @@
 
 ## Description
 
-Bathes the area around the caster in celestial light, which damages demons, undead, lycanthropes, and light-vulnerable creatures. Peaceful monsters hit by it become hostile
+Bathes the area around the caster in intense celestial radiance, severely damaging demons, undead, lycanthropes, and light-vulnerable creatures. Peaceful monsters hit by it become hostile

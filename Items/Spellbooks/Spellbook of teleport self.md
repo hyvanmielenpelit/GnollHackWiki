@@ -10,4 +10,4 @@
 
 ## Description
 
-Teleports the caster to a random location on the level
+Teleports the caster randomly

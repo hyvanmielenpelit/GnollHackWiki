@@ -10,4 +10,4 @@
 
 ## Description
 
-Stops the flow of time, except for the caster
+Stops time for everyone else

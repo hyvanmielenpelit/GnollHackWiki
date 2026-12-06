@@ -19,4 +19,4 @@
 
 ## Description
 
-Saves the caster's life once if the caster dies while the spell lasts. Your god saves you before any amulet of life saving is used
+Saves the caster's life once upon death while the spell lasts. The intervention occurs before an amulet of life saving is used

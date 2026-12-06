@@ -14,4 +14,4 @@
 
 ## Description
 
-Conjures a storm of lightning
+Shoots an exploding lightning storm

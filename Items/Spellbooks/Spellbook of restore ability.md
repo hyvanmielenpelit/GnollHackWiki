@@ -10,4 +10,4 @@
 
 ## Description
 
-Restores lost ability points
+Restores a lost ability score

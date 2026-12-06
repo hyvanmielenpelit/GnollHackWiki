@@ -10,4 +10,4 @@
 
 ## Description
 
-Cuts magic resistance of the target to 0% and gives -20 to ability saving throws
+Removes the target's magic resistance

@@ -18,4 +18,4 @@
 
 ## Description
 
-The caster becomes able to see through walls within a radius of 3 squares
+Enables the caster to see through walls within a radius of 3 squares

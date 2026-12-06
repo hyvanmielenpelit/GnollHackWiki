@@ -10,4 +10,4 @@
 
 ## Description
 
-Makes the caster able to walk on water
+Enables the caster to walk on water

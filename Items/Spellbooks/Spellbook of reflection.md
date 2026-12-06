@@ -10,4 +10,4 @@
 
 ## Description
 
-Grants reflection, which protects from rays
+Reflects rays and gazes

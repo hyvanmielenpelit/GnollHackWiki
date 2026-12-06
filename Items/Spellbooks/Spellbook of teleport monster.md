@@ -10,4 +10,4 @@
 
 ## Description
 
-Teleports the target to a random location on the level
+Teleports the target randomly

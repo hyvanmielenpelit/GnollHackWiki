@@ -10,4 +10,4 @@
 
 ## Description
 
-Turns a statue back to a living being
+Turns statues and petrified targets to flesh

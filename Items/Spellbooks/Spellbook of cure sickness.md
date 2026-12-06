@@ -10,4 +10,4 @@
 
 ## Description
 
-Cures sickness, terminal illness, and sliming
+Cures illness, rot, and sliming

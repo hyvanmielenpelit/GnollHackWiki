@@ -10,4 +10,4 @@
 
 ## Description
 
-Damages the monsters around you with magic
+Causes magic damage around the caster

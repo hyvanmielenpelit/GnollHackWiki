@@ -10,4 +10,4 @@
 
 ## Description
 
-Projects a 3x3 fiery pillar of fire at target location
+Calls down a pillar of fire

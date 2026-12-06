@@ -17,4 +17,4 @@
 
 ## Description
 
-Brings statues to life. Cast at yourself, cures stoning
+Turns statues, petrified targets, and other stone objects to flesh. If targeting self, cures petrification

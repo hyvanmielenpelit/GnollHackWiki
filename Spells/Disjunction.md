@@ -19,4 +19,4 @@
 
 ## Description
 
-Cancels the target's magic and buffs, ignoring cancellation resistance. Cast at yourself, it cancels your inventory
+Cancels the target's magic, magical attacks, and temporary buffs, ignoring cancellation and magic resistance, even on unique monsters. Items hit are cancelled. If targeting self, cancels the caster's inventory

@@ -16,4 +16,4 @@
 
 ## Description
 
-The caster momentarily senses all monsters on the level
+Enables the caster to momentarily sense all monsters on the level

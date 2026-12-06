@@ -10,4 +10,4 @@
 
 ## Description
 
-Makes a mummifiable non-giant corpse into a permanent mummy
+Raises a permanent mummy

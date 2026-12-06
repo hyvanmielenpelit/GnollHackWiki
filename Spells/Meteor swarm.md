@@ -21,4 +21,4 @@
 
 ## Description
 
-Calls down 4 meteors that explode at the chosen spot. Each meteor hits the squares next to the spot too, the caster included
+Calls down 4 meteors that explode at the chosen location
