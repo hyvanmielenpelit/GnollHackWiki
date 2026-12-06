@@ -152,3 +152,4 @@ Gnoll Overseer is the world's only in-game tactical advisor that grounds frontie
 - **[[Overseer AI Providers]]**
 - **[[GnollHack Account Terms of Service]]**
 - **[[Gnoll Overseer Terms of Service]]**
+- **[[GnollHack Account Deletion]]**
