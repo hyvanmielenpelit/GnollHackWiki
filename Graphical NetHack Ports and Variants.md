@@ -82,7 +82,6 @@ The first icon is the look the game starts with, and further icons are for other
 | [[DartHack|#darthack]] ⚡ | Vanilla 5.0 ✅ | 🏪 | 🧪 | 🔇 | 🧩 ⚖️ | Free, with ads | Android ⌨️ |
 | [[EvilHack|#evilhack]] | Variant | 💾 | 🟢 | 🔇 | 🧩 | Free | Windows |
 | [[GnollHack|#gnollhack]] ⭐ ⚡ | Variant | 🏪 💾 | 🟢 | 🎵 | 🎨 | Free | Windows, macOS, Linux, Steam Deck, Android, iPhone, iPad |
-| [[hack36.org web terminal|#hack36-org-web-terminal]] | Variant | 🌍 | 🧪 | 🔇 | 🧩 | Free | Desktop web browsers 🖥️ |
 | [[Hardfought web terminal|#hardfought-web-terminal]] | Vanilla 5.0 ✅, variants | 🌍 | 🟢 | 🔇 | 🧩 | Free | Desktop web browsers 🖥️ |
 | [[iNethack2|#inethack2]] ⚡ | Vanilla 3.6.7 🕰️ | 🏪 | 🟡 | 🔇 | 🧩 📦 ⚖️ | Free | iPhone ⌨️, iPad ⌨️, macOS 📱 |
 | [[NAO web terminal|#nao-web-terminal]] | Vanilla 5.0 ✅, 3.6 🕰️ | 🌍 | 🟢 | 🔇 | 🧩 📦 | Free | Desktop web browsers 🖥️ |
@@ -103,6 +102,7 @@ The first icon is the look the game starts with, and further icons are for other
 | [[WebHack|#webhack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | ❔ | Free | Desktop web browsers 🖥️ |
 | [[xNetHack|#xnethack]] | Variant | 💾 | 🟢 | 🔇 | 🧩 | Free | Windows |
 | [[ZeldHack for NetHack|#zeldhack-for-nethack]] | Vanilla 5.0 ✅, 3.6.7 🕰️ | 🏪 | 🟡 | 🎵 | ⚖️ | Free | Windows |
+| [[zwarfhack.org web terminal|#zwarfhack-org-web-terminal]] | Variant | 🌍 | 🧪 | 🔇 | 🧩 | Free | Desktop web browsers 🖥️ |
 
 ## 🏪 Online Stores
 
@@ -231,7 +231,7 @@ A fork of vanilla NetHack 5.0 ✅ that keeps the rules and saves unchanged and a
 
 🧪 **Experiment** · Free · 🎵 · 🧩
 
-[[NetHack Modern|#nethack-modern]] with the rules of NetHack 5.0 Rebalance, the unofficial fork played on the [[hack36.org web terminal|#hack36-org-web-terminal]], which takes some of NetHack 5.0's changes back toward NetHack 3.6.7. It has the same dark interface, animations, effects, sound effects, level ambience, and menu music, in the GPU-drawn SDL window on Windows and Linux and in the restyled Windows tiles interface. Its saved games are kept apart from those of other NetHack builds. The Linux build is untested.
+[[NetHack Modern|#nethack-modern]] with the rules of NetHack 5.0 Rebalance, the unofficial fork played on the [[zwarfhack.org web terminal|#zwarfhack-org-web-terminal]], which takes some of NetHack 5.0's changes back toward NetHack 3.6.7. It has the same dark interface, animations, effects, sound effects, level ambience, and menu music, in the GPU-drawn SDL window on Windows and Linux and in the restyled Windows tiles interface. Its saved games are kept apart from those of other NetHack builds. The Linux build is untested.
 
 - [GitHub](https://github.com/TheMetabee/NethackModernRebalance/releases): Windows, Linux (AppImage)
 
@@ -261,7 +261,7 @@ A NetHack variant that refines and expands the vanilla game. The Windows downloa
 
 ## 🌍 Play in a Web Browser
 
-> ⚠️ **Warning:** Most of these ports keep your saved games only in the browser's own storage on your device. Safari, on iPhone, iPad, and Mac, deletes everything a site has stored after seven days of Safari use without you playing on that site, saved games included. A site added to the Home Screen on iPhone or iPad, or to the Dock on a Mac, and opened from there is exempt, but it does not see the saves made in a Safari tab. Other iPhone and iPad browsers use Safari's engine and may delete data the same way. In any browser, clearing the site's data deletes the saves, so export them where the port allows it. The Hardfought, NAO, and hack36.org web terminals, WebHack, and the online mode of nethack.app keep games on their servers and are not affected. The versions marked ☁️ can keep your games on their servers too: the online mode of nethack.app, neohack's online saves, and NetHack Browser Edition's cloud saves once you sign in.
+> ⚠️ **Warning:** Most of these ports keep your saved games only in the browser's own storage on your device. Safari, on iPhone, iPad, and Mac, deletes everything a site has stored after seven days of Safari use without you playing on that site, saved games included. A site added to the Home Screen on iPhone or iPad, or to the Dock on a Mac, and opened from there is exempt, but it does not see the saves made in a Safari tab. Other iPhone and iPad browsers use Safari's engine and may delete data the same way. In any browser, clearing the site's data deletes the saves, so export them where the port allows it. The Hardfought, NAO, and zwarfhack.org web terminals, WebHack, and the online mode of nethack.app keep games on their servers and are not affected. The versions marked ☁️ can keep your games on their servers too: the online mode of nethack.app, neohack's online saves, and NetHack Browser Edition's cloud saves once you sign in.
 
 ### BlissHack (web version)
 
@@ -270,14 +270,6 @@ A NetHack variant that refines and expands the vanilla game. The Windows downloa
 The browser version of [[BlissHack|#blisshack]]. It plays vanilla NetHack 5.0 ✅ with tiles, and there is nothing to install. On a phone, you move by tapping the map and give commands from its action bar. Saves are kept in the browser, and a save can be exported to a file and imported again.
 
 - [BlissHack](https://lightmain.github.io/BlissHack/): Desktop and mobile web browsers
-
-### hack36.org web terminal
-
-🧪 **Experiment** · Free · 🔇 · 🧩 · 🖥️
-
-Browser play on the hack36.org public server, which hosts one game: NetHack 5.0 Rebalance, an unofficial fork of vanilla NetHack 5.0 made for playtesting. It takes some of 5.0's changes back toward NetHack 3.6.7: for example, wands of wishing start with 1 to 3 charges, HP regeneration, sacrifice gifts, and potion odds work as in 3.6.7, and special levels are never flipped. The game is shown with tiles or in ASCII. It is a terminal played with a keyboard, with no touch controls. Requires a free account. The server has its own leaderboard, public dump logs and game recordings, and lets anyone watch games in progress. The same games can be played over SSH, or with tiles in a desktop app for Windows and Linux, a C++ port of the [[NetHack Tiles Client|#nethack-tiles-client]], by adding hack36.org as a server.
-
-- [hack36.org](https://hack36.org/): Desktop web browsers
 
 ### Hardfought web terminal
 
@@ -352,6 +344,14 @@ A browser interface for vanilla NetHack 5.0 ✅ that reinterprets the classic AS
 
 - [webhackgame.com](https://webhackgame.com/): Desktop web browsers
 
+### zwarfhack.org web terminal
+
+🧪 **Experiment** · Free · 🔇 · 🧩 · 🖥️
+
+Browser play on the zwarfhack.org public server, which hosts one game: NetHack 5.0 Rebalance, an unofficial fork of vanilla NetHack 5.0 made for playtesting. It takes some of 5.0's changes back toward NetHack 3.6.7: for example, wands of wishing start with 1 to 3 charges, HP regeneration, sacrifice gifts, and potion odds work as in 3.6.7, and special levels are never flipped. The game is shown with tiles or in ASCII. It is a terminal played with a keyboard, with no touch controls. Requires a free account. The server has its own leaderboard, public dump logs and game recordings, and lets anyone watch games in progress. The same games can be played over SSH, or with tiles in a desktop app for Windows and Linux, a C++ port of the [[NetHack Tiles Client|#nethack-tiles-client]], by adding zwarfhack.org as a server.
+
+- [zwarfhack.org](https://zwarfhack.org/): Desktop web browsers
+
 ## 🎖️ Scoreboards and Tournaments
 
 The [NetHack Scoreboard](https://nethackscoreboard.org/) is the NetHack community's leaderboard across servers and variants, and [[Junethack]] is the community's cross-variant tournament, held every June. Both read the game logs of a fixed list of servers, such as the NAO and Hardfought public servers, so a game you play on your own device counts only if the port reports it to one of those servers. These projects on this page have their games counted by both:
@@ -361,7 +361,7 @@ The [NetHack Scoreboard](https://nethackscoreboard.org/) is the NetHack communit
 - **NAO web terminal:** The NetHack Scoreboard counts both NetHack 5.0 and 3.6 games; Junethack 2026 counted only NetHack 5.0.
 - **NetHack Tiles Client:** The games run on the NAO and Hardfought servers, so they count the same as games in their web terminals.
 
-The other projects on this page, including NetHack 3D, VoxHack, DartHack, and the official NetHack 5.0 download, keep their games on your own device, and neither site counts them. WebHack, the hack36.org web terminal, and the online mode of nethack.app keep their games on their own servers, with high score lists that the NetHack Scoreboard does not read, and neohack keeps its own public ledger of games, which neither site reads. EvilHack and xNetHack games count only when played on Hardfought, not in their Windows downloads.
+The other projects on this page, including NetHack 3D, VoxHack, DartHack, and the official NetHack 5.0 download, keep their games on your own device, and neither site counts them. WebHack, the zwarfhack.org web terminal, and the online mode of nethack.app keep their games on their own servers, with high score lists that the NetHack Scoreboard does not read, and neohack keeps its own public ledger of games, which neither site reads. EvilHack and xNetHack games count only when played on Hardfought, not in their Windows downloads.
 
 ## 🎨 Artwork and Credits
 
@@ -374,7 +374,6 @@ Most projects on this list show NetHack with tile sets that already existed, and
 | [[DartHack|#darthack]] | 🧩 ⚖️ | PixelHack by default. The stock tiles, Abigaba, Kevin Tam's painted tiles, Nevanda, and ZeldHack can be selected, or a tile sheet of your own. | samuel (Scunah) for PixelHack, the NetHack DevTeam, Abigaba, Kevin Tam, Nevanda, and LSpixel (ZeldHack) | ⚖️ is for Nevanda and ZeldHack, two of the tile sets you can select. |
 | [[EvilHack|#evilhack]] | 🧩 | The stock NetHack tiles, with tiles added for EvilHack's own monsters and items. The Absurdly Evil tile set is a separate download. | k21971 and other contributors for the added tiles, and lemrent for Absurdly Evil | |
 | [[GnollHack|#gnollhack]] | 🎨 | Hand-drawn tiles and animations made for the game. | The GnollHack art team; see [[Credits]] | |
-| [[hack36.org web terminal|#hack36-org-web-terminal]] | 🧩 | The stock 16-pixel NetHack tiles. | Credited as tile art from NetHack | |
 | [[Hardfought web terminal|#hardfought-web-terminal]] | 🧩 | Tile sets for NetHack 5.0 and for EvilHack, SpliceHack, TNNT, UnNetHack, and xNetHack. | Not credited | It starts in text, so 🧩 is for the tile sets you can select. |
 | [[iNethack2|#inethack2]] | 🧩 📦 ⚖️ | Nine tile sets, among them DawnHack in several versions, DuskHack, NetHack Modern, Nevanda, PixelHack, and Tiles32. Its App Store page does not say which one it starts with. | DragonDePlatino for DawnHack; the others are not credited on its App Store page | 📦 is for the NetHack Modern tile set and ⚖️ for Nevanda, two of its tile sets. |
 | [[NAO web terminal|#nao-web-terminal]] | 🧩 📦 | The stock tiles of NetHack 3.6.7 and 5.0, DawnHack, Geoduck, Nextstep, and Tower Hufham's NetHack Modern tile set. | Not credited | It starts in text, so the icons are for the tile sets you can select. 📦 is for the NetHack Modern tile set. |
@@ -395,6 +394,7 @@ Most projects on this list show NetHack with tile sets that already existed, and
 | [[WebHack|#webhack]] | ❔ | NetHack's ASCII characters shown in first-person 3D. | Not stated | The site does not say who made its 3D look or how. |
 | [[xNetHack|#xnethack]] | 🧩 | The stock NetHack tiles, with tiles added for xNetHack's new and changed monsters. | copperwater for the added tiles | |
 | [[ZeldHack for NetHack|#zeldhack-for-nethack]] | ⚖️ | The ZeldHack tile set, in 32-pixel size. | LSpixel, with some tiles from clownmilk23's DuskHack | By its author's account, the tiles were selected from more than 250 NES game tile sets and mostly reworked. No license is stated. |
+| [[zwarfhack.org web terminal|#zwarfhack-org-web-terminal]] | 🧩 | The stock 16-pixel NetHack tiles. | Credited as tile art from NetHack | |
 
 ### Tile Sets Shared by Several Projects
 
@@ -513,10 +513,10 @@ All of these run on Macs with Apple silicon. Only the projects noted as "also In
 1. [[Hardfought web terminal|#hardfought-web-terminal]] ✅ 🌍 🖥️
 2. [[NAO web terminal|#nao-web-terminal]] ✅ 🕰️ 🌍 🖥️
 3. [[NetHack Browser Edition|#nethack-browser-edition]] 🕰️ 🌍 ☁️
-4. [[hack36.org web terminal|#hack36-org-web-terminal]] 🌍 🖥️
-5. [[neohack|#neohack]] ✅ 🌍 🎨 ☁️
-6. [[nethack.app|#nethack-app]] ✅ 🌍 🖥️ 🎨 ☁️
-7. [[WebHack|#webhack]] ✅ 🌍 🖥️
+4. [[neohack|#neohack]] ✅ 🌍 🎨 ☁️
+5. [[nethack.app|#nethack-app]] ✅ 🌍 🖥️ 🎨 ☁️
+6. [[WebHack|#webhack]] ✅ 🌍 🖥️
+7. [[zwarfhack.org web terminal|#zwarfhack-org-web-terminal]] 🌍 🖥️
 8. [[NetHack 3D (web version)|#nethack-3d-web-version]] ⭐ ✅ 🕰️ 🌍 ⚠️
 9. [[BlissHack (web version)|#blisshack-web-version]] ✅ 🌍 ⚠️
 10. [[NetHack Animated (web version)|#nethack-animated-web-version]] 🕰️ 🌍 ⚠️
@@ -572,8 +572,8 @@ The [[Hardfought web terminal|#hardfought-web-terminal]] also hosts NetHack 3.6 
 3. [[EvilHack|#evilhack]]
 4. [[Hardfought web terminal|#hardfought-web-terminal]] (EvilHack, SpliceHack, TNNT, UnNetHack, and xNetHack with tiles) 🌍 🖥️
 5. [[xNetHack|#xnethack]]
-6. [[hack36.org web terminal|#hack36-org-web-terminal]] (NetHack 5.0 Rebalance) 🌍 🖥️
-7. [[NetHack Modern Rebalance|#nethack-modern-rebalance]] 🎵
+6. [[NetHack Modern Rebalance|#nethack-modern-rebalance]] 🎵
+7. [[zwarfhack.org web terminal|#zwarfhack-org-web-terminal]] (NetHack 5.0 Rebalance) 🌍 🖥️
 
 **Japanese text**
 
@@ -616,7 +616,7 @@ These projects start with graphics that were made for them; [[Artwork and Credit
 2. [[NAO web terminal|#nao-web-terminal]] ✅ 🕰️ 🌍 🖥️
 3. [[NetHack Tiles Client|#nethack-tiles-client]] ✅ 🕰️
 
-Only servers whose games the [NetHack Scoreboard](https://nethackscoreboard.org/) reads, and the clients for them, are listed here. [[WebHack|#webhack]], the [[hack36.org web terminal|#hack36-org-web-terminal]], and the online mode of [[nethack.app|#nethack-app]] keep their games on their own servers, which the Scoreboard does not read.
+Only servers whose games the [NetHack Scoreboard](https://nethackscoreboard.org/) reads, and the clients for them, are listed here. [[WebHack|#webhack]], the [[zwarfhack.org web terminal|#zwarfhack-org-web-terminal]], and the online mode of [[nethack.app|#nethack-app]] keep their games on their own servers, which the Scoreboard does not read.
 
 **Competing on the NetHack Scoreboard or in Junethack**
 
