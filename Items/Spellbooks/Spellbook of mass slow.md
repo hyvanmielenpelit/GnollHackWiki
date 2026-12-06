@@ -10,4 +10,4 @@
 
 ## Description
 
-Slows down monsters within a radius of 3 squares
+Slows down a group of monsters

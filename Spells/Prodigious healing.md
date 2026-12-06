@@ -20,4 +20,4 @@
 
 ## Description
 
-Heals a living target. Cast at yourself, also cures blindness, deafness, and hallucination
+Heals a living target a huge amount. If targeting self, also cures blindness, deafness, and hallucination

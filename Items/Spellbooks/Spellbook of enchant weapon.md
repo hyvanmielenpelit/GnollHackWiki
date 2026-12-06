@@ -10,4 +10,4 @@
 
 ## Description
 
-Increases the enchantment on a weapon
+Increases a weapon's enchantment

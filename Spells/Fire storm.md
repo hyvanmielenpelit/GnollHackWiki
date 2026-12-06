@@ -22,4 +22,4 @@
 
 ## Description
 
-Shoots a bolt that bursts into a storm of fire around its impact. The caster is hit too when standing next to the impact
+Shoots a bolt that bursts into a storm of fire around its impact

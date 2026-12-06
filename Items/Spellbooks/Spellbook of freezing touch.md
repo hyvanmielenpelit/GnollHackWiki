@@ -14,4 +14,4 @@
 
 ## Description
 
-Causes the target to suffer cold damage
+Causes cold damage to the target

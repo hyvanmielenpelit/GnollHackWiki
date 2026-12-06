@@ -14,4 +14,4 @@
 
 ## Description
 
-Causes the target to be jolted with electricity
+Causes lightning damage to the target

@@ -10,4 +10,4 @@
 
 ## Description
 
-Takes the control of target undead creature for a duration
+Takes control of the target undead for a duration

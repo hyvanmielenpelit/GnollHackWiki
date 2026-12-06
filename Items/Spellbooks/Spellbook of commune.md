@@ -10,4 +10,4 @@
 
 ## Description
 
-Gives hints about your praying and luck status
+Reveals prayer and luck status

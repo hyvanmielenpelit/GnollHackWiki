@@ -14,4 +14,4 @@
 
 ## Description
 
-Disintegrates everything around you
+Disintegrates all creatures around the caster

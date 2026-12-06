@@ -10,4 +10,4 @@
 
 ## Description
 
-Heals a target to full hit points
+Heals a target to full health

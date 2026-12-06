@@ -14,4 +14,4 @@
 
 ## Description
 
-Grants immunity to lightning attacks
+Grants immunity to lightning

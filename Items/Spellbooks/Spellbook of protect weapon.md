@@ -10,4 +10,4 @@
 
 ## Description
 
-Makes a weapon rust- or burn-proof
+Makes a weapon erosion-proof

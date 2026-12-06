@@ -18,4 +18,4 @@
 
 ## Description
 
-The caster cannot catch lycanthropy, but an existing one is not cured
+Prevents the caster from catching lycanthropy, but does not cure existing lycanthropy

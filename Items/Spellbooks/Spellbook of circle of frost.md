@@ -14,4 +14,4 @@
 
 ## Description
 
-Damages the monsters around you with cold
+Causes cold damage around the caster

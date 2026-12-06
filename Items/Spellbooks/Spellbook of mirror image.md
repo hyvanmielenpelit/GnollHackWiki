@@ -10,4 +10,4 @@
 
 ## Description
 
-A displaced mirror image appears beside the caster
+Creates a decoy image of the caster

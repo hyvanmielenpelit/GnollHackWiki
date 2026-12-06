@@ -16,4 +16,4 @@
 
 ## Description
 
-The caster learns of all traps on the level, including trapped containers
+Reveals all traps on the level, including trapped containers

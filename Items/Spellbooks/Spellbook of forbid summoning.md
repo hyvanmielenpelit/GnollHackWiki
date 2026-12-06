@@ -10,4 +10,4 @@
 
 ## Description
 
-The target cannot use summoning abilities
+Stops the target from summoning

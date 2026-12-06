@@ -17,4 +17,4 @@
 
 ## Description
 
-Turns the target to stone in 5 turns unless cured. Stoning-resistant creatures are unaffected
+Turns the target to stone in 5 turns unless cured. Petrification-resistant creatures are unaffected

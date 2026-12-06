@@ -10,4 +10,4 @@
 
 ## Description
 
-Heals a target for 24d6 hit points
+Heals a target a great amount

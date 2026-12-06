@@ -10,4 +10,4 @@
 
 ## Description
 
-Immunity to petrification attacks
+Grants immunity to petrification

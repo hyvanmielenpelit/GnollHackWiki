@@ -19,4 +19,4 @@
 
 ## Description
 
-Target's magic resistance becomes its base minus 50. Also gives -8 to its saving throws
+Sets the target's magic resistance to 50 below its base value. Also imposes -8 to its saving throws

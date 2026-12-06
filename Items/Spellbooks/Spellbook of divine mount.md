@@ -10,4 +10,4 @@
 
 ## Description
 
-Summons a permanent ki-rin
+Summons a permanent saddled ki-rin

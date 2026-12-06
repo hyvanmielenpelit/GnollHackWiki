@@ -11,4 +11,4 @@
 
 ## Description
 
-Charms nearby monsters permanently
+Permanently charms monsters in an area

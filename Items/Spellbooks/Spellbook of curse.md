@@ -10,4 +10,4 @@
 
 ## Description
 
-Curses one object
+Curses or unblesses an item

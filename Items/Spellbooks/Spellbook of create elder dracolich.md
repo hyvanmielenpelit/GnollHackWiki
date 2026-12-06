@@ -10,4 +10,4 @@
 
 ## Description
 
-Raises an ancient dragon corpse into a permanent elder dracolich
+Raises a permanent elder dracolich

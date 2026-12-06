@@ -19,4 +19,4 @@
 
 ## Description
 
-Heals a living target
+Heals a living target a little

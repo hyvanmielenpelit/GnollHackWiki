@@ -10,4 +10,4 @@
 
 ## Description
 
-Evaporates water
+Shoots a beam that dries up water

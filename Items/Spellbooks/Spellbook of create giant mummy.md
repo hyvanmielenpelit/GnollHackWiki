@@ -10,4 +10,4 @@
 
 ## Description
 
-Makes a giant or ettin corpse into a permanent mummy
+Raises a permanent giant mummy

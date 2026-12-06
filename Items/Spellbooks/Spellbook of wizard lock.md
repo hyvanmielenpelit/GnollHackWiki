@@ -10,4 +10,4 @@
 
 ## Description
 
-Locks the target door
+Locks doors and boxes

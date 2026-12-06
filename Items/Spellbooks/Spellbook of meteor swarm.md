@@ -14,4 +14,4 @@
 
 ## Description
 
-Shoots 4 exploding meteors
+Calls down 4 exploding meteors

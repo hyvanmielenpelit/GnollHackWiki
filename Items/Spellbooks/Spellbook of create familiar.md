@@ -10,4 +10,4 @@
 
 ## Description
 
-Creates a permanent tame monster
+Creates a permanent familiar

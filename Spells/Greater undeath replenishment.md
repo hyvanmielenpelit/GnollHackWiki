@@ -19,4 +19,4 @@
 
 ## Description
 
-Heals the target undead creature
+Greatly heals the target undead

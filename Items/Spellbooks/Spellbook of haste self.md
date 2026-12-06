@@ -10,4 +10,4 @@
 
 ## Description
 
-Increases the movement and attack speed of the caster
+Speeds up the caster

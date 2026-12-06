@@ -10,4 +10,4 @@
 
 ## Description
 
-Grants the caster true seeing
+Lets the caster see through illusions and disguises

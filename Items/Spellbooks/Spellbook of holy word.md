@@ -11,4 +11,4 @@
 
 ## Description
 
-Stuns, blinds, and kills nearby enemies
+Kills, paralyzes, blinds, or stuns foes

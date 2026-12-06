@@ -10,4 +10,4 @@
 
 ## Description
 
-Causes monsters to flee
+Causes monsters in a line to flee

@@ -10,4 +10,4 @@
 
 ## Description
 
-The caster gains the knowledge of traps on the level
+Reveals all traps on the level

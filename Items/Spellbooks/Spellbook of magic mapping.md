@@ -10,4 +10,4 @@
 
 ## Description
 
-The caster gains the knowledge of the map of the level
+Maps the whole level

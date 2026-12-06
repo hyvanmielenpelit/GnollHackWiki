@@ -10,4 +10,4 @@
 
 ## Description
 
-Summons a permanent nightmare
+Summons a permanent saddled nightmare

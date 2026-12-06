@@ -10,4 +10,4 @@
 
 ## Description
 
-Detects whether an item is cursed, uncursed, or blessed
+Reveals an item's curse status

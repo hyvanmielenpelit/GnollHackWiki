@@ -14,4 +14,4 @@
 
 ## Description
 
-Items of the caster cannot be cursed
+Protects the caster's items from being cursed

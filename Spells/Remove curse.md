@@ -16,4 +16,4 @@
 
 ## Description
 
-Uncurses worn and wielded items and loadstones, and removes ball and chain
+Uncurses worn and wielded items

@@ -10,4 +10,4 @@
 
 ## Description
 
-Brings the target corpse back to life
+Brings a corpse back to life

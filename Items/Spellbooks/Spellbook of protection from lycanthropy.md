@@ -10,4 +10,4 @@
 
 ## Description
 
-Grants immunity to lycanthropy
+Prevents catching lycanthropy

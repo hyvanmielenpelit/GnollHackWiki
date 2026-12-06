@@ -10,4 +10,4 @@
 
 ## Description
 
-Causes nearby monsters fall asleep
+Puts nearby monsters to sleep

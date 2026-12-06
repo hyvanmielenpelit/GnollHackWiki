@@ -18,4 +18,4 @@
 
 ## Description
 
-The caster becomes able to walk through walls. It can be toggled on and off with the 'effects' command
+Enables the caster to walk through walls. The effect can be toggled on and off with the 'effects' command

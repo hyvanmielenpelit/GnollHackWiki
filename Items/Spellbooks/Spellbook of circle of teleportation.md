@@ -10,4 +10,4 @@
 
 ## Description
 
-Teleports the monsters around the caster to random locations on the level
+Teleports nearby monsters away

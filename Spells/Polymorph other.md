@@ -17,4 +17,4 @@
 
 ## Description
 
-Polymorphs monsters and items. Monsters may die of system shock. Magic- and polymorph-resistant creatures are unaffected. Cast at yourself, it polymorphs you without control
+Polymorphs monsters and items. Monsters may die of system shock. Magic- and polymorph-resistant creatures are unaffected. If targeting self, polymorphs the caster without control

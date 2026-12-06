@@ -10,4 +10,4 @@
 
 ## Description
 
-Death-enchants one suitable item
+Enchants a weapon to slay on hit

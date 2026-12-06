@@ -14,4 +14,4 @@
 
 ## Description
 
-Lightning-enchants one suitable item
+Adds lightning damage to a weapon

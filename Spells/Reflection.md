@@ -18,4 +18,4 @@
 
 ## Description
 
-The caster becomes protected from rays and gaze attacks
+Reflects rays and gaze attacks from the caster

@@ -21,4 +21,4 @@
 
 ## Description
 
-Causes the target to suffer cold damage, halved by magic resistance
+Causes severe cold damage to the target, halved by magic resistance

@@ -16,4 +16,4 @@
 
 ## Description
 
-Reveals the caster's intrinsic abilities, current status, and any lost levels and lowered ability scores
+Reveals the caster's intrinsic abilities, current status, and any lost levels or lowered ability scores

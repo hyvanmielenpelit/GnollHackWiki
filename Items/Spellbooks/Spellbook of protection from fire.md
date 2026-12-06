@@ -14,4 +14,4 @@
 
 ## Description
 
-Grants immunity to fire attacks
+Grants immunity to fire

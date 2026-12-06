@@ -11,4 +11,4 @@
 
 ## Description
 
-Calls the Platinum Dragon from its heavenly abode
+Calls Bahamut as a permanent ally

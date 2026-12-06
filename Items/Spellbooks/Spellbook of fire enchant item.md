@@ -14,4 +14,4 @@
 
 ## Description
 
-Fire-enchants one suitable item
+Adds fire damage to a weapon

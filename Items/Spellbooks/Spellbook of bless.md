@@ -10,4 +10,4 @@
 
 ## Description
 
-Blesses one object
+Blesses or uncurses an item

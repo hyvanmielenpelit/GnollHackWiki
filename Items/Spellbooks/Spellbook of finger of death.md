@@ -10,4 +10,4 @@
 
 ## Description
 
-Shoots a death ray
+Shoots a ray of death

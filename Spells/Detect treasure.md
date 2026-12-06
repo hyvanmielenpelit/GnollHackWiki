@@ -16,4 +16,4 @@
 
 ## Description
 
-The caster senses all objects on the level, even buried or carried ones
+Enables the caster to sense all objects on the level, even buried or carried ones

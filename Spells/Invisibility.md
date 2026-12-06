@@ -17,4 +17,4 @@
 
 ## Description
 
-The caster becomes invisible. It can be ended early with the 'effects' command
+The caster becomes invisible. The effect can be ended early with the 'effects' command

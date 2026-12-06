@@ -10,4 +10,4 @@
 
 ## Description
 
-Grants the caster telepathy
+Lets the caster sense the minds of nearby monsters

@@ -10,4 +10,4 @@
 
 ## Description
 
-Increases the enchantment on a piece of armor
+Increases the enchantment of armor

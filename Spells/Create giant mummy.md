@@ -18,4 +18,4 @@
 
 ## Description
 
-Makes any mummifiable corpse, even a giant's, into a permanent mummy
+Raises any mummifiable corpse, including a giant's, into a permanent mummy

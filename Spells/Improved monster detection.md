@@ -17,4 +17,4 @@
 
 ## Description
 
-The caster can sense all monsters on the level for a duration
+Enables the caster to sense all monsters on the level for a duration

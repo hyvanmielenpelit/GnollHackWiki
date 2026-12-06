@@ -10,4 +10,4 @@
 
 ## Description
 
-Makes the caster able to breathe underwater
+Removes the caster's need to breathe

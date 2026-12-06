@@ -21,4 +21,4 @@
 
 ## Description
 
-Shoots a powerful bolt of force that also shatters boulders and statues. Also shatters doors, fells trees, and breaks fragile items
+Shoots a powerful bolt of force that also shatters boulders, statues, and doors

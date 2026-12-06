@@ -16,4 +16,4 @@
 
 ## Description
 
-The caster learns the map of the level, including secret corridors. Fails on levels that cannot be mapped
+Reveals the map of the level, including secret corridors. Fails on levels that cannot be mapped

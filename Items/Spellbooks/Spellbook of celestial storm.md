@@ -10,4 +10,4 @@
 
 ## Description
 
-Conjures a storm of celestial energy upon target, causing damage to demons, undead, lycanthropes, and light-vulnerable creatures within the area
+Shoots an exploding celestial storm

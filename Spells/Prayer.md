@@ -16,4 +16,4 @@
 
 ## Description
 
-Prays to your god even if your prayer timeout has not yet expired
+Enables the caster to pray, disregarding the prayer timeout

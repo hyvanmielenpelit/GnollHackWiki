@@ -10,4 +10,4 @@
 
 ## Description
 
-Prohibits the target from making noises and casting spells
+Silences monsters near the target

@@ -20,4 +20,4 @@
 
 ## Description
 
-Conjures a lingering cloud of poison gas at a location in your line of sight. The cloud causes creatures inhaling it to become blinded and take poison damage each turn.
+Conjures a lingering cloud of poison gas at a location in line of sight. Creatures inhaling it are blinded and take poison damage each turn

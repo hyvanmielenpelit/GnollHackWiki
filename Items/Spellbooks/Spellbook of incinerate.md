@@ -14,4 +14,4 @@
 
 ## Description
 
-Causes the target to suffer fire damage
+Causes severe fire damage to the target

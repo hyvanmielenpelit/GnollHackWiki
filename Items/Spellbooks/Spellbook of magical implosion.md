@@ -10,4 +10,4 @@
 
 ## Description
 
-Creates a magical implosion at the target
+Shoots an imploding magical bolt

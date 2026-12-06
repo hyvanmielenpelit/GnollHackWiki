@@ -10,4 +10,4 @@
 
 ## Description
 
-Causes all monsters to attach each other on the level
+Makes monsters in view fight everyone

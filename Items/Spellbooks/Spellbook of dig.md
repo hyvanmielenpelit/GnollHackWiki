@@ -10,4 +10,4 @@
 
 ## Description
 
-Digs stone
+Shoots a beam that digs stone

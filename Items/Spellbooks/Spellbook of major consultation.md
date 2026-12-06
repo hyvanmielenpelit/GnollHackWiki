@@ -10,4 +10,4 @@
 
 ## Description
 
-The caster receives a major hint about the game
+Gives a major hint about the game

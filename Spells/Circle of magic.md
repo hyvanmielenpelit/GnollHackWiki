@@ -20,4 +20,4 @@
 
 ## Description
 
-Conjures up magic that damages all monsters around the caster except magic-resistant ones. Peaceful monsters hit by it become hostile
+Conjures up magic that damages all monsters around the caster

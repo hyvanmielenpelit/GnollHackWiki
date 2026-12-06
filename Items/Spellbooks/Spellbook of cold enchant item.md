@@ -14,4 +14,4 @@
 
 ## Description
 
-Cold-enchants one suitable item
+Adds cold damage to a weapon

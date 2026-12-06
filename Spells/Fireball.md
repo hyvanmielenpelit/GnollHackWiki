@@ -21,4 +21,4 @@
 
 ## Description
 
-Shoots a fireball that explodes on impact, hitting all adjacent squares. The caster is hit too when standing next to the impact
+Shoots a fireball that explodes on impact, hitting all adjacent squares

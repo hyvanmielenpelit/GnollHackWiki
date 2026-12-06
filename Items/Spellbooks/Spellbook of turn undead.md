@@ -10,4 +10,4 @@
 
 ## Description
 
-Damages undead creatures and makes them flee
+Damages and scares undead

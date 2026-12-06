@@ -10,4 +10,4 @@
 
 ## Description
 
-Summons a permanent ancient dragon of random color
+Summons a permanent ancient dragon

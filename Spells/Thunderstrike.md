@@ -21,4 +21,4 @@
 
 ## Description
 
-Shoots a great ray of lightning that also blinds those it hits
+Shoots a great ray of lightning that also blinds and may destroy wands and rings

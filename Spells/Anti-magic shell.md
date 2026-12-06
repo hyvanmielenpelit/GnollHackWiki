@@ -18,4 +18,4 @@
 
 ## Description
 
-The caster gains magic resistance against spells and magic attacks
+Grants the caster magic resistance against spells and magical attacks

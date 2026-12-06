@@ -17,4 +17,4 @@
 
 ## Description
 
-Raises the caster off the ground. It can be toggled on and off with the 'effects' command
+Raises the caster off the ground. The effect can be toggled on and off with the 'effects' command

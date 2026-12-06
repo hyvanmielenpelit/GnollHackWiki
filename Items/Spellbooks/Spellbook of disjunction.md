@@ -10,4 +10,4 @@
 
 ## Description
 
-Prohibits the target from using magic or magical attacks
+Irresistibly cancels magic

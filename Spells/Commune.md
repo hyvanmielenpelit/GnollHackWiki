@@ -16,4 +16,4 @@
 
 ## Description
 
-Tells if you can pray safely, how angry your god is, and what your Luck is
+Reveals whether the caster can pray safely, divine anger, and luck

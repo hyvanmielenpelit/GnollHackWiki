@@ -10,4 +10,4 @@
 
 ## Description
 
-Grants the caster warning
+Warns of nearby hostile monsters

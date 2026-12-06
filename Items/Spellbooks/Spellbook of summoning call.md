@@ -10,4 +10,4 @@
 
 ## Description
 
-Magically teleports your pets and allies to you.
+Teleports all pets to the caster

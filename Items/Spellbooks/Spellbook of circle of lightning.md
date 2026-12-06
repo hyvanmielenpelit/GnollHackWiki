@@ -14,4 +14,4 @@
 
 ## Description
 
-Damages the monsters around you with lightning
+Causes lightning damage around the caster

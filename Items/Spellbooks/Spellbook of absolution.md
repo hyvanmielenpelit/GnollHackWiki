@@ -10,4 +10,4 @@
 
 ## Description
 
-Absolves your sins
+Restores divine favor and luck

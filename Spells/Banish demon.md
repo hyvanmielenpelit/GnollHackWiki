@@ -22,4 +22,4 @@
 
 ## Description
 
-Destroys the target demon, or deals half damage if it resists
+Destroys the target demon, or halves its hit points if it resists

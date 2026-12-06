@@ -10,4 +10,4 @@
 
 ## Description
 
-The caster undergoes a controlled unrestricted polymorph
+Polymorphs the caster into any form

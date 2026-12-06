@@ -23,4 +23,4 @@
 
 ## Description
 
-Destroys the target undead, or deals half damage if it resists
+Destroys the target undead, or halves its hit points if it resists

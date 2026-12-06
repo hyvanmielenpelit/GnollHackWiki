@@ -17,4 +17,4 @@
 
 ## Description
 
-Makes a human, elf, dwarf, gnome, gnoll, orc, or kobold corpse into a permanent mummy
+Raises a human, elf, dwarf, gnome, gnoll, orc, or kobold corpse into a permanent mummy

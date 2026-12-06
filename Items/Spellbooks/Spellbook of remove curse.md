@@ -10,4 +10,4 @@
 
 ## Description
 
-Removes curse from an item
+Uncurses worn and wielded items

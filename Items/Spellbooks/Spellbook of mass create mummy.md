@@ -10,4 +10,4 @@
 
 ## Description
 
-Makes mummifiable corpses into permanent mummies
+Raises nearby corpses into permanent mummies
