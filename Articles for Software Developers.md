@@ -2,6 +2,8 @@
 
 > 👉 **How GnollHack's C game engine runs inside .NET clients on mobile and desktop, and how its AI advisor and benchmark are built.**
 
+- **[[GnollHack as an Engineering Case Study]]** · *December 2026*<br />
+  What the project offers engineers and players, and where other games are ahead
 - **[[How GnollHack is Engineered]]** · *November 2026*<br />
   The technologies, architecture, infrastructure, and tools behind the game, explained for beginning developers
 - **[[Shipping a Cross-Platform Roguelike and Its AI Advisor with .NET MAUI, Avalonia UI, and Frontier AI Models|/Guides/GnollHack, Gnoll Overseer, and GnollBench for Software Engineers]]** · *November 2026*<br />
