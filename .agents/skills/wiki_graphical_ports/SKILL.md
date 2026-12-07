@@ -75,6 +75,11 @@ playable without compiling, have been updated within two years, and not be super
 scan page's Listing Criteria and Status Rules are the full definitions; apply them, do not
 restate them differently here or on the page.
 
+A fork by someone other than the original developer is a new project. Its status is judged
+from its own first public build, and it does not inherit the history of the project it was
+forked from. Only a project that its original developer moved to a new repository or to a
+new NetHack version keeps its whole history.
+
 ### Servers and Clients That Host Several Games
 
 A public server, its web terminal, or a client for it, such as the Hardfought and NAO web
@@ -152,10 +157,16 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
 - [App Store](https://apps.apple.com/app/inethack2/id962114968): iPhone, iPad, macOS (as the iPhone and iPad app)
 ```
 
+- **Name.** The heading is the project's name. Forks that share a name are told apart by the
+  developer's GitHub user name in parentheses after the name, such as
+  `NetHack Android (JodiJodington)` and `NetHack Android (skwidge)`.
 - **Placement.** A project with a store listing goes in Online Stores, with its other
   downloads listed there too; otherwise in Install on Your Device. A browser version gets its
   own entry in Play in a Web Browser, so one project can have two entries. Entries are
   alphabetical within each section, case-insensitively.
+  - A listing that is only in open testing or early access on Google Play, or the like in
+    another store, is not a store listing: no ⚡, no 🏪, and no store link until it is
+    released. The entry may say that a test is running.
 - **First line.**
   `[⭐ ][⚡ ]<status icon> <status name> · <price> · <audio icon> · <art icons>[ · <marks>]`,
   with ` · ` (U+00B7) between fields, such as `⭐ ⚡ 🟢 **In active development** · Free · 🎵 · 🎨`,
@@ -272,8 +283,8 @@ The Art field of an entry is one or more art icons separated by single spaces:
    project or offered on its own download page. Each is classed the same way, by what most
    of it is. Add each class that differs from the first icon, once, in the order
    🎨 🤖 🧩 📦 ⚖️.
-3. **A project that starts in text**, such as NetHack Android and the Hardfought and NAO web
-   terminals, has no default look. Its icons are the classes of its tile sets, each once, in
+3. **A project that starts in text**, such as the two NetHack Android forks and the
+   Hardfought and NAO web terminals, has no default look. Its icons are the classes of its tile sets, each once, in
    the same order, and its Notes cell says that it starts in text.
 4. **A project whose default differs from game to game**, such as NetHack 3D, takes its first
    icon from the tile set that the current vanilla version starts with, and its Notes cell
@@ -416,7 +427,8 @@ In a list that does not show 📱 or ⌨️, an item is placed as if it did not 
 ✅, 🕰️, 🌍, 🖥️, 🎵, 🎨, and ☁️ never change an item's place.
 
 Example, the Android list: GnollHack and NetHack 3D (⭐), Amphitere (Experiment), DartHack (⌨️),
-NetHack Android (⌨️ and ⚠️, so with the ⚠️ items).
+NetHack Android (JodiJodington) and NetHack Android (skwidge) (⌨️ and ⚠️, so with the ⚠️
+items).
 
 ### Icons on an Item
 
@@ -452,7 +464,7 @@ Mark an item only for the version it links to. Examples from the page:
 2. [[neohack|#neohack]] ✅ 🌍 🎨 ⌨️ ☁️                                (Mobile web browser)
 10. [[neohack|#neohack]] ✅ 🌍 🎨 ☁️                                  (current version)
 9. [[BlissHack (web version)|#blisshack-web-version]] ✅ 🌍 ⚠️       (Desktop web browser)
-18. [[neohack|#neohack]] (after one visit online) ✅ 🌍 🎨 ⚠️         (Offline)
+17. [[neohack|#neohack]] (after one visit online) ✅ 🌍 🎨 ⚠️         (Offline)
 1. [[GnollHack|#gnollhack]] ⭐ ⚡ 🎵 🎨                                (Original artwork)
 3. [[NetHack Cocoa|#nethack-cocoa]] (also Intel Macs) ✅ 🎨          (Mac)
 ```
