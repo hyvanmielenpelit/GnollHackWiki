@@ -1,15 +1,17 @@
 #!/usr/bin/env python3
-"""Check the Graphical NetHack Ports and Variants page against its own entries.
+"""Check the Graphical NetHack Ports and Variants pages against their own entries.
 
 Usage:
-    python check_ports_page.py [page]
+    python check_ports_page.py [root]
 
-The page defaults to "Graphical NetHack Ports and Variants.md" in the repository
-root, three directories above this file. Each problem is printed on its own line,
-and the exit code is 1 when there is any. The script checks the page's format and
-internal consistency: the entries' first lines, the At a Glance table, the
-Artwork and Credits table, and the lists in "Which One to Pick?". It cannot
-check facts about the projects.
+The list is six pages: the hub, "Graphical NetHack Ports and Variants.md", and
+five subpages in the "Graphical NetHack Ports" folder. They are found under root,
+which defaults to the repository root, three directories above this file. Each
+problem is printed on its own line as path:line: message, and the exit code is 1
+when there is any. The script checks the pages' format and internal consistency:
+the entry headings and the entries' first lines, the At a Glance table, the
+artwork table, the lists on the Which One to Pick page, and the links between the
+six pages. It cannot check facts about the projects.
 
 The icons are written as escapes so that this file stays ASCII.
 """
@@ -64,11 +66,49 @@ STATUS_NAMES = {
 }
 STATUS_GROUP = {GREEN: 1, YELLOW: 1, EXPERIMENT: 2}
 
-ENTRY_SECTIONS = {
-    "Online Stores": "store",
-    "Install on Your Device": "install",
-    "Play in a Web Browser": "web",
+# The six pages: key, path under the root, wikilink path, and the H1 on the first
+# line. The hub takes its title from its file name and has no H1.
+PAGE_TABLE = (
+    ("hub", "Graphical NetHack Ports and Variants.md",
+     "/Graphical NetHack Ports and Variants", None),
+    ("stores", "Graphical NetHack Ports/Online Stores.md",
+     "/Graphical NetHack Ports/Online Stores",
+     "Graphical NetHack Ports in Online Stores"),
+    ("install", "Graphical NetHack Ports/Install on Your Device.md",
+     "/Graphical NetHack Ports/Install on Your Device",
+     "Graphical NetHack Ports to Install on Your Device"),
+    ("web", "Graphical NetHack Ports/Play in a Web Browser.md",
+     "/Graphical NetHack Ports/Play in a Web Browser",
+     "Graphical NetHack Ports to Play in a Web Browser"),
+    ("pick", "Graphical NetHack Ports/Which One to Pick.md",
+     "/Graphical NetHack Ports/Which One to Pick",
+     "Which Graphical NetHack Port to Pick?"),
+    ("art", "Graphical NetHack Ports/Artwork and Credits.md",
+     "/Graphical NetHack Ports/Artwork and Credits",
+     "Artwork and Credits of Graphical NetHack Ports"),
+)
+# A wikilink path that starts like this names one of the six pages.
+LIST_LINK_PREFIX = "Graphical NetHack Ports"
+
+GLANCE_SECTION = "At a Glance"
+TILE_SET_HEADING = "Tile Sets Shared by Several Projects"
+TILE_SET_ANCHOR = "tile-sets-shared-by-several-projects"
+# The page each section the checker reads must be on. The lists are read from
+# the pick page under any heading, and the artwork rows from the art page before
+# the tile set heading.
+SECTION_PAGES = {
+    GLANCE_SECTION: "hub",
+    TILE_SET_HEADING: "art",
 }
+# The entry pages and the kind of entry each holds. On an entry page, every
+# second-level heading is an entry, named for its project, except the headings
+# named in NOT_ENTRIES, and no heading is deeper than the second level.
+ENTRY_PAGES = {
+    "stores": "store",
+    "install": "install",
+    "web": "web",
+}
+NOT_ENTRIES = {"Validity"}
 
 # Lists named for a device hold the installable entries whose link list names
 # one of these platforms.
@@ -98,22 +138,38 @@ PUBLIC_SERVER_LIST = "Playing on a public server"
 OFFLINE_LIST = "Playing without an internet connection"
 # Holds every project whose first art icon is the original-artwork icon.
 ORIGINAL_ART_LIST = "Original artwork"
-ART_SECTION = "Artwork and Credits"
-TILE_SET_HEADING = "Tile Sets Shared by Several Projects"
-TILE_SET_ANCHOR = "tile-sets-shared-by-several-projects"
+ART_TABLE = "Artwork and Credits"
 NOTE_CALLOUT = f"> {INFO}{VS16} **Note:**"
 
-LINK = re.compile(r"\[\[([^|\]]+)\|#([^\]]+)\]\]")
-ITEM = re.compile(r"^(\d+)\. \[\[([^|\]]+)\|#([^\]]+)\]\](.*)$")
+# A link to a heading: [[Text|#anchor]] on the same page, or [[Text|Page#anchor]].
+LINK = re.compile(r"\[\[([^|\]]+)\|([^\]|#]*)#([^\]]+)\]\]")
+ITEM = re.compile(r"^(\d+)\. \[\[([^|\]]+)\|([^\]|#]*)#([^\]]+)\]\](.*)$")
+# Any wikilink: an optional text, a page that may be empty, and an optional anchor.
+WIKILINK = re.compile(r"\[\[(?:([^|\]]+)\|)?([^\]|#]*)(?:#([^\]|]+))?\]\]")
 CELL_SPLIT = re.compile(r"\|(?![^\[]*\]\])")
 LINK_LINE = re.compile(r"^- \[[^\]]+\]\([^)]+\): (.+)$")
 VALIDITY = re.compile(r"^\*\*Last web scan:\*\* [A-Z][a-z]+ \d{1,2}, \d{4}\.$")
 
 problems = []
+pages = {}
 
 
-def problem(line_no, message):
-    problems.append((line_no, message))
+class Page:
+    def __init__(self, order, key, path, link, h1):
+        self.order = order
+        self.key = key
+        self.path = path
+        self.link = link
+        self.h1 = h1
+        self.found = False
+        self.lines = []
+        self.anchors = set()
+        self.sections = set()
+        self.scan = None
+
+
+def problem(key, line_no, message):
+    problems.append((pages[key].order, line_no, pages[key].path, message))
 
 
 def slug(text):
@@ -134,10 +190,11 @@ def section_name(title):
 
 
 class Entry:
-    def __init__(self, name, section, line_no):
+    def __init__(self, name, page, kind, line_no):
         self.name = name
         self.anchor = slug(name)
-        self.section = section
+        self.page = page
+        self.kind = kind
         self.line_no = line_no
         self.first = None
         self.body = []
@@ -152,74 +209,75 @@ class Entry:
         self.intel = False
 
 
-def check_mac_names(line_no, where, text):
+def check_mac_names(key, line_no, where, text):
     for old in OBSOLETE_MAC_NAMES:
         if old in text:
-            problem(line_no, f"{where}: '{old}' is no longer a platform name; write 'macOS' or '{INTEL_PLATFORM}'.")
+            problem(key, line_no, f"{where}: '{old}' is no longer a platform name; write 'macOS' or '{INTEL_PLATFORM}'.")
 
 
 def parse_entry(e):
     if e.first is None:
-        problem(e.line_no, f"Entry '{e.name}' has no first line.")
+        problem(e.page, e.line_no, f"Entry '{e.name}' has no first line.")
         return
     line_no, first = e.first
     fields = first.split(MIDDLE_DOT)
     if len(fields) not in (4, 5):
-        problem(line_no, f"Entry '{e.name}': the first line needs 4 or 5 fields separated by ' \u00b7 '.")
+        problem(e.page, line_no, f"Entry '{e.name}': the first line needs 4 or 5 fields separated by ' \u00b7 '.")
         return
     head = re.match(
         rf"^(?:({STAR}) )?(?:({BOLT}) )?({GREEN}|{YELLOW}|{EXPERIMENT}) (.+)$", plain(fields[0])
     )
     if not head:
-        problem(line_no, f"Entry '{e.name}': the first field must be [\u2b50 ][\u26a1 ]status icon and status name.")
+        problem(e.page, line_no, f"Entry '{e.name}': the first field must be [\u2b50 ][\u26a1 ]status icon and status name.")
     else:
         e.star = bool(head.group(1))
         e.bolt = bool(head.group(2))
         e.status = head.group(3)
         if head.group(4) != STATUS_NAMES[e.status]:
-            problem(line_no, f"Entry '{e.name}': status icon and name '{head.group(4)}' do not match.")
+            problem(e.page, line_no, f"Entry '{e.name}': status icon and name '{head.group(4)}' do not match.")
     audio = fields[2].strip()
     if audio not in (MUSIC, MUTED):
-        problem(line_no, f"Entry '{e.name}': the third field must be the audio icon alone.")
+        problem(e.page, line_no, f"Entry '{e.name}': the third field must be the audio icon alone.")
     e.music = audio == MUSIC
     art = plain(fields[3]).split()
     if not art or any(a not in ART_ICONS for a in art):
-        problem(line_no, f"Entry '{e.name}': the fourth field must hold one or more art icons and nothing else.")
+        problem(e.page, line_no, f"Entry '{e.name}': the fourth field must hold one or more art icons and nothing else.")
     e.art = [a for a in art if a in ART_ICONS]
     if len(set(e.art)) != len(e.art):
-        problem(line_no, f"Entry '{e.name}': an art icon is repeated.")
+        problem(e.page, line_no, f"Entry '{e.name}': an art icon is repeated.")
     if ART_UNSTATED in e.art[1:]:
-        problem(line_no, f"Entry '{e.name}': \u2754 can only be the first art icon.")
+        problem(e.page, line_no, f"Entry '{e.name}': \u2754 can only be the first art icon.")
     later = [a for a in e.art[1:] if a in ART_ORDER]
     if later != sorted(later, key=ART_ORDER.index):
-        problem(line_no, f"Entry '{e.name}': the art icons after the first must be in the order {ART_ORDER_TEXT}.")
+        problem(e.page, line_no, f"Entry '{e.name}': the art icons after the first must be in the order {ART_ORDER_TEXT}.")
     if len(fields) == 5:
         marks = plain(fields[4]).split()
         if any(m not in MARK_ORDER for m in marks):
-            problem(line_no, f"Entry '{e.name}': the fifth field may hold only marks.")
+            problem(e.page, line_no, f"Entry '{e.name}': the fifth field may hold only marks.")
         known = [m for m in marks if m in MARK_ORDER]
         if known != sorted(set(known), key=MARK_ORDER.index):
-            problem(line_no, f"Entry '{e.name}': marks must be in the order \U0001f4f1 \u2328\ufe0f \U0001f5a5\ufe0f \u2601\ufe0f \u26a0\ufe0f, once each.")
+            problem(e.page, line_no, f"Entry '{e.name}': marks must be in the order \U0001f4f1 \u2328\ufe0f \U0001f5a5\ufe0f \u2601\ufe0f \u26a0\ufe0f, once each.")
         e.marks = set(known)
     body = plain("\n".join(e.body))
     e.versions = {v for v in (CURRENT, OLDER) if v in body}
     e.platforms = [m.group(1) for m in map(LINK_LINE.match, e.body) if m]
     if not e.platforms:
-        problem(e.line_no, f"Entry '{e.name}' has no link list.")
+        problem(e.page, e.line_no, f"Entry '{e.name}' has no link list.")
     e.intel = any(INTEL_PLATFORM in p for p in e.platforms)
     for p in e.platforms:
-        check_mac_names(e.line_no, f"Entry '{e.name}', link list", p)
-    if DESKTOP in e.marks and e.section != "web":
-        problem(line_no, f"Entry '{e.name}': only a browser entry can be marked \U0001f5a5\ufe0f.")
-    if CLOUD in e.marks and e.section != "web":
-        problem(line_no, f"Entry '{e.name}': only a browser entry can be marked \u2601\ufe0f.")
+        check_mac_names(e.page, e.line_no, f"Entry '{e.name}', link list", p)
+    if DESKTOP in e.marks and e.kind != "web":
+        problem(e.page, line_no, f"Entry '{e.name}': only a browser entry can be marked \U0001f5a5\ufe0f.")
+    if CLOUD in e.marks and e.kind != "web":
+        problem(e.page, line_no, f"Entry '{e.name}': only a browser entry can be marked \u2601\ufe0f.")
     if CLOUD in e.marks and WARNING in e.marks:
-        problem(line_no, f"Entry '{e.name}': \u2601\ufe0f replaces \u26a0\ufe0f; an entry never has both.")
-    if e.bolt and e.section != "store":
-        problem(line_no, f"Entry '{e.name}': only an Online Stores entry can start with \u26a1.")
-    if ART_BORROWED in e.art[1:] and f"#{TILE_SET_ANCHOR}]]" not in "\n".join(e.body):
-        problem(line_no, f"Entry '{e.name}': a later \u2696\ufe0f needs a sentence in the description that names "
-                         f"the tile set and links #{TILE_SET_ANCHOR}.")
+        problem(e.page, line_no, f"Entry '{e.name}': \u2601\ufe0f replaces \u26a0\ufe0f; an entry never has both.")
+    if e.bolt and e.kind != "store":
+        problem(e.page, line_no, f"Entry '{e.name}': only an Online Stores entry can start with \u26a1.")
+    tile_set_link = f"|{pages['art'].link}#{TILE_SET_ANCHOR}]]"
+    if ART_BORROWED in e.art[1:] and tile_set_link not in "\n".join(e.body):
+        problem(e.page, line_no, f"Entry '{e.name}': a later \u2696\ufe0f needs a sentence in the description that names "
+                                 f"the tile set and links {tile_set_link[1:-2]}.")
 
 
 def split_row(line):
@@ -235,120 +293,123 @@ def check_table(rows, entries):
     for line_no, line in rows:
         cells = split_row(line)
         if len(cells) != 8:
-            problem(line_no, "At a Glance row must have 8 cells.")
+            problem("hub", line_no, "At a Glance row must have 8 cells.")
             continue
         first, game, get_it, status, audio, art, _price, runs_on = cells
         m = LINK.match(first)
         if not m:
-            problem(line_no, "At a Glance row must start with a link to an entry.")
+            problem("hub", line_no, "At a Glance row must start with a link to an entry.")
             continue
-        name, anchor = m.groups()
+        name, _page, anchor = m.groups()
         names.append((line_no, name))
         e = entries.get(anchor)
         if e is None:
-            problem(line_no, f"At a Glance row '{name}' links to a missing entry #{anchor}.")
+            problem("hub", line_no, f"At a Glance row '{name}' links to a missing entry #{anchor}.")
             continue
         linked.append((line_no, name, anchor))
         project = [e]
-        web_link = re.search(rf"\[\[{WEB}\|#([^\]]+)\]\]", plain(get_it))
+        web_link = re.search(rf"\[\[{WEB}\|[^\]|#]*#([^\]]+)\]\]", plain(get_it))
         if web_link:
             w = entries.get(web_link.group(1))
-            if w is None or w.section != "web":
-                problem(line_no, f"At a Glance row '{name}': \U0001f30d links to #{web_link.group(1)}, which is not a browser entry.")
+            if w is None or w.kind != "web":
+                problem("hub", line_no, f"At a Glance row '{name}': \U0001f30d links to #{web_link.group(1)}, which is not a browser entry.")
             else:
                 project.append(w)
         for p in project:
             if p.anchor in covered:
-                problem(line_no, f"Entry '{p.name}' is in two At a Glance rows.")
+                problem("hub", line_no, f"Entry '{p.name}' is in two At a Glance rows.")
             covered[p.anchor] = line_no
         rest = plain(first[m.end():])
         if (STAR in rest) != e.star:
-            problem(line_no, f"At a Glance row '{name}': \u2b50 does not match the entry.")
+            problem("hub", line_no, f"At a Glance row '{name}': \u2b50 does not match the entry.")
         if (BOLT in rest) != any(p.bolt for p in project):
-            problem(line_no, f"At a Glance row '{name}': \u26a1 does not match the entries.")
-        sections = {p.section for p in project}
+            problem("hub", line_no, f"At a Glance row '{name}': \u26a1 does not match the entries.")
+        kinds = {p.kind for p in project}
         g = plain(get_it)
-        if (STORE in g) != ("store" in sections):
-            problem(line_no, f"At a Glance row '{name}': \U0001f3ea does not match the entries.")
-        if "install" in sections and DOWNLOAD not in g:
-            problem(line_no, f"At a Glance row '{name}': an Install on Your Device entry needs \U0001f4be.")
-        if (WEB in g) != ("web" in sections):
-            problem(line_no, f"At a Glance row '{name}': \U0001f30d does not match the entries.")
-        if WEB in g and e.section != "web" and not web_link:
-            problem(line_no, f"At a Glance row '{name}': \U0001f30d must link to the browser entry.")
+        if (STORE in g) != ("store" in kinds):
+            problem("hub", line_no, f"At a Glance row '{name}': \U0001f3ea does not match the entries.")
+        if "install" in kinds and DOWNLOAD not in g:
+            problem("hub", line_no, f"At a Glance row '{name}': an Install on Your Device entry needs \U0001f4be.")
+        if (WEB in g) != ("web" in kinds):
+            problem("hub", line_no, f"At a Glance row '{name}': \U0001f30d does not match the entries.")
+        if WEB in g and e.kind != "web" and not web_link:
+            problem("hub", line_no, f"At a Glance row '{name}': \U0001f30d must link to the browser entry.")
         if e.status and plain(status) != e.status:
-            problem(line_no, f"At a Glance row '{name}': the Status cell does not match the entry.")
+            problem("hub", line_no, f"At a Glance row '{name}': the Status cell does not match the entry.")
         if (plain(audio) == MUSIC) != e.music:
-            problem(line_no, f"At a Glance row '{name}': the Audio cell does not match the entry.")
+            problem("hub", line_no, f"At a Glance row '{name}': the Audio cell does not match the entry.")
         if plain(art).split() != e.art:
-            problem(line_no, f"At a Glance row '{name}': the Art cell does not match the entry's art icons.")
+            problem("hub", line_no, f"At a Glance row '{name}': the Art cell does not match the entry's art icons.")
         for p in project[1:]:
             if p.art != e.art:
-                problem(p.first[0], f"Entry '{p.name}': its art icons differ from those of '{e.name}', the same project.")
+                problem(p.page, p.first[0], f"Entry '{p.name}': its art icons differ from those of '{e.name}', the same project.")
         versions = set().union(*(p.versions for p in project))
         gp = plain(game)
         for v in (CURRENT, OLDER):
             if (v in gp) != (v in versions):
-                problem(line_no, f"At a Glance row '{name}': {v} in the Game cell does not match the entries' descriptions.")
+                problem("hub", line_no, f"At a Glance row '{name}': {v} in the Game cell does not match the entries' descriptions.")
         marks = set().union(*(p.marks for p in project))
         cell_marks = {k for k in MARK_ORDER if k in plain(runs_on)}
         if cell_marks != marks:
-            problem(line_no, f"At a Glance row '{name}': the Runs On marks do not match the entries' marks.")
+            problem("hub", line_no, f"At a Glance row '{name}': the Runs On marks do not match the entries' marks.")
         if re.search(rf"({WARNING}|{CLOUD}) ({KEYPAD}|{DESKTOP})", plain(runs_on)):
-            problem(line_no, f"At a Glance row '{name}': in Runs On, \u2601\ufe0f and \u26a0\ufe0f come after \u2328\ufe0f or \U0001f5a5\ufe0f.")
+            problem("hub", line_no, f"At a Glance row '{name}': in Runs On, \u2601\ufe0f and \u26a0\ufe0f come after \u2328\ufe0f or \U0001f5a5\ufe0f.")
         if MAC in plain(runs_on) and not re.search(rf"macOS {MAC}", plain(runs_on)):
-            problem(line_no, f"At a Glance row '{name}': \U0001f4f1 goes only after 'macOS'.")
-        check_mac_names(line_no, f"At a Glance row '{name}', Runs On", runs_on)
+            problem("hub", line_no, f"At a Glance row '{name}': \U0001f4f1 goes only after 'macOS'.")
+        check_mac_names("hub", line_no, f"At a Glance row '{name}', Runs On", runs_on)
         if (INTEL_PLATFORM in runs_on) != any(p.intel for p in project):
-            problem(line_no, f"At a Glance row '{name}': '{INTEL_PLATFORM}' in Runs On does not match the entries' link lists.")
+            problem("hub", line_no, f"At a Glance row '{name}': '{INTEL_PLATFORM}' in Runs On does not match the entries' link lists.")
     for a, e in entries.items():
         if a not in covered:
-            problem(e.line_no, f"Entry '{e.name}' has no At a Glance row.")
+            problem(e.page, e.line_no, f"Entry '{e.name}' has no At a Glance row.")
     sorted_names = sorted(names, key=lambda x: x[1].lower())
     if names != sorted_names:
-        problem(names[0][0] if names else 0, "At a Glance rows are not in alphabetical order: "
+        problem("hub", names[0][0] if names else 0, "At a Glance rows are not in alphabetical order: "
                 + ", ".join(n for _, n in sorted_names))
     return linked
 
 
-def check_art_table(line_no, art_rows, linked, entries):
-    """Check the Artwork and Credits table against the At a Glance rows."""
+def check_art_table(art_rows, linked, entries):
+    """Check the artwork table against the At a Glance rows."""
     if not art_rows:
-        problem(line_no, f"The {ART_SECTION} table was not found.")
+        problem("art", 0, f"The {ART_TABLE} table was not found before the tile set heading.")
         return
     targets = []
     for row_no, line in art_rows:
         cells = split_row(line)
         if len(cells) != 5:
-            problem(row_no, f"{ART_SECTION} row must have 5 cells.")
+            problem("art", row_no, f"{ART_TABLE} row must have 5 cells.")
             continue
         first, art, _graphics, _made_by, notes = cells
         m = LINK.match(first)
         if not m:
-            problem(row_no, f"{ART_SECTION} row must start with a link to an entry.")
+            problem("art", row_no, f"{ART_TABLE} row must start with a link to an entry.")
             continue
-        name, anchor = m.groups()
+        name, _page, anchor = m.groups()
         targets.append(anchor)
         e = entries.get(anchor)
         if e is None:
             continue
         icons = plain(art).split()
         if icons != e.art:
-            problem(row_no, f"{ART_SECTION} row '{name}': the Art cell does not match the entry's art icons.")
+            problem("art", row_no, f"{ART_TABLE} row '{name}': the Art cell does not match the entry's art icons.")
         if (len(icons) > 1 or any(i in ART_NEEDS_NOTE for i in icons)) and not notes:
-            problem(row_no, f"{ART_SECTION} row '{name}': the Notes cell must say what each icon is for.")
+            problem("art", row_no, f"{ART_TABLE} row '{name}': the Notes cell must say what each icon is for.")
     want = [a for _, _, a in linked]
     if targets != want:
-        problem(art_rows[0][0], f"The {ART_SECTION} table must have one row per At a Glance row, in the same order "
+        problem("art", art_rows[0][0], f"The {ART_TABLE} table must have one row per At a Glance row, in the same order "
                                 "and with the same links: " + ", ".join(n for _, n, _a in linked))
 
 
 def check_tile_set_note(lines):
     """The tile set table is followed by a note callout before the next heading."""
-    start = next((n for n, line in enumerate(lines)
-                  if re.match(rf"^#{{2,6}} {re.escape(TILE_SET_HEADING)}$", line)), None)
+    start = None
+    for n, line in enumerate(lines):
+        heading = re.match(r"^#{2,6} (.+)$", line)
+        if heading and section_name(heading.group(1)) == TILE_SET_HEADING:
+            start = n
+            break
     if start is None:
-        problem(0, f"The heading '{TILE_SET_HEADING}' was not found.")
         return
     table = False
     for line in lines[start + 1:]:
@@ -358,7 +419,7 @@ def check_tile_set_note(lines):
             table = True
         elif table and line.startswith(NOTE_CALLOUT):
             return
-    problem(start + 1, f"'{TILE_SET_HEADING}' needs its table, and a '{NOTE_CALLOUT}' line after it.")
+    problem("art", start + 1, f"'{TILE_SET_HEADING}' needs its table, and a '{NOTE_CALLOUT}' line after it.")
 
 
 def expected_icons(e, title):
@@ -373,7 +434,7 @@ def expected_icons(e, title):
         icons.append(OLDER)
     elif title != VARIANT_LIST:
         icons += [v for v in (CURRENT, OLDER) if v in e.versions]
-    if e.section == "web":
+    if e.kind == "web":
         icons.append(WEB)
         if DESKTOP in e.marks:
             icons.append(DESKTOP)
@@ -415,15 +476,15 @@ def check_list(title, items, entries):
     numbered = []
     for expected_no, (line_no, line) in enumerate(items, 1):
         m = ITEM.match(line)
-        number, name, anchor, tail = m.groups()
+        number, name, _page, anchor, tail = m.groups()
         if int(number) != expected_no:
-            problem(line_no, f"[{title}] item '{name}' is numbered {number}, expected {expected_no}.")
+            problem("pick", line_no, f"[{title}] item '{name}' is numbered {number}, expected {expected_no}.")
         if anchor in seen:
-            problem(line_no, f"[{title}] '{name}' is listed twice.")
+            problem("pick", line_no, f"[{title}] '{name}' is listed twice.")
         seen.add(anchor)
         e = entries.get(anchor)
         if e is None:
-            problem(line_no, f"[{title}] '{name}' links to a missing entry #{anchor}.")
+            problem("pick", line_no, f"[{title}] '{name}' links to a missing entry #{anchor}.")
             continue
         tail = tail.strip()
         note = None
@@ -435,48 +496,48 @@ def check_list(title, items, entries):
         for t in tokens:
             base = plain(t)
             if base not in ITEM_ICONS:
-                problem(line_no, f"[{title}] '{name}': unexpected text '{t}' after the link.")
+                problem("pick", line_no, f"[{title}] '{name}': unexpected text '{t}' after the link.")
             elif base in NEEDS_VS16 and t != base + VS16:
-                problem(line_no, f"[{title}] '{name}': {base} must be followed by U+FE0F.")
+                problem("pick", line_no, f"[{title}] '{name}': {base} must be followed by U+FE0F.")
         actual = [plain(t) for t in tokens]
         expected = expected_icons(e, title)
         if actual != expected:
-            problem(line_no, f"[{title}] '{name}' ends with '{show(actual)}', expected '{show(expected)}'.")
+            problem("pick", line_no, f"[{title}] '{name}' ends with '{show(actual)}', expected '{show(expected)}'.")
         if title == OLDER_LIST and not note:
-            problem(line_no, f"[{title}] '{name}' needs the version in parentheses.")
+            problem("pick", line_no, f"[{title}] '{name}' needs the version in parentheses.")
         if title == MOBILE_WEB_LIST:
             tablets = any("tablets held sideways" in p for p in e.platforms)
             if tablets and note != TABLET_NOTE:
-                problem(line_no, f"[{title}] '{name}' needs the note ({TABLET_NOTE}).")
+                problem("pick", line_no, f"[{title}] '{name}' needs the note ({TABLET_NOTE}).")
         intel = title in MAC_LISTS and e.intel
         if intel and note != INTEL_NOTE:
-            problem(line_no, f"[{title}] '{name}' needs the note ({INTEL_NOTE}).")
+            problem("pick", line_no, f"[{title}] '{name}' needs the note ({INTEL_NOTE}).")
         if note == INTEL_NOTE and not intel:
-            problem(line_no, f"[{title}] '{name}': the note ({INTEL_NOTE}) goes only in the Mac list, on an entry whose links name '{INTEL_PLATFORM}'.")
-        if title in DEVICE_LISTS and e.section == "web":
-            problem(line_no, f"[{title}] '{name}' is a browser version; it belongs only in the web browser lists.")
+            problem("pick", line_no, f"[{title}] '{name}': the note ({INTEL_NOTE}) goes only in the Mac list, on an entry whose links name '{INTEL_PLATFORM}'.")
+        if title in DEVICE_LISTS and e.kind == "web":
+            problem("pick", line_no, f"[{title}] '{name}' is a browser version; it belongs only in the web browser lists.")
         numbered.append((line_no, name, e))
     keys = [order_key(e, n, title) for _, n, e in numbered]
     if keys != sorted(keys):
         right = [n for _, n, _e in sorted(numbered, key=lambda x: order_key(x[2], x[1], title))]
-        problem(numbered[0][0] if numbered else 0, f"[{title}] is out of order; expected: " + ", ".join(right))
+        problem("pick", numbered[0][0] if numbered else 0, f"[{title}] is out of order; expected: " + ", ".join(right))
     return {e.anchor for _, _, e in numbered}
 
 
 def check_offline(line_no, listed, clients, entries):
-    want = {a for a, e in entries.items() if e.section != "web"} - clients
+    want = {a for a, e in entries.items() if e.kind != "web"} - clients
     for a in sorted(want - listed):
-        problem(line_no, f"[{OFFLINE_LIST}] is missing '{entries[a].name}', an installable version that is not a public server client.")
+        problem("pick", line_no, f"[{OFFLINE_LIST}] is missing '{entries[a].name}', an installable version that is not a public server client.")
     for a in sorted(listed & clients):
-        problem(line_no, f"[{OFFLINE_LIST}] lists '{entries[a].name}', which is in the public server list.")
+        problem("pick", line_no, f"[{OFFLINE_LIST}] lists '{entries[a].name}', which is in the public server list.")
 
 
 def check_original_art(line_no, listed, linked, entries):
     want = {a for _, _, a in linked if entries[a].art[:1] == [ART_ORIGINAL]}
     for a in sorted(want - listed):
-        problem(line_no, f"[{ORIGINAL_ART_LIST}] is missing '{entries[a].name}', whose first art icon is \U0001f3a8.")
+        problem("pick", line_no, f"[{ORIGINAL_ART_LIST}] is missing '{entries[a].name}', whose first art icon is \U0001f3a8.")
     for a in sorted(listed - want):
-        problem(line_no, f"[{ORIGINAL_ART_LIST}] lists '{entries[a].name}'; it holds the entries that the "
+        problem("pick", line_no, f"[{ORIGINAL_ART_LIST}] lists '{entries[a].name}'; it holds the entries that the "
                          "At a Glance rows link to and whose first art icon is \U0001f3a8.")
 
 
@@ -484,120 +545,181 @@ def check_membership(title, line_no, listed, entries):
     if title in DEVICE_LISTS:
         pattern = re.compile(DEVICE_LISTS[title])
         want = {a for a, e in entries.items()
-                if e.section != "web" and any(pattern.search(p) for p in e.platforms)}
+                if e.kind != "web" and any(pattern.search(p) for p in e.platforms)}
     elif title == DESKTOP_WEB_LIST:
-        want = {a for a, e in entries.items() if e.section == "web"}
+        want = {a for a, e in entries.items() if e.kind == "web"}
     elif title == MOBILE_WEB_LIST:
-        want = {a for a, e in entries.items() if e.section == "web"
+        want = {a for a, e in entries.items() if e.kind == "web"
                 and any("mobile web browsers" in p or "tablets held sideways" in p for p in e.platforms)}
     else:
         return
     for a in sorted(want - listed):
-        problem(line_no, f"[{title}] is missing '{entries[a].name}', whose links name that platform.")
+        problem("pick", line_no, f"[{title}] is missing '{entries[a].name}', whose links name that platform.")
     for a in sorted(listed - want):
-        problem(line_no, f"[{title}] lists '{entries[a].name}', whose links do not name that platform.")
+        problem("pick", line_no, f"[{title}] lists '{entries[a].name}', whose links do not name that platform.")
+
+
+def read_page(root, page):
+    """Read one page and check its encoding. Return False when the file is missing."""
+    path = root / page.path
+    if not path.is_file():
+        problem(page.key, 0, "The page was not found.")
+        return False
+    raw = path.read_bytes()
+    if raw.startswith(b"\xef\xbb\xbf"):
+        problem(page.key, 1, "The file starts with a UTF-8 BOM.")
+    if raw.count(b"\r\n") != raw.count(b"\n") or raw.count(b"\r") != raw.count(b"\n"):
+        problem(page.key, 0, "The file mixes line endings; it must be CRLF only.")
+    if not raw.endswith(b"\r\n"):
+        problem(page.key, 0, "The file must end with CRLF.")
+    text = raw.decode("utf-8").lstrip("\ufeff").replace("\r\n", "\n")
+    for i, ch in enumerate(text):
+        if ch in NEEDS_VS16 and text[i + 1:i + 2] != VS16:
+            problem(page.key, text.count("\n", 0, i) + 1, f"{ch} must be followed by U+FE0F.")
+    page.lines = text.split("\n")
+    page.found = True
+    first = page.lines[0]
+    if page.h1 is None:
+        if first.startswith("# "):
+            problem(page.key, 1, "The hub takes its title from its file name and has no H1.")
+    elif first != f"# {page.h1}":
+        problem(page.key, 1, f"The first line must be '# {page.h1}'.")
+    return True
+
+
+def check_links(entries):
+    """Check every link between the six pages, and return the pages the hub links."""
+    by_link = {p.link: p for p in pages.values()}
+    hub_links = set()
+    for page in pages.values():
+        for n, line in enumerate(page.lines, 1):
+            for m in WIKILINK.finditer(line):
+                path, anchor = m.group(2), m.group(3)
+                if not path:
+                    target = page
+                elif path in by_link:
+                    target = by_link[path]
+                    if target is page:
+                        problem(page.key, n, f"Link to {path} names its own page; write [[...|#anchor]].")
+                    elif page.key == "hub":
+                        hub_links.add(target.key)
+                else:
+                    if path.lstrip("/").startswith(LIST_LINK_PREFIX):
+                        problem(page.key, n, f"Link to {path} is not one of the six pages' wikilink paths.")
+                    continue
+                if anchor is None or anchor in target.anchors:
+                    continue
+                e = entries.get(anchor)
+                if e is not None and e.page != target.key:
+                    problem(page.key, n, f"Link to #{anchor} points at {target.path}, but the entry '{e.name}' "
+                                         f"is on {pages[e.page].path}.")
+                else:
+                    problem(page.key, n, f"Link to #{anchor} has no matching heading on {target.path}.")
+    return hub_links
 
 
 def main():
     sys.stdout.reconfigure(encoding="utf-8", errors="replace")
-    if len(sys.argv) > 1:
-        path = Path(sys.argv[1])
-    else:
-        path = Path(__file__).resolve().parents[3] / "Graphical NetHack Ports and Variants.md"
-    raw = path.read_bytes()
-    if raw.startswith(b"\xef\xbb\xbf"):
-        problem(1, "The file starts with a UTF-8 BOM.")
-    if raw.count(b"\r\n") != raw.count(b"\n") or raw.count(b"\r") != raw.count(b"\n"):
-        problem(0, "The file mixes line endings; it must be CRLF only.")
-    if not raw.endswith(b"\r\n"):
-        problem(0, "The file must end with CRLF.")
-    text = raw.decode("utf-8").lstrip("\ufeff").replace("\r\n", "\n")
-    lines = text.split("\n")
+    root = Path(sys.argv[1]) if len(sys.argv) > 1 else Path(__file__).resolve().parents[3]
+    for order, (key, path, link, h1) in enumerate(PAGE_TABLE):
+        pages[key] = Page(order, key, path, link, h1)
 
-    for i, ch in enumerate(text):
-        if ch in NEEDS_VS16 and text[i + 1:i + 2] != VS16:
-            problem(text.count("\n", 0, i) + 1, f"{ch} must be followed by U+FE0F.")
-
-    anchors = set()
     entries = {}
-    section_entries = {}
+    page_entries = {}
     rows = []
     art_rows = []
-    art_section_line = 0
-    subsection = False
     lists = []
-    section = None
-    entry = None
-    list_title = None
-    validity = False
 
-    for n, line in enumerate(lines, 1):
-        heading = re.match(r"^(#{2,6}) (.+)$", line)
-        if heading:
-            level, title = len(heading.group(1)), heading.group(2).strip()
-            anchors.add(slug(title))
-            entry = None
-            list_title = None
-            if level == 2:
-                section = section_name(title)
-                subsection = False
-                if section == ART_SECTION:
-                    art_section_line = n
-            else:
-                subsection = True
-            if level == 3 and section in ENTRY_SECTIONS:
-                entry = Entry(title, ENTRY_SECTIONS[section], n)
-                if entry.anchor in entries:
-                    problem(n, f"Two entries have the anchor #{entry.anchor}.")
-                entries[entry.anchor] = entry
-                section_entries.setdefault(section, []).append(entry)
+    for page in pages.values():
+        if not read_page(root, page):
             continue
-        if entry is not None:
-            if entry.first is None:
-                if line.strip():
-                    entry.first = (n, line)
-            else:
-                entry.body.append(line)
-        if section == "At a Glance" and line.startswith("| [["):
-            rows.append((n, line))
-        if section == ART_SECTION and not subsection and line.startswith("| [["):
-            art_rows.append((n, line))
-        if section == "Which One to Pick?":
-            t = re.match(r"^\*\*(.+)\*\*$", line)
-            if t:
-                list_title = t.group(1)
-                lists.append((n, list_title, []))
-            elif ITEM.match(line):
-                if list_title is None:
-                    problem(n, "List item outside a list.")
+        section = None
+        entry = None
+        list_title = None
+        tile_sets = False
+        for n, line in enumerate(page.lines, 1):
+            heading = re.match(r"^(#{2,6}) (.+)$", line)
+            if heading:
+                level, title = len(heading.group(1)), heading.group(2).strip()
+                name = section_name(title)
+                page.anchors.add(slug(title))
+                entry = None
+                list_title = None
+                if name in SECTION_PAGES:
+                    page.sections.add(name)
+                    if SECTION_PAGES[name] != page.key:
+                        problem(page.key, n, f"The section '{name}' belongs on {pages[SECTION_PAGES[name]].path}.")
+                if name == TILE_SET_HEADING:
+                    tile_sets = True
+                if level == 2:
+                    section = name
+                if page.key in ENTRY_PAGES and level != 2:
+                    problem(page.key, n, f"'{title}' is a level {level} heading; every heading of an entry page "
+                                         "is a '## ' heading.")
+                if page.key in ENTRY_PAGES and name not in NOT_ENTRIES:
+                    if name != title:
+                        problem(page.key, n, f"Entry heading '{title}': an entry heading is the project's name, "
+                                             "with no icon.")
+                    entry = Entry(title, page.key, ENTRY_PAGES[page.key], n)
+                    if entry.anchor in entries:
+                        problem(page.key, n, f"Two entries have the anchor #{entry.anchor}.")
+                    entries[entry.anchor] = entry
+                    page_entries.setdefault(page.key, []).append(entry)
+                continue
+            if entry is not None:
+                if entry.first is None:
+                    if line.strip():
+                        entry.first = (n, line)
                 else:
-                    lists[-1][2].append((n, line))
-        if VALIDITY.match(line):
-            validity = True
+                    entry.body.append(line)
+            if page.key == "hub" and section == GLANCE_SECTION and line.startswith("| [["):
+                rows.append((n, line))
+            if page.key == "art" and not tile_sets and line.startswith("| [["):
+                art_rows.append((n, line))
+            if page.key == "pick":
+                t = re.match(r"^\*\*(.+)\*\*$", line)
+                if t:
+                    list_title = t.group(1)
+                    lists.append((n, list_title, []))
+                elif ITEM.match(line):
+                    if list_title is None:
+                        problem(page.key, n, "List item outside a list.")
+                    else:
+                        lists[-1][2].append((n, line))
+            elif ITEM.match(line):
+                problem(page.key, n, f"A list item belongs on {pages['pick'].path}.")
+            if VALIDITY.match(line):
+                page.scan = line
+
+    for name, key in SECTION_PAGES.items():
+        if pages[key].found and name not in pages[key].sections:
+            problem(key, 0, f"The section '{name}' was not found.")
 
     for e in entries.values():
         parse_entry(e)
-    for sec, es in section_entries.items():
+    for key, es in page_entries.items():
         names = [e.name for e in es]
         if names != sorted(names, key=str.lower):
-            problem(es[0].line_no, f"Entries in {sec} are not in alphabetical order: "
+            problem(key, es[0].line_no, "The entries of this page are not in alphabetical order: "
                     + ", ".join(sorted(names, key=str.lower)))
 
     linked = check_table(rows, entries)
-    check_art_table(art_section_line, art_rows, linked, entries)
-    check_tile_set_note(lines)
+    if pages["art"].found:
+        check_art_table(art_rows, linked, entries)
+        check_tile_set_note(pages["art"].lines)
 
     titles = {t for _, t, _ in lists}
     required = set(DEVICE_LISTS) | {DESKTOP_WEB_LIST, MOBILE_WEB_LIST, OLDER_LIST, VARIANT_LIST,
                                     PUBLIC_SERVER_LIST, OFFLINE_LIST, ORIGINAL_ART_LIST}
-    for t in sorted(required - titles):
-        problem(0, f"List '{t}' was not found; update DEVICE_LISTS or the list names in this script.")
-    if not any(CURRENT_LIST.match(t) for t in titles):
-        problem(0, "The list for the current vanilla version was not found.")
+    if pages["pick"].found:
+        for t in sorted(required - titles):
+            problem("pick", 0, f"List '{t}' was not found; update DEVICE_LISTS or the list names in this script.")
+        if not any(CURRENT_LIST.match(t) for t in titles):
+            problem("pick", 0, "The list for the current vanilla version was not found.")
     listed_by_title = {}
     for line_no, title, items in lists:
         if not items:
-            problem(line_no, f"[{title}] has no items.")
+            problem("pick", line_no, f"[{title}] has no items.")
             continue
         listed = check_list(title, items, entries)
         listed_by_title[title] = (line_no, listed)
@@ -610,18 +732,26 @@ def main():
         line_no, listed = listed_by_title[ORIGINAL_ART_LIST]
         check_original_art(line_no, listed, linked, entries)
 
-    for n, line in enumerate(lines, 1):
-        for m in LINK.finditer(line):
-            if m.group(2) not in anchors:
-                problem(n, f"Link to #{m.group(2)} has no matching heading.")
+    hub_links = check_links(entries)
+    if pages["hub"].found:
+        for page in pages.values():
+            if page.key != "hub" and page.key not in hub_links:
+                problem("hub", 0, f"The hub must link {page.link} at least once.")
 
-    if not validity:
-        problem(0, "The '**Last web scan:** Month D, YYYY.' line is missing.")
+    found = [p for p in pages.values() if p.found]
+    for page in found:
+        if page.scan is None:
+            problem(page.key, 0, "The '**Last web scan:** Month D, YYYY.' line is missing.")
+    scans = {p.scan for p in found if p.scan is not None}
+    if len(scans) > 1:
+        for page in found:
+            if page.scan is not None:
+                problem(page.key, 0, f"The Last web scan dates of the pages differ; this one has '{page.scan}'.")
 
-    for line_no, message in sorted(problems):
-        print(f"{path.name}:{line_no}: {message}")
+    for _order, line_no, path, message in sorted(problems):
+        print(f"{path}:{line_no}: {message}")
     item_count = sum(len(i) for _, _, i in lists)
-    print(f"Checked {len(entries)} entries, {len(rows)} table rows, {len(lists)} lists, "
+    print(f"Checked {len(found)} pages, {len(entries)} entries, {len(rows)} table rows, {len(lists)} lists, "
           f"{item_count} list items: {len(problems)} problems.")
     return 1 if problems else 0
 

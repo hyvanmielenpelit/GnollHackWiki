@@ -132,6 +132,7 @@ Put one Unicode icon immediately after the heading marker of every `H2` (`## `) 
 - Never use Unicode icons in headings that start with a number (such as `1.`, `2.`, `3.`, or `### 1. Heading Name`).
 - Never apply a Unicode icon to H1 (`#`) headings (custom page titles).
 - Never use Unicode icons in headings in Privacy Policy, Terms of Service, and other legal documents.
+- Never use Unicode icons in the entry headings of the graphical NetHack ports entry pages (Online Stores, Install on Your Device, and Play in a Web Browser under `Graphical NetHack Ports/`). Each is a `##` heading that is a project's name, and those pages give icons fixed meanings.
 - Use only emoji from Emoji 12.0 (2019) or earlier. Windows 10's emoji font stops at Emoji 12.0 and shows a newer emoji as an empty box. In particular, never use U+1FA83 to U+1FAFF (magic wand, coin, rock, window, ladder, headstone, and so on) or U+1F6DF (ring buoy). The scan in section 18 finds them.
 
 - **General Guides & Meta Info**:

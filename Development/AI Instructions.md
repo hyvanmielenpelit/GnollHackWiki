@@ -10,7 +10,7 @@ Each instruction page tells an AI agent, step by step, how to carry out one recu
 | [[/Development/AI/Steam Events and Announcements]] | The event type, title, subtitle, summary, and BBCode body for a Steam event, and its 800×450 cover image and 1920×622 header image |
 | [[/Development/AI/Steam Store Assets]] | The nine Steam store and library images as PNG files, made with the generator script, and check images |
 | [[/Development/AI/Google Play Store Assets]] | The Google Play feature graphic as a PNG file, made with the generator script, and check images |
-| [[/Development/AI/Graphical NetHack Ports Scan]] | An updated [[/Graphical NetHack Ports and Variants]] page, with new projects added, statuses and save risks rechecked, and the last web scan date set, and a report of the changes and their sources |
+| [[/Development/AI/Graphical NetHack Ports Scan]] | The updated [[/Graphical NetHack Ports and Variants]] pages, with new projects added, statuses and save risks rechecked, and the last web scan date set, and a report of the changes and their sources |
 | [[/Development/AI/Website Traffic Analysis]] | A report on the visitors of wiki.gnollhack.com, gnollhack.com, and account.gnollhack.com for a date range: data quality, automated traffic, audience, acquisition, behavior, the account registration funnel, and recommendations for marketing, content, and tracking |
 
 ## ⌨️ Copiable Prompts
@@ -58,10 +58,10 @@ The agent asks before writing over an existing image. You upload the image and i
 Run this in Claude Code in the Claude desktop app, with the GnollHackWiki repository as the working directory. The prompt needs no changes:
 
 ```text
-Please run a web scan for new and updated graphical NetHack ports and variants, and update "Graphical NetHack Ports and Variants.md". Use the process detailed in "Development/AI/Graphical NetHack Ports Scan.md" in the GnollHackWiki repository.
+Please run a web scan for new and updated graphical NetHack ports and variants, and update "Graphical NetHack Ports and Variants.md" and the pages under "Graphical NetHack Ports/". Use the process detailed in "Development/AI/Graphical NetHack Ports Scan.md" in the GnollHackWiki repository.
 ```
 
-The agent leaves the updated page uncommitted and reports every change with its source, so you can review it before committing.
+The agent leaves the updated pages uncommitted and reports every change with its source, so you can review them before committing.
 
 ### 📊 Website Traffic Analysis
 

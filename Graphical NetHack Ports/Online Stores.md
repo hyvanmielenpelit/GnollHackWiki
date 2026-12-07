@@ -1,0 +1,61 @@
+# Graphical NetHack Ports in Online Stores
+
+> 👉 **The graphical NetHack ports and variants that have a listing in an online store, such as Steam, itch.io, Google Play, or the App Store.**
+
+The icons in each entry's first line are explained in [[Icons Used in This List|/Graphical NetHack Ports and Variants#icons-used-in-this-list]], and [[At a Glance|/Graphical NetHack Ports and Variants#at-a-glance]] compares all projects in one table. The projects that are downloaded without a store are on [[/Graphical NetHack Ports/Install on Your Device]], and the versions that run in a web browser are on [[/Graphical NetHack Ports/Play in a Web Browser]].
+
+## DartHack
+
+⚡ 🧪 **Experiment** · Free, with ads · 🔇 · 🧩 ⚖️ · ⌨️
+
+A touch-optimized Android port of vanilla NetHack 5.0 ✅ with a choice of tile sets, support for custom ones, and English and Japanese text. Its customizable virtual gamepad is an on-screen direction pad with a shortcut keypad, shown by default, which can be switched to a full on-screen keyboard. ⚖️ is for Nevanda and ZeldHack, two of the tile sets you can select; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
+
+- [Google Play](https://play.google.com/store/apps/details?id=jp.satokiyo.darthack): Android
+
+## GnollHack
+
+⭐ ⚡ 🟢 **In active development** · Free · 🎵 · 🎨
+
+A NetHack variant with an animated, high-resolution 2D interface, voice acting, and support for touch, mouse, keyboard, and game controllers. Its graphics are hand-drawn by the game's own team of artists; see [[/Credits]].
+
+- [Steam](https://store.steampowered.com/app/3558190/GnollHack/?utm_source=wiki): Windows, macOS, Linux, Steam Deck
+- [Google Play](https://play.google.com/store/apps/details?id=com.soundmindentertainment.gnollhack): Android
+- [App Store](https://apps.apple.com/app/gnollhack/id1626979951): iPhone, iPad, macOS (as the iPhone and iPad app; the native macOS version is on Steam and GitHub)
+- [GitHub](https://github.com/hyvanmielenpelit/GnollHack/releases): Windows, macOS, Linux, with builds that do not need a store: an MSIX installer and a legacy version for Windows, and an AppImage and an archive for Linux
+
+## iNethack2
+
+⚡ 🟡 Maintained · Free · 🔇 · 🧩 📦 ⚖️ · 📱 ⌨️
+
+An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII mode. You move by tapping the map, and commands come from a shortcut bar and from the iOS keyboard, which the bar opens; a direction keypad appears when the game asks for a direction. It has no native macOS version; on a Mac with Apple silicon, it runs as the iPhone and iPad app. Last updated in March 2025. 📦 is for the NetHack Modern tile set and ⚖️ for Nevanda, two of its tile sets; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
+
+- [App Store](https://apps.apple.com/app/inethack2/id962114968): iPhone, iPad, macOS (as the iPhone and iPad app)
+
+## NetHack Animated
+
+🧪 **Experiment** · Free, or pay what you want · 🔇 · 🤖
+
+Vanilla NetHack 3.6.7 🕰️ with animated cartoon graphics, a paper-doll hero that shows the armor, cloak, and weapon you have on, and item art that does not give away unidentified items. It is made to be played with a game controller, in the style of Shiren the Wanderer, with an Interact button that does the most likely action; a keyboard also works. It has synthesized sound effects but no music. Its itch.io page discloses that the graphics, like the code, sounds, and text, were made with AI assistance, with design and direction by Ishmokin. The Windows download is started with its Play.bat file. In alpha, with frequent new builds.
+
+- [itch.io](https://ishmokin.itch.io/nethack-animated-mystery-dungeon-style): Windows
+
+## VoxHack
+
+🧪 **Experiment** · Pay what you want on itch.io, free on GitHub · 🎵 · 🧩
+
+NetHack 3.7 🕰️ in a first-person 3D voxel world, built on the Luanti engine. In early alpha, with frequent new builds.
+
+- [itch.io](https://mreveryday.itch.io/voxhack): Windows
+- [GitHub](https://github.com/MrEveryDay98/VoxHack/releases): Windows, with every build available as a free download
+
+## ZeldHack for NetHack
+
+🟡 Maintained · Free · 🎵 · ⚖️
+
+A ready-to-play Windows package of vanilla NetHack 5.0 ✅, also offered for NetHack 3.6.7 🕰️, with music, sound effects, and a 32×32 tile set inspired by the first Zelda game. It needs no setup beyond unzipping it. By its author's account, the tiles were selected from more than 250 NES game tile sets and mostly reworked; no license is stated.
+
+- [itch.io](https://lspixel.itch.io/zeldhack-for-nethack-ready-to-play): Windows
+
+## 📅 Validity
+
+**Last web scan:** November 7, 2026.
