@@ -1,5 +1,7 @@
 > 👉 **On the Steam Deck, GnollHack is the Linux version from Steam, played with the Deck's built-in controls.**
 
+## Download
+
 <a href="https://store.steampowered.com/app/3558190/GnollHack/?utm_source=wiki">![Available on Steam](/uploads/Download/steam-q90.webp)</a><br />
 
 ## 💻 Installing
