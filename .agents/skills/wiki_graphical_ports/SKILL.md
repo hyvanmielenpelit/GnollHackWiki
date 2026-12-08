@@ -1,12 +1,12 @@
 ---
 name: wiki_graphical_ports
-description: "Required before editing Graphical NetHack Ports and Variants.md, any page under Graphical NetHack Ports/, or their scan instructions, Development/AI/Graphical NetHack Ports Scan.md. Covers the six pages of the list (the hub and its five subpages) and their sections, the link forms between the pages, every icon and where it may appear, the entry first-line format, the At a Glance table, the art classes that say where a project's graphics come from, the Artwork and Credits page with its tile set table and reader notes, the Which One to Pick lists (membership, group order, which icons each list shows, the device-only icons, the version lists, the web browser lists), servers and clients that host several games and the rule that only games shown with tiles count, keeping the pages' own sign explanations and the scan page in step, and check_ports_page.py, which verifies the six pages against their own entries."
+description: "Required before editing Graphical NetHack Ports and Variants.md, any page under Graphical NetHack Ports/, or their scan instructions, Development/AI/Graphical NetHack Ports Scan.md. Covers the seven pages of the list (the hub and its six subpages) and their sections, the link forms between the pages, every icon and where it may appear, the entry first-line format, the At a Glance table, the art classes that say where a project's graphics come from, the Artwork and Credits page with its tile set table and reader notes, the Which One to Pick lists (membership, group order, which icons each list shows, the device-only icons, the version lists, the web browser lists), servers and clients that host several games and the rule that only games shown with tiles count, keeping the pages' own sign explanations and the scan page in step, and check_ports_page.py, which verifies the seven pages against their own entries."
 ---
 
 # Graphical NetHack Ports and Variants
 
-The list of graphical NetHack ports is six wiki pages: the hub,
-`Graphical NetHack Ports and Variants.md`, and five subpages in `Graphical NetHack Ports/`.
+The list of graphical NetHack ports is seven wiki pages: the hub,
+`Graphical NetHack Ports and Variants.md`, and six subpages in `Graphical NetHack Ports/`.
 Together they list every NetHack port and variant that can be played with graphics without
 compiling anything. Most of the list is derived data: the At a Glance table, the artwork
 table, and the Which One to Pick lists restate, as icons, what the entries say. One fact
@@ -30,12 +30,13 @@ results are written onto the pages.
 
 | File | What It Holds |
 | :-- | :-- |
-| `Graphical NetHack Ports and Variants.md` | The hub: what the list holds, the icon definitions, the At a Glance table, Most Developed Interfaces, and the closing table. |
+| `Graphical NetHack Ports and Variants.md` | The hub: what the list holds, the icon definitions, the At a Glance table, Most Developed Interfaces, and a link to each subpage. |
 | `Graphical NetHack Ports/Online Stores.md` | The entries of the projects that have a listing in an online store. |
 | `Graphical NetHack Ports/Install on Your Device.md` | The entries of the other projects that are installed. |
 | `Graphical NetHack Ports/Play in a Web Browser.md` | The Safari warning and the entries of the browser versions. |
 | `Graphical NetHack Ports/Which One to Pick.md` | The pick lists, their explanation, and Scoreboards and Tournaments. |
 | `Graphical NetHack Ports/Artwork and Credits.md` | The artwork table and the tile set table. |
+| `Graphical NetHack Ports/Unmaintained and Not Listed.md` | The Unmaintained and Not Listed table: projects that were checked and left out. |
 | `Development/AI/Graphical NetHack Ports Scan.md` | The scan procedure: listing criteria, status rules, the save risk and mobile controls tests, where to search, and the report. Its Step 5 summarizes this skill. |
 | `Development/AI Instructions.md` | The copiable prompt that starts a scan. |
 | `.agents/skills/wiki_graphical_ports/check_ports_page.py` | The checker. |
@@ -53,9 +54,9 @@ without the user's request.
 
 Every subpage starts with its `H1` title on the first line, then a one-line
 `> 👉 **...**` ingress, and ends with `## 📅 Validity`. The hub has no `H1`; its title comes
-from its file name. The Validity section of each of the six pages holds the same
+from its file name. The Validity section of each of the seven pages holds the same
 `**Last web scan:** Month D, YYYY.` line. Change the date only when a full scan ran, never
-for an ordinary edit, and then on all six pages.
+for an ordinary edit, and then on all seven pages.
 
 Online Stores, Install on Your Device, and Play in a Web Browser are the three entry pages.
 On an entry page:
@@ -81,17 +82,23 @@ On an entry page:
    how they are ordered and placed, and the meaning of the Mac and browser platform names.
    Its first paragraph holds "has been updated since [Month Year]", two years before the
    last scan.
-3. **🗂️ Pages of This List.** One line per subpage, each with a link to the page.
-4. **🔣 Icons Used in This List.** One table per At a Glance column that uses icons: Port or
+3. **🔣 Icons Used in This List.** One table per At a Glance column that uses icons: Port or
    Variant, Game, Get It, Status, Audio, Art, Runs On. This is where each icon is defined for
-   readers of all six pages.
-5. **📋 At a Glance.** One row per project.
-6. **🏆 Most Developed Interfaces.** An editorial judgment. Never add or remove a project
+   readers of all seven pages.
+4. **📋 At a Glance.** One row per project.
+5. **🏆 Most Developed Interfaces.** An editorial judgment. Never add or remove a project
    without the user; suggest it instead.
-7. **🔴 Unmaintained and Not Listed.** The closing table of projects that were checked and
-   left out.
-8. **📖 Learn More.**
-9. **📅 Validity.**
+6. **🧙‍♂️ Individual Port and Variant Descriptions.** One bullet each linking Online Stores,
+   Install on Your Device, and Play in a Web Browser.
+7. **💡 Which One to Pick Lists.** One bullet linking Which One to Pick.
+8. **🔴 Unmaintained and Not Listed.** One bullet linking the Unmaintained and Not Listed
+   page.
+9. **🎨 Artwork and Credits Details.** One bullet linking Artwork and Credits.
+10. **📖 Learn More.**
+11. **📅 Validity.**
+
+Sections 6 to 9 are the hub's links to the subpages: a bold link to the page, a dash, and
+what the page holds.
 
 ### Online Stores
 
@@ -153,10 +160,22 @@ On an entry page:
    the note callout. See [Artwork](#artwork).
 4. **📅 Validity.**
 
+### Unmaintained and Not Listed
+
+`Graphical NetHack Ports/Unmaintained and Not Listed.md`, with the title
+`# Unmaintained and Unlisted Graphical NetHack Ports`:
+
+1. **Ingress**, and a paragraph that links About This List and At a Glance on the hub.
+2. **🔴 Projects Left Out.** A sentence on unmaintained ports, then the Unmaintained and
+   Not Listed table, `| Project | Why It Is Not Listed |`, with the project names in bold
+   and no links. A reason that names a listed project, such as a successor, links its entry
+   on the page that holds it.
+3. **📅 Validity.**
+
 ## Links Between the Pages
 
 A link to something on the same page is always `[[Name|#anchor]]`, and never names its own
-page. A link to another of the six pages has one of these forms:
+page. A link to another of the seven pages has one of these forms:
 
 - An entry of a project with a store listing:
   `[[Name|/Graphical NetHack Ports/Online Stores#anchor]]`
@@ -171,7 +190,8 @@ page. A link to another of the six pages has one of these forms:
 - A whole subpage: `[[/Graphical NetHack Ports/Online Stores]]`,
   `[[/Graphical NetHack Ports/Install on Your Device]]`,
   `[[/Graphical NetHack Ports/Play in a Web Browser]]`,
-  `[[/Graphical NetHack Ports/Artwork and Credits]]`, and
+  `[[/Graphical NetHack Ports/Artwork and Credits]]`,
+  `[[/Graphical NetHack Ports/Unmaintained and Not Listed]]`, and
   `[[Which One to Pick?|/Graphical NetHack Ports/Which One to Pick]]`
 
 Rules:
@@ -187,13 +207,14 @@ Rules:
   part of every link to it changes: the At a Glance row, the artwork row, the list items,
   and the entries that mention it. The checker reports each link that still names the other
   page.
-- **The five subpages are pages, not sections.** No anchor is named for a subpage: anchors
+- **The six subpages are pages, not sections.** No anchor is named for a subpage: anchors
   such as `#play-in-a-web-browser`, `#which-one-to-pick`, and `#artwork-and-credits` do not
-  exist. Link the page.
+  exist, and `#unmaintained-and-not-listed` on the hub names only its link section. Link the
+  page.
 - **A subpage links a page in the wiki's root with a leading slash**, such as `[[/Credits]]`
   and `[[/Junethack]]`, because the subpages are in a folder. The hub, which is in the
   root, writes `[[Credits]]`.
-- The hub links each subpage at least once, in Pages of This List.
+- The hub links each subpage at least once, in its link sections (see [The Hub](#the-hub)).
 
 ## What Gets Listed
 
@@ -248,7 +269,7 @@ listed here.
 | 🕰️ | Plays an older vanilla version | Same places as ✅. |
 | 🏪 💾 🌍 | Store listing, download without a store, browser version | Get It cell. 🌍 also on list items that link to a browser entry. |
 | 🟢 🟡 🧪 | In active development, Maintained, Experiment | Entry first line with the status name, Status cell. |
-| 🔴 | Unmaintained | Closing table only. |
+| 🔴 | Unmaintained | The Unmaintained and Not Listed table only. |
 | 🎵 🔇 | Music and sound effects; anything less | Entry first line (third field), Audio cell. 🎵 also on list items. |
 | 🎨 | Original artwork: made for the project | Entry first line (fourth field), Art cells of At a Glance and of the artwork table. As the first art icon, also on every list item. |
 | 🤖 | AI-made artwork, as the project states | Entry first line (fourth field), the two Art cells. |
@@ -266,7 +287,8 @@ listed here.
   they appear on the pages. Copy them from a page; the checker flags a bare one.
 - The definitions readers see are in the Icons Used in This List tables on the hub and in
   "Additional Signs" on Which One to Pick. When the meaning of an icon changes, change both.
-- The closing table and running text outside the entries' descriptions get no version icons.
+- The Unmaintained and Not Listed table and running text outside the entries' descriptions
+  get no version icons.
 - When the DevTeam publishes a new release: every older version moves to 🕰️ (entries, Game
   cells, list items), the Game table in Icons Used in This List names the new version, the
   title of the current-version list (now "Vanilla NetHack 5.0") and "Additional Signs" name it,
@@ -634,7 +656,8 @@ update every one of these, not only the entry:
   - The At a Glance row.
   - The ⚠️ row of the Runs On icon table, which names the Android ports whose saves can be
     cut short.
-  - The closing table, when the project leaves or returns, in the form of its existing rows.
+- On Unmaintained and Not Listed: the table, when the project leaves or returns, in the form
+  of its existing rows, and any row that links the project's entry.
 - On Artwork and Credits:
   - The artwork row, in the same place as the At a Glance row.
   - The tile set table, when the project offers a tile set that is not in it yet, and the
@@ -644,7 +667,7 @@ update every one of these, not only the entry:
   - The Scoreboards and Tournaments list and the paragraph under it.
 - On Play in a Web Browser: the Safari warning at its start, which names the browser versions
   that keep games on a server.
-- On every one of the six pages: any link to the entry, when its heading changes or the
+- On every one of the seven pages: any link to the entry, when its heading changes or the
   entry moves to another page, and the entry of the project's other version, which links it.
 - The examples in this skill and in the scan page's Step 5 that quote the project.
 
@@ -652,7 +675,7 @@ update every one of these, not only the entry:
 
 When the user changes how icons, order, or lists work:
 
-1. Apply the rule to every list and table on the six pages, not only where the user pointed.
+1. Apply the rule to every list and table on the seven pages, not only where the user pointed.
 2. Rewrite the "Order and Signs" and "Additional Signs" text on Which One to Pick, and the
    Icons Used in This List tables on the hub if a meaning changed.
 3. Update this skill.
@@ -666,20 +689,20 @@ When the user changes how icons, order, or lists work:
 
 ## Verification
 
-Run the checker from the repository root after every edit to any of the six pages:
+Run the checker from the repository root after every edit to any of the seven pages:
 
 ```powershell
 python -I .agents\skills\wiki_graphical_ports\check_ports_page.py
 ```
 
-It reads the six pages at their fixed paths under the repository root, or under the
+It reads the seven pages at their fixed paths under the repository root, or under the
 directory given as its one argument. It prints one line per problem, as
 `path:line: message`, and a summary with the numbers of pages, entries, table rows, lists,
 and list items; it exits 1 when there is any problem. It checks:
 
 - Each page: that the file exists, no BOM, CRLF only, a final CRLF, U+FE0F after 🕰️, ⌨️,
   🖥️, ☁️, ⚠️, and ⚖️, the `H1` title on the first line of each subpage and none on the hub,
-  and the Last web scan line, which must be the same on all six pages.
+  and the Last web scan line, which must be the same on all seven pages.
 - That each section it reads is on its page: At a Glance on the hub, the tile set heading
   on Artwork and Credits, and no list item outside Which One to Pick.
 - The headings of the three entry pages: that every heading is a `##` heading, so that an
@@ -710,12 +733,12 @@ and list items; it exits 1 when there is any problem. It checks:
   each Art cell against its entry, and a Notes cell that is not empty when the Art cell has
   more than one icon or holds ⚖️, 📦, 🤖, or ❔.
 - That a `> ℹ️ **Note:**` line follows the tile set table.
-- The links between the six pages: that each one names a heading of the page it points at,
+- The links between the seven pages: that each one names a heading of the page it points at,
   that a link to an entry points at the page that holds the entry, that a link to something
   on the same page has no page part, that a path starting with `Graphical NetHack Ports` is
-  one of the six wikilink paths, and that the hub links each subpage.
+  one of the seven wikilink paths, and that the hub links each subpage.
 
-To confirm that the checker catches a deliberate mistake, copy the six pages to the session
+To confirm that the checker catches a deliberate mistake, copy the seven pages to the session
 scratch directory in the same layout (the hub in the directory itself, the subpages in a
 `Graphical NetHack Ports` folder in it), break one item, such as an icon of a list item, the
 page of an entry link, or the level of an entry heading, and run the checker with that
@@ -727,7 +750,7 @@ python -I .agents\skills\wiki_graphical_ports\check_ports_page.py <scratch direc
 
 It cannot check facts about the projects, whether a version really has tiles, whether an art
 class or a credit is right, what a Notes cell or a closing sentence says, membership of the
-other lists, Most Developed Interfaces, grammar, links to pages outside the six, or whether
+other lists, Most Developed Interfaces, grammar, links to pages outside the seven, or whether
 the pages' explanation matches the rules. After the checker passes:
 
 1. Reread every section you changed, and the "Order and Signs" and "Additional Signs" text.

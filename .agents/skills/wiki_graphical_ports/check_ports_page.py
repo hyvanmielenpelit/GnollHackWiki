@@ -4,14 +4,14 @@
 Usage:
     python check_ports_page.py [root]
 
-The list is six pages: the hub, "Graphical NetHack Ports and Variants.md", and
-five subpages in the "Graphical NetHack Ports" folder. They are found under root,
+The list is seven pages: the hub, "Graphical NetHack Ports and Variants.md", and
+six subpages in the "Graphical NetHack Ports" folder. They are found under root,
 which defaults to the repository root, three directories above this file. Each
 problem is printed on its own line as path:line: message, and the exit code is 1
 when there is any. The script checks the pages' format and internal consistency:
 the entry headings and the entries' first lines, the At a Glance table, the
 artwork table, the lists on the Which One to Pick page, and the links between the
-six pages. It cannot check facts about the projects.
+seven pages. It cannot check facts about the projects.
 
 The icons are written as escapes so that this file stays ASCII.
 """
@@ -66,7 +66,7 @@ STATUS_NAMES = {
 }
 STATUS_GROUP = {GREEN: 1, YELLOW: 1, EXPERIMENT: 2}
 
-# The six pages: key, path under the root, wikilink path, and the H1 on the first
+# The seven pages: key, path under the root, wikilink path, and the H1 on the first
 # line. The hub takes its title from its file name and has no H1.
 PAGE_TABLE = (
     ("hub", "Graphical NetHack Ports and Variants.md",
@@ -86,8 +86,11 @@ PAGE_TABLE = (
     ("art", "Graphical NetHack Ports/Artwork and Credits.md",
      "/Graphical NetHack Ports/Artwork and Credits",
      "Artwork and Credits of Graphical NetHack Ports"),
+    ("unlisted", "Graphical NetHack Ports/Unmaintained and Not Listed.md",
+     "/Graphical NetHack Ports/Unmaintained and Not Listed",
+     "Unmaintained and Unlisted Graphical NetHack Ports"),
 )
-# A wikilink path that starts like this names one of the six pages.
+# A wikilink path that starts like this names one of the seven pages.
 LIST_LINK_PREFIX = "Graphical NetHack Ports"
 
 GLANCE_SECTION = "At a Glance"
@@ -588,7 +591,7 @@ def read_page(root, page):
 
 
 def check_links(entries):
-    """Check every link between the six pages, and return the pages the hub links."""
+    """Check every link between the seven pages, and return the pages the hub links."""
     by_link = {p.link: p for p in pages.values()}
     hub_links = set()
     for page in pages.values():
@@ -605,7 +608,7 @@ def check_links(entries):
                         hub_links.add(target.key)
                 else:
                     if path.lstrip("/").startswith(LIST_LINK_PREFIX):
-                        problem(page.key, n, f"Link to {path} is not one of the six pages' wikilink paths.")
+                        problem(page.key, n, f"Link to {path} is not one of the seven pages' wikilink paths.")
                     continue
                 if anchor is None or anchor in target.anchors:
                     continue

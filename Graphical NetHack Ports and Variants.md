@@ -2,7 +2,7 @@
 
 ## 📖 About This List
 
-Every entry runs on the NetHack code base, shows the game with graphics such as tiles, isometric views, or 3D, has a build you can install or play without compiling anything, and has been updated since November 2024. Text-only builds, source-only projects, ports that have been superseded by a newer one, and games that are merely inspired by NetHack are left out; projects that were checked but dropped are listed in [[Unmaintained and Not Listed|#unmaintained-and-not-listed]].
+Every entry runs on the NetHack code base, shows the game with graphics such as tiles, isometric views, or 3D, has a build you can install or play without compiling anything, and has been updated since November 2024. Text-only builds, source-only projects, ports that have been superseded by a newer one, and games that are merely inspired by NetHack are left out; projects that were checked but dropped are listed on [[/Graphical NetHack Ports/Unmaintained and Not Listed]].
 
 The entries are on three pages: The projects with a listing in an online store are on [[/Graphical NetHack Ports/Online Stores]], together with their other downloads, the other projects that you install are on [[/Graphical NetHack Ports/Install on Your Device]], and the browser versions are on [[/Graphical NetHack Ports/Play in a Web Browser]]. They are in alphabetical order on each page. A project that has both an installable version and a browser version has an entry on two pages.
 
@@ -41,7 +41,7 @@ The icons are grouped by the column of the [[At a Glance|#at-a-glance]] table th
 | 🟢 | **In active development**: An established project, with public builds for at least nine months, new builds within the last six months, and ongoing feature work. |
 | 🧪 | **Experiment**: A new project whose first public build is less than nine months old. It may grow into an established project or be abandoned quickly; experiments that keep getting updates move to In active development after nine months. |
 | 🟡 | **Maintained**: Updated within the last two years, but only occasionally, such as bug fix releases. |
-| 🔴 | **Unmaintained**: No update in over two years. Such ports are listed only in the closing section. |
+| 🔴 | **Unmaintained**: No update in over two years. Such ports are listed only on [[/Graphical NetHack Ports/Unmaintained and Not Listed]]. |
 
 ### Audio
 
@@ -124,22 +124,7 @@ Counting only the work on the graphical interface itself, not gameplay changes o
 
 ## 🔴 Unmaintained and Not Listed
 
-These projects were checked but left out of the lists above. Unmaintained ports may still work but have had no update in over two years.
-
-| Project | Why It Is Not Listed |
-| :-- | :-- |
-| **Vulture for NetHack** | 🔴 Unmaintained: An isometric interface for NetHack 3.6.6 whose last game update was in 2021. Still sold on Steam and itch.io. |
-| **NetHackCocoa (Mac App Store)** | 🔴 Unmaintained: Last updated in 2021. Its NetHack 5.0 successor on GitHub is listed above as NetHack Cocoa. |
-| **NetHack 3.6 (Microsoft Store)** | 🔴 Unmaintained: An official NetHack 3.6.6 build from 2019. The current official release is NetHack 5.0, listed above. |
-| **NetHack Live** | 🔴 Unmaintained: A public server with a tile-based web interface, last updated in 2024. |
-| **BrowserHack** | 🔴 Unmaintained: NetHack 3.4.3 in the web browser, last updated in 2015. |
-| **Falcon's Eye, Vulture's Eye, Vulture's Claw** | Superseded by Vulture for NetHack. A browser port of Falcon's Eye exists but is left out for the same reason. |
-| **NetHack for Android by gurrhack** | Superseded by NetHack Android (JodiJodington) and NetHack Android (skwidge), two forks by other developers, both listed above. |
-| **iNetHack, NetHack by Glenn Andreas** | Superseded by iNethack2, listed above. |
-| **Pathos: NetHack Codex** | A separate game written from scratch, not based on the NetHack code. See [[GnollHack vs. Pathos vs. NetHack]]. |
-| **NetHack: Legacy, JNetHack** | Text (ASCII) display only in their current builds. |
-| **SLASH'EM Extended, UnNetHack, Hack'EM** | A graphical interface in their Windows builds could not be confirmed. UnNetHack can be played with tiles on the Hardfought web terminal. |
-| **SLASH'EM, NetHack 4, NetHack Fourk, FIQHack, noegnud** | Last builds from 2004 to 2017. SLASH'EM can be played in 3D through NetHack 3D. |
+- **[[/Graphical NetHack Ports/Unmaintained and Not Listed]]** — The projects that were checked but left out, such as unmaintained and superseded ports, and why each one is not listed.
 
 ## 🎨 Artwork and Credits Details
 
