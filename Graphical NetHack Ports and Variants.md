@@ -8,14 +8,6 @@ The entries are on three pages: The projects with a listing in an online store a
 
 In the platform lists, macOS means Macs with Apple silicon. A version that also has a native build for Intel Macs is listed as macOS (Apple silicon and Intel); every other Mac version runs on Apple silicon only. The 📱 icon marks a project that has no native Mac app and runs on a Mac only as its iPhone and iPad app from the App Store. For a browser version, desktop web browsers means that it is played with a keyboard or mouse, and mobile web browsers means that it can also be played by touch on a phone or tablet.
 
-## 🗂️ Pages of This List
-
-- **[[/Graphical NetHack Ports/Online Stores]]** — The projects with a listing in an online store, such as Steam, itch.io, Google Play, or the App Store, each with its description, price, and links.
-- **[[/Graphical NetHack Ports/Install on Your Device]]** — The projects that you download and install without a store.
-- **[[/Graphical NetHack Ports/Play in a Web Browser]]** — The browser versions, and what can happen to their saved games.
-- **[[Which One to Pick?|/Graphical NetHack Ports/Which One to Pick]]** — The projects sorted by device, game, look and sound, and online and offline play, and which projects' games count on the NetHack Scoreboard and in Junethack.
-- **[[/Graphical NetHack Ports/Artwork and Credits]]** — Where each project's graphics come from and who made them.
-
 ## 🔣 Icons Used in This List
 
 The icons are grouped by the column of the [[At a Glance|#at-a-glance]] table they appear in.
@@ -120,6 +112,16 @@ Counting only the work on the graphical interface itself, not gameplay changes o
 - **GnollHack** — Over 23,000 animated tiles, 38 music tracks, over 1,100 sound effects, and over 5,000 voiced lines, in a custom interface built for touch, mouse, keyboard, and game controllers. The interface has been developed since 2019 and runs on Android, iOS, Linux, macOS, Windows, and the Steam Deck.
 - **NetHack 3D** — A full 3D renderer with overhead, first-person, and virtual reality views, several built-in tile sets, and sound effects, developed since 2025. It runs in web browsers and on Android, Linux, macOS, Windows, and Meta Quest, and has frequent releases.
 
+## 🧙‍♂️ Individual Port and Variant Descriptions
+
+- **[[/Graphical NetHack Ports/Online Stores]]** — The projects with a listing in an online store, such as Steam, itch.io, Google Play, or the App Store, each with its description, price, and links.
+- **[[/Graphical NetHack Ports/Install on Your Device]]** — The projects that you download and install without a store.
+- **[[/Graphical NetHack Ports/Play in a Web Browser]]** — The browser versions, and what can happen to their saved games.
+
+## 💡 Which One to Pick Lists
+
+- **[[Which One to Pick?|/Graphical NetHack Ports/Which One to Pick]]** — The projects sorted by device, game, look and sound, and online and offline play, and which projects' games count on the NetHack Scoreboard and in Junethack.
+
 ## 🔴 Unmaintained and Not Listed
 
 These projects were checked but left out of the lists above. Unmaintained ports may still work but have had no update in over two years.
@@ -138,6 +140,10 @@ These projects were checked but left out of the lists above. Unmaintained ports 
 | **NetHack: Legacy, JNetHack** | Text (ASCII) display only in their current builds. |
 | **SLASH'EM Extended, UnNetHack, Hack'EM** | A graphical interface in their Windows builds could not be confirmed. UnNetHack can be played with tiles on the Hardfought web terminal. |
 | **SLASH'EM, NetHack 4, NetHack Fourk, FIQHack, noegnud** | Last builds from 2004 to 2017. SLASH'EM can be played in 3D through NetHack 3D. |
+
+## 🎨 Artwork and Credits Details
+
+- **[[/Graphical NetHack Ports/Artwork and Credits]]** — Where each project's graphics come from and who made them.
 
 ## 📖 Learn More
 
