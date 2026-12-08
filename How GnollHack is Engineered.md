@@ -53,7 +53,7 @@ The client is one code base of about 180,000 lines of C# and XAML, a markup lang
 | Platform | UI technology | Graphics API | Where it is released |
 | :------- | :------------ | :----------- | :------------------- |
 | [[Android|Android Version]] | .NET MAUI | OpenGL ES | [Google Play](https://play.google.com/store/apps/details?id=com.soundmindentertainment.gnollhack) |
-| [[iOS|iOS and macOS Version]] | .NET MAUI | Metal or OpenGL ES | [App Store](https://apps.apple.com/app/gnollhack/id1626979951) |
+| [[iOS|iOS Version]] | .NET MAUI | Metal or OpenGL ES | [App Store](https://apps.apple.com/app/gnollhack/id1626979951) |
 | [[Windows|Modern Windows Version]] | .NET MAUI on [WinUI 3](https://learn.microsoft.com/en-us/windows/apps/winui/winui3/) | Direct3D, through [ANGLE](https://chromium.googlesource.com/angle/angle) | [Steam](https://store.steampowered.com/app/3558190/GnollHack/?utm_source=wiki), and an [[MSIX package|/Development/Installing MSIX Packages on Windows 10 and 11]] on [GitHub](https://github.com/hyvanmielenpelit/GnollHack/releases) |
 | [[Linux|Linux Version]] | .NET MAUI on Avalonia UI | OpenGL | Steam, and an [[AppImage|Installing the AppImage on Linux]] on GitHub |
 | **Steam Deck** | .NET MAUI on Avalonia UI | OpenGL | Steam |

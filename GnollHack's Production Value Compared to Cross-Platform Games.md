@@ -25,7 +25,7 @@ The [[Conclusions|#conclusions]] give the details.
 | Platform | Where to Get It | How It Is Played |
 | :--- | :--- | :--- |
 | **Android** | Google Play. See [[Android Version]]. | Touch, or a USB or Bluetooth game controller |
-| **iOS** | The App Store. See [[iOS and macOS Version]]. | Touch, or a controller that iOS supports as a gamepad |
+| **iOS** | The App Store. See [[iOS Version]]. | Touch, or a controller that iOS supports as a gamepad |
 | **Windows** | Steam, or an MSIX installer from GitHub. See [[Modern Windows Version]]. | Keyboard and mouse, or an Xbox or other XInput controller |
 | **macOS** | Steam, or a DMG from GitHub, for Macs with Apple Silicon. See [[macOS Version]]. | Keyboard and mouse, or an Xbox, PlayStation, or other gamepad |
 | **Linux** | Steam, or an AppImage from GitHub. See [[Linux Version]]. | Keyboard and mouse, or a gamepad |

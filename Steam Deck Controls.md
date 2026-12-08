@@ -29,7 +29,7 @@ The back grips and the left trackpad's click need GnollHack's own Steam Input la
 
 ## 🎮 Controllers on Other Platforms
 
-You can also play with a game controller on the [[Modern Windows Version]], the [[Linux Version]] on a desktop computer, the [[macOS Version]] from Steam, the [[Android Version]], and the [[iOS version|iOS and macOS Version]] on iPhones and iPads. On Android, USB and Bluetooth controllers work, including USB-C clip-on controllers. On iOS, the controllers that iOS supports as gamepads work. The controls are the same as on the Steam Deck. Connect the controller and press any button, and the game switches to controller mode. The Controller section of [[Settings]] appears once the game has detected a controller.
+You can also play with a game controller on the [[Modern Windows Version]], the [[Linux Version]] on a desktop computer, the [[macOS Version]] from Steam, the [[Android Version]], and the [[iOS Version]] on iPhones and iPads. On Android, USB and Bluetooth controllers work, including USB-C clip-on controllers. On iOS, the controllers that iOS supports as gamepads work. The controls are the same as on the Steam Deck. Connect the controller and press any button, and the game switches to controller mode. The Controller section of [[Settings]] appears once the game has detected a controller.
 
 | Controller | Windows | Linux | macOS | Android | iOS |
 | :--------- | :------ | :---- | :---- | :------ | :-- |
@@ -45,7 +45,7 @@ Some features are not available on every platform:
 - **Back grips:** Only on the Steam Deck. Paddles on other controllers, such as the Xbox Elite controllers, are not read.
 - **On-screen keyboard:** On the Steam Deck, Android, and iOS. On Windows, desktop Linux, and macOS, when the game asks you to type text, such as a wish or a name, type it on a keyboard.
 
-The iOS version also runs on a Mac and uses the same controller code there, but it has not been tested with a controller. For more details, see [[/Development/Gamepad Support]].
+For more details, see [[/Development/Gamepad Support]].
 
 ### 🏷️ Button Names on Other Controllers
 

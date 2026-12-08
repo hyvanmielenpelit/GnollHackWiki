@@ -20,7 +20,7 @@ A NetHack variant with an animated, high-resolution 2D interface, voice acting, 
 
 - [Steam](https://store.steampowered.com/app/3558190/GnollHack/?utm_source=wiki): Windows, macOS, Linux, Steam Deck
 - [Google Play](https://play.google.com/store/apps/details?id=com.soundmindentertainment.gnollhack): Android
-- [App Store](https://apps.apple.com/app/gnollhack/id1626979951): iPhone, iPad, macOS (as the iPhone and iPad app; the native macOS version is on Steam and GitHub)
+- [App Store](https://apps.apple.com/app/gnollhack/id1626979951): iPhone, iPad
 - [GitHub](https://github.com/hyvanmielenpelit/GnollHack/releases): Windows, macOS, Linux, with builds that do not need a store: an MSIX installer and a legacy version for Windows, and an AppImage and an archive for Linux
 
 ## iNethack2

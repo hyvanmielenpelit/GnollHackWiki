@@ -25,8 +25,6 @@ The full reference for every button, setting and environment variable is `DEVEL/
 - <sup>1</sup> With `GNOLLHACK_GAMEPAD_KEYS=on`, the keys F2-F5 act as the grips on any Avalonia build. This is meant for testing.
 - <sup>2</sup> With `GNOLLHACK_STEAM_KEYBOARD=on`, Steam's keyboard is allowed in any Linux session.
 
-The iOS version running on macOS uses the same code as on iOS, but it has not been tested with a controller.
-
 Only the Steam Deck is recognized as such, by its Valve model name. Another device running SteamOS counts as desktop Linux: it reads the virtual pad, but by default gets neither Steam's keyboard nor the grips.
 
 On a Steam Deck, the controls only work when the game is started from Steam. Gaming Mode is the real target. In Desktop Mode, Steam's keyboard does not open by itself (Steam + X opens it by hand), and a game started from a terminal does not read the controller at all.
@@ -145,7 +143,6 @@ The **Controller** section of Settings appears only when a controller can be use
 
 ### 📱 Platforms
 
-- **The iOS version running on macOS** is not tested. It runs the same code as on iOS, and the app does not declare controller support to macOS, so macOS offers it no Game Control settings.
 - **Xamarin.Forms and the other legacy clients** are not supported.
 
 ### ⌨️ Text Entry
@@ -286,7 +283,7 @@ On Linux, every run writes lines starting with `GAMEPAD` to standard error at st
 A change to what a controller does or shows is not considered verified until it has been tested on a real device:
 
 - **Shared controller code** is tested on the Steam Deck in Gaming Mode.
-- **Code specific to one platform** is tested on that platform. Android and iOS code is tested on a phone or tablet with a real controller. A test on an iPhone does not cover the iPad app running on a Mac.
+- **Code specific to one platform** is tested on that platform. Android and iOS code is tested on a phone or tablet with a real controller.
 - **Before a release**, the Windows WinUI 3 build gets a short smoke test on an Xbox controller.
 
 The Avalonia Windows build is a backup for an unavailable Deck, but it cannot speak for evdev, Steam Input, the grips, Steam's keyboard or Gaming Mode.

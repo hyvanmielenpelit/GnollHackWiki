@@ -14,7 +14,7 @@ NetHack 5.0 is the direct continuation of the 1987 original. GnollHack is a vari
 | :--- | :--- | :--- |
 | **Release Date** | May 2, 2026 | July 11, 2026 (version 3.1) |
 | **Official Builds** | • Windows (also MS-DOS and Amiga)<br />• Linux and macOS: source code only<sup>1</sup> | • Android<br />• iOS<br />• Linux<br />• macOS<br />• Windows |
-| **Store Availability** | ❌ Not in stores; free download from nethack.org | • **Steam** (Linux, macOS, and Windows)<br />• **Google Play Store** (Android)<br />• **Apple App Store** (iOS and macOS) |
+| **Store Availability** | ❌ Not in stores; free download from nethack.org | • **Steam** (Linux, macOS, and Windows)<br />• **Google Play Store** (Android)<br />• **Apple App Store** (iOS) |
 
 - <sup>1</sup> Some Linux distributions package NetHack in their repositories; whether a distribution has 5.0 depends on that distribution.
 

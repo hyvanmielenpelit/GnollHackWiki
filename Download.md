@@ -14,7 +14,9 @@ Google Play and the Google Play logo are trademarks of Google LLC.
 
 <a href="https://apps.apple.com/app/gnollhack/id1626979951">![Download on the App Store](/uploads/Download/app-store-q90.webp)</a>
 
-ℹ️ [[More Information on iOS Version|iOS and macOS Version]]
+The iOS version is for iPhones and iPads. To play on a Mac, get the macOS version from **Steam**.
+
+ℹ️ [[More Information on iOS Version|iOS Version]]
 
 ## Linux
 
@@ -28,7 +30,7 @@ Multiple download options are available, although we recommend getting the game 
 
 <a href="https://store.steampowered.com/app/3558190/GnollHack/?utm_source=wiki">![Available on Steam](/uploads/Download/steam-q90.webp)</a><br />
 
-Multiple download options are available, although we recommend getting the native macOS version on **Steam**. The same app is also available as a DMG on GitHub. You can play both the Steam version and the DMG with a game controller, such as an Xbox or PlayStation controller. The iOS version from the App Store also runs on Macs with Apple Silicon, but it has some quirks on a Mac. Please click the link below for more information.
+Multiple download options are available, although we recommend getting the native macOS version on **Steam**. The same app is also available as a DMG on GitHub. You can play both the Steam version and the DMG with a game controller, such as an Xbox or PlayStation controller. The iOS version from the App Store is not available for Macs. Please click the link below for more information.
 
 ℹ️ [[More Information on macOS Version|macOS Version]]
 

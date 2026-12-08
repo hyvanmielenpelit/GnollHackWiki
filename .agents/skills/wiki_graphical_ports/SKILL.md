@@ -351,7 +351,8 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
     Macs: a universal build, or a separate Intel download. Use it only on evidence from the
     project's own pages.
   - `macOS (as the iPhone and iPad app)` is the App Store app on a Mac; a project that also
-    has a native Mac app names where it is, as the GnollHack entry does.
+    has a native Mac app names where it is, such as
+    `macOS (as the iPhone and iPad app; the native macOS version is on Steam)`.
   - Never write `Apple silicon Mac`, `macOS (Apple silicon)`, or a version requirement as the
     platform; a requirement such as "Requires macOS 12 or later." goes in the description.
   - `Desktop and mobile web browsers` means it can be played by touch on a phone.

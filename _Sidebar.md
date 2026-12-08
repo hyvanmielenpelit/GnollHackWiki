@@ -3,7 +3,7 @@
 ### [[Download]]
 
 * [[Android|Android Version]]
-* [[iOS|iOS and macOS Version]]
+* [[iOS|iOS Version]]
 * [[Linux|Linux Version]]
 * [[macOS|macOS Version]]
 * [[Windows|Modern Windows Version]]

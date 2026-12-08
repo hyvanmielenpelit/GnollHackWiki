@@ -9,4 +9,4 @@ This should make *save scumming* impossible.
 
 ## Android and iOS
 
-On Android and iOS phones and tablets, enabling **Save File Tracking** does nothing at the moment. When the mobile version runs on a desktop computer, such as the iOS version on a Mac, it works as on the desktop versions.
+On Android and iOS phones and tablets, enabling **Save File Tracking** does nothing at the moment. When the mobile version runs on a desktop computer, it works as on the desktop versions.
