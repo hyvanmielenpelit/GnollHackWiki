@@ -6,6 +6,7 @@
 * [[iOS|iOS Version]]
 * [[Linux|Linux Version]]
 * [[macOS|macOS Version]]
+* [[Steam Deck]]
 * [[Windows|Modern Windows Version]]
 
 ### [[Tutorials]]

@@ -40,7 +40,7 @@ Multiple download options are available, although we recommend getting the nativ
 
 Get GnollHack on **Steam** and play it with the Steam Deck's built-in controls. Controller support is on by default, with radial menus and on-screen button hints.
 
-ℹ️ [[More Information on Steam Deck Controls|Steam Deck Controls]]
+ℹ️ [[More Information on Steam Deck|Steam Deck]]
 
 ## Windows (Modern Version)
 

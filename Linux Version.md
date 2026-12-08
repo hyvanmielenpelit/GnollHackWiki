@@ -2,7 +2,7 @@
 
 GnollHack's Linux version has the following download options:
 
-- **Steam** — Recommended download option (also covers the Steam Deck).
+- **Steam** — Recommended download option (also covers the [[Steam Deck]]).
 - **AppImage** — A single self-contained file available on GitHub that you can use without Steam.
 
 ### 1.1. Steam
