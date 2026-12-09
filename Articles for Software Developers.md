@@ -2,6 +2,8 @@
 
 > 👉 **How GnollHack's C game engine runs inside .NET clients on mobile and desktop, and how its AI advisor and benchmark are built.**
 
+- **[[/Development/Bug Reporting and Debugging Systems]]** · *December 2026*<br />
+  How debug buffers, Sentry, and the Gnoll Overseer's feedback reports take a bug from detection to a verified fix
 - **[[GnollHack as an Engineering Case Study]]** · *December 2026*<br />
   What the project offers engineers and players, and where other games are ahead
 - **[[How GnollHack is Engineered]]** · *November 2026*<br />
