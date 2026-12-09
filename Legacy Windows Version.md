@@ -6,6 +6,8 @@
 
 <a href="https://github.com/hyvanmielenpelit/GnollHack/releases">![Download on GitHub](/uploads/Download/github-download-q90.webp)</a>
 
+Every GitHub release includes the legacy Windows version, next to the modern builds.
+
 - Download the ZIP file starting with `GnollHack` and extract it.
 - `GnollHack.exe` is the ASCII version of the game. It has no sounds.
 - `GnollHackW.exe` is the graphical version of the game. It includes sounds.

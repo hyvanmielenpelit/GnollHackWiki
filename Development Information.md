@@ -4,7 +4,7 @@
 
 ## ℹ️ Overview
 
-GnollHack is actively developed for **Android**, **iOS**, **Windows**, **Linux** and **macOS** as one **.NET MAUI** app. On Linux and macOS, the app runs on Avalonia UI through the [[/Development/Avalonia Port]], which also runs on Windows for development and testing. The legacy clients, the Xamarin.Forms mobile versions and the native Win32 and ASCII versions, are no longer maintained.
+GnollHack is actively developed for **Android**, **iOS**, **Windows**, **Linux** and **macOS** as one **.NET MAUI** app. On Linux and macOS, the app runs on Avalonia UI through the [[/Development/Avalonia Port]], which also runs on Windows for development and testing. The legacy ASCII and Win32 versions are still maintained: the ASCII version is played on the [[Hardfought Servers]] and on GnollHack's own Linux server, and the Win32 ASCII and GUI versions are part of every GitHub release, next to the modern builds. Only the Xamarin.Forms mobile versions are no longer maintained.
 
 > 📢 **Important:** If you are new to the codebase, **you must read this first**:
 > - **[[/Development/Overview of Building GnollHack with .NET MAUI]]** — Explains how the native C library, the C# wrapper, and build-time tools interact. Skipping this is the #1 reason developers struggle to build the game.
@@ -48,9 +48,9 @@ The table below summarizes support for the modern client. Note that emulator per
 - Currently, there are no plans to support *gaming consoles*.
 - *Game controllers* are supported on the Steam Deck, starting from version 3.32, on desktop Linux, macOS and Windows, and on Android and iOS, starting from version 3.42. See [[Steam Deck Controls]] and [[/Development/Gamepad Support]].
 
-## 🛑 Legacy Clients
+## 🏛️ Legacy Clients
 
-The build instructions of the legacy clients, which are kept for historical reference only, are on [[/Development/Legacy Client Development]].
+The build instructions of the legacy clients are on [[/Development/Legacy Client Development]]: the ASCII version for Linux servers and the Win32 versions for Windows, which are still maintained, and the Xamarin.Forms mobile versions, which are kept for historical reference only.
 
 ## 🐺 Gnoll Overseer
 

@@ -1,8 +1,10 @@
-> 👉 **Build instructions for GnollHack's legacy clients, which are no longer maintained: the Xamarin.Forms mobile versions and the Win32 and ASCII versions.**
+> 👉 **Build instructions for GnollHack's legacy clients: the ASCII and Win32 versions, which are still maintained, and the retired Xamarin.Forms mobile versions.**
 
-> 🛑 **Caution:** The following sections describe legacy versions and ports that are no longer actively supported or maintained. They are kept here for historical reference only. Do not use these targets for active feature development.
+The ASCII version is maintained so that GnollHack can be played on the [[/Hardfought Servers]] and on GnollHack's own Linux server; see [[/Public Servers]]. The Win32 ASCII and GUI versions are part of every GitHub release, next to the modern builds, as the [[/Legacy Windows Version]].
 
 ## 📱 Legacy Mobile Ports (Xamarin.Forms)
+
+> 🛑 **Caution:** The Xamarin.Forms mobile versions are no longer maintained. Their instructions are kept for historical reference only. Do not use these targets for feature development.
 
 - [[/Development/Build Instructions for Android Version on Windows]]
 - [[/Development/Android Version Building Checklist]]
