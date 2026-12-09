@@ -32,7 +32,7 @@ Your god says *"Use my gift wisely!"* and the item appears at your feet.
 - Weapons, armor and weapon-tools are made erosion-proof.
 - An artifact keeps its normal random enchantment, except that a negative one is raised to +0. A replacement item comes fully charged, and with a positive enchantment if it can be enchanted.
 - A bow, crossbow or sling comes with **50 blessed silver arrows, crossbow bolts or sling bullets**. They are erosion-proof and enchanted +0 to +3.
-- The skill of a gifted weapon becomes unrestricted, so you can train it even if your role could not before.
+- The skill of a gifted weapon becomes unrestricted, so you can train it even if your role could not before. Its maximum becomes at least Expert.
 
 ## 👑 Guaranteed First Gifts
 

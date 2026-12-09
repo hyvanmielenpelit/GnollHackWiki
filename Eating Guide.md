@@ -18,6 +18,8 @@ Your nutrition level sets your hunger state, and the hunger state affects your [
 
 Your character normally uses up **1 point of nutrition every turn**, and each melee attack you make costs one extra turn's worth of nutrition on top of that. Worn magical items add to this: each worn item whose page lists *Consumes nutrition every 20 rounds when worn* uses 1 more point every 20 turns, counted separately for every such item. The same cost applies to each worn magical ring (a ring that can be enchanted counts only while its enchantment is not +0), to a worn magical amulet, and to carrying the Amulet of Yendor. Wearing two such items, with nothing else adding to your hunger, therefore raises the rate from 1 to 1.1 points per turn on average.
 
+While you are polymorphed into a monster that does not need food, such as a [[/Monsters/Vampire lord]], you no longer use up the ordinary 1 point of nutrition per turn, but every other nutrition cost still applies, for example from worn magical rings, amulets and other items, and from being Stressed or more encumbered. Monster pages list such forms as *Does not eat*: the form needs no food, but you can still eat ordinary food in it.
+
 ### 😵 Choking Hazard
 
 Eating while **SATIATED** can kill you: if your nutrition reaches **2000** or more, you choke to death. Food with **50 or less nutrition** (such as fruits, herbs, garlic, and most mushrooms) never causes choking, so you can eat it even when satiated. For anything with more than 50 nutrition, the game first asks *"However, you are feeling very full; eat it nevertheless?"*, and eating it anyway risks choking.
@@ -136,6 +138,8 @@ A bite of rotten or cursed food prints *"Blecch! Rotten [food]!"* and halves the
 ## 🌟 Intrinsic Abilities from Corpses
 
 Many corpses can give you a permanent intrinsic, such as an elemental resistance or telepathy.
+
+Some corpses cannot be eaten in your normal form because the monster's body is made of chitin: those of the [[/Monsters/Giant ant]], [[/Monsters/Soldier ant]], [[/Monsters/Fire ant]], [[/Monsters/Giant beetle]], [[/Monsters/Gargantuan beetle]], [[/Monsters/Scorpion]] and [[/Monsters/Scorpius]]. Trying to eat one gives "You cannot eat such a corpse; it is made of chitin!". You can still get their intrinsics by tinning the corpse with a [[/Items/Tinning kit]] and eating the tin, with the same chances as eating the corpse.
 
 The chance generally depends on the monster's level. Most elemental resistances have a base divisor of 15 (i.e., `Monster Level / 15` chance). If a monster's level meets or exceeds the divisor, the chance is 100%. Some specific monsters or intrinsics have different rules or guaranteed chances.
 
@@ -296,3 +300,4 @@ When you are polymorphed into a [[/Monsters/Tentacled one]] or an [[/Monsters/El
 - [[/Roles/Monk]]s, and anyone keeping a vegetarian or vegan conduct, are penalized for eating meat or animal products. The Monk page has the details.
 - A [[/Monsters/Green slime]] corpse or a glob of green slime slowly turns you into a slime, which is fatal unless cured.
 - Corpses left lying too long become tainted and give you food poisoning, unless you are a [[/Roles/Caveman]] or an [[/Races/Orc]] or resist sickness. An uncursed corpse becomes tainted after **210 turns**, a cursed one after **140 turns**, and a blessed one after **280 turns**.
+- While you are polymorphed into a metal-eating monster, such as a [[/Monsters/Xorn]] or a [[/Monsters/Rock mole]], you can eat metal objects; a [[/Monsters/Rust monster]] can eat only iron or steel that can rust. Eating a ring, an amulet or a miscellaneous accessory, such as a nose ring, can give you the item's magical property permanently: the chance is 1 in 3 for a ring and 1 in 5 for an amulet or a miscellaneous item. A [[/Items/Nose ring of bull strength]], which only raises Strength, has no lasting effect when eaten.

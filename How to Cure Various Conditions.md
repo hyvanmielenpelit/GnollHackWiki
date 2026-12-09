@@ -63,8 +63,11 @@ Note that once the stoning process has started putting on an item that protects 
 
 ## Polymorph (Self)
 
+- A polymorph wears off by itself after a while. A form taken with the [[/Spells/Shape change]] spell lasts about 2,000 to 4,000 turns, and less if the form's level is higher than your experience level.
 - You will return back to your normal form when your hit points in the polymorphed form go to 0. While you are unchanging, for example while wearing an [[/Items/amulet of unchanging]], you do not return: you die when they go to 0.
-- You can cancel yourself with a [[/Items/wand of cancellation]].
+- Returning to your normal form when your hit points run out does not protect you from terminal illness or food poisoning: if the illness runs its course while you are polymorphed, you die.
+- With polymorph control, for example by casting [[/Spells/Shape change]] again, you can answer "Become what kind of monster?" with your own race, such as human or gnoll. You return to your normal form as a "new" person: your experience level changes by up to 2 either way, and your hit points and energy are recalculated. At experience level 1 or 2 this can kill you.
+- You can cancel yourself with a [[/Items/wand of cancellation]]. This also cancels most of what you carry: most charged items lose their charges, enchanted items lose their enchantments, and most magic scrolls, spellbooks and potions become blank paper or water.
 
 ## Polymorph (Pet)
 
@@ -72,7 +75,17 @@ Note that once the stoning process has started putting on an item that protects 
 
 ## Teleportitis
 
-If you acquire teleportitis (random teleporting around) from a [[/Monsters/Leprechaun]] or a [[/Monsters/Tengu]], you can cure it by eating a [[/Items/chanterelle]].
+If you have teleportitis (random teleporting around), for example from eating a [[/Monsters/Leprechaun]] or [[/Monsters/Tengu]] corpse, you can cure it as follows:
+
+- Eat a non-cursed [[/Items/chanterelle]]
+- Pray on an altar of your own alignment *(if it is safe to pray)*. While you lack teleport control, your god counts teleportitis as a minor trouble. A prayer fixes minor troubles only on an altar, with a good alignment record and either positive Luck or, with Luck 0, a temple altar, and even then only some of the time; a prayer away from an altar does not cure it. Prayer does not remove teleportation that comes from a worn [[/Items/ring of teleportation]]; take the ring off instead.
+
+## Fumbling
+
+Messages such as "You trip over your own feet.", "You slip and nearly fall.", "You flounder." and "You stumble." mean that you are fumbling. Each time it happens after you move, you lose two turns. Fumbling comes from wearing [[/Items/fumble boots]] or [[/Items/gauntlets of fumbling]], or from carrying a [[/Items/jinxstone]]. Walking on ice can also make you slip.
+
+- Take off the fumble boots or gauntlets of fumbling. If they are cursed, uncurse them first, for example by reading a scroll of remove curse that is not cursed while you are not confused, or by dipping them into holy water.
+- Get rid of the jinxstone. It cannot be dropped while it is cursed.
 
 ## Attribute Loss
 

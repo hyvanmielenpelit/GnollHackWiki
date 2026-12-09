@@ -56,6 +56,7 @@ For example, a 0:3 wand has not been recharged and it has 3 charges left.
     - *Suddenly, it seems that there are more bugs on the floor than before!* — [[/Items/wand of resurrection]]
     - *The floor is riddled by bullet holes!* — [[/Items/wand of magic missile]]
     - *A few ice cubes drop from the wand.* — [[/Items/wand of cold]]
+    - *The engraving on the floor vanishes!* — [[/Items/wand of cancellation]], [[/Items/wand of make invisible]], [[/Items/wand of teleportation]], [[/Items/wand of town portal]] or [[/Items/wand of disjunction]], and [[/Items/wand of cold]] if the engraving was burned. It appears only if there is already an engraving here other than a headstone or a sign.
     - *The wand unsuccessfully fights your attempt to write!* — [[/Items/wand of striking]]
 - Some wands can be applied to an item  in the inventory to apply a magical effect onto it. Such wands are the following:
     - [[/Items/Wand of cancellation]]

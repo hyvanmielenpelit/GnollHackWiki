@@ -42,6 +42,8 @@ A Chaotic character's first demon lord summoned this way is always peaceful (*"L
 | Normal (0)            | ~66.7% | 75.0%  | 80.0%  | ~83.3% |
 | Negative (< 0)        | 80.0%  | ~85.7% | ~88.9% | ~90.9% |
 
+A peaceful demon lord summoned this way does not stay: when you leave its level, it vanishes with everything it carries, and unless you are deaf you hear a distant puff. If it is next to you when you leave, it can follow you to the new level, and it vanishes as soon as you leave a level without it. A demon lord you attack while it is still peaceful stays where it is. A demon lord who vanished this way can appear again later in the game.
+
 ## 👹 In Demon Form
 
 If you are polymorphed into a demon, the game says *"You find the idea very satisfying."* and nothing else changes: every effect on this page still applies.

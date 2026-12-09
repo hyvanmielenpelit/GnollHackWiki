@@ -30,7 +30,7 @@ However, there is a 1 in 3 chance that sitting on the throne will trigger one of
 | Effect | Chance (if triggered) | Description |
 | :----- | :-------------------: | :---------- |
 | **Attribute Loss** | 1 in 13 | A random attribute decreases by 3 to 6 points, and you take 1 to 10 magic damage. |
-| **Electric Shock** | 1 in 13 | You take 1 to 30 electric damage (reduced to 1 to 6 if shock resistant) and exercise your constitution. |
+| **Electric Shock** | 1 in 13 | You take 1 to 30 electric damage: half with shock resistance, a quarter with improved shock resistance, and none with shock immunity. |
 | **Loss of Gold** | 1 in 13 | All the gold in your inventory disappears. |
 | **Blindness or Curse** | 1 in 13 | If your luck is positive, you are blinded for 250 to 349 turns and lose 1 to 2 luck. Otherwise, a few random items in your inventory are cursed. |
 | **Confusion** | 1 in 13 | You become confused for 16 to 22 turns. |

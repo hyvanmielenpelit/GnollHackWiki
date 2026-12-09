@@ -15,3 +15,5 @@
 ## Description
 
 Confers good luck to the bearer. Cursed stone confers bad luck. Blessed stone makes luck not to time out.
+
+Unlike in NetHack, an uncursed luckstone does not stop your Luck from timing out; only a blessed one stops good Luck from timing out.

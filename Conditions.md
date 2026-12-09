@@ -23,7 +23,7 @@
 | Strangulation | ![strangulation](/uploads/Conditions/strangulation.webp) | The character will die in 6 turns, unless you are in a non-breathing polymorph form. |
 | Stun | ![stun](/uploads/Conditions/stun.webp) | The character can't move or act straight. If he or she tries to move or do something requiring a direction, a random direction will be chosen for the action. |
 | Suffocating | ![suffocating](/uploads/Conditions/suffocating.webp) | The character will die in 6 turns. |
-| Terminal Illness | ![terminal illness](/uploads/Conditions/terminal-illness.webp) | The character will die in 10–19 turns. |
+| Terminal Illness | ![terminal illness](/uploads/Conditions/terminal-illness.webp) | The character will die when the illness runs its course: 10–19 turns after eating something that causes it, or 20 or more turns (more with higher [[Constitution]]) after a monster's disease attack. Each further infection shortens the time left. If it runs its course while the character is polymorphed, the character dies instead of returning to normal form. |
 
 ## Encumbrance
 

@@ -23,3 +23,5 @@
 4. Artifact to-hit bonus is 1d5+12
 5. Artifact damage bonus is 1d24
 6. Stealth when wielded
+
+Any character can wield the Crossbow of the Gnoll Lords: its association with gnolls only affects who can receive it as a gift from their god. Using it well needs the [[/Skills/Crossbow]] skill, which some roles, such as the [[/Roles/Caveman]], cannot train unless they receive a crossbow as a sacrifice gift.

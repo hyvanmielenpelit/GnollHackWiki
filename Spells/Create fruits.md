@@ -18,3 +18,5 @@
 ## Description
 
 Creates a stack of random fruit
+
+The fruit is one of seven kinds, each equally likely: 1–2 [[cloudberries|/Items/Cloudberry]], [[dragon fruits|/Items/Dragon fruit]], [[figs|/Items/Fig]] or [[melons|/Items/Melon]], or 5–7 [[apples|/Items/Apple]], [[pears|/Items/Pear]] or [[oranges|/Items/Orange]]. No other fruit, such as a banana or a pomegranate, comes from this spell.

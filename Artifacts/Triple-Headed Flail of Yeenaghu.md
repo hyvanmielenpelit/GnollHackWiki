@@ -20,3 +20,5 @@
 3. Artifact to-hit bonus is 1d5
 4. Artifact damage bonus is 1d5
 5. Drains life levels on hit
+
+The flail is never generated at random and cannot be wished for. [[/Monsters/Yeenaghu]] always carries it, cursed and erodeproof, so it is won by defeating him. Yeenaghu is peaceful toward gnoll heroes.

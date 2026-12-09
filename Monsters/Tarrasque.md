@@ -55,8 +55,11 @@ St:25 Dx:18 Co:25 In:3 Wi:3 Ch:1
 ## Corpse properties
 
 1. Reviving corpse
-2. Poisonous
-3. May confer constitution (30%)
+2. Cannot be eaten or tinned
+3. Poisonous
+4. May confer constitution (30%)
+
+Because the corpse can be neither eaten nor tinned, the usual ways of getting rid of a reviving corpse do not work on it. It revives within 500 turns of the Tarrasque's death.
 
 ## Picture
 

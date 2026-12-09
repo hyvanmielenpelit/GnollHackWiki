@@ -75,3 +75,7 @@ The average bonuses for key percentile breakpoints are:
 | **18/02** | +1 | 18/52 |
 | **18/02** | +2 | 18/100 |
 | **18/02** | +3 | 19 |
+
+## Monster Strength
+
+Monsters get a damage bonus from their own Strength, just like player characters, using the same table. Their melee attacks get the full bonus when they use a weapon or hug. Other attacks, such as bites, claws, and kicks, get a half bonus. Some attacks get none, such as fire bites, level-draining weapon attacks, and wrapping or burning hugs. For example, the [[/Monsters/Tarrasque]], with Strength 25, adds 7 damage to each of its bites, claws, tail and horn attacks against you.

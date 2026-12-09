@@ -44,6 +44,8 @@ You can wear up to *5 miscellaneous items*, but only 1 per miscellaneous magic i
 - [[/Items/Lenses]]
 - [[/Items/Sunglasses]]
 
+Putting on eyeglasses or goggles identifies them only when their effect shows at once: [[/Items/Eyeglasses of hallucination]] when you start hallucinating, [[/Items/Eyeglasses of awkwardness]] when they change your Charisma, and [[/Items/Eyeglasses of see invisible]] when you are invisible, can see, and could not see invisible things before. The other kinds are not identified by putting them on.
+
 ## Headbands
 
 - [[/Items/Headband of intellect]]

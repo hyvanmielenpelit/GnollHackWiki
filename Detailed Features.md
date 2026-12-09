@@ -105,11 +105,11 @@ Every monster type has a fixed difficulty level from 0 to 100, which Far look (`
 
 ### 🤝 Pet Interaction and Hirelings
 
-You can give items to a pet and ask it to wear, take off, or drop them. Some peaceful monsters join your party if you chat with them and pay them gold. Riding is easier for every role, and your steed loses tameness less often as your [[/Skills/Riding]] skill grows. See [[/Items/Manuals/Understanding Pets and Hirelings]].
+You can give items to a pet and ask it to wear, take off, or drop them. A pet or hireling accepts most items you are not wearing if it can carry them, but a dog, cat or horse takes only one item from a stack at a time. Only luggage accepts gold, and you can chat to take back what you gave it. Ordinary pets drop items from time to time, but hirelings keep them, so a hireling can carry part of your load. Some peaceful monsters join your party if you chat with them and pay them gold. Riding is easier for every role, and your steed loses tameness less often as your [[/Skills/Riding]] skill grows. See [[/Items/Manuals/Understanding Pets and Hirelings]].
 
 ### 📊 Pet Status
 
-If you use four or more status lines (up to eight), the fourth and later lines show your pets' hit points and other statistics; see [[Status Bar]]. Far look (`/`) on a pet also shows its hit points, and the game tells you clearly when a pet is hungry or weak.
+If you use four or more status lines (up to eight), the fourth and later lines show your pets' hit points and other statistics; see [[Status Bar]]. Far look (`/`) on a pet also shows its hit points, and the game tells you clearly when a pet is hungry or weak. A pet that needs food and has been hungry for 500 turns becomes confused from hunger, and its maximum hit points drop to a third until it eats; after 750 turns it starves to death. A pet left on another level does not starve while you are away, but if it has been hungry for 750 turns when you come back (500 if it has fewer than 3 hit points), it turns wild.
 
 ## 🏪 Shopkeepers, Priests, and the Oracle
 

@@ -119,6 +119,7 @@ When learning a spell from a spell book, the following rules apply:
 - Failing to learn from an uncursed spell book confuses you for a few turns half of the time, and, as a separate roll, the book crumbles to dust half of the time. A failure never paralyzes you.
 - Reading a **cursed spell book** always fails and gives you a negative effect: a teleport, aggravated monsters, blindness, lost gold, confusion, contact poison, an explosion that destroys the book, or a curse on the items you carry. The higher the spell's level, the more of these effects are possible. Unless it exploded, the book also crumbles to dust half of the time.
 - When you learn the spell, the spell book crumbles to dust.
+- Any role can learn and cast spells of any school. If your role cannot train a school at all (it is missing from your role's skill list), you read and cast its spells as if you were Unskilled in it, and that never improves; item bonuses to casting *unrestricted school spells* do not help with it either. For example, Wizards cannot train necromancy, so for a Wizard whose higher of Wisdom and Charisma is 18, the level 4 necromancy spell [[/Spells/Unholy mount]] has a success chance below zero without item bonuses.
 
 NPCs ask you for a fee, but you learn the spell with a 100% chance.
 

@@ -48,3 +48,5 @@
 ## Notes
 
 Rings can be enchanted with the *[[/Items/scroll of enchant accessory]]* or by an *artificer service*.
+
+Every worn ring uses up 1 extra point of nutrition every 20 turns, including rings with only a passive power such as invisibility, and even while you have slow digestion. A ring that can be enchanted does this only while its enchantment is not +0. See [[Eating Guide]].

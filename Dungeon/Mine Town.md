@@ -25,7 +25,7 @@ One of the 7 Mine Town variants is the much-dreaded **Orcish Town**. If generate
 
 - A peaceful orc hermit can be found living in one of the rooms.
 - A special buried, trapped chest can be found containing a [[shirt of sound mindedness|/Items/Shirt of sound mindedness]], [[sunglasses|/Items/Sunglasses]], and a ring.
-- In the temple, a heavy, locked chest requiring a bronze key holds a guaranteed orc artifact, along with gold, gems, and weapons.
+- In the temple, a heavy, locked chest requiring a bronze key usually holds the orc artifact [[/Artifacts/Grimtooth]] (otherwise a vampiric orcish dagger), along with gold, gems, and weapons. An [[orc shaman|/Monsters/Orc shaman]] near the temple carries the [[/Items/bronze key]]. The chest cannot be unlocked with a lock pick, credit card, skeleton key or master key, forced, kicked open, or opened with a wand of opening or the knock spell. Besides the key, ringing a blessed [[/Items/Bell of Opening]] nearby also unlocks it.
 
 
 

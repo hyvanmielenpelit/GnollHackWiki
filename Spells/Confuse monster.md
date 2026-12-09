@@ -5,7 +5,6 @@
 - **Casting time:** 1 round
 - **Cooldown:** None
 - **Targeting:** None
-- **Range:** 16 squares
 - **Saving throw:** Against wisdom — see [[/Saving Throws]]
 - **Save adjustment:** +0
 - **Train chance:** 100%
@@ -20,3 +19,5 @@
 ## Description
 
 The caster's next melee hit may confuse the monster struck. Each casting adds one such hit
+
+Casting the spell in your normal form makes your hands glow red. The spell has no range of its own: each glow is used up by your next hit with a wielded weapon or your bare hands that the monster survives, including hits with an applied polearm, spear, lance or trident, on a monster that is not already confused, and that monster becomes confused unless it succeeds at its saving throw. A kick does not use the glow. The glow does not wear off with time.

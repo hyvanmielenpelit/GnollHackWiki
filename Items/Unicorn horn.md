@@ -17,3 +17,5 @@
 ## Description
 
 Unicorn horn is known for its powers to cure ailments.
+
+Applying a noncursed unicorn horn uses one charge and cures one of these at random, or two if the horn is blessed: terminal illness, food poisoning, mummy rot, blindness, hallucination, vomiting, confusion, stun and deafness. It does not cure petrification, and unlike in NetHack it never restores lost attribute points. Applying a cursed unicorn horn gives you an ailment instead.
