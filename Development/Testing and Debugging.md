@@ -7,6 +7,8 @@
 
 ## 🐞 Debugging
 
+How crashes, errors and the Gnoll Overseer's feedback reports reach the developers, and how a report becomes a fix, is on [[/Development/Bug Reporting and Debugging Systems]].
+
 - **Avalonia port on Windows**: start the game from its output folder, and attach Visual Studio's debugger to it, as in [[Run the Game|/Development/Build Instructions for Avalonia Windows Version on Windows#2-3-run-the-game]]. This is the quickest way to debug a change to the Avalonia port.
 - **Linux version in WSL**: build the packages and run the game in WSL, as in [[Run the Game in WSL|/Development/Build Instructions for Avalonia Linux Version on Windows#3-1-run-the-game-in-wsl]].
 

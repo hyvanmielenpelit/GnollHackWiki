@@ -1,4 +1,4 @@
-> 👉 **The modern Windows version of GnollHack replaces the legacy Windows version. It adds the following features:**
+> 👉 **The modern Windows version of GnollHack adds the following features to the legacy Windows version, which is still released next to it on GitHub:**
 
 - Modern UI based on the mobile ports of the game.
 - Icons for all the commands in the game.
