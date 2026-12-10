@@ -34,7 +34,7 @@ The browser version of [[Mazes of Menace|/Graphical NetHack Ports/Install on You
 
 🟢 **In active development** · Free · 🔇 · 🧩 📦 · 🖥️
 
-Browser play on the nethack.alt.org (NAO) public server, with vanilla NetHack 5.0 ✅ and 3.6 🕰️ and a choice of tile sets. It is a terminal played with a keyboard, with no touch controls. Requires a free account. 📦 is for Tower Hufham's NetHack Modern tile set, one of the tile sets you can select; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
+Browser play on the nethack.alt.org (NAO) public server, with vanilla NetHack 5.0 ✅ and a choice of tile sets. Every new game is NetHack 5.0; the server keeps NetHack 3.6 only for continuing games saved before May 2026. It is a terminal played with a keyboard, with no touch controls. Requires a free account. 📦 is for Tower Hufham's NetHack Modern tile set, one of the tile sets you can select; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
 
 - [NAO](https://alt.org/nethack/hterm/): Desktop web browsers
 

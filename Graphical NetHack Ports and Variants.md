@@ -87,7 +87,7 @@ The first icon is the look the game starts with, and further icons are for other
 | [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]] | Vanilla 5.0 ✅, variants | 🌍 | 🟢 | 🔇 | 🧩 | Free | Desktop web browsers 🖥️ |
 | [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] ⚡ | Vanilla 3.6.7 🕰️ | 🏪 | 🟡 | 🔇 | 🧩 📦 ⚖️ | Free | iPhone ⌨️, iPad ⌨️, macOS 📱 |
 | [[Mazes of Menace|/Graphical NetHack Ports/Install on Your Device#mazes-of-menace]] | Vanilla 5.0 ✅ | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#mazes-of-menace-web-version]] | 🧪 | 🔇 | 🧩 | Free | Android ⌨️, desktop and mobile web browsers ⌨️ ⚠️ |
-| [[NAO web terminal|/Graphical NetHack Ports/Play in a Web Browser#nao-web-terminal]] | Vanilla 5.0 ✅, 3.6 🕰️ | 🌍 | 🟢 | 🔇 | 🧩 📦 | Free | Desktop web browsers 🖥️ |
+| [[NAO web terminal|/Graphical NetHack Ports/Play in a Web Browser#nao-web-terminal]] | Vanilla 5.0 ✅ | 🌍 | 🟢 | 🔇 | 🧩 📦 | Free | Desktop web browsers 🖥️ |
 | [[Nehww|/Graphical NetHack Ports/Play in a Web Browser#nehww]] | Vanilla 5.0 ✅ | 🌍 | 🟢 | 🔇 | 🧩 | Free | Desktop and mobile web browsers ⌨️ ⚠️ |
 | [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | 🎨 | Free | Desktop and mobile web browsers ⌨️ ☁️ |
 | [[NerfHack|/Graphical NetHack Ports/Install on Your Device#nerfhack]] | Variant | 💾 | 🟢 | 🔇 | 🧩 | Free | Windows |

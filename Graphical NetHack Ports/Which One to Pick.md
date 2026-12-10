@@ -97,7 +97,7 @@ All of these run on Macs with Apple silicon. Only the projects noted as "also In
 **Desktop web browser**
 
 1. [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]] ✅ 🌍 🖥️
-2. [[NAO web terminal|/Graphical NetHack Ports/Play in a Web Browser#nao-web-terminal]] ✅ 🕰️ 🌍 🖥️
+2. [[NAO web terminal|/Graphical NetHack Ports/Play in a Web Browser#nao-web-terminal]] ✅ 🌍 🖥️
 3. [[NetHack Browser Edition|/Graphical NetHack Ports/Play in a Web Browser#nethack-browser-edition]] 🕰️ 🌍 ☁️
 4. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] ✅ 🌍 🎨 ☁️
 5. [[nethack.app|/Graphical NetHack Ports/Play in a Web Browser#nethack-app]] ✅ 🌍 🖥️ 🎨 ☁️
@@ -159,18 +159,17 @@ All of these run on Macs with Apple silicon. Only the projects noted as "also In
 
 1. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] (NetHack 3.6.7) ⭐ 🕰️
 2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] (NetHack 3.6.7) ⚡ 🕰️
-3. [[NAO web terminal|/Graphical NetHack Ports/Play in a Web Browser#nao-web-terminal]] (NetHack 3.6) 🕰️ 🌍 🖥️
-4. [[NetHack Browser Edition|/Graphical NetHack Ports/Play in a Web Browser#nethack-browser-edition]] (NetHack 3.6.7) 🕰️ 🌍 ☁️
-5. [[NetHackDS|/Graphical NetHack Ports/Install on Your Device#nethackds]] (NetHack 3.6.7) 🕰️
-6. [[ZeldHack for NetHack|/Graphical NetHack Ports/Online Stores#zeldhack-for-nethack]] (NetHack 3.6.7) 🕰️ 🎵
-7. [[Amphitere|/Graphical NetHack Ports/Install on Your Device#amphitere]] (Amphitere Classic, NetHack 3.6.7) 🕰️
-8. [[NetHack Animated|/Graphical NetHack Ports/Online Stores#nethack-animated]] (NetHack 3.6.7) 🕰️
-9. [[NetHack Tiles Client|/Graphical NetHack Ports/Install on Your Device#nethack-tiles-client]] (NetHack 3.6) 🕰️
-10. [[VoxHack|/Graphical NetHack Ports/Online Stores#voxhack]] (NetHack 3.7) 🕰️ 🎵
-11. [[We Are Hack|/Graphical NetHack Ports/Install on Your Device#we-are-hack]] (NetHack 3.6.7) 🕰️ 🎵
-12. [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]] (NetHack 3.6.7) ⚡ 🕰️ ⚠️
+3. [[NetHack Browser Edition|/Graphical NetHack Ports/Play in a Web Browser#nethack-browser-edition]] (NetHack 3.6.7) 🕰️ 🌍 ☁️
+4. [[NetHackDS|/Graphical NetHack Ports/Install on Your Device#nethackds]] (NetHack 3.6.7) 🕰️
+5. [[ZeldHack for NetHack|/Graphical NetHack Ports/Online Stores#zeldhack-for-nethack]] (NetHack 3.6.7) 🕰️ 🎵
+6. [[Amphitere|/Graphical NetHack Ports/Install on Your Device#amphitere]] (Amphitere Classic, NetHack 3.6.7) 🕰️
+7. [[NetHack Animated|/Graphical NetHack Ports/Online Stores#nethack-animated]] (NetHack 3.6.7) 🕰️
+8. [[NetHack Tiles Client|/Graphical NetHack Ports/Install on Your Device#nethack-tiles-client]] (NetHack 3.6) 🕰️
+9. [[VoxHack|/Graphical NetHack Ports/Online Stores#voxhack]] (NetHack 3.7) 🕰️ 🎵
+10. [[We Are Hack|/Graphical NetHack Ports/Install on Your Device#we-are-hack]] (NetHack 3.6.7) 🕰️ 🎵
+11. [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]] (NetHack 3.6.7) ⚡ 🕰️ ⚠️
 
-The [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]] also hosts NetHack 3.6 and 3.4.3, but it has no tile sets for them and shows them as text only, so it is not listed here.
+The [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]] also hosts NetHack 3.6 and 3.4.3, but it has no tile sets for them and shows them as text only, so it is not listed here. The [[NAO web terminal|/Graphical NetHack Ports/Play in a Web Browser#nao-web-terminal]] keeps NetHack 3.6 only for continuing games saved before May 2026, so it is not listed here either.
 
 **A NetHack variant**
 
@@ -234,7 +233,7 @@ These projects start with graphics that were made for them; [[/Graphical NetHack
 **Playing on a public server**
 
 1. [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]] ✅ 🌍 🖥️
-2. [[NAO web terminal|/Graphical NetHack Ports/Play in a Web Browser#nao-web-terminal]] ✅ 🕰️ 🌍 🖥️
+2. [[NAO web terminal|/Graphical NetHack Ports/Play in a Web Browser#nao-web-terminal]] ✅ 🌍 🖥️
 3. [[NetHack Tiles Client|/Graphical NetHack Ports/Install on Your Device#nethack-tiles-client]] ✅ 🕰️
 
 Only servers whose games the [NetHack Scoreboard](https://nethackscoreboard.org/) reads, and the clients for them, are listed here. [[WebHack|/Graphical NetHack Ports/Play in a Web Browser#webhack]], the [[zwarfhack.org web terminal|/Graphical NetHack Ports/Play in a Web Browser#zwarfhack-org-web-terminal]], and the online mode of [[nethack.app|/Graphical NetHack Ports/Play in a Web Browser#nethack-app]] keep their games on their own servers, which the Scoreboard does not read.
@@ -243,7 +242,7 @@ Only servers whose games the [NetHack Scoreboard](https://nethackscoreboard.org/
 
 1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] ⭐ ⚡ 🎵 🎨
 2. [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]] ✅ 🌍 🖥️
-3. [[NAO web terminal|/Graphical NetHack Ports/Play in a Web Browser#nao-web-terminal]] ✅ 🕰️ 🌍 🖥️
+3. [[NAO web terminal|/Graphical NetHack Ports/Play in a Web Browser#nao-web-terminal]] ✅ 🌍 🖥️
 4. [[NetHack Tiles Client|/Graphical NetHack Ports/Install on Your Device#nethack-tiles-client]] ✅ 🕰️
 
 ## 🎖️ Scoreboards and Tournaments
@@ -252,7 +251,7 @@ The [NetHack Scoreboard](https://nethackscoreboard.org/) is the NetHack communit
 
 - **GnollHack:** Every build except the [[/Legacy Windows Version]] can post finished games to the [[/GnollHack Account]] server, which both sites track. The NetHack Scoreboard needs [[/Classic Mode]] and [[/Difficulties/Expert]] difficulty or higher. For Junethack, link your Junethack username to your GnollHack Account and turn on [[/Tournament Mode]]. GnollHack games on the Hardfought servers are counted as well.
 - **Hardfought web terminal:** Games on all three Hardfought servers, including the variants with tiles, such as xNetHack, EvilHack, SpliceHack, and UnNetHack.
-- **NAO web terminal:** The NetHack Scoreboard counts both NetHack 5.0 and 3.6 games; Junethack 2026 counted only NetHack 5.0.
+- **NAO web terminal:** New games are NetHack 5.0, which both sites count. The NetHack Scoreboard also counts the NetHack 3.6 games that players continue from older saves; Junethack 2026 counted only NetHack 5.0.
 - **NetHack Tiles Client:** The games run on the NAO and Hardfought servers, so they count the same as games in their web terminals.
 
 The other projects in this list, including NetHack 3D, VoxHack, DartHack, and the official NetHack 5.0 download, keep their games on your own device, and neither site counts them. WebHack, the zwarfhack.org web terminal, and the online mode of nethack.app keep their games on their own servers, with high score lists that the NetHack Scoreboard does not read, and neohack keeps its own public ledger of games, which neither site reads. EvilHack and xNetHack games count only when played on Hardfought, not in their Windows downloads.
