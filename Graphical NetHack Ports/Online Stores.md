@@ -31,6 +31,17 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
 
 - [App Store](https://apps.apple.com/app/inethack2/id962114968): iPhone, iPad, macOS (as the iPhone and iPad app)
 
+## NetHack Android (skwidge)
+
+⚡ 🧪 **Experiment** · Free · 🔇 · 🧩 ⚖️ · ⌨️ ⚠️
+
+A 64-bit rebuild of the long-standing Android port of vanilla NetHack by gurrhack, which plays NetHack 3.6.7 🕰️ on current Android devices, with tile graphics. You move by tapping the map, and commands come from a row of buttons and from an on-screen keyboard that the row opens; a direction keypad appears when the game asks for a direction. It has no ads or in-app purchases. The Google Play version, released in December 2026, starts with the stock tiles and requires Android 7.0 or later. The GitHub download is an older test build, distributed as an APK file for 64-bit devices; it starts in ASCII until you choose a tile set in its settings and requires Android 5.0 or later. ⚖️ is for Nevanda, one of the tile sets you can select; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
+
+> ⚠️ **Warning:** This port saves games the same way as the original port by gurrhack, so a save can be lost as in [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]]: If Android closes the app in the middle of saving, the save file is cut short and cannot be loaded. It keeps no backup copy of the save.
+
+- [Google Play](https://play.google.com/store/apps/details?id=com.skwidge.nethack): Android
+- [GitHub](https://github.com/skwidge/NetHack-Android/releases): Android
+
 ## NetHack Animated
 
 🧪 **Experiment** · Free, or pay what you want · 🔇 · 🤖

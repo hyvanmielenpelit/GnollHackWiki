@@ -439,7 +439,7 @@ The Art field of an entry is one or more art icons separated by single spaces:
    project or offered on its own download page. Each is classed the same way, by what most
    of it is. Add each class that differs from the first icon, once, in the order
    🎨 🤖 🧩 📦 ⚖️.
-3. **A project that starts in text**, such as the two NetHack Android forks and the
+3. **A project that starts in text**, such as NetHack Android (JodiJodington) and the
    Hardfought and NAO web terminals, has no default look. Its icons are the classes of its tile sets, each once, in
    the same order, and its Notes cell says that it starts in text.
 4. **A project whose default differs from game to game**, such as NetHack 3D, takes its first

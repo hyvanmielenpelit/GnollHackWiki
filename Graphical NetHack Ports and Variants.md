@@ -70,7 +70,7 @@ The first icon is the look the game starts with, and further icons are for other
 | 📱 | Runs on a Mac with Apple silicon only as the iPhone and iPad app, not as a native Mac app. |
 | ⌨️ | Not a full mobile port: On a phone or tablet, it shows an on-screen keypad for moving, or uses an on-screen keyboard for commands. Mobile ports without this icon are played by touch alone: You move by tapping the map and give commands from menus and buttons. |
 | 🖥️ | Desktop only: A browser version that is played with a keyboard or mouse and has no touch controls for phones or tablets. |
-| ⚠️ | Saved games can be lost: Safari can delete browser saves, as explained under [[/Graphical NetHack Ports/Play in a Web Browser]], and the two NetHack Android ports can leave a save file that cannot be loaded; see [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]] and [[NetHack Android (skwidge)|/Graphical NetHack Ports/Install on Your Device#nethack-android-skwidge]]. |
+| ⚠️ | Saved games can be lost: Safari can delete browser saves, as explained under [[/Graphical NetHack Ports/Play in a Web Browser]], and the two NetHack Android ports can leave a save file that cannot be loaded; see [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]] and [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]]. |
 | ☁️ | Saved games can be kept on a server: A browser version that keeps saves in the browser, where Safari can delete them as with ⚠️, but that also has a mode or setting that keeps your games on its server, such as an online mode or cloud saves. |
 
 ## 📋 At a Glance
@@ -89,7 +89,7 @@ The first icon is the look the game starts with, and further icons are for other
 | [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, SLASH'EM | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#nethack-3d-web-version]] | 🟢 | 🔇 | 🧩 📦 ⚖️ | Free | Windows, macOS (Apple silicon and Intel), Linux, Steam Deck, Android, Meta Quest, desktop and mobile web browsers ⚠️ |
 | [[NetHack 5.0 (official)|/Graphical NetHack Ports/Install on Your Device#nethack-5-0-official]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | 🎨 | Free | Windows, MS-DOS |
 | [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🔇 | 🧩 ⚖️ | Free | Android ⌨️ ⚠️ |
-| [[NetHack Android (skwidge)|/Graphical NetHack Ports/Install on Your Device#nethack-android-skwidge]] | Vanilla 3.6.7 🕰️ | 💾 | 🧪 | 🔇 | 🧩 ⚖️ | Free | Android ⌨️ ⚠️ |
+| [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]] ⚡ | Vanilla 3.6.7 🕰️ | 🏪 💾 | 🧪 | 🔇 | 🧩 ⚖️ | Free | Android ⌨️ ⚠️ |
 | [[NetHack Animated|/Graphical NetHack Ports/Online Stores#nethack-animated]] | Vanilla 3.6.7 🕰️ | 🏪 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#nethack-animated-web-version]] | 🧪 | 🔇 | 🤖 | Free, or pay what you want | Windows, desktop and mobile web browsers ⌨️ ⚠️ |
 | [[NetHack Browser Edition|/Graphical NetHack Ports/Play in a Web Browser#nethack-browser-edition]] | Vanilla 3.6.7 🕰️ | 🌍 | 🟡 | 🔇 | ⚖️ 🧩 | Free | Desktop and mobile web browsers ☁️ |
 | [[NetHack Cocoa|/Graphical NetHack Ports/Install on Your Device#nethack-cocoa]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | 🎨 🧩 | Free | macOS (Apple silicon and Intel) |

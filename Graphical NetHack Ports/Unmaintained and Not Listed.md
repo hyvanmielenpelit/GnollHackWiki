@@ -16,7 +16,7 @@ Unmaintained ports may still work but have had no update in over two years.
 | **NetHack Live** | 🔴 Unmaintained: A public server with a tile-based web interface, last updated in 2024. |
 | **BrowserHack** | 🔴 Unmaintained: NetHack 3.4.3 in the web browser, last updated in 2015. |
 | **Falcon's Eye, Vulture's Eye, Vulture's Claw** | Superseded by Vulture for NetHack. A browser port of Falcon's Eye exists but is left out for the same reason. |
-| **NetHack for Android by gurrhack** | Superseded by [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]] and [[NetHack Android (skwidge)|/Graphical NetHack Ports/Install on Your Device#nethack-android-skwidge]], two forks by other developers, both listed. |
+| **NetHack for Android by gurrhack** | Superseded by [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]] and [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]], two forks by other developers, both listed. |
 | **iNetHack, NetHack by Glenn Andreas** | Superseded by [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]], which is listed. |
 | **Pathos: NetHack Codex** | A separate game written from scratch, not based on the NetHack code. See [[/GnollHack vs. Pathos vs. NetHack]]. |
 | **NetHack: Legacy, JNetHack** | Text (ASCII) display only in their current builds. |

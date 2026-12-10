@@ -40,7 +40,7 @@ A project carries the same signs in every list it appears in, except for the sig
 3. [[Amphitere|/Graphical NetHack Ports/Install on Your Device#amphitere]] ✅ 🕰️
 4. [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] ⚡ ✅ ⌨️
 5. [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]] ✅ ⌨️ ⚠️
-6. [[NetHack Android (skwidge)|/Graphical NetHack Ports/Install on Your Device#nethack-android-skwidge]] 🕰️ ⌨️ ⚠️
+6. [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]] ⚡ 🕰️ ⌨️ ⚠️
 
 **Mac**
 
@@ -137,7 +137,7 @@ All of these run on Macs with Apple silicon. Only the projects noted as "also In
 7. [[NetHack Animated|/Graphical NetHack Ports/Online Stores#nethack-animated]] (NetHack 3.6.7) 🕰️
 8. [[NetHack Tiles Client|/Graphical NetHack Ports/Install on Your Device#nethack-tiles-client]] (NetHack 3.6) 🕰️
 9. [[VoxHack|/Graphical NetHack Ports/Online Stores#voxhack]] (NetHack 3.7) 🕰️ 🎵
-10. [[NetHack Android (skwidge)|/Graphical NetHack Ports/Install on Your Device#nethack-android-skwidge]] (NetHack 3.6.7) 🕰️ ⚠️
+10. [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]] (NetHack 3.6.7) ⚡ 🕰️ ⚠️
 
 The [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]] also hosts NetHack 3.6 and 3.4.3, but it has no tile sets for them and shows them as text only, so it is not listed here.
 
@@ -234,7 +234,7 @@ The other projects in this list, including NetHack 3D, VoxHack, DartHack, and th
 16. [[VoxHack|/Graphical NetHack Ports/Online Stores#voxhack]] 🕰️ 🎵
 17. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] (after one visit online) ✅ 🌍 🎨 ⚠️
 18. [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]] ✅ ⚠️
-19. [[NetHack Android (skwidge)|/Graphical NetHack Ports/Install on Your Device#nethack-android-skwidge]] 🕰️ ⚠️
+19. [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]] ⚡ 🕰️ ⚠️
 20. [[nethack.app|/Graphical NetHack Ports/Play in a Web Browser#nethack-app]] (offline mode) ✅ 🌍 🖥️ 🎨 ⚠️
 
 Every installable version plays without a connection except the [[NetHack Tiles Client|/Graphical NetHack Ports/Install on Your Device#nethack-tiles-client]], which plays on the public servers. Of the browser versions, only neohack and the offline mode of nethack.app work without one, and only after you have opened them once with a connection and let them finish downloading the game into the browser. On an iPhone or iPad, a site added to the Home Screen keeps its own copy, so open it from the Home Screen while you are still online. Played offline, they keep their games only in the browser, so they are marked ⚠️ here: Safari can delete the stored game along with the saves, as explained under [[/Graphical NetHack Ports/Play in a Web Browser]].

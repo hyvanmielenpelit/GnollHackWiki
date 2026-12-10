@@ -55,16 +55,6 @@ A NetHack 5.0 ✅ update of the long-standing Android port of vanilla NetHack by
 
 - [GitHub](https://github.com/JodiJodington/NetHack-Android/releases): Android
 
-## NetHack Android (skwidge)
-
-🧪 **Experiment** · Free · 🔇 · 🧩 ⚖️ · ⌨️ ⚠️
-
-A 64-bit rebuild of the long-standing Android port of vanilla NetHack by gurrhack, which plays NetHack 3.6.7 🕰️ on current Android devices, with tile graphics. You move by tapping the map, and commands come from a row of buttons and from an on-screen keyboard that the row opens; a direction keypad appears when the game asks for a direction. It starts in ASCII until you choose a tile set in its settings. It has no ads. The download is a test build, distributed as an APK file for 64-bit devices; newer versions are in open testing on Google Play and have not been released there. Requires Android 5.0 or later. ⚖️ is for Nevanda, one of the tile sets you can select; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
-
-> ⚠️ **Warning:** This port saves games the same way as the original port by gurrhack, so a save can be lost as in [[NetHack Android (JodiJodington)|#nethack-android-jodijodington]]: If Android closes the app in the middle of saving, the save file is cut short and cannot be loaded. It keeps no backup copy of the save.
-
-- [GitHub](https://github.com/skwidge/NetHack-Android/releases): Android
-
 ## NetHack Cocoa
 
 🟢 **In active development** · Free · 🔇 · 🎨 🧩
