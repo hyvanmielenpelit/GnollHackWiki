@@ -548,7 +548,7 @@ The lists are on `Graphical NetHack Ports/Which One to Pick.md`.
 | The current-version list (now "Vanilla NetHack 5.0") | Every project that shows the current vanilla version with graphics. |
 | An older version of vanilla NetHack | Every project that shows an older vanilla version with graphics, with that version in parentheses, such as `(NetHack 3.6.7)`. |
 | A NetHack variant | Every variant, and every port or server that shows a variant with graphics, with the variant in parentheses when the project is not the variant itself. |
-| Japanese text | Every project with Japanese text. |
+| Non-English text | Every project whose entry says it shows its game or interface in a language other than English, with the languages in parentheses, such as `(Japanese)`. |
 | Both music and sound effects | Every entry with 🎵. |
 | Original artwork | Every project whose first art icon is 🎨, once, linking its installable entry, or its browser entry when it has no other. The sentence under the list links the Artwork and Credits page. |
 | Virtual reality or first-person 3D | Every project with such a view, with a note when only part of it qualifies. |
@@ -560,11 +560,12 @@ The lists are on `Graphical NetHack Ports/Which One to Pick.md`.
   item links to the project's installable entry when it has one; a project that exists only in
   the browser links to its browser entry.
 - A note in parentheses is added only when the list needs it: a version in the older-version
-  list, a variant name, `(web version)`, `(tablets held sideways, not phones)`,
-  `(also Intel Macs)`, or how a browser version plays offline in the offline list.
+  list, a variant name, the languages in the non-English text list, `(web version)`,
+  `(tablets held sideways, not phones)`, `(also Intel Macs)`, or how a browser version plays
+  offline in the offline list.
 - In the Mac list, an item whose entry names `macOS (Apple silicon and Intel)` gets the note
   `(also Intel Macs)`, such as
-  `3. [[NetHack Cocoa|/Graphical NetHack Ports/Install on Your Device#nethack-cocoa]] (also Intel Macs) ✅ 🎨`. The
+  `5. [[NetHack Cocoa|/Graphical NetHack Ports/Install on Your Device#nethack-cocoa]] (also Intel Macs) ✅ 🎨`. The
   note appears in no other list. The sentence under the Mac list, which says that every item
   runs on Macs with Apple silicon and that only the noted ones have a build for Intel Macs,
   stays.
@@ -586,9 +587,9 @@ within each group:
 In a list that does not show 📱 or ⌨️, an item is placed as if it did not have that mark. ⚡,
 ✅, 🕰️, 🌍, 🖥️, 🎵, 🎨, and ☁️ never change an item's place.
 
-Example, the Android list: GnollHack and NetHack 3D (⭐), Amphitere (Experiment), DartHack (⌨️),
-NetHack Android (JodiJodington) and NetHack Android (skwidge) (⌨️ and ⚠️, so with the ⚠️
-items).
+Example, the Android list: GnollHack and NetHack 3D (⭐), Amphitere and Pixel Nethack
+(Experiments), ANetHack, DartHack, and Mazes of Menace (⌨️), NetHack Android (JodiJodington)
+and NetHack Android (skwidge) (⌨️ and ⚠️, so with the ⚠️ items).
 
 ### Icons on an Item
 
@@ -621,7 +622,7 @@ Mark an item only for the version it links to. Examples from Which One to Pick, 
 - iPhone or iPad:
   `2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] ⚡ 🕰️ ⌨️`
 - Mac:
-  `6. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] ⚡ 🕰️ 📱`
+  `8. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] ⚡ 🕰️ 📱`
 - An older version of vanilla NetHack:
   `2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] (NetHack 3.6.7) ⚡ 🕰️`
 - Desktop web browser:
@@ -629,15 +630,15 @@ Mark an item only for the version it links to. Examples from Which One to Pick, 
 - Mobile web browser:
   `2. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] ✅ 🌍 🎨 ⌨️ ☁️`
 - Vanilla NetHack 5.0:
-  `10. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] ✅ 🌍 🎨 ☁️`
+  `12. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] ✅ 🌍 🎨 ☁️`
 - Desktop web browser:
-  `9. [[BlissHack (web version)|/Graphical NetHack Ports/Play in a Web Browser#blisshack-web-version]] ✅ 🌍 ⚠️`
+  `10. [[BlissHack (web version)|/Graphical NetHack Ports/Play in a Web Browser#blisshack-web-version]] ✅ 🌍 ⚠️`
 - Playing without an internet connection:
-  `17. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] (after one visit online) ✅ 🌍 🎨 ⚠️`
+  `27. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] (after one visit online) ✅ 🌍 🎨 ⚠️`
 - Original artwork:
   `1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] ⭐ ⚡ 🎵 🎨`
 - Mac:
-  `3. [[NetHack Cocoa|/Graphical NetHack Ports/Install on Your Device#nethack-cocoa]] (also Intel Macs) ✅ 🎨`
+  `5. [[NetHack Cocoa|/Graphical NetHack Ports/Install on Your Device#nethack-cocoa]] (also Intel Macs) ✅ 🎨`
 
 ### The Page's Own Explanation
 

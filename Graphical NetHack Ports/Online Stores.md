@@ -6,9 +6,9 @@ The icons in each entry's first line are explained in [[Icons Used in This List|
 
 ## DartHack
 
-⚡ 🧪 **Experiment** · Free, with ads · 🔇 · 🧩 ⚖️ · ⌨️
+⚡ 🧪 **Experiment** · Free, with ads · 🎵 · 🧩 ⚖️ · ⌨️
 
-A touch-optimized Android port of vanilla NetHack 5.0 ✅ with a choice of tile sets, support for custom ones, and English and Japanese text. Its customizable virtual gamepad is an on-screen direction pad with a shortcut keypad, shown by default, which can be switched to a full on-screen keyboard. ⚖️ is for Nevanda and ZeldHack, two of the tile sets you can select; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
+A touch-optimized Android port of vanilla NetHack 5.0 ✅ with a choice of tile sets, support for custom ones, animations and floating text on the map, and English and Japanese text. It has sound effects, ambient sounds, and background music that changes with the dungeon level and the room you are in. Its customizable virtual gamepad is an on-screen direction pad with a shortcut keypad, shown by default, which can be switched to a full on-screen keyboard. ⚖️ is for Nevanda and ZeldHack, two of the tile sets you can select; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
 
 - [Google Play](https://play.google.com/store/apps/details?id=jp.satokiyo.darthack): Android
 
@@ -54,19 +54,19 @@ Vanilla NetHack 3.6.7 🕰️ with animated cartoon graphics, a paper-doll hero 
 
 🧪 **Experiment** · Pay what you want on itch.io, free on GitHub · 🎵 · 🧩
 
-NetHack 3.7 🕰️ in a first-person 3D voxel world, built on the Luanti engine. In early alpha, with frequent new builds.
+NetHack 3.7 🕰️ in a first-person 3D voxel world, built on the Luanti engine. In early alpha.
 
 - [itch.io](https://mreveryday.itch.io/voxhack): Windows
 - [GitHub](https://github.com/MrEveryDay98/VoxHack/releases): Windows, with every build available as a free download
 
 ## ZeldHack for NetHack
 
-🟡 Maintained · Free · 🎵 · ⚖️
+🟢 **In active development** · Free · 🎵 · ⚖️
 
-A ready-to-play Windows package of vanilla NetHack 5.0 ✅, also offered for NetHack 3.6.7 🕰️, with music, sound effects, and a 32×32 tile set inspired by the first Zelda game. It needs no setup beyond unzipping it. By its author's account, the tiles were selected from more than 250 NES game tile sets and mostly reworked; no license is stated.
+A ready-to-play Windows package of vanilla NetHack 5.0 ✅, also offered for NetHack 3.6.7 🕰️, with music, sound effects, and a 32×32 tile set inspired by the first Zelda game. It adds animations, which a key turns off, and zoom with the mouse wheel. It needs no setup beyond unzipping it. By its author's account, the tiles were selected from more than 250 NES game tile sets and mostly reworked; no license is stated.
 
 - [itch.io](https://lspixel.itch.io/zeldhack-for-nethack-ready-to-play): Windows
 
 ## 📅 Validity
 
-**Last web scan:** November 7, 2026.
+**Last web scan:** December 10, 2026.

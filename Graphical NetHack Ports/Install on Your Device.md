@@ -8,9 +8,25 @@ The icons in each entry's first line are explained in [[Icons Used in This List|
 
 🧪 **Experiment** · Free · 🔇 · 🧩 ⚖️
 
-An Android port of vanilla NetHack 5.0 ✅, built for touch screens, gamepads, and dual-screen devices, with several tile sets and an ASCII mode. You move by tapping the map and give commands from a palette of buttons, and an overlay editor lets you move nearly every on-screen element, with separate layouts for portrait and landscape. Each release also includes Amphitere Classic, which plays NetHack 3.6.7 🕰️. Requires Android 13 or later. In alpha. ⚖️ is for Nevanda, one of the tile sets you can select; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
+An Android port of vanilla NetHack 5.0 ✅, built for touch screens, gamepads, and dual-screen devices, with several tile sets and an ASCII mode. You move by tapping the map and give commands from a palette of buttons, and an overlay editor lets you move nearly every on-screen element, with separate layouts for portrait and landscape. Each release is published together with Amphitere Classic, a separate app that plays NetHack 3.6.7 🕰️. Requires Android 13 or later. In alpha. ⚖️ is for Nevanda, one of the tile sets you can select; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
 
 - [GitHub](https://github.com/fancypantalons/Amphitere/releases): Android
+
+## ANetHack
+
+🧪 **Experiment** · Free · 🔇 · 🧩 ⚖️ · ⌨️
+
+An Android port of vanilla NetHack 5.0 ✅ with its own interface, in English and in a separate Simplified Chinese edition. You move by tapping the map and give commands from a command bar and an on-screen keyboard with customizable layouts. It starts in ASCII until you choose a tile set in its settings. Requires Android 10 or later. Distributed as APK files. ⚖️ is for Nevanda, one of the tile sets you can select; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
+
+- [GitHub](https://github.com/yywSpace/ANetHack/releases): Android
+
+## Atlas for NetHack
+
+🧪 **Experiment** · Free · 🔇 · 🤖 🧩
+
+A native Mac app for vanilla NetHack 5.0 ✅ that keeps NetHack's rules and adds optional starts, such as Beginner, which places a chest of supplies in the first room, and Pauper. By the project's own tile set notes, its Lantern and Soot & Brass tile sets were made with an image-generation tool; the stock tiles can be selected too. Requires macOS 13 or later; by the project's own account, the Intel build has not been tested on an Intel Mac.
+
+- [GitHub](https://github.com/atlas-for-nethack/atlas/releases): macOS (Apple silicon and Intel)
 
 ## BlissHack
 
@@ -27,6 +43,22 @@ A newcomer-friendly version of vanilla NetHack 5.0 ✅, with the official tiles 
 A challenging NetHack 3.6 variant. The Windows download includes a graphical version with tiles, and a custom tile set is offered alongside it.
 
 - [GitHub](https://github.com/k21971/EvilHack/releases): Windows
+
+## Mazes of Menace
+
+🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️
+
+An Android port of vanilla NetHack 5.0 ✅ for phones and tablets, with DragonDePlatino's DawnHack tile set by default, and NetHack's own tiles and an ASCII mode to choose from. You move with an on-screen direction pad or by tapping the map to travel, and give commands from a row of customizable action buttons and a searchable command list. Saves can be backed up to a file and restored. Distributed as APK files.
+
+- [GitHub](https://github.com/reesekracus/mazes-of-menace/releases): Android
+
+## NerfHack
+
+🟢 **In active development** · Free · 🔇 · 🧩
+
+A NetHack variant built on NetHack 5.0, which succeeds Hack'EM by the same developer. The Windows download includes a graphical version with tiles, and the tile sheet also comes enlarged to 32, 64, and 128 pixels.
+
+- [GitHub](https://github.com/elunna/NerfHack/releases): Windows
 
 ## NetHack 3D
 
@@ -45,6 +77,22 @@ The NetHack DevTeam's current release ✅, published in May 2026. The Windows do
 - [nethack.org](https://www.nethack.org/v500/ports/download-win.html): Windows (x64 and ARM64)
 - [nethack.org](https://www.nethack.org/v500/ports/download-msdos.html): MS-DOS
 
+## NetHack 5.0 for Nintendo 3DS
+
+🧪 **Experiment** · Free · 🎵 · 🧩
+
+A Nintendo 3DS port of vanilla NetHack 5.0 ✅, with the map on the top screen and the status, message log, a soft keyboard, and command buttons on the touch screen. It shows the stock NetHack tiles by default, and PixelHack or an ASCII mode can be selected. It has music and sound effects, and its text can be switched from English to Russian. It needs a 3DS that can run homebrew: The .3dsx file runs from the Homebrew Launcher, and the .cia file is installed with a title manager.
+
+- [GitHub](https://github.com/ran4erep/Nethack-for-Nintendo-3DS/releases): Nintendo 3DS
+
+## NetHack 5.0 Russian
+
+🧪 **Experiment** · Free · 🔇 · 🧩
+
+An unofficial Russian translation of NetHack 5.0 ✅ for Windows. The download includes both the text version and the graphical version with tiles.
+
+- [GitHub](https://github.com/Skadga/nethack-ru/releases): Windows
+
 ## NetHack Android (JodiJodington)
 
 🧪 **Experiment** · Free · 🔇 · 🧩 ⚖️ · ⌨️ ⚠️
@@ -57,9 +105,11 @@ A NetHack 5.0 ✅ update of the long-standing Android port of vanilla NetHack by
 
 ## NetHack Cocoa
 
-🟢 **In active development** · Free · 🔇 · 🎨 🧩
+🧪 **Experiment** · Free · 🔇 · 🎨 🧩
 
-A native Mac app for vanilla NetHack 5.0 ✅, with a painted tile set by Kevin Tam in 64- and 128-pixel sizes and the classic tiles. Requires macOS 12 or later.
+A native Mac app for vanilla NetHack 5.0 ✅, with a painted tile set by Kevin Tam in 64- and 128-pixel sizes and the classic tiles. It is Kevin Tam's NetHack 5.0 port of the NetHackCocoa interface by Dirk Zimmermann and Bryce Cogswell. Requires macOS 12 or later.
+
+> ⚠️ **Warning:** A game whose character was given a name of your own cannot be restored after you save it: The game offers a new game instead, and recovering the save crashes the app. Games with the default name save and restore normally. The problem is reported in the project's issue tracker and not fixed yet.
 
 - [GitHub](https://github.com/glorat/nethack-cocoa/releases): macOS (Apple silicon and Intel)
 
@@ -87,6 +137,14 @@ A desktop client that connects to the NAO and Hardfought public servers and draw
 
 - [GitHub](https://github.com/statico/nethack-tiles-client/releases): Windows, macOS (Apple silicon and Intel), Linux
 
+## NetHackDS
+
+🟡 Maintained · Free · 🔇 · 🧩
+
+A Nintendo DS port of vanilla NetHack 3.6.7 🕰️, developed since 2007, which shows the map with the stock tiles or as text. It is played with the buttons and the touch screen: You move with the direction pad or by tapping the map, and pick commands from a command window or a virtual keyboard. It runs from a flash cart, and some carts need the game file patched with DLDI.
+
+- [GitHub](https://github.com/fancypantalons/NetHack/releases): Nintendo DS
+
 ## NetHackJP
 
 🧪 **Experiment** · Free · 🔇 · 🧩
@@ -95,9 +153,33 @@ An unofficial Japanese translation of NetHack 5.0 ✅, with a graphical interfac
 
 - [GitHub](https://github.com/satokiyon/NetHackJP/releases): Windows, Linux
 
+## Pixel Nethack
+
+🧪 **Experiment** · Free · 🔇 · 🎨 🧩 📦
+
+A Godot client for vanilla NetHack 5.0 ✅ that can be played entirely by tapping or with a mouse, with English, Chinese, Korean, and Japanese text. It starts with Lantern, a 32-pixel tile set drawn by the project's own scripts; DawnLike, the Dungeon Crawl Stone Soup tiles, and the stock tiles can be selected. Each Android release is signed with a new key, so the old version must be uninstalled before a newer one is installed, which deletes your saved games. An iOS build is offered too, but it is unsigned and must be sideloaded. 📦 is for DawnLike and the Dungeon Crawl tiles, which were not made for NetHack.
+
+- [GitHub](https://github.com/ambrosetse/pixel-nethack/releases): Windows, macOS (Apple silicon and Intel), Linux, Android
+
+## Revulting
+
+🧪 **Experiment** · Free · 🎵 · 🧩
+
+An unofficial fan-made port of the Vulture isometric interface to NetHack 5.0, with gameplay changes of its own, such as real-time turns outside combat, critical hits and sneak attacks, building walls and doors, and scrolls and potions that identify themselves when used. It has music that follows where you are, sound effects, and lighting effects. Optional AI features, such as talking with monsters, need a local AI model and are off by default.
+
+- [GitHub](https://github.com/influenza-dotcom/Revulting/releases): Windows
+
+## We Are Hack
+
+🧪 **Experiment** · Free · 🎵 · 🤖
+
+Vanilla NetHack 3.6.7 🕰️, Rogue, and Hack shown as a first-person 3D dungeon, on a monitor or in virtual reality through OpenXR, played with a mouse and keyboard, a gamepad, or VR controllers. By the project's own account, its monster images and 3D models are AI-generated from its own descriptions. It has sound effects, and music on the title screens.
+
+- [GitHub](https://github.com/Petzisoft/WeAreHack-VR/releases): Windows
+
 ## xNetHack
 
-🟢 **In active development** · Free · 🔇 · 🧩
+🟡 Maintained · Free · 🔇 · 🧩
 
 A NetHack variant that refines and expands the vanilla game. The Windows download includes a graphical version with tiles.
 
@@ -105,4 +187,4 @@ A NetHack variant that refines and expands the vanilla game. The Windows downloa
 
 ## 📅 Validity
 
-**Last web scan:** November 7, 2026.
+**Last web scan:** December 10, 2026.

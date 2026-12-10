@@ -20,9 +20,11 @@ Unmaintained ports may still work but have had no update in over two years.
 | **iNetHack, NetHack by Glenn Andreas** | Superseded by [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]], which is listed. |
 | **Pathos: NetHack Codex** | A separate game written from scratch, not based on the NetHack code. See [[/GnollHack vs. Pathos vs. NetHack]]. |
 | **NetHack: Legacy, JNetHack** | Text (ASCII) display only in their current builds. |
-| **SLASH'EM Extended, UnNetHack, Hack'EM** | A graphical interface in their Windows builds could not be confirmed. UnNetHack can be played with tiles on the [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]]. |
+| **Hack'EM** | 🔴 Unmaintained: A NetHack variant, last updated in 2023. Its successor by the same developer is listed as [[NerfHack|/Graphical NetHack Ports/Install on Your Device#nerfhack]]. |
+| **UnNetHack** | Its last Windows build with tiles is from 2022. It can be played with tiles on the [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]]. |
+| **SLASH'EM Extended** | A graphical interface in its Windows build could not be confirmed. |
 | **SLASH'EM, NetHack 4, NetHack Fourk, FIQHack, noegnud** | Last builds from 2004 to 2017. SLASH'EM can be played in 3D through [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]]. |
 
 ## 📅 Validity
 
-**Last web scan:** November 7, 2026.
+**Last web scan:** December 10, 2026.
