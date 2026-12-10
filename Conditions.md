@@ -16,6 +16,7 @@
 | Mummy rot | ![mummy rot](/uploads/Conditions/mummy-rot.webp) | The character is infected with mummy rot, which prevents the character from healing and reduces his or her constitution and charisma over time. |
 | Paralyzed | ![paralyzed](/uploads/Conditions/paralyzed.webp) | The character cannot move or act. |
 | Riding | ![riding](/uploads/Conditions/riding.webp) | The character is riding on a steed, effectively moving at the speed of the steed. |
+| Silenced | ![silenced](/uploads/Conditions/silenced.webp) | The character cannot speak. A silenced monster cannot cast spells. |
 | Sleeping | ![sleeping](/uploads/Conditions/sleeping.webp) | The character is asleep, not being able to move or act. |
 | Sliming | ![sliming](/uploads/Conditions/sliming.webp) | The character will turn into a green slime in 10 turns. This will effectively kill the character and end the game. It's not a polymorph form. |
 | Slowed | ![slowed](/uploads/Conditions/slowed.webp) | The character's speed is reduced by 1/3. |
@@ -24,6 +25,7 @@
 | Stun | ![stun](/uploads/Conditions/stun.webp) | The character can't move or act straight. If he or she tries to move or do something requiring a direction, a random direction will be chosen for the action. |
 | Suffocating | ![suffocating](/uploads/Conditions/suffocating.webp) | The character will die in 6 turns. |
 | Terminal Illness | ![terminal illness](/uploads/Conditions/terminal-illness.webp) | The character will die when the illness runs its course: 10–19 turns after eating something that causes it, or 20 or more turns (more with higher [[Constitution]]) after a monster's disease attack. Each further infection shortens the time left. If it runs its course while the character is polymorphed, the character dies instead of returning to normal form. |
+| Wounded legs | ![wounded legs](/uploads/Conditions/wounded-legs.webp) | The character's Dexterity is lowered by 1, and the character cannot kick, jump, or mount a steed. |
 
 ## Encumbrance
 
