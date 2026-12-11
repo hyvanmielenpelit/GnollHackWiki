@@ -1,4 +1,4 @@
-![Features](/uploads/Features/features-q85.webp)
+![Features](/uploads/Features/features2-q85.webp)
 
 ## ✨ Feature Overviews
 

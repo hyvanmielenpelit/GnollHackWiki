@@ -1,4 +1,4 @@
-![Features](/uploads/Features/features-q85.webp)
+![Main Features](/uploads/Features/features-q85.webp)
 
 > 👉 **GnollHack adds graphics, sound, voiceovers, a new spell system, more equipment, and modern controls to NetHack, and changes many of its rules.**
 
