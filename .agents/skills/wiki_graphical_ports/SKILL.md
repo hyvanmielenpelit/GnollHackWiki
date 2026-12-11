@@ -81,7 +81,8 @@ On an entry page:
 2. **📖 About This List.** The listing criteria in short, which page holds which entries and
    how they are ordered and placed, and the meaning of the Mac and browser platform names.
    Its first paragraph holds "has been updated since [Month Year]", two years before the
-   last scan.
+   last scan. A `> ℹ️ **Note:**` callout after that paragraph says why Pathos: NetHack Codex
+   is not listed, and that this is no judgment of its quality; keep it.
 3. **🔣 Icons Used in This List.** One table per At a Glance column that uses icons: Port or
    Variant, Game, Get It, Status, Audio, Art, Runs On. This is where each icon is defined for
    readers of all seven pages.
