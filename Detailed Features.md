@@ -1,6 +1,6 @@
 > 👉 **GnollHack changes NetHack's rules in almost every area of the game, from attributes and skills to monsters, pets, items, and the dungeon.**
 
-For a shorter overview, see [[Features]] or [[How GnollHack differs from NetHack]]. [[Starting Guide for NetHack Veterans]] explains what to do differently as a NetHack player.
+For a shorter overview, see [[Main Features]] or [[How GnollHack differs from NetHack]]. [[Starting Guide for NetHack Veterans]] explains what to do differently as a NetHack player.
 
 ## 📖 General
 

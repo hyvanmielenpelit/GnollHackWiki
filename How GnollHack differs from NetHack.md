@@ -1,6 +1,6 @@
 > 👉 **GnollHack keeps most of NetHack 3.6.2's rules and adds graphics and sound, a new spell system, more equipment slots, and difficulty levels, and it delays many of NetHack's instant deaths.**
 
-For every rule change, see [[Detailed Features]]; for a shorter overview, see [[Features]]. [[NetHack 5.0 vs. GnollHack Release 3]] compares the current releases of the two games, and comparisons with other games are collected on [[Comparisons to Other Games]].
+For every rule change, see [[Detailed Features]]; for a shorter overview, see [[Main Features]]. [[NetHack 5.0 vs. GnollHack Release 3]] compares the current releases of the two games, and comparisons with other games are collected on [[Comparisons to Other Games]].
 
 ## 📱 Presentation and UI
 

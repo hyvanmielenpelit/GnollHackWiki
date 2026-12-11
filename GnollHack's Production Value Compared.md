@@ -22,7 +22,7 @@ The [[Conclusions|#conclusions]] give the details.
 
 | Component | What GnollHack Has | What It Consists Of |
 | :--- | :--- | :--- |
-| **Graphics** | 23,264 tiles of 64×96 pixels, animated for characters, spells, and traps. See [[Features]] and [[Animations]]. | Compiled from 6,551 images drawn for the game, nearly all of them by the 24 artists in its credits. 3,319 of the images are animation frames. None of the game's art is AI-generated. |
+| **Graphics** | 23,264 tiles of 64×96 pixels, animated for characters, spells, and traps. See [[Main Features]] and [[Animations]]. | Compiled from 6,551 images drawn for the game, nearly all of them by the 24 artists in its credits. 3,319 of the images are animation frames. None of the game's art is AI-generated. |
 | **Sound effects** | Over 1,100 game sounds with spatial playback. See [[Advanced Sound System]]. | Built from about 700 sound effect recordings and played with the FMOD sound engine. The game's credits name the Zapsplat sound library as the source of the sound effects. |
 | **Music** | 38 tracks, one of them on the Gnoll Overseer screen. See [[Music]]. | 14 tracks, 45 minutes in all, were composed for GnollHack by Avalkis. 23 tracks are by Eric Matyas and are in common use on the internet. One is used with the permission of its composer, Yolanda Mott. |
 | **Voice acting** | 96 voice actors in 111 roles, with over 5,000 recorded lines in English. See [[Voiceovers]]. | 5,704 voice files recorded for the game, of which 923 belong to the monster voice sets, mostly those of the playable and monster races. Four people are credited with editing the recordings. None of the voices is AI-generated. |

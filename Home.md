@@ -45,6 +45,7 @@ Developed and funded by [[Sound Mind Games|Developer]], a Finnish nonprofit, Gno
 - **[[Overview]]** — Main introduction to GnollHack
 - **[[Screenshots]]** — GnollHack screenshots from various platforms 
 - **[[User Reviews]]** — A curated list of GnollHack user reviews
+- **[[Features]]** — GnollHack's features and the changes it makes to NetHack
 - **[[Comparisons to Other Games]]** — Find out how GnollHack compares to NetHack, other NetHack variants, and other roguelike games
 - **[[Age Ratings]]** — GnollHack's age ratings in various regions
 
@@ -63,16 +64,6 @@ Developed and funded by [[Sound Mind Games|Developer]], a Finnish nonprofit, Gno
 ## 🕹️ Game Content
 
 - **[[Gameplay Information]]** — The central hub for all game content and mechanics, including character creation, UI, stats, equipment, items, spells, monsters, religion, and advanced topics
-
-## ✨ Features
-
-- **[[Features]]** — Main features of GnollHack
-- **[[Detailed Features]]** — A complete reference of the gameplay changes GnollHack makes to NetHack
-- **[[How GnollHack differs from NetHack]]** — A side-by-side comparison of GnollHack and NetHack
-- **[[Desktop Features]]** — Take a look at the features that appear only on the desktop versions of GnollHack
-- **[[Auto-Stashing Algorithm]]** — Learn how GnollHack automatically sorts loot
-- **[[Save File Transfer]]** — How to move your save files across different devices and platforms
-- **[[Game Quirks]]** — Some non-obvious quirks where the game may behave in surprising ways
 
 ## 📖 Reference
 
