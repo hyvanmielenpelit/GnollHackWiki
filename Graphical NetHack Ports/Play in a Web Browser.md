@@ -83,7 +83,7 @@ The browser version of [[NetHack Animated|/Graphical NetHack Ports/Online Stores
 
 🟢 **In active development** · Free · 🔇 · ⚖️ 🧩 · ☁️
 
-Vanilla NetHack 3.6.7 🕰️ in the web browser, with several tile sets, a text mode, and an English or Simplified Chinese interface. It has a few sound effects but no music. The site is made for desktop play and calls its mobile version a limited preview, but a phone can play it by touch: You move by tapping the map and give commands from a drawer of buttons. Saves are kept in the browser unless you sign in with a Google account to use cloud saves, and a save can be exported to a file. Its developer, Banga Studio, has announced a paid Windows version on Steam, called WebHack, which is not related to the [[WebHack|#webhack]] entry below. ⚖️ is for Nevanda, the tile set it starts with; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
+Vanilla NetHack 3.6.7 🕰️ in the web browser, with several tile sets, a text mode, and an English or Simplified Chinese interface. It has a few sound effects but no music. The site is made for desktop play and calls its mobile version a limited preview, but a phone can play it by touch: You move by tapping the map and give commands from a drawer of buttons. Saves are kept in the browser unless you sign in with a Google account to use cloud saves, and a save can be exported to a file. Its developer, Banga Studio, has announced a paid Windows version on Steam, called WebHack, which is not related to the [[WebHack|#webhack]] entry below, although its Steam page uses that name for the browser version too. The Steam version plays the same game without a connection or an account and adds Steam Cloud saves and achievements. It is to be released in Early Access; the studio's site gives the first quarter of 2027 and a price of US$5.99, and its Steam page lists support for NetHack 5.0 and a remade interface among the plans for Early Access. ⚖️ is for Nevanda, the tile set it starts with; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
 
 - [roguelike.run](https://roguelike.run/): Desktop and mobile web browsers
 
@@ -116,7 +116,7 @@ Vanilla NetHack 5.0 ✅ in the web browser, drawn as glowing arcade vector graph
 
 🧪 **Experiment** · Free · 🔇 · ❔ · 🖥️
 
-A browser interface for vanilla NetHack 5.0 ✅ that reinterprets the classic ASCII art in first-person 3D. It is played with a keyboard, with no touch controls. The games run on its own server, which keeps a global high score ladder. In open beta.
+A browser interface for vanilla NetHack 5.0 ✅ that reinterprets the classic ASCII art in first-person 3D. It is played with a keyboard, with no touch controls. The games run on its own server, which keeps a global high score ladder. In open beta. It is not related to the WebHack that Banga Studio has announced for Steam, which is the Windows version of [[NetHack Browser Edition|#nethack-browser-edition]].
 
 - [webhackgame.com](https://webhackgame.com/): Desktop web browsers
 
