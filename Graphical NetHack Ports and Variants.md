@@ -1,14 +1,43 @@
-> 👉 **You can play NetHack and several of its variants with graphics without compiling anything, from an online store, a download page, or a web browser.**
+> 👉 **Maintained ports and variants let you play NetHack with 2D tiles, isometric views, or 3D graphics on computers, phones, tablets, handhelds, and web browsers without compiling anything.**
 
 ## 📖 About This List
 
-Every entry runs on the NetHack code base, shows the game with graphics such as tiles, isometric views, or 3D, has a build you can install or play without compiling anything, and has been updated since December 2024. Text-only builds, source-only projects, ports that have been superseded by a newer one, and games that are merely inspired by NetHack are left out; projects that were checked but dropped are listed on [[/Graphical NetHack Ports/Unmaintained and Not Listed]].
+NetHack began as a text game in a terminal, and its graphical versions are scattered across app stores, code repositories, personal websites, and public game servers. This list gathers every maintained graphical NetHack port and variant with a ready-to-play build in one place, so you can compare their interfaces, audio, artwork, and supported platforms and find one that fits how you want to play.
+
+### Listing Criteria
+
+Every project in the main list meets five criteria:
+
+- It runs on the NetHack code base, either as a port of vanilla NetHack or as a variant built on it.
+- It shows the game with graphics, such as 2D tiles, an isometric view, or 3D, rather than text only. For public servers and clients that host several games, only the versions and variants shown with tiles are counted.
+- It has a build you can install or play in a web browser without compiling anything.
+- It has been updated since December 2024, within two years of the [[last web scan|#validity]].
+- It has not been superseded by a newer port of the same project.
+
+Text-only builds, source-only projects, unmaintained or superseded ports, and games that are merely inspired by NetHack are left out. Well-known projects that were checked and dropped are listed on [[/Graphical NetHack Ports/Unmaintained and Not Listed]], with the reason for each.
 
 > ℹ️ **Note:** Pathos: NetHack Codex is not on this list. It is an excellent game, but it was written from scratch and does not run on the NetHack code base, so it is not a NetHack port or variant and does not meet the criteria of this list. Leaving it out has nothing to do with its quality or with any bias in how the list is framed. [[GnollHack vs. Pathos vs. NetHack]] compares it with NetHack and GnollHack.
 
-The entries are on three pages: The projects with a listing in an online store are on [[/Graphical NetHack Ports/Online Stores]], together with their other downloads, the other projects that you install are on [[/Graphical NetHack Ports/Install on Your Device]], and the browser versions are on [[/Graphical NetHack Ports/Play in a Web Browser]]. They are in alphabetical order on each page. A project that has both an installable version and a browser version has an entry on two pages.
+### Structure of the List
 
-In the platform lists, macOS means Macs with Apple silicon. A version that also has a native build for Intel Macs is listed as macOS (Apple silicon and Intel); every other Mac version runs on Apple silicon only. The 📱 icon marks a project that has no native Mac app and runs on a Mac only as its iPhone and iPad app from the App Store. For a browser version, desktop web browsers means that it is played with a keyboard or mouse, and mobile web browsers means that it can also be played by touch on a phone or tablet.
+The list spans this overview page and six subpages:
+
+- **This page:** The sections below define the [[icons and badges|#icons-used-in-this-list]] used across all seven pages, compare every project in one alphabetical [[At a Glance|#at-a-glance]] table, highlight the [[Most Developed Interfaces|#most-developed-interfaces]], and link to each subpage.
+- **Three entry pages:** Full descriptions, prices, and download or play links are split across three alphabetical pages. Projects listed on Steam, itch.io, Google Play, or the App Store are on [[/Graphical NetHack Ports/Online Stores]] (together with any direct downloads they offer), other installable projects are on [[/Graphical NetHack Ports/Install on Your Device]], and browser versions and public server web terminals are on [[/Graphical NetHack Ports/Play in a Web Browser]] (which also explains how browser storage affects saved games). A project with both an installable build and a browser version has one combined row in [[At a Glance|#at-a-glance]] and an entry on two pages.
+- **Three companion pages:** [[Which One to Pick?|/Graphical NetHack Ports/Which One to Pick]] groups and ranks the projects by device, game, look and sound, and online or offline play; [[/Graphical NetHack Ports/Artwork and Credits]] lists each project's default and selectable tile sets, artist credits, and shared community tile sets; and [[/Graphical NetHack Ports/Unmaintained and Not Listed]] records projects that were checked and left out.
+
+### How to Use This List
+
+- **Pick a port for your device or preferences:** Start on [[Which One to Pick?|/Graphical NetHack Ports/Which One to Pick]] and jump to the list for your platform (such as Android, iPhone, Mac, Windows, Linux, Steam Deck, or a web browser) or feature (such as current vanilla NetHack, variants, music and sound effects, original artwork, 3D or VR, scoreboard play, or offline play). Within each list, the most developed and established interfaces come first, ahead of new experiments, partial mobile ports, and builds where saved games can be lost.
+- **Compare all projects side by side:** Scan the [[At a Glance|#at-a-glance]] table below, using [[Icons Used in This List|#icons-used-in-this-list]] right above it as a legend. Click any project's name to jump to its main entry and download links, or click its 🌍 icon to jump directly to its browser entry.
+- **Check control and save caveats before starting a long run:** Before playing on mobile or in a web browser, check the [[Runs On|#runs-on]] marks in [[At a Glance|#at-a-glance]] and the browser save warning on [[/Graphical NetHack Ports/Play in a Web Browser]] so you know whether a port has full touch controls and how it keeps saved games.
+
+### Platform Notes
+
+In the platform lists and the [[At a Glance|#at-a-glance]] table, Mac and browser labels follow specific rules:
+
+- **Mac:** Plain macOS means Macs with Apple silicon only. A version that also has a native build for Intel Macs is listed as macOS (Apple silicon and Intel); every other Mac version runs on Apple silicon only. The 📱 icon marks a project that has no native Mac app and runs on a Mac only as its iPhone and iPad app from the App Store.
+- **Web browsers:** A version listed for desktop web browsers is played with a keyboard or mouse and has no touch controls. A version listed for desktop and mobile web browsers can also be played by touch on a phone or tablet.
 
 ## 🔣 Icons Used in This List
 
