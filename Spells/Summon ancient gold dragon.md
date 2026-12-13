@@ -13,7 +13,7 @@
 ## Material components - 1 casting
 
 1. 2 noncursed diamonds
-2. 2 noncursed nuggets of gold ore
+2. 2 noncursed [[nuggets of gold ore|/Items/Nugget of gold ore]]
 
 ## Description
 

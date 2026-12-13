@@ -12,7 +12,7 @@
 
 ## Material components - 5 castings
 
-1. a nugget of gold ore
+1. a [[/Items/nugget of gold ore]]
 
 ## Description
 

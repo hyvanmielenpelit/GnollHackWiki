@@ -57,6 +57,7 @@ Gems are the same as in NetHack, except for the new gem of seeing:
 - [[/Items/Nugget of iron ore]]
 - [[/Items/Nugget of copper ore]]
 - [[/Items/Nugget of silver ore]]
+- [[/Items/Nugget of gold ore]]
 - [[/Items/Nugget of platinum ore]]
 - [[/Items/Nugget of orichalcum ore]]
 - [[/Items/Nugget of adamantium ore]]
