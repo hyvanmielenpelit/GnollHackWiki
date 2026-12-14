@@ -130,6 +130,7 @@ Developed and funded by [[Sound Mind Games|Developer]], a Finnish nonprofit, Gno
 - **[[Communities]]** — Communities related to GnollHack
 - **[[Contact Information]]**
 - **[[Developer]]** — About Sound Mind Games (Hyvän mielen pelit ry)
+- **[[Press Kit]]** — Facts, logos, screenshots, and contact for press and content creators
 
 ## 📄 Legal Information
 

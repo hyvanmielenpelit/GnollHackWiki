@@ -42,3 +42,4 @@
 * [[Communities]]
 * [[Contact Information]]
 * [[Developer]]
+* [[Press Kit]]
