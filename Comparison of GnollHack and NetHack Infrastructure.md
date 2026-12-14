@@ -16,7 +16,7 @@ The DevTeam distributes NetHack's source code and official binaries only through
 
 ### Code Signing and Notarization
 
-Windows, macOS, Android, and iOS check who published a program before they install or run it, and a download that fails the check is blocked or takes extra steps to start. GnollHack's builds are signed for each of these systems in the name of Hyvän mielen pelit ry, the association behind Sound Mind Games. The DevTeam's official NetHack binaries are for Windows, MS-DOS, and Amiga only, so on the other platforms signing is up to whoever builds or packages the game.
+Windows, macOS, Android, and iOS check who published a program before they install or run it, and a download that fails the check is blocked or takes extra steps to start. GnollHack's builds are signed for each of these systems in the name of Hyvän mielen pelit ry (Sound Mind Games). The DevTeam's official NetHack binaries are for Windows, MS-DOS, and Amiga only, so on the other platforms signing is up to whoever builds or packages the game.
 
 | Platform | NetHack (DevTeam's Downloads) | GnollHack |
 |----------|-------------------------------|-----------|
