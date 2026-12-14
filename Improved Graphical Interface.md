@@ -2,7 +2,7 @@
 
 ## 📱 Android Screenshot
 
-![Android Screenshot](/uploads/Improved%20Graphical%20Interface/android-screenshot.webp)
+<img src="/uploads/Improved%20Graphical%20Interface/android-screenshot.webp" height="800" /><br />
 
 ## ⚙️ Interface Features
 
