@@ -101,7 +101,7 @@ Players and server admins can also set their own Discord webhook URLs in GnollHa
 
 ## 🌐 Community Platforms
 
-NetHack players chat on IRC on [Libera.Chat](https://libera.chat/) in `#nethack`, `#nethack-variants`, and `#hardfought`, and discuss the game on Reddit ([`r/nethack`](https://www.reddit.com/r/nethack/)) and the NetHack Wiki ([`nethackwiki.com`](https://nethackwiki.com/)), a community-maintained MediaWiki site.
+NetHack players chat on IRC on [Libera.Chat](https://libera.chat/) in `#nethack`, `#nethack-variants`, and `#hardfought`, and discuss the game on Reddit ([`r/nethack`](https://www.reddit.com/r/nethack/)) and the NetHack Wiki ([`nethackwiki.com`](https://nethackwiki.com/)), a community-maintained MediaWiki site. There are also NetHack channels on the [Roguelikes Discord server](https://discord.gg/S5F2H32), which have a bridge with the discussions on IRC.
 
 GnollHack's chat and discussion both happen on its [Discord server](https://discord.gg/cQuExnzUQy). Its wiki, [`wiki.gnollhack.com`](https://wiki.gnollhack.com/), runs on Gollum over a Git repository of Markdown files and is maintained by the developers.
 
