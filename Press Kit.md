@@ -199,7 +199,7 @@ Store ratings on December 14, 2026:
 | :--- | :--- |
 | **Google Play** | 4.7 of 5, from 546 ratings |
 | **App Store (United States)** | 4.8 of 5, from 117 ratings |
-| **Steam** | 88% positive, from 66 user reviews |
+| **Steam** | 90% positive, from 65 user reviews |
 
 ## 🏛️ About Sound Mind Games
 
