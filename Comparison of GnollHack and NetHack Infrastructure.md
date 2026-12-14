@@ -6,6 +6,28 @@ GnollHack is distributed through [Google Play](https://play.google.com/store/app
 
 The DevTeam distributes NetHack's source code and binaries only through [`nethack.org`](https://www.nethack.org/) and GitHub. The versions in the stores are made by other developers, such as [iNethack2](https://apps.apple.com/us/app/inethack2/id962114968) (iOS), [Vulture for NetHack](https://store.steampowered.com/app/341390/Vulture_for_NetHack/) (Steam), and [NetHack: Legacy](https://store.steampowered.com/app/837200/NetHack_Legacy/) (Steam), a variant developed independently of the DevTeam.
 
+### Code Signing and Notarization
+
+Windows, macOS, and Android check who published a program before they run or install it, and a download that fails the check is blocked or takes extra steps to start. GnollHack's builds are signed for each of these systems in the name of Hyvän mielen pelit ry, the association behind Sound Mind Games. The DevTeam's official NetHack binaries are for Windows, MS-DOS, and Amiga only, so on the other platforms signing is up to whoever builds or packages the game.
+
+| Platform | NetHack (DevTeam's Downloads) | GnollHack |
+|----------|-------------------------------|-----------|
+| **Windows** | ❌ ZIP files for x64 and ARM64 from `nethack.org`, with SHA-256 checksums on the download page. The programs in the x64 package are not code-signed. | ✅ Steam: Every program file is signed, GnollHack's own with a certificate that Microsoft issues to Hyvän mielen pelit ry<br />GitHub: An MSIX package signed with the developers' own certificate, which the player [[installs first|/Development/Installing MSIX Packages on Windows 10 and 11]] |
+| **macOS** | ➖ No official binary; built from source or installed with a package manager such as [Homebrew](https://formulae.brew.sh/formula/nethack) | ✅ Signed with an Apple Developer ID and notarized by Apple, on Steam and as a DMG on GitHub |
+| **Android** | ➖ No official version | ✅ On Google Play, from a developer account that Google has verified |
+| **iOS** | ➖ No official version | ✅ On the App Store, reviewed and signed by Apple |
+| **Linux and Steam Deck** | ➖ No official binary; built from source or installed with a package manager | ➖ On Steam, and as an AppImage on GitHub with SHA-256 checksums. Linux has no publisher check to pass. |
+
+✅ marks a signed build, ❌ an unsigned one, and ➖ a platform with no official binary or no check to pass.
+
+- **Windows 11, Smart App Control**: When Microsoft's cloud service does not recognize a program, [Smart App Control](https://support.microsoft.com/en-us/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions) lets it run only if it has a valid signature from a trusted certificate authority. A block cannot be lifted for one program; the player has to turn Smart App Control off altogether. In November 2026, it stopped the Steam version of GnollHack from starting on a player's computer. The Steam build has been signed since then, through Microsoft's [Azure Artifact Signing](https://azure.microsoft.com/en-us/products/artifact-signing/).
+- **macOS, Gatekeeper**: Since macOS Catalina, a downloaded app has to be signed with an Apple Developer ID and notarized, which means that Apple has checked it for malicious software. macOS [refuses to open any other app](https://support.apple.com/en-us/102445) until the player allows it under **System Settings → Privacy & Security → Open Anyway**.
+- **Android, developer verification**: Since September 30, 2026, apps from Google Play and six other stores install on certified Android devices in Brazil, Indonesia, Singapore, and Thailand only if a developer whose identity Google has verified has registered them. Google plans to [extend the requirement](https://developer.android.com/developer-verification) to all apps on certified devices worldwide in 2027. An app from an unverified developer, such as an APK file downloaded from a website, can then be installed only through Android's advanced flow, a one-time setup that takes turning on developer mode, a restart, and a one-day wait, or from a computer with a developer tool.
+- **iOS**: iPhones and iPads have no unsigned downloads. Apps come from the App Store after Apple's review, and in the EU, where other app marketplaces are allowed, Apple still notarizes every app.
+- **Linux and Steam Deck**: Neither checks who published a program. Steam installs and updates GnollHack on both, and the checksums on GitHub show that an AppImage was downloaded intact.
+
+Each of these has a price. At list prices, Apple's Developer Program, which covers the Developer ID certificate, notarization, and the App Store, is $99 a year, and Azure Artifact Signing starts at $9.99 a month. Google Play has a one-time registration fee of $25, and Steam charges $100 for each game, repaid only after the game has earned $1,000, which a free game without in-app purchases never does. Apple and Microsoft also verify the organization's identity before they issue a certificate. Sound Mind Games carries these costs, and GnollHack is free on every platform, with no ads or microtransactions.
+
 ## 👤 Accounts, Cloud Saves, and Cross-Platform Play
 
 In GnollHack, one account covers scoring, bones sharing, save transfers, and tournaments.
@@ -87,4 +109,4 @@ NetHack's source is on GitHub at [`NetHack/NetHack`](https://github.com/NetHack/
 
 ## 📅 Validity
 
-The GnollHack details are valid for GnollHack 3.39 (4.3.0 Build 39), checked on November 8, 2026. The details of NetHack's servers, IRC channels, and bots date from August 2026.
+The GnollHack details are valid for GnollHack 3.39 (4.3.0 Build 39), checked on November 8, 2026. The details of NetHack's servers, IRC channels, and bots date from August 2026. The code signing details and platform rules were checked on December 14, 2026.
