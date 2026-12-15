@@ -15,7 +15,7 @@ description: "GnollHack press kit: Fact sheet, descriptions, logos, key art, scr
 | **Developer** | [[Sound Mind Games|Developer]] (Hyvän mielen pelit ry), a Finnish nonprofit association |
 | **Based in** | Helsinki, Finland |
 | **Project started** | July 19, 2019, as a fork of NetHack 3.6.2 |
-| **Released** | Android and iOS: March 18, 2023<br />Windows: April 30, 2025<br />Linux: October 22, 2026<br />Steam Deck: October 30, 2026<br />macOS: Nov 5, 2026 |
+| **Released** | Android and iOS: March 18, 2023<br />Windows: April 30, 2025<br />Linux: October 22, 2026<br />Steam Deck: October 30, 2026<br />macOS: November 5, 2026 |
 | **Platforms** | Android, iOS, Windows, macOS, Linux, and the Steam Deck |
 | **Price** | Free, with no ads and no purchases |
 | **Genre** | Traditional roguelike |
@@ -232,7 +232,7 @@ You may record, stream, and publish videos and screenshots of GnollHack, includi
 
 You may use the logos, key art, and screenshots of this kit free of charge to report on, review, or show GnollHack, in any medium, and you may resize and crop them. Do not recolor or distort the logos, and use the key art only in connection with GnollHack. The full terms are in the press kit's [LICENSE.md](https://github.com/hyvanmielenpelit/GnollHackPressKit/blob/main/LICENSE.md).
 
-The game's art, music, sound, and voices are made by people, and the kit contains no AI-generated image. Since summer 2026, much of the game's app and server code has been written with coding agents under human review, and the Gnoll Overseer answers with AI models. The illustrations on other pages of this wiki are AI-generated, do not show the game, and are not part of the press kit. See the [[AI Usage Policy]].
+The game's art, music, sound, and voices are made by people, and the kit contains no AI-generated images. Since summer 2026, much of the game's app and server code has been written with coding agents under human review, and the Gnoll Overseer answers with AI models. The illustrations on other pages of this wiki are AI-generated, do not show the game, and are not part of the press kit. See the [[AI Usage Policy]].
 
 ## ✉️ Press Contact
 
