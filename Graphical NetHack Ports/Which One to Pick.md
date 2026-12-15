@@ -42,8 +42,9 @@ A project carries the same signs in every list it appears in, except for the sig
 5. [[ANetHack|/Graphical NetHack Ports/Install on Your Device#anethack]] ✅ ⌨️
 6. [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] ⚡ ✅ 🎵 ⌨️
 7. [[Mazes of Menace|/Graphical NetHack Ports/Install on Your Device#mazes-of-menace]] ✅ ⌨️
-8. [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]] ✅ ⌨️ ⚠️
-9. [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]] ⚡ 🕰️ ⌨️ ⚠️
+8. [[EvilHack for Android|/Graphical NetHack Ports/Install on Your Device#evilhack-for-android]] ⌨️ ⚠️
+9. [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]] ✅ ⌨️ ⚠️
+10. [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]] ⚡ 🕰️ ⌨️ ⚠️
 
 **Mac**
 
@@ -182,6 +183,7 @@ The [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#har
 7. [[NetHack Modern Rebalance|/Graphical NetHack Ports/Install on Your Device#nethack-modern-rebalance]] 🎵
 8. [[Revulting|/Graphical NetHack Ports/Install on Your Device#revulting]] 🎵
 9. [[zwarfhack.org web terminal|/Graphical NetHack Ports/Play in a Web Browser#zwarfhack-org-web-terminal]] (NetHack 5.0 Rebalance) 🌍 🖥️
+10. [[EvilHack for Android|/Graphical NetHack Ports/Install on Your Device#evilhack-for-android]] (EvilHack) ⚠️
 
 **Non-English text**
 
@@ -286,12 +288,13 @@ The other projects in this list, including NetHack 3D, VoxHack, DartHack, and th
 24. [[Revulting|/Graphical NetHack Ports/Install on Your Device#revulting]] 🎵
 25. [[VoxHack|/Graphical NetHack Ports/Online Stores#voxhack]] 🕰️ 🎵
 26. [[We Are Hack|/Graphical NetHack Ports/Install on Your Device#we-are-hack]] 🕰️ 🎵
-27. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] (after one visit online) ✅ 🌍 🎨 ⚠️
-28. [[NetHack (Vineyard Technologies)|/Graphical NetHack Ports/Play in a Web Browser#nethack-vineyard-technologies]] (after one visit online) ✅ 🌍 ⚠️
-29. [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]] ✅ ⚠️
-30. [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]] ⚡ 🕰️ ⚠️
-31. [[nethack.app|/Graphical NetHack Ports/Play in a Web Browser#nethack-app]] (offline mode) ✅ 🌍 🖥️ 🎨 ⚠️
-32. [[Rogue Archive|/Graphical NetHack Ports/Play in a Web Browser#rogue-archive]] (after one visit online) ✅ 🌍 ⚠️
+27. [[EvilHack for Android|/Graphical NetHack Ports/Install on Your Device#evilhack-for-android]] ⚠️
+28. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] (after one visit online) ✅ 🌍 🎨 ⚠️
+29. [[NetHack (Vineyard Technologies)|/Graphical NetHack Ports/Play in a Web Browser#nethack-vineyard-technologies]] (after one visit online) ✅ 🌍 ⚠️
+30. [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]] ✅ ⚠️
+31. [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]] ⚡ 🕰️ ⚠️
+32. [[nethack.app|/Graphical NetHack Ports/Play in a Web Browser#nethack-app]] (offline mode) ✅ 🌍 🖥️ 🎨 ⚠️
+33. [[Rogue Archive|/Graphical NetHack Ports/Play in a Web Browser#rogue-archive]] (after one visit online) ✅ 🌍 ⚠️
 
 Every installable version plays without a connection except the [[NetHack Tiles Client|/Graphical NetHack Ports/Install on Your Device#nethack-tiles-client]], which plays on the public servers. Of the browser versions, only neohack, the Vineyard Technologies version, Rogue Archive, and the offline mode of nethack.app work without one, and only after you have opened them once with a connection and let them finish downloading the game into the browser; on Rogue Archive, open NetHack once or download it for offline play. On an iPhone or iPad, a site added to the Home Screen keeps its own copy, so open it from the Home Screen while you are still online. Played offline, they keep their games only in the browser, so they are marked ⚠️ here: Safari can delete the stored game along with the saves, as explained under [[/Graphical NetHack Ports/Play in a Web Browser]].
 

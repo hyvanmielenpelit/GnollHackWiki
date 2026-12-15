@@ -44,6 +44,16 @@ A challenging NetHack 3.6 variant. The Windows download includes a graphical ver
 
 - [GitHub](https://github.com/k21971/EvilHack/releases): Windows
 
+## EvilHack for Android
+
+🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ ⚠️
+
+An Android port of the EvilHack 0.9.3 variant, built on the front end of the Android port of vanilla NetHack by gurrhack, with lemrent's 64-pixel Absurdly Evil tile set by default and an ASCII mode. You move by tapping the map or with an on-screen direction pad, and commands come from a row of buttons and from an on-screen keyboard that the row opens. Requires a 64-bit ARM device with Android 5.0 or later. Distributed as an APK file. In pre-release.
+
+> ⚠️ **Warning:** This port saves games the same way as the original port by gurrhack, so a save can be lost as in [[NetHack Android (JodiJodington)|#nethack-android-jodijodington]]: If Android closes the app in the middle of saving, the save file is cut short and cannot be loaded. It keeps no backup copy of the save.
+
+- [GitHub](https://github.com/maraised/EvilHack-Android/releases): Android
+
 ## Mazes of Menace
 
 🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️

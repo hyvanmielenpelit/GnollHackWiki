@@ -366,7 +366,7 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
 
 ```markdown
 | Port or Variant | Game | Get It | Status | Audio | Art | Price | Runs On |
-| [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, SLASH'EM | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#nethack-3d-web-version]] | 🟢 | 🔇 | 🧩 📦 ⚖️ | Free | Windows, ..., desktop and mobile web browsers ⚠️ |
+| [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, variant (SLASH'EM) | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#nethack-3d-web-version]] | 🟢 | 🔇 | 🧩 📦 ⚖️ | Free | Windows, ..., desktop and mobile web browsers ⚠️ |
 ```
 
 - **One row per project**, on the hub, alphabetical by name, case-insensitively. A project
@@ -377,8 +377,10 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
 - **Game.**
   - A vanilla port: `Vanilla` and every version it shows with graphics, each with its icon,
     such as `Vanilla 5.0 ✅, 3.6.7 🕰️` or `Vanilla 5.0 ✅ (Japanese)`.
-  - A variant: `Variant`.
-  - A port of another variant: the variant's name, without an icon, such as `SLASH'EM`.
+  - A variant: `Variant`. Its own name is not repeated; the first cell already holds it.
+  - A port of another variant: `Variant` and the variant's name in parentheses, without an
+    icon, such as `Variant (EvilHack)`. After vanilla versions it is lowercase, such as
+    `Vanilla 5.0 ✅, 3.6.7 🕰️, variant (SLASH'EM)`.
   - A server or a client: the vanilla versions it shows with tiles, then `variants` when it
     shows any variant with tiles, such as `Vanilla 5.0 ✅, variants` or `Vanilla 5.0 ✅, 3.6 🕰️`.
 - **Get It.** 🏪, 💾, 🌍, one for each way to get it. When the project has both an installable
@@ -589,8 +591,8 @@ In a list that does not show 📱 or ⌨️, an item is placed as if it did not 
 ✅, 🕰️, 🌍, 🖥️, 🎵, 🎨, and ☁️ never change an item's place.
 
 Example, the Android list: GnollHack and NetHack 3D (⭐), Amphitere and Pixel Nethack
-(Experiments), ANetHack, DartHack, and Mazes of Menace (⌨️), NetHack Android (JodiJodington)
-and NetHack Android (skwidge) (⌨️ and ⚠️, so with the ⚠️ items).
+(Experiments), ANetHack, DartHack, and Mazes of Menace (⌨️), EvilHack for Android, NetHack
+Android (JodiJodington), and NetHack Android (skwidge) (⌨️ and ⚠️, so with the ⚠️ items).
 
 ### Icons on an Item
 
@@ -635,7 +637,7 @@ Mark an item only for the version it links to. Examples from Which One to Pick, 
 - Desktop web browser:
   `10. [[BlissHack (web version)|/Graphical NetHack Ports/Play in a Web Browser#blisshack-web-version]] ✅ 🌍 ⚠️`
 - Playing without an internet connection:
-  `27. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] (after one visit online) ✅ 🌍 🎨 ⚠️`
+  `28. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] (after one visit online) ✅ 🌍 🎨 ⚠️`
 - Original artwork:
   `1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] ⭐ ⚡ 🎵 🎨`
 - Mac:
@@ -722,9 +724,9 @@ and list items; it exits 1 when there is any problem. It checks:
   Runs On cell.
 - Alphabetical order of the entries on each entry page and of the At a Glance rows.
 - Each At a Glance row against its entries: ⭐, ⚡, 🏪, 💾, 🌍 and its link, Status, Audio, Art,
-  the ✅ and 🕰️ in the Game cell against the entries' descriptions, the Runs On marks and their
-  order, 📱 only after `macOS`, and `macOS (Apple silicon and Intel)` in Runs On against the
-  entries' link lists.
+  the form of the Game cell, the ✅ and 🕰️ in it against the entries' descriptions, the Runs
+  On marks and their order, 📱 only after `macOS`, and `macOS (Apple silicon and Intel)` in
+  Runs On against the entries' link lists.
 - Every list item: its number, that it links to an existing entry, its icons against the
   rules above, the older-version note, the tablet note, the `(also Intel Macs)` note against
   the entry's link list, and the order of the list.

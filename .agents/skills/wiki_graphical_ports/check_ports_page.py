@@ -151,6 +151,12 @@ ITEM = re.compile(r"^(\d+)\. \[\[([^|\]]+)\|([^\]|#]*)#([^\]]+)\]\](.*)$")
 WIKILINK = re.compile(r"\[\[(?:([^|\]]+)\|)?([^\]|#]*)(?:#([^\]|]+))?\]\]")
 CELL_SPLIT = re.compile(r"\|(?![^\[]*\]\])")
 LINK_LINE = re.compile(r"^- \[[^\]]+\]\([^)]+\): (.+)$")
+# The parts of a Game cell: the first, then each one after a comma. A variant other
+# than the project itself is named in parentheses.
+GAME_FIRST = re.compile(
+    rf"^(Vanilla \d[\d.]* ({CURRENT}|{OLDER})( \([^)]+\))?|Variant( \([^)]+\))?)$")
+GAME_NEXT = re.compile(
+    rf"^(\d[\d.]* ({CURRENT}|{OLDER})( \([^)]+\))?|variant \([^)]+\)|variants)$")
 VALIDITY = re.compile(r"^\*\*Last web scan:\*\* [A-Z][a-z]+ \d{1,2}, \d{4}\.$")
 
 problems = []
@@ -348,6 +354,14 @@ def check_table(rows, entries):
                 problem(p.page, p.first[0], f"Entry '{p.name}': its art icons differ from those of '{e.name}', the same project.")
         versions = set().union(*(p.versions for p in project))
         gp = plain(game)
+        parts = re.split(r", (?![^(]*\))", gp)
+        if not GAME_FIRST.match(parts[0]) or not all(GAME_NEXT.match(p) for p in parts[1:]):
+            problem("hub", line_no, f"At a Glance row '{name}': the Game cell '{game}' must be "
+                    "'Vanilla' and its versions, 'Variant', or 'Variant (Name)'; after vanilla "
+                    "versions, a variant is 'variant (Name)', or 'variants' for a server or client.")
+        if re.search(rf"\b[Vv]ariant \({re.escape(name)}\)", gp):
+            problem("hub", line_no, f"At a Glance row '{name}': a variant's own row says 'Variant' "
+                    "without repeating its name.")
         for v in (CURRENT, OLDER):
             if (v in gp) != (v in versions):
                 problem("hub", line_no, f"At a Glance row '{name}': {v} in the Game cell does not match the entries' descriptions.")
