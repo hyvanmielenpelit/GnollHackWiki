@@ -42,7 +42,7 @@ results are written onto the pages.
 | `.agents/skills/wiki_graphical_ports/check_ports_page.py` | The checker. |
 
 The format exists in four places: this skill, the scan page's Step 5 (with examples quoted
-from the pages), the "Order and Signs" and "Additional Signs" text on Which One to Pick, and
+from the pages), the "Order and Signs" section on Which One to Pick, with its two tables, and
 the checker. A change to a rule changes all four in the same session; see
 [Changing a Rule](#changing-a-rule).
 
@@ -140,7 +140,8 @@ what the page holds.
 `# Which Graphical NetHack Port to Pick?`:
 
 1. **Ingress.**
-2. **🔣 Order and Signs**, with `### Additional Signs` and the paragraph after them.
+2. **🔣 Order and Signs**, with `### Signs`, which holds a sentence on the dash, the Signs
+   table, the exceptions table, and the sentence after them.
 3. **🔌 By Device**, **🎲 By Game and Language**, **🖼️ By Look and Sound** (which holds
    "Original artwork"), and **🌐 Online Play.** The lists, each a bold title line followed
    by numbered items.
@@ -291,13 +292,13 @@ listed here.
 - 🕰️, ⌨️, 🖥️, ☁️, ⚠️, and ⚖️ are always written with the emoji variation selector, U+FE0F, as
   they appear on the pages. Copy them from a page; the checker flags a bare one.
 - The definitions readers see are in the Icons Used in This List tables on the hub and in
-  "Additional Signs" on Which One to Pick. When the meaning of an icon changes, change both.
+  the Signs table on Which One to Pick. When the meaning of an icon changes, change both.
 - The Unmaintained and Not Listed table and running text outside the entries' descriptions
   get no version icons.
 - When the DevTeam publishes a new release: every older version moves to 🕰️ (entries, Game
   cells, list items), the Game table in Icons Used in This List names the new version, the
-  title of the current-version list (now "Vanilla NetHack 5.0") and "Additional Signs" name it,
-  and the projects that do not play it move to the older-version list.
+  title of the current-version list (now "Vanilla NetHack 5.0") and the ✅ row of the Signs
+  table name it, and the projects that do not play it move to the older-version list.
 
 ## Entries
 
@@ -609,6 +610,10 @@ distinct from ❔, which the Art field uses; the two never share a column.
 
 The lists are on `Graphical NetHack Ports/Which One to Pick.md`.
 
+Each list is a bold title line followed by a numbered list, not a table. A numbered item
+wraps on a phone screen; a table with a column for each kind of sign is wider than a phone
+screen, and one with a single column for the signs wraps them over several lines.
+
 ### List Membership
 
 | List | Holds |
@@ -636,7 +641,7 @@ The lists are on `Graphical NetHack Ports/Which One to Pick.md`.
   offline in the offline list.
 - In the Mac list, an item whose entry names `macOS (Apple silicon and Intel)` gets the note
   `(also Intel Macs)`, such as
-  `6. [[NetHack Cocoa|/Graphical NetHack Ports/Install on Your Device#nethack-cocoa]] (also Intel Macs) ✅ 🎨 🔓`. The
+  `6. [[NetHack Cocoa|/Graphical NetHack Ports/Install on Your Device#nethack-cocoa]] (also Intel Macs) — ✅ 🎨 🔓`. The
   note appears in no other list. The sentence under the Mac list, which says that every item
   runs on Macs with Apple silicon and that only the noted ones have a build for Intel Macs,
   stays.
@@ -673,8 +678,10 @@ Android (JodiJodington) (⌨️ and ⚠️, 🔓).
 
 An item is `N. [[Name|Page#anchor]]`, where the page is the one that holds the entry (see
 [Links Between the Pages](#links-between-the-pages)), then an optional note in parentheses,
-then its icons in this order, each preceded by one space: ⭐ ⚡ ✅ 🕰️ 🌍 🖥️ 🎵 🎨 🔏/❓/🔓 📱 ⌨️ ☁️ ⚠️.
-Which of them it carries:
+then ` — ` (an em dash, U+2014, with one space on each side), then its icons in this order,
+separated by single spaces: ⭐ ⚡ ✅ 🕰️ 🌍 🖥️ 🎵 🎨 🔏/❓/🔓 📱 ⌨️ ☁️ ⚠️. An item that carries
+no icon, such as EvilHack in the variant list, ends after its name or its note, with no
+dash. Which of them it carries:
 
 - ⭐ and ⚡ when the linked entry has them.
 - ✅ and 🕰️:
@@ -701,37 +708,50 @@ Which of them it carries:
 Mark an item only for the version it links to. Examples from Which One to Pick, each with its list:
 
 - iPhone or iPad:
-  `2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] ⚡ 🕰️ 🔏 ⌨️`
+  `2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] — ⚡ 🕰️ 🔏 ⌨️`
 - Mac:
-  `8. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] ⚡ 🕰️ 🔏 📱`
+  `8. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] — ⚡ 🕰️ 🔏 📱`
 - Android phone or tablet:
-  `5. [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] ⚡ ✅ 🎵 🔏 ⌨️`
+  `5. [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] — ⚡ ✅ 🎵 🔏 ⌨️`
 - An older version of vanilla NetHack:
-  `2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] (NetHack 3.6.7) ⚡ 🕰️`
+  `2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] (NetHack 3.6.7) — ⚡ 🕰️`
 - Desktop web browser:
-  `1. [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]] ✅ 🌍 🖥️`
+  `1. [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]] — ✅ 🌍 🖥️`
 - Mobile web browser:
-  `2. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] ✅ 🌍 🎨 ⌨️ ☁️`
+  `2. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] — ✅ 🌍 🎨 ⌨️ ☁️`
 - Vanilla NetHack 5.0:
-  `12. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] ✅ 🌍 🎨 ☁️`
+  `12. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] — ✅ 🌍 🎨 ☁️`
 - Desktop web browser:
-  `10. [[BlissHack (web version)|/Graphical NetHack Ports/Play in a Web Browser#blisshack-web-version]] ✅ 🌍 ⚠️`
+  `10. [[BlissHack (web version)|/Graphical NetHack Ports/Play in a Web Browser#blisshack-web-version]] — ✅ 🌍 ⚠️`
 - Playing without an internet connection:
-  `28. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] (after one visit online) ✅ 🌍 🎨 ⚠️`
+  `28. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] (after one visit online) — ✅ 🌍 🎨 ⚠️`
 - Original artwork:
-  `1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] ⭐ ⚡ 🎵 🎨`
+  `1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] — ⭐ ⚡ 🎵 🎨`
 - Mac:
-  `6. [[NetHack Cocoa|/Graphical NetHack Ports/Install on Your Device#nethack-cocoa]] (also Intel Macs) ✅ 🎨 🔓`
+  `6. [[NetHack Cocoa|/Graphical NetHack Ports/Install on Your Device#nethack-cocoa]] (also Intel Macs) — ✅ 🎨 🔓`
 
 ### The Page's Own Explanation
 
-"Order and Signs", "Additional Signs", and the paragraph after them, at the start of Which One
-to Pick, tell readers these rules: the group order, the signing order within each group in
-the four device lists, what each sign means (🎨 included, with its link to the Artwork and
-Credits page, and 🔏, 🔓, and ❓, with their link to the icon tables on the hub),
-which signs appear only in some lists, that the version lists show only their own version's
-sign, and that ☁️ becomes ⚠️ in the offline list. Whenever a rule changes, rewrite that text
-to match; it must never describe a rule the lists no longer follow.
+"Order and Signs", at the start of Which One to Pick, tells readers these rules, in five
+parts:
+
+- The numbered list of the groups, and the sentence after it on the signing order within
+  each group in the four device lists.
+- Under `### Signs`, the sentence that says a dash separates a project's name, and any note
+  in parentheses, from its signs.
+- The Signs table, `| Sign | Meaning |`: one row for each sign a list item can carry, in the
+  order ⭐ ⚡ ✅ 🕰️ 🌍 🖥️ 🎵 🎨 🔏 🔓 ❓ 📱 ⌨️ ☁️ ⚠️. The 🎨 row links the Artwork and Credits
+  page, and the 🔏 row links the icon tables on the hub.
+- The exceptions table, `| Signs | Exception |`, under the sentence "A project carries the
+  same signs in every list it appears in, with these exceptions:". It says which signs
+  appear only in some lists, that the version lists show only their own version's sign, and
+  that ☁️ becomes ⚠️ in the offline list.
+- The closing sentence, which says that projects are ordered by the device-only signs only
+  in the lists that show them.
+
+Both tables have two columns, so that they fit a phone screen. Whenever a rule changes,
+rewrite this section of the page to match; it must never describe a rule the lists no longer
+follow.
 
 ## Other Places That Name Projects
 
@@ -762,14 +782,15 @@ update every one of these, not only the entry:
 When the user changes how icons, order, or lists work:
 
 1. Apply the rule to every list and table on the seven pages, not only where the user pointed.
-2. Rewrite the "Order and Signs" and "Additional Signs" text on Which One to Pick, and the
+2. Rewrite the "Order and Signs" section on Which One to Pick, with its two tables, and the
    Icons Used in This List tables on the hub if a meaning changed.
 3. Update this skill.
 4. Update the scan page's Step 5, including its examples: each example quotes a real item with
    its current number, so renumber the examples when the lists change.
 5. Update `check_ports_page.py` (`expected_icons`, `order_key`, `DEVICE_LISTS`, `ART_ORDER`,
-   `SIGN_MARKS`, `SIGNABLE`, `SIGN_LISTS`, `PAGE_TABLE`, `SECTION_PAGES`, `ENTRY_PAGES`,
-   `NOT_ENTRIES`, or the list names) so that it checks the new rule.
+   `SIGN_MARKS`, `SIGNABLE`, `SIGN_LISTS`, `ITEM_SEPARATOR`, `ITEM_TAIL`, `PAGE_TABLE`,
+   `SECTION_PAGES`, `ENTRY_PAGES`, `NOT_ENTRIES`, or the list names) so that it checks the
+   new rule.
 6. Run the checker, and confirm it still catches a deliberate mistake, as described under
    [Verification](#verification).
 
@@ -816,7 +837,8 @@ and list items; it exits 1 when there is any problem. It checks:
   the form of the Game cell, the ✅ and 🕰️ in it against the entries' descriptions, the Runs
   On marks and their order, 📱 only after `macOS`, and `macOS (Apple silicon and Intel)` in
   Runs On against the entries' link lists.
-- Every list item: its number, that it links to an existing entry, its icons against the
+- Every list item: its number, that it links to an existing entry, the dash between its name
+  or note and its icons, and none on an item without icons, its icons against the
   rules above (the signing mark only in the four device lists of signable platforms), the
   older-version note, the tablet note, the `(also Intel Macs)` note against the entry's link
   list, and the order of the list, with the signing order within each group in the four
@@ -850,7 +872,7 @@ class or a credit is right, what a Notes cell or a closing sentence says, member
 other lists, Most Developed Interfaces, grammar, links to pages outside the seven, or whether
 the pages' explanation matches the rules. After the checker passes:
 
-1. Reread every section you changed, and the "Order and Signs" and "Additional Signs" text.
+1. Reread every section you changed, and the "Order and Signs" section with its two tables.
 2. Check grammar and capitalization per `wiki_editing` section 6.
 3. Run the `wiki_editing` section 18 closing step.
 

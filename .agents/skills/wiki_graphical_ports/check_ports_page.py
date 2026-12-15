@@ -23,6 +23,8 @@ from pathlib import Path
 
 VS16 = "\ufe0f"
 MIDDLE_DOT = " \u00b7 "
+# Between a list item's name, with its note, and its icons.
+ITEM_SEPARATOR = "\u2014"
 
 STAR = "\u2b50"
 BOLT = "\u26a1"
@@ -173,6 +175,8 @@ NOTE_CALLOUT = f"> {INFO}{VS16} **Note:**"
 # A link to a heading: [[Text|#anchor]] on the same page, or [[Text|Page#anchor]].
 LINK = re.compile(r"\[\[([^|\]]+)\|([^\]|#]*)#([^\]]+)\]\]")
 ITEM = re.compile(r"^(\d+)\. \[\[([^|\]]+)\|([^\]|#]*)#([^\]]+)\]\](.*)$")
+# What may follow the link of a list item: a note, then the separator and the icons.
+ITEM_TAIL = re.compile(rf"^(?: \([^)]*\))?(?: {ITEM_SEPARATOR}(?: \S+)+)?$")
 # Any wikilink: an optional text, a page that may be empty, and an optional anchor.
 WIKILINK = re.compile(r"\[\[(?:([^|\]]+)\|)?([^\]|#]*)(?:#([^\]|]+))?\]\]")
 CELL_SPLIT = re.compile(r"\|(?![^\[]*\]\])")
@@ -645,7 +649,16 @@ def check_list(title, items, entries):
             close = tail.find(")")
             note = tail[1:close]
             tail = tail[close + 1:].strip()
+        separated = tail.startswith(ITEM_SEPARATOR)
+        if separated:
+            tail = tail[len(ITEM_SEPARATOR):].strip()
         tokens = tail.split()
+        if tokens and not separated:
+            problem("pick", line_no, f"[{title}] '{name}': ' {ITEM_SEPARATOR} ' must stand between the name, with its note, and the icons.")
+        elif separated and not tokens:
+            problem("pick", line_no, f"[{title}] '{name}' has no icons, so it ends without ' {ITEM_SEPARATOR} '.")
+        elif not ITEM_TAIL.match(m.group(5)):
+            problem("pick", line_no, f"[{title}] '{name}': write the item as 'N. [[Name|Page#anchor]] (note) {ITEM_SEPARATOR} icons', with single spaces.")
         for t in tokens:
             base = plain(t)
             if base not in ITEM_ICONS:
