@@ -15,7 +15,7 @@ description: "GnollHack press kit: Fact sheet, descriptions, logos, key art, scr
 | **Developer** | [[Sound Mind Games|Developer]] (Hyvän mielen pelit ry), a Finnish nonprofit association |
 | **Based in** | Helsinki, Finland |
 | **Project started** | July 19, 2019, as a fork of NetHack 3.6.2 |
-| **Released** | Android and iOS: March 18, 2023<br />Windows: April 30, 2025<br />macOS: July 17, 2026<br />Linux: October 22, 2026<br />Steam Deck controls: October 30, 2026 |
+| **Released** | Android and iOS: March 18, 2023<br />Windows: April 30, 2025<br />Linux: October 22, 2026<br />Steam Deck: October 30, 2026<br />macOS: Nov 5, 2026 |
 | **Platforms** | Android, iOS, Windows, macOS, Linux, and the Steam Deck |
 | **Price** | Free, with no ads and no purchases |
 | **Genre** | Traditional roguelike |
@@ -23,7 +23,6 @@ description: "GnollHack press kit: Fact sheet, descriptions, logos, key art, scr
 | **Language** | English |
 | **Controls** | Touch, keyboard and mouse, or a game controller |
 | **Age ratings** | PEGI 7 in Europe, 12 in Germany, and ESRB Everyone 10+ in North America; see [[Age Ratings]] |
-| **Latest version** | 3.56, released on December 13, 2026 |
 | **Licenses** | Code: NetHack General Public License<br />Graphics, sound, music, and voice: CC BY-NC 4.0 |
 | **Website** | [gnollhack.com](https://gnollhack.com) |
 | **Stores** | [Google Play](https://play.google.com/store/apps/details?id=com.soundmindentertainment.gnollhack), [App Store](https://apps.apple.com/app/gnollhack/id1626979951), and [Steam](https://store.steampowered.com/app/3558190/GnollHack/) |
@@ -32,25 +31,37 @@ description: "GnollHack press kit: Fact sheet, descriptions, logos, key art, scr
 | **Cast and crew** | [IMDb](https://www.imdb.com/title/tt20859530/) |
 | **Press contact** | [gnollhack@hyvanmielenpelit.fi](mailto:gnollhack@hyvanmielenpelit.fi) |
 
+## 🏷️ Tagline
+
+```
+The Modern Way to Play NetHack 
+```
+
 ## 📖 Description
 
-The tagline is "The Modern Way to Play NetHack". The three texts below may be copied as they are.
+The three texts below may be copied as they are.
 
 ### One Sentence
 
+```
 GnollHack is a free, turn-based dungeon-exploration game for phones, computers, and the Steam Deck, built on the rules of NetHack with hand-drawn graphics, sound, music, and voice acting of its own.
+```
 
 ### Short
 
+```
 GnollHack is a free traditional roguelike for Android, iOS, Windows, macOS, Linux, and the Steam Deck. You guide one character down a randomly generated dungeon, one turn at a time. Seven difficulty levels and a default mode without permanent death make it approachable, and under the graphics runs the rule set of NetHack.
+```
 
 ### Long
 
+```
 GnollHack is a free, turn-based dungeon-exploration game for phones, tablets, computers, and the Steam Deck. You choose one of 13 character classes and 5 races, go down through a randomly generated dungeon, take the Amulet of Yendor from the bottom, and bring it back to your god. No two games are alike.
 
 You decide how hard it is. There are seven difficulty levels, and in the default Modern Mode, a character who dies comes back to life at the starting altar. Classic Mode keeps the genre's permanent death. The game shows the exact statistics of items and the damage of every hit, and it gives hints on the lower difficulty levels.
 
 GnollHack is built on NetHack, a roguelike first released in 1987. It adds over 23,000 hand-drawn tiles, over 1,100 sound effects, 38 music tracks, and over 5,000 voiced lines by 96 voice actors. It has no ads and no purchases, and it is open source. It is developed by Sound Mind Games, a Finnish nonprofit.
+```
 
 ## 🐺 Key Features
 
