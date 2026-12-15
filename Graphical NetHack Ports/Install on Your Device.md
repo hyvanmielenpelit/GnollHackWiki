@@ -2,7 +2,7 @@
 
 > 👉 **The graphical NetHack ports and variants that you download and install yourself, without an online store.**
 
-The icons in each entry's first line are explained in [[Icons Used in This List|/Graphical NetHack Ports and Variants#icons-used-in-this-list]], and [[At a Glance|/Graphical NetHack Ports and Variants#at-a-glance]] compares all projects in one table. The projects with a listing in an online store are on [[/Graphical NetHack Ports/Online Stores]], and the versions that run in a web browser are on [[/Graphical NetHack Ports/Play in a Web Browser]].
+The icons in each entry's first line are explained in [[Icons Used in This List|/Graphical NetHack Ports and Variants#icons-used-in-this-list]], and [[At a Glance|/Graphical NetHack Ports and Variants#at-a-glance]] compares all projects in two tables, established projects and experiments. The projects with a listing in an online store are on [[/Graphical NetHack Ports/Online Stores]], and the versions that run in a web browser are on [[/Graphical NetHack Ports/Play in a Web Browser]].
 
 ## Amphitere
 

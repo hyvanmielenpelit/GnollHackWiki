@@ -2,7 +2,7 @@
 
 > 👉 **The graphical NetHack ports and variants that have a listing in an online store, such as Steam, itch.io, Google Play, or the App Store.**
 
-The icons in each entry's first line are explained in [[Icons Used in This List|/Graphical NetHack Ports and Variants#icons-used-in-this-list]], and [[At a Glance|/Graphical NetHack Ports and Variants#at-a-glance]] compares all projects in one table. The projects that are downloaded without a store are on [[/Graphical NetHack Ports/Install on Your Device]], and the versions that run in a web browser are on [[/Graphical NetHack Ports/Play in a Web Browser]].
+The icons in each entry's first line are explained in [[Icons Used in This List|/Graphical NetHack Ports and Variants#icons-used-in-this-list]], and [[At a Glance|/Graphical NetHack Ports and Variants#at-a-glance]] compares all projects in two tables, established projects and experiments. The projects that are downloaded without a store are on [[/Graphical NetHack Ports/Install on Your Device]], and the versions that run in a web browser are on [[/Graphical NetHack Ports/Play in a Web Browser]].
 
 ## DartHack
 

@@ -9,7 +9,7 @@ six subpages in the "Graphical NetHack Ports" folder. They are found under root,
 which defaults to the repository root, three directories above this file. Each
 problem is printed on its own line as path:line: message, and the exit code is 1
 when there is any. The script checks the pages' format and internal consistency:
-the entry headings and the entries' first lines, the At a Glance table, the
+the entry headings and the entries' first lines, the two At a Glance tables, the
 artwork table, the lists on the Which One to Pick page, and the links between the
 seven pages. It cannot check facts about the projects.
 
@@ -94,6 +94,11 @@ PAGE_TABLE = (
 LIST_LINK_PREFIX = "Graphical NetHack Ports"
 
 GLANCE_SECTION = "At a Glance"
+# The At a Glance tables, under H3 headings in this order, and the statuses each holds.
+GLANCE_TABLES = (
+    ("In Active Development and Maintained", (GREEN, YELLOW)),
+    ("Experiments", (EXPERIMENT,)),
+)
 TILE_SET_HEADING = "Tile Sets Shared by Several Projects"
 TILE_SET_ANCHOR = "tile-sets-shared-by-several-projects"
 # The page each section the checker reads must be on. The lists are read from
@@ -295,11 +300,13 @@ def split_row(line):
 
 
 def check_table(rows, entries):
-    """Check the At a Glance rows and return (line number, name, anchor) of each."""
+    """Check the At a Glance rows and return (line number, name, anchor) of each,
+    sorted by name across both tables."""
+    table_statuses = dict(GLANCE_TABLES)
     covered = {}
-    names = []
+    names = {}
     linked = []
-    for line_no, line in rows:
+    for line_no, line, table in rows:
         cells = split_row(line)
         if len(cells) != 8:
             problem("hub", line_no, "At a Glance row must have 8 cells.")
@@ -310,7 +317,11 @@ def check_table(rows, entries):
             problem("hub", line_no, "At a Glance row must start with a link to an entry.")
             continue
         name, _page, anchor = m.groups()
-        names.append((line_no, name))
+        if table is None:
+            headings = " or ".join(f"'### {t}'" for t, _ in GLANCE_TABLES)
+            problem("hub", line_no, f"At a Glance row '{name}' must be under {headings}.")
+        else:
+            names.setdefault(table, []).append((line_no, name))
         e = entries.get(anchor)
         if e is None:
             problem("hub", line_no, f"At a Glance row '{name}' links to a missing entry #{anchor}.")
@@ -345,6 +356,10 @@ def check_table(rows, entries):
             problem("hub", line_no, f"At a Glance row '{name}': \U0001f30d must link to the browser entry.")
         if e.status and plain(status) != e.status:
             problem("hub", line_no, f"At a Glance row '{name}': the Status cell does not match the entry.")
+        if table is not None and e.status and e.status not in table_statuses[table]:
+            other = next(t for t, s in GLANCE_TABLES if e.status in s)
+            problem("hub", line_no, f"At a Glance row '{name}' is {STATUS_NAMES[e.status].strip('*')}; "
+                                    f"it belongs in the '{other}' table.")
         if (plain(audio) == MUSIC) != e.music:
             problem("hub", line_no, f"At a Glance row '{name}': the Audio cell does not match the entry.")
         if plain(art).split() != e.art:
@@ -379,11 +394,13 @@ def check_table(rows, entries):
     for a, e in entries.items():
         if a not in covered:
             problem(e.page, e.line_no, f"Entry '{e.name}' has no At a Glance row.")
-    sorted_names = sorted(names, key=lambda x: x[1].lower())
-    if names != sorted_names:
-        problem("hub", names[0][0] if names else 0, "At a Glance rows are not in alphabetical order: "
-                + ", ".join(n for _, n in sorted_names))
-    return linked
+    for table, _statuses in GLANCE_TABLES:
+        table_names = names.get(table, [])
+        sorted_names = sorted(table_names, key=lambda x: x[1].lower())
+        if table_names != sorted_names:
+            problem("hub", table_names[0][0], f"The rows of the At a Glance table '{table}' are not in "
+                    "alphabetical order: " + ", ".join(n for _, n in sorted_names))
+    return sorted(linked, key=lambda x: x[1].lower())
 
 
 def check_art_table(art_rows, linked, entries):
@@ -414,8 +431,8 @@ def check_art_table(art_rows, linked, entries):
             problem("art", row_no, f"{ART_TABLE} row '{name}': the Notes cell must say what each icon is for.")
     want = [a for _, _, a in linked]
     if targets != want:
-        problem("art", art_rows[0][0], f"The {ART_TABLE} table must have one row per At a Glance row, in the same order "
-                                "and with the same links: " + ", ".join(n for _, n, _a in linked))
+        problem("art", art_rows[0][0], f"The {ART_TABLE} table must have one row per At a Glance row, in alphabetical "
+                                "order and with the same links: " + ", ".join(n for _, n, _a in linked))
 
 
 def check_tile_set_note(lines):
@@ -644,6 +661,7 @@ def main():
     entries = {}
     page_entries = {}
     rows = []
+    glance_headings = []
     art_rows = []
     lists = []
 
@@ -651,6 +669,7 @@ def main():
         if not read_page(root, page):
             continue
         section = None
+        glance_table = None
         entry = None
         list_title = None
         tile_sets = False
@@ -670,6 +689,11 @@ def main():
                     tile_sets = True
                 if level == 2:
                     section = name
+                glance_table = None
+                if (page.key == "hub" and section == GLANCE_SECTION and level == 3
+                        and name in dict(GLANCE_TABLES)):
+                    glance_table = name
+                    glance_headings.append((n, name))
                 if page.key in ENTRY_PAGES and level != 2:
                     problem(page.key, n, f"'{title}' is a level {level} heading; every heading of an entry page "
                                          "is a '## ' heading.")
@@ -690,7 +714,7 @@ def main():
                 else:
                     entry.body.append(line)
             if page.key == "hub" and section == GLANCE_SECTION and line.startswith("| [["):
-                rows.append((n, line))
+                rows.append((n, line, glance_table))
             if page.key == "art" and not tile_sets and line.startswith("| [["):
                 art_rows.append((n, line))
             if page.key == "pick":
@@ -711,6 +735,15 @@ def main():
     for name, key in SECTION_PAGES.items():
         if pages[key].found and name not in pages[key].sections:
             problem(key, 0, f"The section '{name}' was not found.")
+    if pages["hub"].found:
+        table_order = [t for t, _ in GLANCE_TABLES]
+        found_tables = [t for _, t in glance_headings]
+        for t in table_order:
+            if t not in found_tables:
+                problem("hub", 0, f"The At a Glance table '{t}' was not found.")
+        if set(found_tables) == set(table_order) and found_tables != table_order:
+            problem("hub", glance_headings[0][0], "The At a Glance table headings must appear once each, in "
+                    "this order: " + ", then ".join(f"'### {t}'" for t in table_order) + ".")
 
     for e in entries.values():
         parse_entry(e)

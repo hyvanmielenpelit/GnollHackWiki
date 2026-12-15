@@ -1,6 +1,6 @@
 ---
 name: wiki_graphical_ports
-description: "Required before editing Graphical NetHack Ports and Variants.md, any page under Graphical NetHack Ports/, or their scan instructions, Development/AI/Graphical NetHack Ports Scan.md. Covers the seven pages of the list (the hub and its six subpages) and their sections, the link forms between the pages, every icon and where it may appear, the entry first-line format, the At a Glance table, the art classes that say where a project's graphics come from, the Artwork and Credits page with its tile set table and reader notes, the Which One to Pick lists (membership, group order, which icons each list shows, the device-only icons, the version lists, the web browser lists), servers and clients that host several games and the rule that only games shown with tiles count, keeping the pages' own sign explanations and the scan page in step, and check_ports_page.py, which verifies the seven pages against their own entries."
+description: "Required before editing Graphical NetHack Ports and Variants.md, any page under Graphical NetHack Ports/, or their scan instructions, Development/AI/Graphical NetHack Ports Scan.md. Covers the seven pages of the list (the hub and its six subpages) and their sections, the link forms between the pages, every icon and where it may appear, the entry first-line format, the At a Glance tables, the art classes that say where a project's graphics come from, the Artwork and Credits page with its tile set table and reader notes, the Which One to Pick lists (membership, group order, which icons each list shows, the device-only icons, the version lists, the web browser lists), servers and clients that host several games and the rule that only games shown with tiles count, keeping the pages' own sign explanations and the scan page in step, and check_ports_page.py, which verifies the seven pages against their own entries."
 ---
 
 # Graphical NetHack Ports and Variants
@@ -8,7 +8,7 @@ description: "Required before editing Graphical NetHack Ports and Variants.md, a
 The list of graphical NetHack ports is seven wiki pages: the hub,
 `Graphical NetHack Ports and Variants.md`, and six subpages in `Graphical NetHack Ports/`.
 Together they list every NetHack port and variant that can be played with graphics without
-compiling anything. Most of the list is derived data: the At a Glance table, the artwork
+compiling anything. Most of the list is derived data: the At a Glance tables, the artwork
 table, and the Which One to Pick lists restate, as icons, what the entries say. One fact
 changed in an entry usually has to change in five or more places, on three or four of the
 pages, and the icon rules differ from list to list. This skill is the full set of rules;
@@ -30,7 +30,7 @@ results are written onto the pages.
 
 | File | What It Holds |
 | :-- | :-- |
-| `Graphical NetHack Ports and Variants.md` | The hub: what the list holds, the icon definitions, the At a Glance table, Most Developed Interfaces, and a link to each subpage. |
+| `Graphical NetHack Ports and Variants.md` | The hub: what the list holds, the icon definitions, the At a Glance tables, Most Developed Interfaces, and a link to each subpage. |
 | `Graphical NetHack Ports/Online Stores.md` | The entries of the projects that have a listing in an online store. |
 | `Graphical NetHack Ports/Install on Your Device.md` | The entries of the other projects that are installed. |
 | `Graphical NetHack Ports/Play in a Web Browser.md` | The Safari warning and the entries of the browser versions. |
@@ -86,7 +86,8 @@ On an entry page:
 3. **🔣 Icons Used in This List.** One table per At a Glance column that uses icons: Port or
    Variant, Game, Get It, Status, Audio, Art, Runs On. This is where each icon is defined for
    readers of all seven pages.
-4. **📋 At a Glance.** One row per project.
+4. **📋 At a Glance.** Two tables, In Active Development and Maintained (🟢 🟡) and
+   Experiments (🧪), with one row per project.
 5. **🏆 Most Developed Interfaces.** An editorial judgment. Never add or remove a project
    without the user; suggest it instead.
 6. **🧙‍♂️ Individual Port and Variant Descriptions.** One bullet each linking Online Stores,
@@ -369,8 +370,20 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
 | [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, variant (SLASH'EM) | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#nethack-3d-web-version]] | 🟢 | 🔇 | 🧩 📦 ⚖️ | Free | Windows, ..., desktop and mobile web browsers ⚠️ |
 ```
 
-- **One row per project**, on the hub, alphabetical by name, case-insensitively. A project
+- **Two tables**, on the hub, under `## 📋 At a Glance`: `### In Active Development and
+  Maintained`, then `### Experiments`, with no icons in the headings. Before the first
+  heading, one paragraph says that the first table lists the projects that have had public
+  builds for at least nine months and the second the experiments, whose first public build
+  is less than nine months old.
+- **One row per project**, across both tables, in the table of its status: 🟢 and 🟡 in the
+  first, 🧪 in the second. Each table is alphabetical by name, case-insensitively. A project
   with two entries has one row.
+- **When an experiment becomes In active development or Maintained**, its row moves to the
+  first table, in its alphabetical place, with only its Status cell changed. A row never
+  moves back, since a project's first public build only gets older.
+- **Both tables have the same eight columns**, Status included, although every Status cell of
+  the Experiments table is 🧪: the icon definitions are grouped by column, and a row that
+  moves keeps its shape.
 - **Port or Variant.** A link to the installable entry on Online Stores or Install on Your
   Device, or to the browser entry on Play in a Web Browser when there is no other, then
   ` ⭐` and ` ⚡` when the project has them.
@@ -488,8 +501,8 @@ artwork" list need 🎨 as the first icon.
 | [[NetHack Cocoa|/Graphical NetHack Ports/Install on Your Device#nethack-cocoa]] | 🎨 🧩 | A painted tile set made for the app, ... The classic tiles can be selected. | Kevin Tam for the painted tiles | 🧩 is for the classic tiles, which you can switch to. |
 ```
 
-- **Artwork by Project has one row per At a Glance row, in the same order**, with the same
-  link in the first cell and no ⭐ or ⚡.
+- **Artwork by Project has one row per At a Glance row of both tables, in alphabetical
+  order** in one table, with the same link in the first cell and no ⭐ or ⚡.
 - **Art.** The Art field of the linked entry.
 - **Graphics.** The default tile set first, then the selectable ones; a mixed look is
   described.
@@ -664,7 +677,7 @@ update every one of these, not only the entry:
 - On Unmaintained and Not Listed: the table, when the project leaves or returns, in the form
   of its existing rows, and any row that links the project's entry.
 - On Artwork and Credits:
-  - The artwork row, in the same place as the At a Glance row.
+  - The artwork row, in its alphabetical place.
   - The tile set table, when the project offers a tile set that is not in it yet, and the
     note under it, which names the tile sets classed ⚖️.
 - On Which One to Pick:
@@ -722,7 +735,10 @@ and list items; it exits 1 when there is any problem. It checks:
   description, and that a project's installable and browser entries have the same art icons.
 - The Mac platform names: no `Apple silicon Mac` or `macOS (Apple silicon)` in a link list or a
   Runs On cell.
-- Alphabetical order of the entries on each entry page and of the At a Glance rows.
+- Alphabetical order of the entries on each entry page and of the rows of each At a Glance
+  table.
+- The At a Glance tables: both headings, in their order, each row under one of them, and
+  each row in the table of its entry's status.
 - Each At a Glance row against its entries: ⭐, ⚡, 🏪, 💾, 🌍 and its link, Status, Audio, Art,
   the form of the Game cell, the ✅ and 🕰️ in it against the entries' descriptions, the Runs
   On marks and their order, 📱 only after `macOS`, and `macOS (Apple silicon and Intel)` in
@@ -734,7 +750,8 @@ and list items; it exits 1 when there is any problem. It checks:
   lists, that the offline list holds every installable entry except the clients in the
   public server list, and that the "Original artwork" list holds exactly the projects whose
   first art icon is 🎨.
-- The artwork table: one row per At a Glance row, in the same order and with the same links,
+- The artwork table: one row per At a Glance row of both tables, in alphabetical order and
+  with the same links,
   each Art cell against its entry, and a Notes cell that is not empty when the Art cell has
   more than one icon or holds ⚖️, 📦, 🤖, or ❔.
 - That a `> ℹ️ **Note:**` line follows the tile set table.
