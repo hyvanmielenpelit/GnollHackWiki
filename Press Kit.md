@@ -34,7 +34,7 @@ description: "GnollHack press kit: Fact sheet, descriptions, logos, key art, scr
 ## 🏷️ Tagline
 
 ```
-The Modern Way to Play NetHack 
+The Modern Way to Play NetHack
 ```
 
 ## 📖 Description
@@ -44,23 +44,23 @@ The three texts below may be copied as they are.
 ### One Sentence
 
 ```
-GnollHack is a free, turn-based dungeon-exploration game for phones, computers, and the Steam Deck, built on the rules of NetHack with hand-drawn graphics, sound, music, and voice acting of its own.
+GnollHack is a free, turn-based dungeon-exploration game for phones, tablets, computers, and the Steam Deck, built on NetHack and expanded with adjustable difficulty, hand-drawn graphics, sound effects, music, and voice acting.
 ```
 
 ### Short
 
 ```
-GnollHack is a free traditional roguelike for Android, iOS, Windows, macOS, Linux, and the Steam Deck. You guide one character down a randomly generated dungeon, one turn at a time. Seven difficulty levels and a default mode without permanent death make it approachable, and under the graphics runs the rule set of NetHack.
+GnollHack is a free traditional roguelike for Android, iOS, Windows, macOS, Linux, and the Steam Deck. You guide a character through a randomly generated dungeon, one turn at a time. Seven difficulty levels and a default mode without permanent death make it approachable. Built on NetHack, it adds hand-drawn graphics, sound effects, music, and voice acting.
 ```
 
 ### Long
 
 ```
-GnollHack is a free, turn-based dungeon-exploration game for phones, tablets, computers, and the Steam Deck. You choose one of 13 character classes and 5 races, go down through a randomly generated dungeon, take the Amulet of Yendor from the bottom, and bring it back to your god. No two games are alike.
+GnollHack is a free, turn-based dungeon-exploration game for phones, tablets, computers, and the Steam Deck. You choose from 13 character classes and 5 races, descend through a randomly generated dungeon, take the Amulet of Yendor from the bottom, and bring it back to your god. No two games are alike.
 
-You decide how hard it is. There are seven difficulty levels, and in the default Modern Mode, a character who dies comes back to life at the starting altar. Classic Mode keeps the genre's permanent death. The game shows the exact statistics of items and the damage of every hit, and it gives hints on the lower difficulty levels.
+You decide how hard it is. There are seven difficulty levels, and in the default Modern Mode, a character who dies comes back to life at the starting altar. Classic Mode keeps the genre's permanent death. The game shows exact item statistics and the damage of every hit, and it gives hints on the lower difficulty levels.
 
-GnollHack is built on NetHack, a roguelike first released in 1987. It adds over 23,000 hand-drawn tiles, over 1,100 sound effects, 38 music tracks, and over 5,000 voiced lines by 96 voice actors. It has no ads and no purchases, and it is open source. It is developed by Sound Mind Games, a Finnish nonprofit.
+Built on NetHack, a roguelike first released in 1987, GnollHack adds new spells, equipment, and dungeon branches, along with over 23,000 hand-drawn tiles, more than 1,100 sound effects, 38 music tracks, and over 5,000 voiced lines by 96 voice actors. Developed by the Finnish nonprofit Sound Mind Games, it is open source, with no ads and no in-game purchases.
 ```
 
 ## 🐺 Key Features
