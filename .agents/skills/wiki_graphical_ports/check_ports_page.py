@@ -9,7 +9,8 @@ six subpages in the "Graphical NetHack Ports" folder. They are found under root,
 which defaults to the repository root, three directories above this file. Each
 problem is printed on its own line as path:line: message, and the exit code is 1
 when there is any. The script checks the pages' format and internal consistency:
-the entry headings and the entries' first lines, the two At a Glance tables, the
+the entry headings, the entries' first lines and the signing marks of their link
+lines, the two At a Glance tables, the
 artwork table, the lists on the Which One to Pick page, and the links between the
 seven pages. It cannot check facts about the projects.
 
@@ -47,10 +48,30 @@ ART_GENERIC = "\U0001f4e6"
 ART_BORROWED = "\u2696"
 ART_UNSTATED = "\u2754"
 INFO = "\u2139"
+SIGNED = "\U0001f50f"
+SIGN_UNKNOWN = "\u2753"
+UNSIGNED = "\U0001f513"
+
+# The signing marks, best first: signed, not confirmed, not signed.
+SIGN_MARKS = (SIGNED, SIGN_UNKNOWN, UNSIGNED)
+# A platform whose name starts with one of these gets a signing mark after it.
+SIGNABLE = ("Windows", "macOS", "Android", "iPhone", "iPad")
+SIGNABLE_NAME = re.compile(r"^(" + "|".join(SIGNABLE) + r")\b(?: \([^)]*\))?")
+# Platforms whose apps always come from the App Store, so are always signed.
+APP_STORE_ONLY = ("iPhone", "iPad")
+# The device lists that show the signing mark of their platforms.
+SIGN_LISTS = {
+    "iPhone or iPad": ("iPhone", "iPad"),
+    "Android phone or tablet": ("Android",),
+    "Mac": ("macOS",),
+    "Windows PC": ("Windows",),
+}
+# A platform list is split at the commas that are not inside parentheses.
+PLATFORM_SPLIT = re.compile(r", (?![^(]*\))")
 
 NEEDS_VS16 = (OLDER, DESKTOP, KEYPAD, CLOUD, WARNING, ART_BORROWED)
-ITEM_ICONS = (STAR, BOLT, CURRENT, OLDER, WEB, DESKTOP, MUSIC, ART_ORIGINAL, MAC, KEYPAD, CLOUD,
-              WARNING)
+ITEM_ICONS = (STAR, BOLT, CURRENT, OLDER, WEB, DESKTOP, MUSIC, ART_ORIGINAL) + SIGN_MARKS + (
+    MAC, KEYPAD, CLOUD, WARNING)
 MARK_ORDER = (MAC, KEYPAD, DESKTOP, CLOUD, WARNING)
 # The first art icon is the default look; the others, in this order, are for the
 # other tile sets a player can select.
@@ -221,6 +242,12 @@ class Entry:
         self.versions = set()
         self.platforms = []
         self.intel = False
+        # The signing marks of the link lines, by signable platform.
+        self.signs = {}
+
+    def best_sign(self, platforms):
+        marks = [m for p in platforms for m in self.signs.get(p, [])]
+        return min(marks, key=SIGN_MARKS.index) if marks else None
 
 
 def check_mac_names(key, line_no, where, text):
@@ -229,11 +256,49 @@ def check_mac_names(key, line_no, where, text):
             problem(key, line_no, f"{where}: '{old}' is no longer a platform name; write 'macOS' or '{INTEL_PLATFORM}'.")
 
 
+def sign_tokens(text):
+    return [t for t in plain(text).split() if t in SIGN_MARKS]
+
+
+def parse_link_signs(e, line_no, platforms):
+    """Check the signing marks of one link line, record them on the entry, and
+    return the line's platforms without them."""
+    stripped = []
+    for part in PLATFORM_SPLIT.split(platforms):
+        marks = sign_tokens(part)
+        bare = " ".join(t for t in part.split() if plain(t) not in SIGN_MARKS)
+        stripped.append(bare)
+        m = SIGNABLE_NAME.match(bare)
+        if e.kind == "web":
+            if marks:
+                problem(e.page, line_no, f"Entry '{e.name}': a browser entry gets no signing mark.")
+            continue
+        if not m:
+            if marks:
+                problem(e.page, line_no, f"Entry '{e.name}': '{bare}' is not a signable platform and gets no "
+                                         "signing mark.")
+            continue
+        platform = m.group(1)
+        if len(marks) != 1:
+            problem(e.page, line_no, f"Entry '{e.name}': '{bare}' needs exactly one signing mark, "
+                                     f"{' '.join(SIGN_MARKS)}, after the platform.")
+        elif not plain(part).startswith(m.group(0) + " " + marks[0]):
+            problem(e.page, line_no, f"Entry '{e.name}': the signing mark goes directly after '{m.group(0)}'.")
+        if platform in APP_STORE_ONLY and any(s != SIGNED for s in marks):
+            problem(e.page, line_no, f"Entry '{e.name}': {platform} apps come from the App Store and are always "
+                                     f"{SIGNED}.")
+        e.signs.setdefault(platform, []).extend(marks)
+    return ", ".join(stripped)
+
+
 def parse_entry(e):
     if e.first is None:
         problem(e.page, e.line_no, f"Entry '{e.name}' has no first line.")
         return
     line_no, first = e.first
+    if any(s in first for s in SIGN_MARKS):
+        problem(e.page, line_no, f"Entry '{e.name}': a signing mark goes after a platform in the link list, "
+                                 "never on the first line.")
     fields = first.split(MIDDLE_DOT)
     if len(fields) not in (4, 5):
         problem(e.page, line_no, f"Entry '{e.name}': the first line needs 4 or 5 fields separated by ' \u00b7 '.")
@@ -274,7 +339,11 @@ def parse_entry(e):
         e.marks = set(known)
     body = plain("\n".join(e.body))
     e.versions = {v for v in (CURRENT, OLDER) if v in body}
-    e.platforms = [m.group(1) for m in map(LINK_LINE.match, e.body) if m]
+    e.platforms = []
+    for n, line in enumerate(e.body, line_no + 1):
+        m = LINK_LINE.match(line)
+        if m:
+            e.platforms.append(parse_link_signs(e, n, m.group(1)))
     if not e.platforms:
         problem(e.page, e.line_no, f"Entry '{e.name}' has no link list.")
     e.intel = any(INTEL_PLATFORM in p for p in e.platforms)
@@ -297,6 +366,31 @@ def parse_entry(e):
 def split_row(line):
     cells = [c.strip() for c in CELL_SPLIT.split(line.strip())]
     return cells[1:-1]
+
+
+def check_runs_on_signs(line_no, name, runs_on, project):
+    """Each signable platform in Runs On carries the best signing mark of the
+    project's link lines for it, before every other mark."""
+    for part in PLATFORM_SPLIT.split(plain(runs_on)):
+        marks = sign_tokens(part)
+        m = SIGNABLE_NAME.match(part)
+        if not m:
+            if marks:
+                problem("hub", line_no, f"At a Glance row '{name}': '{part}' in Runs On is not a signable "
+                                        "platform and gets no signing mark.")
+            continue
+        platform = m.group(1)
+        best = min((s for p in project for s in [p.best_sign([platform])] if s),
+                   key=SIGN_MARKS.index, default=None)
+        rest = part[m.end():].split()
+        if len(marks) != 1 or not rest or rest[0] != marks[0]:
+            problem("hub", line_no, f"At a Glance row '{name}': '{m.group(0)}' in Runs On needs one signing "
+                                    "mark, directly after the platform and before every other mark.")
+        elif best is None:
+            problem("hub", line_no, f"At a Glance row '{name}': no link line names {platform} with a signing mark.")
+        elif marks[0] != best:
+            problem("hub", line_no, f"At a Glance row '{name}': {platform} in Runs On is {marks[0]}, but the best "
+                                    f"mark of the link lines for it is {best}.")
 
 
 def check_table(rows, entries):
@@ -386,8 +480,15 @@ def check_table(rows, entries):
             problem("hub", line_no, f"At a Glance row '{name}': the Runs On marks do not match the entries' marks.")
         if re.search(rf"({WARNING}|{CLOUD}) ({KEYPAD}|{DESKTOP})", plain(runs_on)):
             problem("hub", line_no, f"At a Glance row '{name}': in Runs On, \u2601\ufe0f and \u26a0\ufe0f come after \u2328\ufe0f or \U0001f5a5\ufe0f.")
-        if MAC in plain(runs_on) and not re.search(rf"macOS {MAC}", plain(runs_on)):
+        if MAC in plain(runs_on) and not re.search(rf"macOS(?: [{''.join(SIGN_MARKS)}])? {MAC}", plain(runs_on)):
             problem("hub", line_no, f"At a Glance row '{name}': \U0001f4f1 goes only after 'macOS'.")
+        check_runs_on_signs(line_no, name, runs_on, project)
+        if SIGN_UNKNOWN in art:
+            problem("hub", line_no, f"At a Glance row '{name}': {SIGN_UNKNOWN} is a signing mark; the Art cell "
+                                    f"uses {ART_UNSTATED} for graphics of unstated origin.")
+        if ART_UNSTATED in runs_on:
+            problem("hub", line_no, f"At a Glance row '{name}': {ART_UNSTATED} is an art icon; the Runs On cell "
+                                    f"uses {SIGN_UNKNOWN} for a signature that is not confirmed.")
         check_mac_names("hub", line_no, f"At a Glance row '{name}', Runs On", runs_on)
         if (INTEL_PLATFORM in runs_on) != any(p.intel for p in project):
             problem("hub", line_no, f"At a Glance row '{name}': '{INTEL_PLATFORM}' in Runs On does not match the entries' link lists.")
@@ -425,6 +526,9 @@ def check_art_table(art_rows, linked, entries):
         if e is None:
             continue
         icons = plain(art).split()
+        if SIGN_UNKNOWN in icons:
+            problem("art", row_no, f"{ART_TABLE} row '{name}': {SIGN_UNKNOWN} is a signing mark; the Art cell "
+                                   f"uses {ART_UNSTATED} for graphics of unstated origin.")
         if icons != e.art:
             problem("art", row_no, f"{ART_TABLE} row '{name}': the Art cell does not match the entry's art icons.")
         if (len(icons) > 1 or any(i in ART_NEEDS_NOTE for i in icons)) and not notes:
@@ -476,6 +580,9 @@ def expected_icons(e, title):
         icons.append(MUSIC)
     if e.art[:1] == [ART_ORIGINAL]:
         icons.append(ART_ORIGINAL)
+    sign = list_sign(e, title)
+    if sign:
+        icons.append(sign)
     if MAC in e.marks and title in MAC_LISTS:
         icons.append(MAC)
     if KEYPAD in e.marks and title in TOUCH_LISTS:
@@ -485,6 +592,14 @@ def expected_icons(e, title):
     if warned(e, title):
         icons.append(WARNING)
     return icons
+
+
+def list_sign(e, title):
+    """The signing mark an item shows: only in the device lists of signable
+    platforms, the best mark of the entry's link lines for that list's platforms."""
+    if title not in SIGN_LISTS:
+        return None
+    return e.best_sign(SIGN_LISTS[title])
 
 
 def warned(e, title):
@@ -502,7 +617,11 @@ def order_key(e, name, title):
         group = 3
     else:
         group = 0
-    return (group, status, name.lower())
+    if title not in SIGN_LISTS:
+        return (group, status, name.lower())
+    sign = list_sign(e, title)
+    rank = SIGN_MARKS.index(sign) if sign else len(SIGN_MARKS)
+    return (group, status, rank, name.lower())
 
 
 def check_list(title, items, entries):
