@@ -101,8 +101,8 @@ The Android and iOS versions were released in March 2023, and the Windows versio
 - **July 19, 2019**: Forked from NetHack 3.6.2
 - **March 18, 2023**: Android and iOS versions released
 - **April 30, 2025**: Windows version released on Steam
-- **July 17, 2026**: macOS version released for Apple Silicon Macs
 - **October 22, 2026**: Linux version released on Steam and as an AppImage
+- **October 30, 2026**: Steam Deck support added
 - **November 5, 2026**: Native macOS version released on Steam
 
 [[Development Timeline]] has the other dates.
@@ -141,7 +141,7 @@ Each preview opens its full-size file. The screenshots in the first three groups
 
 | | |
 | :-: | :-: |
-| <a href="https://github.com/hyvanmielenpelit/GnollHackPressKit/raw/main/screenshots/gnollhack-android-01.jpg"><img src="/uploads/Press%20Kit/gnollhack-android-01-w360.webp" alt="The start of a game on an Android phone: The hermit greets a Monk at the entrance to the Dungeons of Doom" width="180" /></a><br />The start of a game: The hermit greets a Monk at the entrance to the Dungeons of Doom | <a href="https://github.com/hyvanmielenpelit/GnollHackPressKit/raw/main/screenshots/gnollhack-android-02.jpg"><img src="/uploads/Press%20Kit/gnollhack-android-02-w360.webp" alt="A Samurai in a town on an Android phone, just after killing a gnome" width="180" /></a><br />A Samurai in a town, just after killing a gnome |
+| <a href="https://github.com/hyvanmielenpelit/GnollHackPressKit/raw/main/screenshots/gnollhack-android-01.jpg"><img src="/uploads/Press%20Kit/gnollhack-android-01-w360.webp" alt="Dungeon level 1 on an Android phone: The hermit greets a Monk at the entrance to the Dungeons of Doom" width="180" /></a><br />Dungeon level 1: The hermit greets a Monk at the entrance to the Dungeons of Doom | <a href="https://github.com/hyvanmielenpelit/GnollHackPressKit/raw/main/screenshots/gnollhack-android-02.jpg"><img src="/uploads/Press%20Kit/gnollhack-android-02-w360.webp" alt="A Samurai in a town on an Android phone, just after killing a gnome" width="180" /></a><br />A Samurai in a town, just after killing a gnome |
 
 ### Phone and Tablet Store Images
 
@@ -219,7 +219,7 @@ Sound Mind Games (Hyvän mielen pelit ry) is a Finnish nonprofit association, ba
 ## 👥 Team
 
 - **Game design**: Tommi Gustafsson and Janne Gustafsson
-- **Programming**: Janne Gustafsson (the game) and Tommi Gustafsson (tools)
+- **Programming**: Janne Gustafsson (the game) and Tommi Gustafsson (tools and the server)
 - **Tile graphics**: Riikka Laakkonen, Markus Turunen, Janne Rajamäki, Anu Kogger, and Milla Hautapaakkanen, with 19 more artists
 - **Music**: Eric Matyas, Avalkis, and Yolanda Mott
 - **Voices**: 96 voice actors
@@ -230,9 +230,9 @@ Sound Mind Games (Hyvän mielen pelit ry) is a Finnish nonprofit association, ba
 
 You may record, stream, and publish videos and screenshots of GnollHack, including monetized ones. You do not need to ask for permission.
 
-You may use the logos, key art, and screenshots of this kit free of charge to report on, review, or show GnollHack, in any medium, and you may resize and crop them. Do not recolor or distort the logos, and use the key art only in connection with GnollHack. The full terms are in the kit's [LICENSE.md](https://github.com/hyvanmielenpelit/GnollHackPressKit/blob/main/LICENSE.md).
+You may use the logos, key art, and screenshots of this kit free of charge to report on, review, or show GnollHack, in any medium, and you may resize and crop them. Do not recolor or distort the logos, and use the key art only in connection with GnollHack. The full terms are in the press kit's [LICENSE.md](https://github.com/hyvanmielenpelit/GnollHackPressKit/blob/main/LICENSE.md).
 
-The game's art, music, sound, and voices are made by people, and the kit contains no AI-generated image. Since summer 2026, much of the game's app and server code has been written with coding agents under human review, and the Gnoll Overseer answers with AI models. The illustrations on other pages of this wiki are AI-generated, do not show the game, and are not part of the kit. See the [[AI Usage Policy]].
+The game's art, music, sound, and voices are made by people, and the kit contains no AI-generated image. Since summer 2026, much of the game's app and server code has been written with coding agents under human review, and the Gnoll Overseer answers with AI models. The illustrations on other pages of this wiki are AI-generated, do not show the game, and are not part of the press kit. See the [[AI Usage Policy]].
 
 ## ✉️ Press Contact
 

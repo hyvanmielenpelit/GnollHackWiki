@@ -6,14 +6,14 @@
 
 > ℹ️ This section explains the details of how we use assets created with generative AI in GnollHack-related contexts.
 
-| AI Asset Type ↓ / Use Allowed → | GnollHack | Stores<sup>1</sup> | Gnoll Overseer | Other Contexts<sup>2</sup> |
-| :------------------------------ | :-------: | :---------------------: | :------------: | :------------------------: |
-| Text<sup>3</sup> | ✅ | ✅ | ✅ | ✅ |
-| Image | ❌ | ❌ | ✅ | ✅ |
-| Voice | ❌ | ❌ | ✅ | ✅ |
-| Music | ❌ | ❌ | ❌ | ✅ |
-| Video | ❌ | ❌ | ✅ | ✅ |
-| 3D Model | ❌ | ❌ | ✅ | ✅ |
+| AI Asset Type ↓ / Use Allowed → | GnollHack | Stores<sup>1</sup> | [[Gnoll Overseer]] | [[Press Kit]] | Other Contexts<sup>2</sup> |
+| :------------------------------ | :-------: | :----------------: | :------------: | :-------: | :------------------------: |
+| Text<sup>3</sup> | ✅ | ✅ | ✅ | ✅ | ✅ |
+| Image            | ❌ | ❌ | ✅ | ❌ | ✅ |
+| Voice            | ❌ | ❌ | ✅ | ❌ | ✅ |
+| Music            | ❌ | ❌ | ❌ | ❌ | ✅ |
+| Video            | ❌ | ❌ | ✅ | ❌ | ✅ |
+| 3D Model         | ❌ | ❌ | ✅ | ❌ | ✅ |
 
 - <sup>1</sup> This includes store page assets and other assets in stores, such as the Google Play Store.
 - <sup>2</sup> This includes, but is not limited to, advertising and the wiki.
