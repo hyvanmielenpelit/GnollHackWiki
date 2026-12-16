@@ -85,6 +85,7 @@ Developed and funded by [[Sound Mind Games|Developer]], a Finnish nonprofit, Gno
 - **[[Bones Sharing]]** — You can share your dead characters with others *(modern versions only)*
 - **[[Save File Tracking]]** — The modern Windows version requires your save files to be tracked online to make them eligible for server posting
 - **[[Live Streaming Instructions]]** — Streaming and recording GnollHack, music credits, and muted videos
+- **[[Stream Kit]]** — Music credit images for streams and videos
 
 ## 🤖 Game Advisor
 

@@ -10,7 +10,7 @@ The music changes with the dungeon branch, the special level, the kind of room y
 | Avalkis | 14 | Specifically composed for GnollHack | [https://www.jukkaeronen.com/](https://www.jukkaeronen.com/) |
 | Yolanda Mott | 1 | Right to use was granted upon request | [https://yolandamott.weebly.com/](https://yolandamott.weebly.com/) |
 
-You may keep the music on in streams and videos of the game. The [[Streaming and Video License]] has the terms for each track, and [[Live Streaming Instructions]] says how to credit the music.
+You may keep the music on in streams and videos of the game. The [[Streaming and Video License]] has the terms for each track, and [[Live Streaming Instructions]] says how to credit the music. [[Stream Kit]] has ready-made credit images.
 
 ## 🗺️ Where Each Track Plays
 

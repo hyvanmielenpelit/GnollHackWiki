@@ -228,7 +228,7 @@ Sound Mind Games (Hyvän mielen pelit ry) is a Finnish nonprofit association, ba
 
 ## 📹 Videos, Streams, and Use of Materials
 
-You may record, stream, and publish videos and screenshots of GnollHack, including monetized ones. You do not need to ask for permission. The [[Streaming and Video License]] has the full terms, including those of the game's music.
+You may record, stream, and publish videos and screenshots of GnollHack, including monetized ones. You do not need to ask for permission. The [[Streaming and Video License]] has the full terms, including those of the game's music. [[Stream Kit]] has music credit images for streams and videos.
 
 You may use the logos, key art, and screenshots of this kit free of charge to report on, review, or show GnollHack, in any medium, and you may resize and crop them. Do not recolor or distort the logos, and use the key art only in connection with GnollHack. The full terms are in the press kit's [LICENSE.md](https://github.com/hyvanmielenpelit/GnollHackPressKit/blob/main/LICENSE.md).
 

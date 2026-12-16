@@ -28,8 +28,8 @@ With **Music** and **Ambient** both at 0, none of Eric Matyas's music plays and 
 
 23 of the game's music tracks are by Eric Matyas, and his license requires a credit. The main menu already plays his music, so credit him in every stream and video that has the music on:
 
-- **Live stream:** Say "Music by Eric Matyas, www.soundimage.org" during the stream.
-- **Video:** Show the credit in the video itself, for example at the end. A credit only in the description is not enough. Because the game also has music by other composers, name the tracks of his that the video uses. [[Music]] lists where each track plays.
+- **Live stream:** Show the credit image from [[Stream Kit]] during the stream, for example in a starting or ending scene, or say "Music by Eric Matyas, www.soundimage.org".
+- **Video:** Show the credit in the video itself, for example at the end. A credit only in the description is not enough. The credit image from [[Stream Kit]] names all of his tracks that play in the game, so you do not need to pick out the ones your video uses. If you write your own credit, name the tracks of his that the video uses, because the game also has music by other composers. [[Music]] lists where each track plays.
 
 **Vault** → **Sound Tracks** in the game lists the tracks you have heard, with their composers. It leaves out two of his tracks: *A Meadow of Mysteries*, which plays on the Gnoll Overseer page, and *Hazy Darkness*.
 
@@ -43,7 +43,7 @@ The song plays at the **Dialogue** volume, so turning the music off does not sil
 
 ## 🖼️ Thumbnails and Logos
 
-You may use screenshots of the game in thumbnails, overlays, and channel art for your streams and videos. Emotes and merchandise are not covered. The [[Press Kit]] has the logos and key art, with the terms for using them.
+You may use screenshots of the game in thumbnails, overlays, and channel art for your streams and videos. Emotes and merchandise are not covered. The [[Press Kit]] has the logos and key art, with the terms for using them, and [[Stream Kit]] has the music credit images.
 
 ## 📺 Twitch
 
