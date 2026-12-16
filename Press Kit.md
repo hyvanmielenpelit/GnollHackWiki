@@ -111,7 +111,7 @@ The Android and iOS versions were released in March 2023, and the Windows versio
 
 - [GnollHack - Trailer](https://www.youtube.com/watch?v=5Ep88IYkLhs) on YouTube (1 min 53 s): The game's trailer, published in April 2025.
 - "GnollHack Steam Trailer - Embrace the Challenge" on the [Steam store page](https://store.steampowered.com/app/3558190/GnollHack/) (1 min 53 s).
-- [GnollHack - (Nethack Remastered Traditional Dungeon Crawl) \[Free\]](https://www.youtube.com/watch?v=2E0JERYB-rI) on YouTube (1 h 53 min): A play session by the YouTube channel Nookrium, published in December 2024.
+- [GnollHack - (Nethack Remastered Traditional Dungeon Crawl) \[Free\]](https://www.youtube.com/watch?v=2E0JERYB-rI) on YouTube (1 h 52 min): A play session by the YouTube channel Nookrium, published in December 2024.
 
 ## 🖼️ Screenshots
 
@@ -204,11 +204,11 @@ These are player reviews from the stores, not press quotes. [[User Reviews]] has
 >
 > Biran on Steam, February 4, 2026
 
-Store ratings on December 14, 2026:
+Store ratings on December 16, 2026:
 
 | Store | Rating |
 | :--- | :--- |
-| **Google Play** | 4.7 of 5, from 546 ratings |
+| **Google Play** | 4.7 of 5, from 545 ratings |
 | **App Store (United States)** | 4.8 of 5, from 117 ratings |
 | **Steam** | 90% positive, from 65 user reviews |
 
@@ -228,7 +228,7 @@ Sound Mind Games (Hyvän mielen pelit ry) is a Finnish nonprofit association, ba
 
 ## 📹 Videos, Streams, and Use of Materials
 
-You may record, stream, and publish videos and screenshots of GnollHack, including monetized ones. You do not need to ask for permission.
+You may record, stream, and publish videos and screenshots of GnollHack, including monetized ones. You do not need to ask for permission. The [[Streaming and Video License]] has the full terms, including those of the game's music.
 
 You may use the logos, key art, and screenshots of this kit free of charge to report on, review, or show GnollHack, in any medium, and you may resize and crop them. Do not recolor or distort the logos, and use the key art only in connection with GnollHack. The full terms are in the press kit's [LICENSE.md](https://github.com/hyvanmielenpelit/GnollHackPressKit/blob/main/LICENSE.md).
 
@@ -251,4 +251,4 @@ The game's art, music, sound, and voices are made by people, and the kit contain
 
 ## 📅 Validity
 
-As of version 3.56 (December 14, 2026).
+As of version 3.56 (December 16, 2026).

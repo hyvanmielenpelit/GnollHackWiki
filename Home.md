@@ -140,4 +140,5 @@ Developed and funded by [[Sound Mind Games|Developer]], a Finnish nonprofit, Gno
 - **[[Overseer AI Providers]]**
 - **[[GnollHack Account Terms of Service]]**
 - **[[Gnoll Overseer Terms of Service]]**
+- **[[Streaming and Video License]]**
 - **[[GnollHack Account Deletion]]**

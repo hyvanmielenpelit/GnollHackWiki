@@ -46,3 +46,20 @@ https://obsproject.com/fi/download
 Here are a few step-by-step live streaming tutorials, with which you should get to live streaming easily:
 
 https://community.soundmindgames.com/threads/live-streaming-tutorials.47/
+
+## 🎵 Music and Muted Videos
+
+You may keep the game's sound on in live streams, VODs, and videos, including monetized ones. The [[Streaming and Video License]] is the license, and it lists every music track.
+
+When a track by Eric Matyas plays, credit him as his license requires: Say "Music by Eric Matyas, soundimage.org" during a live stream, and show the credit in a video itself.
+
+The license does not cover one song, *A Elbereth Gilthoniel*. The Elven Bard Lindisse sings it only when you chat with her and ask her to sing a song, so do not ask her while you stream or record. After you have heard it, it is also in the **Sound Tracks** list of the Vault, and a replay of that game plays it again.
+
+If Twitch mutes part of a VOD, you can appeal:
+
+1. Open **Video Producer** in your dashboard and open the menu of the muted video.
+2. Note the track that Twitch names for each muted part, and look it up in the schedules of the license.
+3. Select the tracks and choose the reason **I have permission from all applicable rights holders to use the audio and distribute it on Twitch as part of my video**.
+4. Confirm, attest that you have the right to use the audio, and submit. Twitch asks for your full legal name and address.
+
+Twitch reviews the appeal and emails you the outcome. Appeals are for VODs only. Please also tell us which track was muted and which rights holder Twitch named, through [[Contact Information]]: We can confirm the license and follow up on wrong claims.
