@@ -86,7 +86,7 @@ GnollHack builds cross-device sharing into the game for [[GnollHack Account]] us
 |--------|---------|-----------|
 | **Recording Format** | `ttyrec` (timestamped terminal output, recorded server-side) | Built-in input recording in the app (`Record Game` setting), and `ttyrec` on SSH servers |
 | **Replay Access** | Web-based `ttyrec` browsers (`browsettyrec`) on NAO and Hardfought | An in-app replay viewer; replays can be uploaded to the cloud automatically or exported as a ZIP file |
-| **Livestreaming** | Streaming software such as OBS, to Twitch or YouTube | The same, with [[streaming guides|Live Streaming Instructions]] for Twitch Studio, Streamlabs OBS, and OBS Studio |
+| **Livestreaming** | Streaming software such as OBS, to Twitch or YouTube | The same, with [[streaming guides|Live Streaming Instructions]] for OBS Studio and Streamlabs Desktop |
 
 ## 🤖 AI Advisors, Bots, and Social Features
 

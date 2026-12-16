@@ -1,59 +1,57 @@
-These are instructions on live streaming GnollHack games on Twitch or YouTube.
+> 👉 **How to stream and record GnollHack on Twitch, YouTube, and other platforms: the software, the settings, the music credits, and what to do when a video is muted.**
 
-## Twitch Settings
+## 📜 Your Permission to Stream
 
-In Twitch, you need to enable **Store past broadcasts** in Account Settings → Channel and Videos. Otherwise, Twitch does not save your streams for later watching.
+You may stream and record GnollHack with its sound on, and you may earn money from your streams and videos. You do not need to ask us. The [[Streaming and Video License]] has the terms and lists every music track.
 
-## YouTube Settings
+## 🎥 Streaming Software
 
-In YouTube, please make sure that your account is activated for live streaming by visiting “Go Live” under the “+ video camera” icon. It may take **up to 24 hours that your account is activated for live streaming**.
-Remember that **you should not stream more than 12 hours in one go**. If you do, the stream will not be archived. You should rather divide your games into shorter streams.
+[OBS Studio](https://obsproject.com/download) is free and runs on Windows, macOS, and Linux. [Streamlabs Desktop](https://streamlabs.com/desktop-app) is a free alternative for Windows and macOS. Both stream to Twitch and YouTube.
 
-You must **Enable DVR** in the additional settings of your stream so that YouTube saves your live stream.
+To show the game in OBS Studio, add a source that captures its window: **Window Capture** on Windows, **macOS Screen Capture** on macOS, and **Window Capture (PipeWire)** or **Window Capture (Xcomposite)** on Linux.
 
-## Stream Settings
+## ⚙️ Stream Settings
 
-**Name:** Please remember to include “GnollHack” in your stream name. It can be something like “GnollHack Tournament Play”.
+**Name:** Include "GnollHack" in your stream name. It can be something like "GnollHack Tournament Play".
 
-**Category:** This can be “Gaming” or “NetHack”.
+**Category:** Choose **NetHack** on Twitch and **Gaming** on YouTube.
 
-**Resolution:** This can be 720p (= 1280x720).
+**Resolution, FPS, and bit rate:** 720p (1280 × 720) at 30 FPS, with a bit rate of 3000 kbps, works on most connections.
 
-**FPS:** This can be 30.
+## 🔊 Game Audio
 
-**Bit rate:** This can be 3000 kbps = 3 Mbps, if you stream at 720p30.
+The game has separate volume sliders for **Music**, **Ambient**, **Dialogue**, **Effects**, and **Interface** sounds, under Volume Settings in [[Settings]]. Lower **Music** to keep your voice easy to hear.
 
-## Twitch Studio
+With **Music** and **Ambient** both at 0, none of Eric Matyas's music plays and no music credit is needed, while voices and effects still play. **Music** at 0 alone is not enough: One of his tracks, *Hazy Darkness*, is part of the ambient sound in the Valley of the Dead, in graveyards, and in deserted shops.
 
-We recommend using **Twitch Studio** for streaming to **Twitch on Windows** operating system:
+## 🎵 Music Credits
 
-https://www.twitch.tv/broadcast/studio
+23 of the game's music tracks are by Eric Matyas, and his license requires a credit. The main menu already plays his music, so credit him in every stream and video that has the music on:
 
-## Streamlabs OBS
+- **Live stream:** Say "Music by Eric Matyas, www.soundimage.org" during the stream.
+- **Video:** Show the credit in the video itself, for example at the end. A credit only in the description is not enough. Because the game also has music by other composers, name the tracks of his that the video uses. [[Music]] lists where each track plays.
 
-We recommend using **Streamlabs OBS** for streaming to **YouTube on Windows** operating system:
+**Vault** → **Sound Tracks** in the game lists the tracks you have heard, with their composers. It leaves out two of his tracks: *A Meadow of Mysteries*, which plays on the Gnoll Overseer page, and *Hazy Darkness*.
 
-https://streamlabs.com/streamlabs-obs
+The 14 tracks by Avalkis were composed for GnollHack. A credit for them is welcome but not required: "Music by Avalkis, composed for GnollHack".
 
-## OBS Studio
+## 🧝 The Elven Bard's Song
 
-For all other platforms (macOS and Linux), we recommend using **OBS Studio**:
+The license does not cover one song, *A Elbereth Gilthoniel*, or its words, which the game shows on screen while it plays. The Elven Bard Lindisse sings it only when you chat with her and ask her to sing a song, so do not ask her while you stream or record.
 
-https://obsproject.com/fi/download
+The song plays at the **Dialogue** volume, so turning the music off does not silence it. It stops when you close the window with its words. After you have heard it, it is also in the **Sound Tracks** list of the Vault, and a replay of that game plays it again.
 
-## Tutorials
+## 🖼️ Thumbnails and Logos
 
-Here are a few step-by-step live streaming tutorials, with which you should get to live streaming easily:
+You may use screenshots of the game in thumbnails, overlays, and channel art for your streams and videos. Emotes and merchandise are not covered. The [[Press Kit]] has the logos and key art, with the terms for using them.
 
-https://community.soundmindgames.com/threads/live-streaming-tutorials.47/
+## 📺 Twitch
 
-## 🎵 Music and Muted Videos
+Turn on **Store Past Broadcasts** in Stream Settings in the Creator Dashboard on the web, before you go live. Otherwise, Twitch does not save your streams. The setting is not in the mobile app.
 
-You may keep the game's sound on in live streams, VODs, and videos, including monetized ones. The [[Streaming and Video License]] is the license, and it lists every music track.
+Twitch keeps past broadcasts for 7 days, 14 days for Affiliates, and 60 days for Partners, Prime, and Turbo users. To keep one longer, download it in **Video Producer**.
 
-When a track by Eric Matyas plays, credit him as his license requires: Say "Music by Eric Matyas, soundimage.org" during a live stream, and show the credit in a video itself.
-
-The license does not cover one song, *A Elbereth Gilthoniel*. The Elven Bard Lindisse sings it only when you chat with her and ask her to sing a song, so do not ask her while you stream or record. After you have heard it, it is also in the **Sound Tracks** list of the Vault, and a replay of that game plays it again.
+### Muted VODs
 
 If Twitch mutes part of a VOD, you can appeal:
 
@@ -63,3 +61,11 @@ If Twitch mutes part of a VOD, you can appeal:
 4. Confirm, attest that you have the right to use the audio, and submit. Twitch asks for your full legal name and address.
 
 Twitch reviews the appeal and emails you the outcome. Appeals are for VODs only. Please also tell us which track was muted and which rights holder Twitch named, through [[Contact Information]]: We can confirm the license and follow up on wrong claims.
+
+## ▶️ YouTube
+
+Enabling live streaming on a channel for the first time can take up to 24 hours, so do it a day before your first stream: select **Create** → **Go live** in YouTube Studio.
+
+YouTube saves streams shorter than 12 hours automatically. A longer stream may not be saved at all, so divide long games into several streams. **Enable DVR**, under Additional settings in your stream settings, lets viewers pause and rewind while you are live.
+
+If a video gets a claim on the game's music, dispute it on the grounds that you have a license. For a track by Avalkis, cite the [[Streaming and Video License]]. For a track by Eric Matyas, cite his [Soundimage International Public License](https://soundimage.org/sample-page/) and confirm that you credited him.

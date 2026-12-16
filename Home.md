@@ -84,6 +84,7 @@ Developed and funded by [[Sound Mind Games|Developer]], a Finnish nonprofit, Gno
 - **[[GnollHack Account]]** — The GnollHack Account server supports top score recording, bones sharing, Junethack, and the NetHack Scoreboard *(modern versions only)*
 - **[[Bones Sharing]]** — You can share your dead characters with others *(modern versions only)*
 - **[[Save File Tracking]]** — The modern Windows version requires your save files to be tracked online to make them eligible for server posting
+- **[[Live Streaming Instructions]]** — Streaming and recording GnollHack, music credits, and muted videos
 
 ## 🤖 Game Advisor
 

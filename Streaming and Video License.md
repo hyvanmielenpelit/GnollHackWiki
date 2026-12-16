@@ -14,6 +14,7 @@ The full sections below control in case of any conflict, but in short:
 
 - **You may stream and record GnollHack with its sound on.** This covers live streams, VODs, clips, highlights, and videos, on any platform. You do not need to ask us.
 - **You may earn money from that content**, for example through ads, subscriptions, donations, and sponsorships.
+- **You may use screenshots of the Game in thumbnails, overlays, and channel art** for your streams and videos. Emotes and merchandise are not covered.
 - **We license to you everything in the Game that is ours:** The footage, the graphics, the voice-overs, and the 14 music tracks that Avalkis composed for GnollHack, listed in Schedule A.
 - **23 music tracks are by Eric Matyas.** He licenses them to everyone, you included, under his own public license, which requires you to credit him. They are listed in Schedule B, and Section 6 explains his terms.
 - **One song is not covered:** *A Elbereth Gilthoniel*, which the Elven Bard sings only when you ask her to. See Section 7.
@@ -26,6 +27,7 @@ The full sections below control in case of any conflict, but in short:
 - **Sound Mind Games Content** means the Game Content in which Sound Mind Games holds the rights. It includes the Game's graphics and animations, its voice-overs, and the music listed in Schedule A.
 - **Third-Party Content** means the Game Content that others own and that is in the Game under their license or permission. It includes the music listed in Schedules B and C and the Game's sound effects.
 - **Gameplay Content** means a live stream, recorded broadcast (VOD), clip, highlight, video, short-form video, or similar audiovisual work that shows gameplay or other footage of the Game, with or without your commentary, camera, overlays, or editing.
+- **Promotional Image** means a thumbnail, preview image, stream overlay, schedule, channel panel, channel banner, or similar image that identifies or promotes Gameplay Content or the channel that publishes it.
 - **Platform** means any service on which Gameplay Content is streamed or published, such as Twitch, YouTube, Kick, Facebook, or TikTok.
 - **Content Identification System** means any system that identifies audio or video in order to mute, block, claim, or monetize content, such as Twitch's Audio Recognition, YouTube's Content ID, or Audible Magic.
 - **You** means any person or organization that creates or publishes Gameplay Content.
@@ -38,7 +40,7 @@ The Game's graphics and voice-overs were made for the Game by the artists and vo
 
 ## 4. License Grant
 
-Subject to the conditions in Section 5, we grant you a worldwide, royalty-free, non-exclusive license to reproduce the Sound Mind Games Content, perform and display it publicly, and communicate and make it available to the public, as part of Gameplay Content. For the music listed in Schedule A, this includes synchronizing it with footage of the Game. This License:
+Subject to the conditions in Section 5, we grant you a worldwide, royalty-free, non-exclusive license to reproduce the Sound Mind Games Content, perform and display it publicly, and communicate and make it available to the public, as part of Gameplay Content. For the music listed in Schedule A, this includes synchronizing it with footage of the Game. The same license covers screenshots and frames of the Game, with or without your own additions, in Promotional Images, and what this section and Section 11 say about Gameplay Content applies to Promotional Images as well. This License:
 
 - **Covers live and recorded content**, in any format, on any Platform, now known or developed later.
 - **Covers both the musical compositions and the sound recordings** of the music listed in Schedule A.
@@ -49,8 +51,8 @@ Subject to the conditions in Section 5, we grant you a worldwide, royalty-free, 
 
 ## 5. Conditions
 
-1. **Gameplay only.** The Game Content must be part of Gameplay Content. The Game's audio may be captured as the Game plays, or added to footage of the Game in editing.
-2. **No standalone assets.** This License does not allow you to publish, stream, or distribute the Game's music, sounds, voice-overs, or graphics on their own or as the main subject of the content. This excludes soundtrack uploads, music-only streams and videos, playlists, radio-style broadcasts, downloads, and asset or sample packs.
+1. **Gameplay only.** The Game Content must be part of Gameplay Content or, for screenshots and frames of the Game, a Promotional Image. The Game's audio may be captured as the Game plays, or added to footage of the Game in editing.
+2. **No standalone assets.** This License does not allow you to publish, stream, or distribute the Game's music, sounds, voice-overs, or graphics on their own or as the main subject of the content. This excludes soundtrack uploads, music-only streams and videos, playlists, radio-style broadcasts, downloads, and asset or sample packs. It also excludes emotes, badges, merchandise, and other products made from the Game Content. Promotional Images are not standalone assets.
 3. **No claims on the Game Content.** You may not register the Game Content with any Content Identification System, claim to own it, or allow a network, label, or distributor that acts for you to do so. If your content is registered with such a system, exclude the Game's audio from the registration.
 4. **No endorsement.** You may not state or suggest that Sound Mind Games, a composer, an artist, or a voice actor sponsors or endorses you or your content.
 5. **Lawful content.** This License does not cover Gameplay Content that is unlawful.
@@ -78,11 +80,11 @@ The Game's sound effects are licensed to us by [ZapSplat](https://www.zapsplat.c
 
 ### 6.3 Other Third-Party Content
 
-The Game also shows some material that others have licensed to us for the Game, such as icons. It may appear in your Gameplay Content as the Game shows it. This License gives you no right to use it separately.
+The Game also shows some material that others have licensed to us for the Game, such as icons and artwork in the main menu. It may appear in your Gameplay Content and Promotional Images as the Game shows it. This License gives you no right to use it separately.
 
 ## 7. Song Not Covered by This License
 
-The song in Schedule C, *A Elbereth Gilthoniel*, is in the Game with the permission of its composer and performer, Yolanda Mott. That permission was given to us for the Game only, and the words of the song are by J.R.R. Tolkien. This License does not cover the song, and we cannot give you rights in it.
+The song in Schedule C, *A Elbereth Gilthoniel*, is in the Game with the permission of its composer and performer, Yolanda Mott. That permission was given to us for the Game only, and the words of the song are by J.R.R. Tolkien. This License does not cover the song or its words, which the Game shows on screen while she sings, and we cannot give you rights in them.
 
 The song is never part of the Game's background music. The Elven Bard Lindisse sings it only when you chat with her and ask her to sing a song. After you have heard it, the Game also plays it when you pick it from the **Sound Tracks** list in the Vault, and a replay of a game in which she sang it plays it again.
 
