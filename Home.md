@@ -85,7 +85,6 @@ Developed and funded by [[Sound Mind Games|Developer]], a Finnish nonprofit, Gno
 - **[[Bones Sharing]]** — You can share your dead characters with others *(modern versions only)*
 - **[[Save File Tracking]]** — The modern Windows version requires your save files to be tracked online to make them eligible for server posting
 - **[[Live Streaming Instructions]]** — Streaming and recording GnollHack, music credits, and muted videos
-- **[[Stream Kit]]** — Music credit images for streams and videos
 
 ## 🤖 Game Advisor
 
@@ -113,6 +112,11 @@ Developed and funded by [[Sound Mind Games|Developer]], a Finnish nonprofit, Gno
 - **[[Code Contribution Guidelines]]** — Read this if you want to contribute code to GnollHack
 - **[[Credits]]**
 
+## 📰 Press and Media
+
+- **[[Press Kit]]** — Facts, logos, screenshots, and contact for press and content creators
+- **[[Stream Kit]]** — Music credit images for streams and videos
+
 ## 📝 Wiki Development
 
 - **[[Editing the Wiki]]** — How to edit the GnollHack Wiki
@@ -132,7 +136,6 @@ Developed and funded by [[Sound Mind Games|Developer]], a Finnish nonprofit, Gno
 - **[[Communities]]** — Communities related to GnollHack
 - **[[Contact Information]]**
 - **[[Developer]]** — About Sound Mind Games (Hyvän mielen pelit ry)
-- **[[Press Kit]]** — Facts, logos, screenshots, and contact for press and content creators
 
 ## 📄 Legal Information
 
