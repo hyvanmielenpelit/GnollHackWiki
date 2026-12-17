@@ -158,7 +158,7 @@ Deleting any of them is safe: the next build recreates it and compiles everythin
 | Setting | Where it is set | Notes |
 |:--|:--|:--|
 | **Mac host alias** | `-SshHost`, else the environment variable `GNOLLHACK_MAC_SSH_HOST`, else `gnollhack-mac` | From MSBuild, `/p:GnhAppleExtraArgs="-SshHost <alias>"`. See [[Using another alias|/Development/Set Up SSH Access to the Mac for Native Libraries#using-another-alias]] |
-| **Mac address** | `HostName` in `%USERPROFILE%\.ssh\config` | See [[When the Mac's address changes|/Development/Set Up SSH Access to the Mac for Native Libraries#when-the-macs-address-changes]] |
+| **Mac address** | `HostName` in `%USERPROFILE%\.ssh\config` | See [[When the Mac's address changes|/Development/Set Up SSH Access to the Mac for Native Libraries#when-the-mac-s-address-changes]] |
 | **iOS deployment target** | `GHiOSDeploymentTarget` in `win\win32\vs\gnollhackios.vcxproj` | Not lower than the iOS `SupportedOSPlatformVersion` in `GnollHackM.csproj` |
 | **macOS deployment target** | `GHMacDeploymentTarget` in `win\win32\vs\gnollhackmac.vcxproj` | The oldest macOS that .NET supports |
 | **Engine sources** | The `ClCompile` items of `win\win32\vs\gnollhackapple.props` | The same list as in `gnollhacklinux.vcxproj`: add a new engine source to both |
@@ -222,8 +222,8 @@ The problems are grouped in the order a build meets them. Each `GNHAB` error is 
 
 | Problem | Solution |
 |:--|:--|
-| **`GNHAB006`**: cannot connect to the Mac | Check, in order: the Mac is awake; its address on the `HostName` line is current, as in [[When the Mac's address changes|/Development/Set Up SSH Access to the Mac for Native Libraries#when-the-macs-address-changes]]; **Remote Login** is on; the macOS firewall does not have **Block all incoming connections** on. Then run the test command in [[Set Up SSH Access|#2-set-up-ssh-access]]. |
-| **`GNHAB006`** after the Mac moved to another network, although the address is right | Your alias has no `HostKeyAlias` line, so the Mac's key is trusted under its old address only. Add the line and accept the key once, as in [[When the Mac's address changes|/Development/Set Up SSH Access to the Mac for Native Libraries#when-the-macs-address-changes]]. |
+| **`GNHAB006`**: cannot connect to the Mac | Check, in order: the Mac is awake; its address on the `HostName` line is current, as in [[When the Mac's address changes|/Development/Set Up SSH Access to the Mac for Native Libraries#when-the-mac-s-address-changes]]; **Remote Login** is on; the macOS firewall does not have **Block all incoming connections** on. Then run the test command in [[Set Up SSH Access|#2-set-up-ssh-access]]. |
+| **`GNHAB006`** after the Mac moved to another network, although the address is right | Your alias has no `HostKeyAlias` line, so the Mac's key is trusted under its old address only. Add the line and accept the key once, as in [[When the Mac's address changes|/Development/Set Up SSH Access to the Mac for Native Libraries#when-the-mac-s-address-changes]]. |
 | `Permission denied (publickey…)`, or the test asks for a password | The key is not in `~/.ssh/authorized_keys` on the Mac, or the `IdentityFile` line does not point to it. Repeat steps 3 and 4 of [[/Development/Set Up SSH Access to the Mac for Native Libraries]]. |
 | `WARNING: UNPROTECTED PRIVATE KEY FILE!` | Other users can read the key file, and `ssh` refuses it. Create the key again in `%USERPROFILE%\.ssh` with `ssh-keygen`, as in [[Create a key|/Development/Set Up SSH Access to the Mac for Native Libraries#2-create-a-key-on-windows]], instead of copying it there from elsewhere. |
 | `REMOTE HOST IDENTIFICATION HAS CHANGED` | Another computer answered at the Mac's address, or the Mac's system was reinstalled. Find out which before you remove the old key with `ssh-keygen -R gnollhack-mac`. |

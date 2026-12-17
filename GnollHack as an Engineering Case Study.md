@@ -66,7 +66,7 @@ Two yardsticks show the pace. One is the game's own client, which one developer 
 
 Without tests, the Overseer work produced code about 90 times faster than the hand-written client, and over 150 times faster than the top of the published range. Both sides of the first comparison count program code and markup in the same way, without generated code and third-party libraries. The client is counted as it stood at the start of June 2026, before agents began to add to it. A line count measures how much code was produced, not how much it does.
 
-Agents also trace crash reports from Sentry into the source code of the underlying frameworks (such as .NET MAUI, the .NET runtime, Avalonia UI, and SkiaSharp) and draft upstream issues with a minimal reproduction, as described in [[How We Use Coding Agents, and Where We Don't|/Guides/GnollHack, Gnoll Overseer, and GnollBench for Software Engineers#how-we-use-coding-agents-and-where-we-dont]].
+Agents also trace crash reports from Sentry into the source code of the underlying frameworks (such as .NET MAUI, the .NET runtime, Avalonia UI, and SkiaSharp) and draft upstream issues with a minimal reproduction, as described in [[How We Use Coding Agents, and Where We Don't|/Guides/GnollHack, Gnoll Overseer, and GnollBench for Software Engineers#how-we-use-coding-agents-and-where-we-don-t]].
 
 ### The AI Advisor and Its Benchmark
 

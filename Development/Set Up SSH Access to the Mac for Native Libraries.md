@@ -42,7 +42,7 @@ Host gnollhack-mac
     IdentitiesOnly yes
 ```
 
-`HostKeyAlias` makes `ssh` remember the Mac's host key under the alias instead of under its address, so the Mac stays trusted when its address changes, for example when you take it to another network. See [[When the Mac's Address Changes|#when-the-macs-address-changes]].
+`HostKeyAlias` makes `ssh` remember the Mac's host key under the alias instead of under its address, so the Mac stays trusted when its address changes, for example when you take it to another network. See [[When the Mac's Address Changes|#when-the-mac-s-address-changes]].
 
 > 💡 **Tip:** Replace both placeholders, angle brackets included. An unreplaced `<...>` makes `ssh` stop with "invalid quotes" or "extra arguments at end of line". The user name is the short name that `whoami` prints on the Mac.
 
@@ -112,7 +112,7 @@ The alias may contain only letters, digits, and the characters `.`, `_`, `@` and
 - **`Permission denied`** in the test: the key is not in `~/.ssh/authorized_keys` on the Mac. Repeat step 4.
 - **The test asks for a password**: the `IdentityFile` line does not point to the key, or the key is not installed on the Mac. Check step 3, then repeat step 4.
 - **`ssh` reports a bad configuration option, "invalid quotes" or "extra arguments at end of line"**: the config file has a BOM or an unreplaced placeholder. Check step 3.
-- **The build stops with `error GNHAB006: Cannot connect to the Mac`**: the Mac is asleep or unreachable, its address has changed, Remote Login is off, or the alias does not log in without a password. Check the address as in [[When the Mac's Address Changes|#when-the-macs-address-changes]], then run the test in step 5.
+- **The build stops with `error GNHAB006: Cannot connect to the Mac`**: the Mac is asleep or unreachable, its address has changed, Remote Login is off, or the alias does not log in without a password. Check the address as in [[When the Mac's Address Changes|#when-the-mac-s-address-changes]], then run the test in step 5.
 - **`ssh` warns that the remote host identification has changed**: with `HostKeyAlias` set, another computer answered at that address, or the Mac's system was reinstalled. Find out which before you remove the old key with `ssh-keygen -R gnollhack-mac` and accept the new one.
 - **The build stops with `error GNHAB007`**: the SDK is not available on the Mac. Follow step 6.
 

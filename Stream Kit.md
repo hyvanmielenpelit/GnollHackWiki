@@ -24,7 +24,7 @@ In OBS Studio:
 
 1. Click the **+** button at the bottom of the **Sources** dock and choose **Image**.
 2. In **Image File**, pick the PNG file you downloaded.
-3. If the image does not fill the preview, select it and choose **Edit** → **Transform** → **Fit to Screen** (`Ctrl+F`, or `Cmd+F` on macOS).
+3. If the image does not fill the preview, select it and choose **Edit** → **Transform** → **Fit to screen** (`Ctrl+F`, or `Cmd+F` on macOS).
 
 A source that is higher in the **Sources** list is drawn on top, so keep the image above the game. The eye icon beside it hides and shows it.
 

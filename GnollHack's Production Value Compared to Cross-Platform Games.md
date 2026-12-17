@@ -33,7 +33,7 @@ The [[Conclusions|#conclusions]] give the details.
 
 On a phone or tablet, GnollHack has a touch interface with on-screen buttons and context menus, so it needs no keyboard. On desktop, the whole game can be played from the keyboard, and the mouse buttons can be given quick actions; see [[Desktop Features]]. With a controller, the game shows radial menus and on-screen button hints, and the controls are the same on every platform as on the Steam Deck.
 
-GnollHack is free on all of these, with no ads or purchases, and [[Save File Transfer]] moves a saved game from any one of them to another. What it has in graphics, sound, music, voice acting, and its AI advisor is listed in [[GnollHack's Production Assets|GnollHack's Production Value Compared#gnollhacks-production-assets]].
+GnollHack is free on all of these, with no ads or purchases, and [[Save File Transfer]] moves a saved game from any one of them to another. What it has in graphics, sound, music, voice acting, and its AI advisor is listed in [[GnollHack's Production Assets|GnollHack's Production Value Compared#gnollhack-s-production-assets]].
 
 ## 📋 Reading the Tables
 

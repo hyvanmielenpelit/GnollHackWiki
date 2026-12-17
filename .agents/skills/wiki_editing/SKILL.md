@@ -36,11 +36,12 @@ When editing or creating pages for the GnollHack Wiki, follow these conventions.
 - **Syntax**: Use Gollum-style wikilinks: `[[Alias|Page Name]]` or `[[Page Name]]`. **IMPORTANT**: The alias always comes first and the page name comes last!
 - **Section Links**: Never use the `[text](#section-anchor)` format for in-page section links. Always use the Gollum-style format instead: `[[text|#section-anchor]]`. The section anchor must be:
   - Converted to lowercase.
-  - Spaces replaced with dashes (`-`).
-  - Emojis and other special characters removed.
+  - Every character that is not a letter, a digit, or an underscore replaced with a dash (`-`): spaces, emojis, and all punctuation, including an apostrophe inside a word. Accented letters stay, and so does `×`.
   - Cleaned up so there are no leading or trailing dashes, and no consecutive dashes (e.g., `--` becomes `-`).
-  - The end result should have only lowercase letters, numbers, and dashes.
+  - A heading whose anchor already exists higher on the page gets a number: the second one ends in `-1`, the third in `-2`.
   - Example: For a heading `## ⛰️ Plane of Earth`, the in-page section link should be `[[Plane of Earth|#plane-of-earth]]`.
+  - Example with an apostrophe: For a heading `### Avoiding the Elven Bard's Song`, the link is `[[Avoiding the Elven Bard's Song|#avoiding-the-elven-bard-s-song]]`, never `#avoiding-the-elven-bards-song`.
+  - A wrong anchor fails silently: the link opens the page without scrolling to the section. Check a new anchor in a rendered page, where it is the `id` of the link inside the heading.
 - **Paths**: All wikilinks pointing to a page in a subfolder (e.g., `[[/Items/potion of healing]]`, `[[/Artifacts/Vorpal Blade]]`) must start with a slash (`/`), regardless of whether the source file is located in the root directory or in a subdirectory. If a link points to a page in the root directory (e.g., `[[Home]]`), it should not start with a slash, *unless* the source document is in a subdirectory (e.g. `Rooms/`), in which case the link targeting the root page must start with a leading slash (e.g. `[[/Rings]]` or `[[/Weapons]]`).
 - **No Backticks with Wikilinks**: Never wrap wikilinks in backticks (e.g., write `[[Page Name]]` or `[[/Items/potion of healing]]`, never `` `[[Page Name]]` `` or `` `[[/Items/potion of healing]]` ``). In Gollum markdown, wrapping a wikilink in backticks prevents it from rendering as a clickable hyperlink and displays it as literal code text instead.
 - **File Extensions**: Do not include the `.md` extension in wikilinks.
