@@ -1,6 +1,6 @@
 You can activate Tournament Mode in the settings *(modern ports only)*. It is meant to be used in tournaments for forcing settings necessary to take part in the tournaments and as extra safeguards against cheating.
 
-It also tries to emulate the environment which players have when playing on [[public Linux servers|Public Servers]], for maximum equivalence with Linux server play. Therefore it forces on settings like [[Allow Ghost Levels|Settings#allow-ghost-levels]] and [[Share Bones Files|Settings#share-bones-files]].
+It also tries to emulate the environment which players have when playing on [[public Linux servers|Public Servers]], for maximum equivalence with Linux server play. Therefore it forces on settings like [[Allow Ghost Levels|Settings#adventuring-settings]] and [[Share Bones Files|Settings#server-posting-settings]].
 
 ## Game Mode
 
@@ -19,15 +19,15 @@ Expert difficulty is an unadjusted difficulty, which is considered to be compara
 
 Tournament Mode forces on the following settings:
 
-- [[Post Game Progress|Settings#post-game-progress]]
-- [[Post Top Scores|Settings#post-top-scores]]
-- [[Allow Ghost Levels|Settings#allow-ghost-levels]]
-- [[Share Bones Files|Settings#share-bones-files]]
+- [[Post Game Progress|Settings#forum-posting-settings]]
+- [[Post Top Scores|Settings#server-posting-settings]]
+- [[Allow Ghost Levels|Settings#adventuring-settings]]
+- [[Share Bones Files|Settings#server-posting-settings]]
 - [[Save File Tracking]]
-- [[Record Game|Settings#record-game]]
-- [[Auto-Upload To Cloud|Settings#auto-upload-to-cloud]]
+- [[Record Game|Settings#replays-settings]]
+- [[Auto-Upload To Cloud|Settings#replays-settings]]
 
-Tournament Mode also disables all custom links and webhooks in the [[Server Posting|Settings#server-posting]] section.
+Tournament Mode also disables all custom links and webhooks in the [[Server Posting|Settings#server-posting-settings]] section.
 
 You also need to have a registered [[GnollHack Account]] and have entered your username and password to the respective fields.
 

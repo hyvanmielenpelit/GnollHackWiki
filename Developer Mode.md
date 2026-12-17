@@ -12,6 +12,6 @@ In the main screen:
 
 In settings:
 
-- Makes it possible to enable the **[[Debug Logging|Settings#debug-logging]]** setting.
-- Makes it possible to enable the **[[Low-Level Logging|Settings#low-level-logging]]** setting.
-- Makes it possible to enable the **[[Debug Post Channel|Settings#debug-post-channel]]** setting.
+- Makes it possible to enable the **[[Debug Logging|Settings#system-settings]]** setting.
+- Makes it possible to enable the **[[Low-Level Logging|Settings#system-settings]]** setting.
+- Makes it possible to enable the **[[Debug Post Channel|Settings#system-settings]]** setting.
