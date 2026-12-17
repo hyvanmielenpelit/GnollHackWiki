@@ -84,7 +84,7 @@ Every flavor defines `GNH_MAUI`, `GNH_AVALONIA`, `USE_SPAN_FOR_SUBSTRING` and `C
 
 - **Frame loop**: `GHAvaloniaFrameLoop` asks the window for an animation frame, again from inside each callback, and calls the shared frame handler, as WinUI 3's rendering event, Android's Choreographer and iOS's display link do on the other clients.
 - **Refresh rate**: `GHRefreshRateEstimator` measures it from recent frame intervals, and snaps it to the monitor's display-mode rate, which `GHAvaloniaMonitorRefreshRate` reads through RandR on Linux, the Windows API and CoreGraphics on macOS.
-- **90 FPS**: the map refresh rate setting offers it only in the Avalonia port.
+- **Map FPS**: every client offers the display's refresh rate and its whole-number divisions of 20 FPS or more, so 90 FPS is offered on any 90 Hz display. Only the Avalonia port takes a Steam Deck OLED (DMI model Galileo) as 90 Hz whenever the estimate reads 85 Hz or more, because the estimate can read above 90 there; see `UIUtils.GetEffectiveRefreshRate`.
 
 ## ⌨️ Input
 
