@@ -17,7 +17,7 @@ The Settings screen itself is a single scrolling page. The headings below are th
 | :----------- | :--------------: | :-----: | :---------- |
 | **GPU Acceleration** | On / Off | On | Enables and disables the GPU acceleration of the game. If disabled, the game uses CPU for rendering graphics. Note that GPU acceleration can cause crashes on some systems. |
 | **Graphics** | Tiles / ASCII | Tiles | Shows the game in 2D tile graphics or in ASCII text. |
-| **Map FPS** | Default / 20 FPS / 30 FPS / 40 FPS / 60 FPS / 72 FPS / 80 FPS | Default | Determines the max refresh rate of the game. This can be used to save battery or to make the game smoother. The default refresh rate varies by device (typically 60 FPS). |
+| **Map FPS** | Default / The display's refresh rate and its whole-number divisions of 20 FPS or more | Default | Determines the max refresh rate of the game map. A lower value saves battery, and a higher one makes the game smoother. The values depend on the display: 20, 30, and 60 FPS at 60 Hz; 30, 45, and 90 FPS at 90 Hz; 20, 24, 30, 40, 60, and 120 FPS at 120 Hz. A display below 60 Hz counts as 60 Hz. **Default** shows its value in the list: 60 FPS at 60 Hz and 120 Hz, 45 FPS at 90 Hz, and 72 FPS at 144 Hz, and at most 60 FPS when **Platform Render Loop** is off. |
 | **Screen Resolution** | Multiple resolutions | Native | *(Windows only)* Determines the rendering resolution of the game map. |
 | **Screen Scale** | Percentage | 100% | Custom scale to make UI components larger or smaller than normal. |
 | **Cursor Style** | Green Block / Underline | Green Block | *(ASCII graphics only)* Determines the way how the player character is indicated in the game. |

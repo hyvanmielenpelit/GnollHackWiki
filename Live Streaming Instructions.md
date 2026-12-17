@@ -16,7 +16,73 @@ To show the game in OBS Studio, add a source that captures its window: **Window 
 
 **Category:** Choose **NetHack** on Twitch and **Gaming** on YouTube.
 
-**Resolution, FPS, and bit rate:** 720p (1280 × 720) at 30 FPS, with a bit rate of 3000 kbps, works on most connections.
+## 🎞️ Frame Rate
+
+GnollHack's animations are timed for 40 frames per second. The map is drawn at the **Map FPS** setting in [[Settings]], which by default follows the display: 60 FPS on 60 Hz and 120 Hz displays, and 45 FPS on the 90 Hz screen of the Steam Deck OLED. At 60 FPS, the tiles animate 30 times a second, so a 30 FPS stream misses none of their frames. 60 FPS makes scrolling, movement, and floating text smoother, and takes about 1.5 times the bit rate.
+
+Motion looks even when the video's frame rate divides the Map FPS evenly. Use Map FPS 30, 60, or 90 for a 30 FPS video, and 60 for a 60 FPS video. On a Steam Deck OLED, set Map FPS to 30 or 90 before you stream at 30 FPS. A 144 Hz or 165 Hz monitor offers no such value, so set it to 60 Hz or 120 Hz in the operating system's display settings while you stream or record.
+
+## 🎬 Live Stream Settings
+
+The map's text and tiles are small, and most turns have little motion, so a sharp picture matters more than a high frame rate. Pick the resolution from your screen, then the bit rate from your upload speed. A stream that never drops frames is better than a sharper one that does.
+
+### Resolution
+
+In OBS Studio, set these under **Settings** → **Video**: **Base (Canvas) Resolution** to your screen's resolution, **Output (Scaled) Resolution** from the table, **Downscale Filter** to **Lanczos**, and **Common FPS Values** to **30**.
+
+| Device and screen | Output resolution | Notes |
+|---|---|---|
+| **Computer, 1366×768 or 1600×900** | 1280×720 | |
+| **Computer, 1920×1080** | 1920×1080 | 1280×720 when your upload speed is under 8 Mbps. |
+| **Computer, 2560×1440** | 1920×1080 | 2560×1440 on YouTube, with an upload speed of 30 Mbps or more. |
+| **Computer, 3840×2160, display scaling 150% or more** | 1920×1080 | 2560×1440 on YouTube, with an upload speed of 30 Mbps or more. |
+| **Computer, 3840×2160, display scaling 100% or 125%** | 1920×1080 | The game's text is drawn small and blurs when the stream scales it down. Raise **Screen Scale** in [[Settings]], or the display scaling to 200%. |
+| **Computer with a 16:10 or taller screen, such as 1920×1200, 2560×1600, or a MacBook** | 1920×1080 | Set the canvas to 1920×1080 too, and fit the game into it with **Transform** → **Fit to Screen**. This leaves narrow bars at the sides. |
+| **Steam Deck, 1280×800** | 1280×800 | The Deck's own resolution, so nothing is scaled. Set the canvas to 1280×800 too. Stream from Desktop Mode with OBS Studio, installed from the Discover app. Viewers see narrow bars at the sides. When the Deck is docked to a monitor, use the computer rows for that monitor. |
+| **Phone or tablet, mirrored to a computer** | 1280×720 | Hold the device sideways. The game's text is sized for a small screen, so 1280×720 stays readable. Mirror an Android device with [scrcpy](https://github.com/Genymobile/scrcpy) over USB. Connect an iPhone or iPad to a Mac with a cable, and add it in OBS Studio as a **Video Capture Device**. |
+| **Phone or tablet, streaming app on the device** | 1280×720, if the app lets you choose | Hold the device sideways, use Wi-Fi, and turn on Do Not Disturb so that notifications do not appear on the stream. |
+
+### Bit Rate
+
+Measure your upload speed with a speed test on the device you stream from, at the time of day you stream. Keep the bit rate at about three quarters of that speed or less, so that dips in the connection and other traffic in your home do not drop frames. The values follow [Twitch's Broadcasting Guidelines](https://help.twitch.tv/s/article/broadcasting-guidelines) and YouTube's [live encoder settings](https://support.google.com/youtube/answer/2853702), with the YouTube values between its minimum and recommended bit rates.
+
+| Upload speed | Twitch | YouTube |
+|---|---|---|
+| **Under 4 Mbps** | Record and upload a video instead | Record and upload a video instead |
+| **4–5 Mbps** | 1280×720, 30 FPS, 3000 kbps | 1280×720, 30 FPS, 3000 kbps |
+| **5–8 Mbps** | 1280×720, 30 FPS, 3000 kbps | 1280×720, 30 FPS, 3500 kbps |
+| **8–12 Mbps** | 1920×1080, 30 FPS, 4500 kbps | 1920×1080, 30 FPS, 5500 kbps |
+| **12–20 Mbps** | 1920×1080, 30 FPS, 6000 kbps | 1920×1080, 30 FPS, 8500 kbps |
+| **20–30 Mbps** | 1920×1080, 30 FPS, 6000 kbps | 1920×1080, 30 FPS, 14000 kbps |
+| **30 Mbps or more** | 1920×1080, 30 FPS, 6000 kbps | 2560×1440, 30 FPS, 21000 kbps from a 2560×1440 or 3840×2160 screen, otherwise 1920×1080, 30 FPS, 14000 kbps |
+
+Never stream at a higher resolution than your screen's: A 1366×768 screen stays at 1280×720 on any connection. The Steam Deck's 1280×800 takes about 10% more than 1280×720, so use 3500 kbps where the table says 3000 kbps. Twitch's guidelines stop at 6000 kbps, and they give the same bit rate for 1920×1080 at 60 FPS, so on 12 Mbps or more you can choose 60 FPS on Twitch if smooth movement matters more to you than the sharpest text.
+
+### Encoder and Audio
+
+- **Encoder:** The graphics hardware's encoder, which leaves the processor to the game: NVIDIA NVENC, AMD, Intel Quick Sync, or Apple VideoToolbox, and VA-API on the Steam Deck. The x264 encoder works when the processor has power to spare. Start with its **veryfast** preset.
+- **Rate control:** CBR (constant bit rate), which both Twitch and YouTube ask for.
+- **Keyframe interval:** 2 seconds.
+- **Audio:** AAC, 128 kbps, stereo. Twitch allows at most 160 kbps.
+- **Dropped frames:** Watch the **Stats** dock in OBS Studio during the first minutes of a stream. If frames drop, move one row down in the bit rate table.
+
+## 📼 Recorded Video Settings
+
+A video that you record and upload to YouTube is not limited by your upload speed, so record at your screen's resolution and at 60 FPS. YouTube asks for videos to be uploaded at the frame rate they were recorded at.
+
+In OBS Studio, under **Settings** → **Output**, set **Recording Quality** to **Indistinguishable Quality, Large File Size** and **Recording Format** to **MKV**. An MKV file survives a crash. Turn it into an MP4 file with **File** → **Remux Recordings** before you upload it. If you edit the video, export it as MP4 with H.264 at the bit rate in the table, which is YouTube's [recommended upload bit rate](https://support.google.com/youtube/answer/1722171).
+
+| Recorded on | Resolution | FPS | Bit rate | Notes |
+|---|---|---|---|---|
+| **Computer, 1366×768 or 1600×900** | 1280×720 | 60 | 7.5 Mbps | |
+| **Computer, 1920×1080** | 1920×1080 | 60 | 12 Mbps | |
+| **Computer, 2560×1440** | 2560×1440 | 60 | 24 Mbps | |
+| **Computer, 3840×2160** | 3840×2160 | 60 | 53–68 Mbps | With display scaling of 100% or 125%, raise **Screen Scale** in [[Settings]] so that the text stays readable on smaller screens. |
+| **Computer with a 16:10 or taller screen** | 1920×1080 or 2560×1440 | 60 | 12 or 24 Mbps | Fit the game into a 16:9 canvas, as for streaming. |
+| **Steam Deck LCD** | 1280×800 | 60 | 7.5 Mbps | |
+| **Steam Deck OLED** | 1280×800 | 30 | 5 Mbps | Set Map FPS to 30 or 90 first. |
+| **Phone or tablet, sideways** | 1920×1080 | 60 | 12 Mbps | Mirrored to a computer, as for streaming. The device's own screen recorder also works: Upload its file as it is. |
+| **Phone, upright, for YouTube Shorts** | 1080×1920 | 60 | 12 Mbps | Shorts are up to 3 minutes long. The phone's own screen recorder is enough. [[Stream Kit]] has portrait music credit images. |
 
 ## 🔊 Game Audio
 
