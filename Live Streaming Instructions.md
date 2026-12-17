@@ -149,7 +149,7 @@ Run a speed test on the computer you stream from, at the time of day you normall
 
 ### Recording a Video
 
-Local recordings are not constrained by upload speed, so record at your screen's native resolution and at 60 FPS (or 30 FPS on a 90 Hz Steam Deck OLED). YouTube recommends uploading videos at the same frame rate they were recorded at.
+Local recordings are not constrained by upload speed, so record at your screen's native resolution and at 60 FPS. On a 90 Hz screen, such as the Steam Deck OLED's, set the screen to 60 Hz first or record at 30 FPS, as [[Frame Rate|#frame-rate]] explains. YouTube recommends uploading videos at the same frame rate they were recorded at.
 
 In OBS Studio, open **Settings** → **Output** → **Recording**. In **Simple** output mode, set **Recording Quality** to **Indistinguishable Quality, Large File Size**. For **Recording Format**, keep OBS Studio's default, **Hybrid MP4 (.mp4)** (**Hybrid MOV (.mov)** on macOS), or choose **Matroska Video (.mkv)**. Both stay playable even if the computer or power fails mid-run, which a recording in the plain **MPEG-4 (.mp4)** format does not. An MKV file converts to MP4 losslessly in seconds via **File** → **Remux Recordings**. If you edit the recording in a video editor, export as MP4 (H.264) using YouTube's [recommended upload bit rates](https://support.google.com/youtube/answer/1722171):
 
@@ -161,7 +161,7 @@ In OBS Studio, open **Settings** → **Output** → **Recording**. In **Simple**
 | **Computer, 3840×2160** | 3840×2160 | 60 | 53–68 Mbps | With 100% or 125% OS display scaling, raise **Screen Scale** so text stays readable on smaller viewer screens. |
 | **Computer, 16:10 or taller** | 1920×1080 or 2560×1440 | 60 | 12 or 24 Mbps | Fit the game into a 16:9 canvas, as for live streaming. |
 | **Steam Deck LCD** | 1280×800 | 60 | 7.5 Mbps | |
-| **Steam Deck OLED** | 1280×800 | 30 | 5 Mbps | Set **Map FPS** to 30 or 90 first. |
+| **Steam Deck OLED** | 1280×800 | 60 | 7.5 Mbps | Set the screen to 60 Hz first. At 90 Hz, record at 30 FPS and 5 Mbps instead, with **Map FPS** at 30 or 90. |
 
 GnollHack also has a built-in **Record Game** toggle under **Replays** in [[Settings]]. That feature saves compact turn-by-turn replay files (`.gnhrec`) playable inside **Vault** → **Replays**, rather than video files; you can play a saved replay back later and capture it with OBS Studio to turn a past run into a video.
 
@@ -171,7 +171,7 @@ When streaming or recording on a [[Steam Deck]], keep these Deck-specific points
 
 - **Live streaming in Desktop Mode:** Switch to **Desktop Mode**, install **OBS Studio** from the **Discover** software center, set both canvas and output resolution to 1280×800, and select the **FFmpeg VAAPI H.264** encoder in **Advanced** output mode, if OBS Studio lists it.
 - **Controller input and on-screen keyboard in Desktop Mode:** Launch GnollHack **from Steam** even in Desktop Mode so [[controller support|Steam Deck Controls]] stays active. In Desktop Mode, Steam's on-screen keyboard does not open automatically for text prompts (such as making a wish or naming an item); press `Steam+X` whenever you need to type.
-- **Steam Deck OLED frame pacing:** The 90 Hz OLED screen needs a **Map FPS** change before you stream or record; see [[Frame Rate|#frame-rate]].
+- **Steam Deck OLED refresh rate:** The OLED model's screen runs at 90 Hz by default, where **Map FPS** offers 30, 45, and 90, so only a 30 FPS stream or video fits evenly. For 60 FPS, set the screen to 60 Hz, if the mode you record in offers it, and check that **Map FPS** then offers 60: The OLED model then streams and records like the LCD model. See [[Frame Rate|#frame-rate]].
 - **Recording in Gaming Mode:** If you only want to record a video rather than live stream, you do not need Desktop Mode or OBS Studio: Use Steam's built-in **Game Recording** in **Gaming Mode** and export the clip as an MP4 file.
 
 ## 📱 Mobile Streaming and Recording
