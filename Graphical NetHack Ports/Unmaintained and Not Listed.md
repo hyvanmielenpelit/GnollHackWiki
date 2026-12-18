@@ -22,7 +22,7 @@ Unmaintained ports may still work but have had no update in over two years.
 | **NetHack: Legacy, JNetHack** | Text (ASCII) display only in their current builds. |
 | **Hack'EM** | 🔴 Unmaintained: A NetHack variant, last updated in 2023. Its successor by the same developer is listed as [[NerfHack|/Graphical NetHack Ports/Install on Your Device#nerfhack]]. |
 | **UnNetHack** | Its last Windows build with tiles is from 2022. It can be played with tiles on the [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]]. |
-| **SLASH'EM Extended** | A graphical interface in its Windows build could not be confirmed. |
+| **SLASH'EM Extended, SLEX-Tiled** | Left out for their content. The list includes only games that are legal and safe for work. |
 | **SLASH'EM, NetHack 4, NetHack Fourk, FIQHack, noegnud** | Last builds from 2004 to 2017. SLASH'EM can be played in 3D through [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]]. |
 
 ## 📅 Validity

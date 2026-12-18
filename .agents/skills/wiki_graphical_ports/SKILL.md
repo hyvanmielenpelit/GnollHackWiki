@@ -172,7 +172,8 @@ what the page holds.
 2. **🔴 Projects Left Out.** A sentence on unmaintained ports, then the Unmaintained and
    Not Listed table, `| Project | Why It Is Not Listed |`, with the project names in bold
    and no links. A reason that names a listed project, such as a successor, links its entry
-   on the page that holds it.
+   on the page that holds it. The table also holds the projects left out for their content
+   (see [Content](#content)), whose rows have no 🔴 icon and no link.
 3. **📅 Validity.**
 
 ## Links Between the Pages
@@ -230,6 +231,21 @@ A fork by someone other than the original developer is a new project. Its status
 from its own first public build, and it does not inherit the history of the project it was
 forked from. Only a project that its original developer moved to a new repository or to a
 new NetHack version keeps its whole history.
+
+### Content
+
+- The list holds only games that are legal and safe for work: no sexual content in the
+  graphics, no sexual content involving children in any form, and nothing else illegal. Text
+  sexual content like NetHack's own succubi and incubi does not exclude a project; ask the
+  user about text that is much more explicit. Minor copyright or license questions are not
+  content exclusions; they follow [Artwork](#artwork).
+- The rule covers every port, launcher, tile set, web version, and client of an excluded game.
+  A multi-game server stays listed, but never names an excluded game.
+- Such a project appears only in the Unmaintained and Not Listed table, with the fixed reason
+  that the scan page's Projects Left Out for Their Content section gives, and nowhere else on
+  the seven pages. The pages never describe the content.
+- SLASH'EM Extended and SLEX-Tiled are excluded. The rule is the user's editorial decision;
+  never relist such a project, and ask the user when a case is unclear.
 
 ### Servers and Clients That Host Several Games
 

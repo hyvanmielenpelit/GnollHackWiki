@@ -17,12 +17,34 @@ Every entry in the main sections must meet all of these conditions. The main sec
 3. It has a build that can be installed or played without compiling anything.
 4. It has been updated within the last two years.
 5. It has not been superseded by a newer port of the same project.
+6. It is legal and safe for work: its graphics show no sexual content. See Projects Left Out for Their Content.
 
 A project that was checked and fails a criterion goes to the Unmaintained and Not Listed table (on [[/Graphical NetHack Ports/Unmaintained and Not Listed]]) only when it is well known enough that a reader would look for it. Name the others in the report only.
 
 ## Projects Left Out on Purpose
 
 Minor one-person repackages of projects that are already listed or already in the Unmaintained and Not Listed table, such as the itch.io repack of Falcon's Eye (including its macOS and Amiga builds), GnollHack: Web edition, and Nethack for Playdate, were left out by an editorial decision. Do not list them, do not name them anywhere on the pages, and do not suggest adding them in the report. Report them only if they have changed in a way a reader of the list would care about, such as a new graphical interface of their own.
+
+## Projects Left Out for Their Content
+
+The list includes only games that are legal and safe for work. A project is never listed in the main sections, in any status, when:
+
+- its graphics show sexual content, in its default look or in any tile set it ships or offers;
+- it has sexual content involving children, in any form, text included; or
+- it has other content that is illegal.
+
+Apply the rule as follows:
+
+- Sexual content in text only, like the succubus and incubus encounters of vanilla NetHack and many variants, does not exclude a project. Do not decide yourself on text sexual content much more explicit than NetHack's: name the project in the report and ask the user.
+- The rule is an editorial decision by the wiki's maintainers, and a scan does not reopen it.
+- It applies to everything built on such a game: a port, a launcher, a tile set, a web version, or a client of it.
+- It does not cover minor copyright or license questions, which follow Artwork, or NetHack's ordinary fantasy violence.
+- A server or a client that hosts many games stays listed for its other games, but its entry, its At a Glance Game cell, and the Which One to Pick lists never name an excluded game, not even as text only.
+- Such a project goes only to the Unmaintained and Not Listed table, in the form of the existing content row: the project name in bold, no link, no icon, and the reason `Left out for its content. The list includes only games that are legal and safe for work.`, with `their` instead of `its` when one row names several projects. A project built on a game that already has a content row is added to that row, as SLEX-Tiled is in the SLASH'EM Extended row.
+- Never describe the content on any page, never link the project, never add its images, and never name the reason a server or a store removed it.
+- Already excluded: SLASH'EM Extended and SLEX-Tiled, and anything built on SLASH'EM Extended.
+- To decide, use the project's own description, store age ratings or content descriptors, and a public server's or store's removal of the game. Do not browse the content to confirm it. When it is unclear whether a project falls under this rule, do not list it; name it in the report and ask the user.
+- In the report, name each content exclusion with the same neutral reason, and give no details.
 
 ## Status Rules
 
@@ -121,7 +143,7 @@ Do not re-test sound and music; change the audio icon only when the project's ow
 
 ## Step 2: Recheck the Unmaintained and Not Listed Table
 
-For each row of the Unmaintained and Not Listed table, check whether the project has had a new build since the date the row states. A project that now meets the Listing Criteria returns to the main sections.
+For each row of the Unmaintained and Not Listed table, check whether the project has had a new build since the date the row states. A project that now meets the Listing Criteria returns to the main sections. The rows of projects left out for their content are not rechecked: a new build does not return such a project to the main sections.
 
 Also open the maker's page of each tile set in the "Tile Sets Shared by Several Projects" table on Artwork and Credits. If a maker now states a license or describes the set's origin differently, update the row, and when the set's class changes, change it in every entry, At a Glance row, and artwork row of the projects that offer the set, together with their notes.
 
@@ -144,7 +166,7 @@ Keep a list of every candidate you find, with where you found it.
 
 ## Step 4: Evaluate the Candidates
 
-Check each candidate against the Listing Criteria on the project's own pages, never from a post or a screenshot alone. A candidate that has only a video, a source repository, or a "coming soon" store page is not listed; name it in the report as one to watch. Determine the date of its first public build and apply the Status Rules. Most new projects are Experiments. Check its save risk, following Save Risk, its touch controls, following Mobile Controls, the origin of its graphics, its default tile set, and the tile sets it lets you select, following Artwork, and the signing evidence of each download, following Code Signing.
+Check each candidate against the Listing Criteria on the project's own pages, never from a post or a screenshot alone. A candidate that has only a video, a source repository, or a "coming soon" store page is not listed; name it in the report as one to watch. Determine the date of its first public build and apply the Status Rules. Most new projects are Experiments. Check its save risk, following Save Risk, its touch controls, following Mobile Controls, the origin of its graphics, its default tile set, and the tile sets it lets you select, following Artwork, the signing evidence of each download, following Code Signing, and whether it is left out for its content, following Projects Left Out for Their Content.
 
 ## Step 5: Update the Pages
 
@@ -184,7 +206,7 @@ Report in the chat, not on any page:
 4. Every ⌨️ and 🖥️ mark and browser platform label added, removed, or changed, with the evidence: what the mobile viewport test showed, a URL, or the source file.
 5. Every art icon set or changed, with the URL of the project's or the maker's own page that it rests on, and every third-party claim about a project's graphics that was left off the pages.
 6. Every signing mark added or changed, with its evidence (a URL, or the workflow or build file read), and every ❓ left, with the check that would settle it: a binary check of a named download, or a Status API query for a named package.
-7. The candidates that were not listed, with the reason, and the candidates to watch.
+7. The candidates that were not listed, with the reason, including those left out for their content, with the neutral reason only, and the candidates to watch.
 8. The sources that could not be read.
 9. Suggestions for "Most Developed Interfaces", if any.
 10. The summary line of the checker and the output of the `wiki_editing` section 18 closing step.

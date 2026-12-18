@@ -6,15 +6,16 @@ NetHack began as a text game in a terminal, and its graphical versions are scatt
 
 ### Listing Criteria
 
-Every project in the main list meets five criteria:
+Every project in the main list meets six criteria:
 
 - It runs on the NetHack code base, either as a port of vanilla NetHack or as a variant built on it.
 - It shows the game with graphics, such as 2D tiles, an isometric view, or 3D, rather than text only. For public servers and clients that host several games, only the versions and variants shown with tiles are counted.
 - It has a build you can install or play in a web browser without compiling anything.
 - It has been updated since December 2024, within two years of the [[last web scan|#validity]].
 - It has not been superseded by a newer port of the same project.
+- It is legal and safe for work: its graphics show no sexual content.
 
-Text-only builds, source-only projects, unmaintained or superseded ports, and games that are merely inspired by NetHack are left out. Well-known projects that were checked and dropped are listed on [[/Graphical NetHack Ports/Unmaintained and Not Listed]], with the reason for each.
+Text-only builds, source-only projects, unmaintained or superseded ports, games with sexual graphics or illegal content, and games that are merely inspired by NetHack are left out. Well-known projects that were checked and dropped are listed on [[/Graphical NetHack Ports/Unmaintained and Not Listed]], with the reason for each.
 
 > ℹ️ **Note:** Pathos: NetHack Codex is not on this list. It is an excellent game, but it was written from scratch and does not run on the NetHack code base, so it is not a NetHack port or variant and does not meet the criteria of this list. Leaving it out has nothing to do with its quality or with any bias in how the list is framed. [[GnollHack vs. Pathos vs. NetHack]] compares it with NetHack and GnollHack.
 
