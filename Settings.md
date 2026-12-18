@@ -84,7 +84,6 @@ The Settings screen itself is a single scrolling page. The headings below are th
 | **Show All** | On / Off | Off | Toggle for showing all messages. The same as tapping the message area in the game screen. |
 | **Walk Arrows** | On / Off | On | Determines if there are walk arrows when Travel Mode is disabled. |
 | **Default Auto-Center** | On / Off | On | Determines if the Auto-Center button in the game screen is enabled by default. |
-| **Show Keyboard Shortcuts** | On / Off | On *(Desktop)* / Off *(Mobile, Steam Deck)* | Determines if keyboard shortcuts are shown in menus. |
 
 ## 🖌️ Drawing Settings
 
@@ -130,6 +129,16 @@ The Settings screen itself is a single scrolling page. The headings below are th
 | **Middle Mouse Button** | Action | By Role | Configures the game command bound to a middle mouse button click. The default "by role" setting triggers role-specific default actions. Mirrors the `middle_click_command` option. |
 | **Quick Engrave Text** | Text String | None | The default text written when using the quick engrave command. Mirrors the `engrave_quicktext` option. |
 | **Quick Engrave Style** | Always ask / Always finger / Last item | Always ask | Selects which engraving method or tool is automatically chosen when executing the quick engrave command: ask every time, always use finger, or use last item. Mirrors the `engrave_quickstyle` option. |
+
+## ⌨️ Keyboard Settings
+
+| Setting Name | Options / Values | Default | Description |
+| :----------- | :--------------: | :-----: | :---------- |
+| **Key Bindings** | Edit | None | *(Desktop, and Android and iOS with a hardware keyboard)* Opens the [[Key Bindings]] screen, where you can give game commands, movement, and interface actions keys of your own, apply presets such as WASD, save your own presets, and undo or reset your changes. |
+| **Default Vi-Keys** | On / Off | Off | **Off**: The default setting for the `number_pad` option is `2` (numbers for movement).<br>**On**: The default setting is `0` (vi-keys for movement). |
+| **Show Keyboard Shortcuts** | On / Off | On *(Desktop)* / Off *(Mobile, Steam Deck)* | Determines if keyboard shortcuts are shown in menus. |
+| **Disable Windows Key** | On / Off | Off | *(Windows only)* Prevents the Windows key from opening the Start menu, to avoid accidental focus loss during gameplay. |
+| **Allow Option Keys** | On / Off | Off | *(macOS only)* **Off:** Option works as Alt, so Option and a key is that key's Alt command.<br>**On:** Option and a key types the character your keyboard layout puts there when it is a regular character, such as `@` on Option+2 in the Finnish layout. Other Option combinations remain Alt commands. |
 
 ## 🎮 Controller Settings
 
@@ -242,10 +251,7 @@ These settings control the core in-game behavior of the [[Gnoll Overseer|/Guides
 | **Text Caching** | On / Off | On *(Android, Windows)* / Off *(iOS)* | *(Android, iOS, and Windows only)* **Off:** Text is reshaped on every frame.<br>**On:** Shaped text is cached and reused, which reduces memory allocation and makes garbage collection pauses less frequent, at the cost of some extra memory. |
 | **Direct GL Draw** | On / Off | On *(Android 12 and later)* / Off *(Older)* | *(Android only)* **On:** The map is drawn on its own display surface, which the system composites directly. This is usually smoother.<br>**Off:** The map is drawn into a texture that is composited with the rest of the game screen. Try this if the map flickers, stays black, or shows graphical glitches.<br>Cannot be changed during a game. Takes effect when the next game or replay starts. |
 | **Metal Rendering** | On / Off | On *(macOS)* / Off *(iOS)* | *(iOS and macOS only)* **Off:** The game is drawn with OpenGL (OpenGL ES on iOS), which Apple has deprecated but which still works.<br>**On:** The game is drawn with Metal, Apple's current graphics interface.<br>On macOS, the change takes effect when GnollHack is started next time. On iOS, it takes effect when the next game or replay starts. |
-| **Disable Windows Key** | On / Off | Off | *(Windows only)* Prevents the Windows key from opening the Start menu, to avoid accidental focus loss during gameplay. |
-| **Allow Option Keys** | On / Off | Off | *(macOS only)* **Off:** Option works as Alt, so Option and a key is that key's Alt command.<br>**On:** Option and a key types the character your keyboard layout puts there when it is a regular character, such as `@` on Option+2 in the Finnish layout. Other Option combinations remain Alt commands. |
 | **Application Menu Entry** | On / Off | Varies | *(Linux AppImage only)* **On:** GnollHack has an entry with its icon in your desktop's application menu, which starts this AppImage file. If you move the AppImage, the entry follows it the next time you start the game from the new place.<br>**Off:** The entry and its icon are removed. Other menu entries are not affected.<br>The switch is disabled when an AppImage manager, such as Gear Lever or AppImageLauncher, already has an entry for this file. |
-| **Default Vi-Keys** | On / Off | Off | **Off**: The default setting for the `number_pad` option is `2` (numbers for movement).<br>**On**: The default setting is `0` (vi-keys for movement). |
 | **On Switching Apps** | Save Game / Checkpoint | Save Game on phones and tablets, Checkpoint on computers | **Save Game**: The game is automatically saved and restored when the player returns. Menus close.<br>**Checkpoint**: The game creates a checkpoint and doesn't close menus, but recovers to checkpoint if terminated. |
 | **Map GPU Cache** | Number | Varies | Determines the cache size for Skia GPU rendering for the map. Large numbers can lead to out of memory. |
 | **Menu GPU Cache** | Number | Varies | Determines the cache size for Skia GPU rendering for the menu and more commands pages. |

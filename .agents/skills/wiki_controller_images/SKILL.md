@@ -1,15 +1,16 @@
 ---
 name: wiki_controller_images
-description: "Required before editing Steam Deck Controls.md or any image under uploads/Steam Deck Controls/: those images are rendered from HTML templates in this skill with headless Chrome and Pillow, never edited by hand. Covers rebuilding them, the -vN file naming that keeps caches fresh, and updating a template when the game's controls, defaults, hint strip, or radial menus change."
+description: "Required before editing Steam Deck Controls.md, Key Bindings.md, or any image under uploads/Steam Deck Controls/ or uploads/Key Bindings/: those images are rendered from HTML templates in this skill with headless Chrome and Pillow, never edited by hand. Covers rebuilding them, the keyboard data generator, the -vN file naming that keeps caches fresh, and updating a template when the game's controls, defaults, hint strip, radial menus, default keys, key binding presets, or Key Bindings screen change."
 ---
 
 # Controller Images
 
-The templates in `image_sources\` draw every image under `uploads/Steam Deck Controls/`: the
-Steam Deck drawings, the map-control diagrams, the hint strip, the radial menus, and the button
-badges. Each template is an HTML page with an inline SVG that headless Chrome renders at device
-scale factor 2; Pillow crops the result and saves it as WebP. Never edit or replace one of those
-images by hand.
+The templates in `image_sources\` draw every image under `uploads/Steam Deck Controls/` and
+`uploads/Key Bindings/`: the Steam Deck drawings, the map-control diagrams, the hint strip, the
+radial menus, the button badges, the drawn keyboards of the Key Bindings screen, and the labeled
+drawing of that screen. Each template is an HTML page with an inline SVG that headless Chrome
+renders at device scale factor 2; Pillow crops the result and saves it as WebP. Never edit or
+replace one of those images by hand.
 
 ## When to Use
 
@@ -21,6 +22,11 @@ Use this skill when one of these changes in the game or on `Steam Deck Controls.
 - A radial menu, including the Spells radial and its Actions radial.
 - A spell or command tile in the `GnollHackTileSet` repository that the Spells radial images show.
 - A button badge.
+- The game's default keys, its commands (`extcmdlist` in `src\cmd.c`), or a built-in key binding
+  preset: regenerate `keyboard-data.js` (see Rebuilding), then rebuild the Key Bindings images.
+- The drawn keyboard of the Key Bindings screen: its colors, marks, arrows or text fitting.
+- The Key Bindings screen's layout or captions: its pickers, buttons, selectors, details bar,
+  Actions panel or footer.
 
 Update the matching template (see the Files table), rebuild only what changed, and look at each
 PNG under `<output directory>\png\` before copying the WebP files.
@@ -37,11 +43,36 @@ output directory outside every repository, such as the session scratch directory
 python image_sources\build_images.py <output directory>
 ```
 
-The WebP files land in `<output directory>\webp\`; copy them to
-`C:\hmp\GnollHackWiki\uploads\Steam Deck Controls\`. Extra arguments limit the run to the
-outputs whose file name contains one of them, for example
-`python image_sources\build_images.py <output directory> radial-`. The build is deterministic:
-a rebuild from unchanged sources gives byte-identical files on the same machine.
+The WebP files land in `<output directory>\webp\<upload folder>\`; copy those under
+`webp\Steam Deck Controls\` to `C:\hmp\GnollHackWiki\uploads\Steam Deck Controls\`, and those
+under `webp\Key Bindings\` to `C:\hmp\GnollHackWiki\uploads\Key Bindings\`. Extra arguments
+limit the run to the outputs whose file name contains one of them, for example
+`python image_sources\build_images.py <output directory> radial-`. A rebuild from unchanged
+sources gives byte-identical files on the same machine, except `radial-spells-favorites.webp`
+and `radial-spells-known.webp`, which can differ from one run to the next; compare those by
+eye. Chrome runs with `--run-all-compositor-stages-before-draw`, without which a large drawing
+can be captured before it is fully painted.
+
+### Keyboard Data
+
+The Key Bindings images draw the keys from `image_sources\keyboard-data.js`, which
+`image_sources\keyboard_dump\` generates from the game's own key binding code. The project links
+the files under `win\win32\xpl\GnollHackX\GnollHackX\KeyBindings\` of `C:\hmp\GnollHack` by
+absolute path, as the game's unit test project does, loads the engine catalog that project
+keeps in `TestData\KeyBindingCatalog.txt`, and measures text with SkiaSharp and the game's Lato
+fonts. It needs the .NET SDK of the game's unit test project. Run it before the image build
+whenever the game's default keys, commands, presets or Key Bindings screen change, with its
+build output outside every repository:
+
+```powershell
+dotnet run --project image_sources\keyboard_dump\keyboard_dump.csproj --artifacts-path <scratch>\keyboard_dump -- image_sources\keyboard-data.js
+```
+
+The output is deterministic, so an unchanged game gives an identical file. Before trusting it,
+compare the command names and keys of `KeyBindingCatalog.txt` with `extcmdlist`,
+`default_extra_bindings` and `spkeys_binds` in `src\cmd.c`: the catalog is a snapshot of one
+build of the game, which also lists the debug-only commands. Correct a lagging key in
+`Program.cs`, never in `keyboard-data.js`.
 
 ## File Names and Caching
 
@@ -61,8 +92,8 @@ purged by hand, so an image whose content changes gets a new name instead:
 
 | File | Draws | Follows in `C:\hmp\GnollHack` |
 |------|-------|-------------------------------|
-| `build_images.py` | Runs every template and writes the WebP files: glyphs and diagrams lossless, radial renders at quality 90 | |
-| `common.css` | Font faces (wiki Lato and Cinzel, game Immortal, Lato and Underwood) and the wiki theme tokens | |
+| `build_images.py` | Runs every template and writes the WebP files into a folder per upload folder: glyphs, diagrams and `key-anatomy.webp` lossless; radial renders, the Key Bindings screen and the three keyboards at quality 90, which keeps their text clean and their files near or under 100 KB | |
+| `common.css` | Font faces (wiki Lato and Cinzel, game Immortal, Lato, Underwood, Diablo and DejaVu Sans Mono) and the wiki theme tokens | |
 | `gh.js` | Badges, hint rows and radial menus, ported to SVG | `win\win32\xpl\GnollHackX\GnollHackX\Gamepad\GHGamepadHintRenderer.cs`, `Gamepad\GHGamepadGlyphs.cs`, `Radial\GHRadialMenuRenderer.cs`, `Radial\GHRadialGeometry.cs`, `Radial\GHRadialTuning.cs` |
 | `deck.js` | The Steam Deck drawing (front, top edge, back) and the leader-line callouts | An original drawing; proportions checked against Valve's tech-specs page |
 | `glyph.html` | One button badge, `?name=` from `GH.BUTTONS`; 41 glyphs | `GHGamepadHintRenderer.cs`, `GHGamepadGlyphs.cs` |
@@ -78,10 +109,20 @@ purged by hand, so an image whose content changes gets a new name instead:
 | `radial-spells-favorites.html` | `radial-spells-favorites.webp`: Favorites 1/3 with Fireball highlighted, a NEW badge, a spell cooling down, an empty slot | `GamePage.SpellRadial.cs`, `BuildGamepadSpellBrowseDefinition` |
 | `radial-spells-known.html` | `radial-spells-known.webp`: the Known Spells ring of schools, Arcane highlighted | `GamePage.SpellRadial.cs`, `AddGamepadSpellKnownPages` |
 | `radial-spells-actions.html` | `radial-spells-actions.webp`: the Actions radial of a favorite, Move in Favorites highlighted | `GamePage.SpellRadial.cs`, `BuildGamepadSpellActionsDefinition`; `src\spell.c`, `doaltspellmenu` |
+| `keyboard_dump\keyboard_dump.csproj`, `keyboard_dump\Program.cs` | Writes `keyboard-data.js`: for the figures `default` (GnollHack default, Full), `wasd` (WASD with Shift moves far, Compact) and `vikeys` (Vi-keys, Compact), each key's place, corner text, label, category, arrows and flags, the wells, the legend, the first Actions rows and the selected key's details line; and the screen's layout for a 1440 x 900 window | `win\win32\xpl\GnollHackX\GnollHackX\KeyBindings\` (linked); `Pages\MainScreen\KeyBindingsPage.xaml.cs` (`CreateEditor`, `CreateActionItems`, `RefreshDetails`), `KeyBindingsPage.Layout.cs` (`CreateLayoutInput`) |
+| `keyboard-data.js` | Generated; never edited by hand | |
+| `keyboard.js` | The drawn keyboard in SVG on top of `gh.js`: cap layout and text fitting, chassis, wells, beveled caps, category band and tint, marks, arrows, the selected key, and the legend | `KeyBindings\GHKeyboardViewLayout.cs`, `KeyBindings\GHKeyboardView.cs` (light theme), `KeyBindingsPage.Layout.cs` (`ApplyLegend`), `KeyBindings\GHKeyBindingsPageLayout.cs` (legend sizes) |
+| `keyboard.html` | `keyboard-default.webp` (with the legend), `keyboard-wasd.webp`, `keyboard-vi-keys.webp` (`?figure=default`, `wasd`, `vikeys`) | |
+| `key-anatomy.html` | `key-anatomy.webp`: the x key of the WASD figure enlarged with its parts labeled, and one key per state | |
+| `key-bindings-screen.html` | `key-bindings-screen.webp`: the screen as a labeled drawing with numbered markers, which `Key Bindings.md` lists in the same order | `Pages\MainScreen\KeyBindingsPage.xaml` (captions, fonts), `KeyBindingsPage.xaml.cs` (`KeyBindingsStyle`, the details line), `Controls\GHFlatButton.cs`, `Controls\GHSegmentedControl.cs` |
 
 ## Conventions
 
-- Templates draw in device pixels: the SVG `viewBox` is twice the page's CSS size.
+- Templates draw in device pixels: the SVG `viewBox` is twice the page's CSS size. The Key
+  Bindings templates lay the screen and its keyboard out in DIPs, as the game does, and draw
+  them in a group scaled to device pixels.
+- The Key Bindings images use the game's light theme (Dark Mode is off by default), and labels
+  on the wiki's dark background use the wiki's label color.
 - Radial renders use the Steam Deck's proportions, an outer radius of 320 device-independent
   pixels (`GH.radialGeometry`), scaled to the image. The Spells radial images instead size the
   ring for a full 1280 x 800 Steam Deck screen, with the rows the tabs and the description band
@@ -96,6 +137,6 @@ purged by hand, so an image whose content changes gets a new name instead:
 ## Verification
 
 - A rebuild of the images that were not changed must be byte-identical to the files in
-  `uploads/`. A difference means the toolchain or the game's assets changed; find out which
-  before copying anything.
+  `uploads/`, apart from the two Spells radial renders named under Rebuilding. A difference means
+  the toolchain or the game's assets changed; find out which before copying anything.
 - No `.md` file references an image name that no longer exists under `uploads/`.

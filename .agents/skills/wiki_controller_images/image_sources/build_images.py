@@ -1,9 +1,9 @@
-"""Renders the Steam Deck Controls images from the HTML templates in this directory.
+"""Renders the Steam Deck Controls and Key Bindings images from the HTML templates in this directory.
 
 Usage: python build_images.py <output directory> [name ...]
 
 Each template is rendered by headless Chrome at device scale factor 2 into
-<output>/png/, then cropped and saved as WebP into <output>/webp/ with Pillow.
+<output>/png/, then cropped and saved as WebP into <output>/webp/<upload folder>/ with Pillow.
 Optional names limit the run to the jobs whose output file name contains one of them.
 """
 
@@ -41,31 +41,39 @@ GLYPHS = {
     "n-l": "bumper", "n-r": "bumper", "zl": "trigger", "zr": "trigger",
 }
 
-# (template, query, CSS width, CSS height, output file, lossless)
+STEAM_DECK = "Steam Deck Controls"
+KEY_BINDINGS = "Key Bindings"
+
+# (upload folder, template, query, CSS width, CSS height, output file, lossless)
 FIGURES = [
-    ("steam-deck-front.html", "", 860, 280, "steam-deck-front.webp", True),
-    ("steam-deck-top-back.html", "", 860, 210, "steam-deck-top-back.webp", True),
-    ("map-controls.html", "layer=alone", 860, 300, "map-controls.webp", True),
-    ("map-controls.html", "layer=l1", 860, 300, "map-controls-l1-v2.webp", True),
-    ("map-controls.html", "layer=r1", 860, 300, "map-controls-r1-v2.webp", True),
-    ("hint-strip.html", "", 860, 198, "hint-strip-v2.webp", True),
-    ("radial-actions.html", "", 860, 450, "radial-actions-v2.webp", False),
-    ("radial-toggles.html", "", 600, 600, "radial-toggles.webp", False),
-    ("radial-quick.html", "", 860, 450, "radial-quick.webp", False),
-    ("radial-direction.html", "", 600, 600, "radial-direction.webp", False),
-    ("radial-spells-favorites.html", "", 800, 500, "radial-spells-favorites.webp", False),
-    ("radial-spells-known.html", "", 800, 500, "radial-spells-known.webp", False),
-    ("radial-spells-actions.html", "", 800, 500, "radial-spells-actions.webp", False),
+    (STEAM_DECK, "steam-deck-front.html", "", 860, 280, "steam-deck-front.webp", True),
+    (STEAM_DECK, "steam-deck-top-back.html", "", 860, 210, "steam-deck-top-back.webp", True),
+    (STEAM_DECK, "map-controls.html", "layer=alone", 860, 300, "map-controls.webp", True),
+    (STEAM_DECK, "map-controls.html", "layer=l1", 860, 300, "map-controls-l1-v2.webp", True),
+    (STEAM_DECK, "map-controls.html", "layer=r1", 860, 300, "map-controls-r1-v2.webp", True),
+    (STEAM_DECK, "hint-strip.html", "", 860, 198, "hint-strip-v2.webp", True),
+    (STEAM_DECK, "radial-actions.html", "", 860, 450, "radial-actions-v2.webp", False),
+    (STEAM_DECK, "radial-toggles.html", "", 600, 600, "radial-toggles.webp", False),
+    (STEAM_DECK, "radial-quick.html", "", 860, 450, "radial-quick.webp", False),
+    (STEAM_DECK, "radial-direction.html", "", 600, 600, "radial-direction.webp", False),
+    (STEAM_DECK, "radial-spells-favorites.html", "", 800, 500, "radial-spells-favorites.webp", False),
+    (STEAM_DECK, "radial-spells-known.html", "", 800, 500, "radial-spells-known.webp", False),
+    (STEAM_DECK, "radial-spells-actions.html", "", 800, 500, "radial-spells-actions.webp", False),
+    (KEY_BINDINGS, "key-bindings-screen.html", "", 860, 538, "key-bindings-screen.webp", False),
+    (KEY_BINDINGS, "key-anatomy.html", "", 860, 180, "key-anatomy.webp", True),
+    (KEY_BINDINGS, "keyboard.html", "figure=default", 860, 290, "keyboard-default.webp", False),
+    (KEY_BINDINGS, "keyboard.html", "figure=wasd", 640, 286, "keyboard-wasd.webp", False),
+    (KEY_BINDINGS, "keyboard.html", "figure=vikeys", 640, 286, "keyboard-vi-keys.webp", False),
 ]
 
 
 def jobs():
     for name, kind in GLYPHS.items():
         width = GLYPH_WIDTHS.get(kind, GLYPH_HEIGHT)
-        yield {"template": "glyph.html", "query": "name=" + name, "css": (48, 22),
+        yield {"folder": STEAM_DECK, "template": "glyph.html", "query": "name=" + name, "css": (48, 22),
                "out": "glyph-" + name + ".webp", "crop": (0, 0, width, GLYPH_HEIGHT), "lossless": True}
-    for template, query, width, height, out, lossless in FIGURES:
-        yield {"template": template, "query": query, "css": (width, height), "out": out,
+    for folder, template, query, width, height, out, lossless in FIGURES:
+        yield {"folder": folder, "template": template, "query": query, "css": (width, height), "out": out,
                "crop": None, "lossless": lossless}
 
 
@@ -78,7 +86,8 @@ def render(job, out_dir):
     args = [
         CHROME, "--headless=new", "--disable-gpu", "--hide-scrollbars", "--allow-file-access-from-files",
         "--user-data-dir=" + str(out_dir / ("chrome-profile-" + str(worker))),
-        "--default-background-color=00000000", "--force-device-scale-factor=2",
+        "--default-background-color=00000000", "--run-all-compositor-stages-before-draw",
+        "--force-device-scale-factor=2",
         "--window-size=%d,%d" % (width, height), "--virtual-time-budget=5000",
         "--screenshot=" + str(png), url,
     ]
@@ -86,7 +95,7 @@ def render(job, out_dir):
     image = Image.open(png).convert("RGBA")
     if job["crop"]:
         image = image.crop(job["crop"])
-    webp = out_dir / "webp" / job["out"]
+    webp = out_dir / "webp" / job["folder"] / job["out"]
     if job["lossless"]:
         image.save(webp, "WEBP", lossless=True, quality=100, method=6)
     else:
@@ -100,8 +109,9 @@ def main():
     out_dir = pathlib.Path(sys.argv[1]).resolve()
     filters = sys.argv[2:]
     (out_dir / "png").mkdir(parents=True, exist_ok=True)
-    (out_dir / "webp").mkdir(parents=True, exist_ok=True)
     selected = [j for j in jobs() if not filters or any(f in j["out"] for f in filters)]
+    for folder in sorted({j["folder"] for j in selected}):
+        (out_dir / "webp" / folder).mkdir(parents=True, exist_ok=True)
     with concurrent.futures.ThreadPoolExecutor(max_workers=WORKERS) as pool:
         futures = [pool.submit(render, job, out_dir) for job in selected]
         for future in futures:

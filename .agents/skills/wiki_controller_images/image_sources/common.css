@@ -1,4 +1,4 @@
-/* Fonts and shared tokens for the Steam Deck Controls image templates. Fonts load by file URL,
+/* Fonts and shared tokens for the Steam Deck Controls and Key Bindings image templates. Fonts load by file URL,
    so build_images.py runs Chrome with --allow-file-access-from-files. */
 
 /* Wiki typography: diagram labels and titles */
@@ -18,7 +18,7 @@
   src: url("file:///C:/hmp/GnollHackWiki/.gollum/fonts/cinzel-latin-wght-normal.woff2") format("woff2");
 }
 
-/* Game fonts: radial menus, hint strip and button badges */
+/* Game fonts: radial menus, hint strip, button badges and the Key Bindings screen */
 @font-face {
   font-family: "GHImmortal";
   src: url("file:///C:/hmp/GnollHack/win/win32/xpl/GnollHackX/GnollHackX/Assets/Immortal-Regular.ttf") format("truetype");
@@ -30,6 +30,14 @@
 @font-face {
   font-family: "GHLatoBold";
   src: url("file:///C:/hmp/GnollHack/win/win32/xpl/GnollHackX/GnollHackX/Assets/Lato-Bold.ttf") format("truetype");
+}
+@font-face {
+  font-family: "GHDiablo";
+  src: url("file:///C:/hmp/GnollHack/win/win32/xpl/GnollHackX/GnollHackX/Assets/diablo_h.ttf") format("truetype");
+}
+@font-face {
+  font-family: "GHDejaVuMono";
+  src: url("file:///C:/hmp/GnollHack/win/win32/xpl/GnollHackX/GnollHackX/Assets/DejaVuSansMono.ttf") format("truetype");
 }
 @font-face {
   font-family: "GHUnderwood";

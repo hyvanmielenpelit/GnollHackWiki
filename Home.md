@@ -73,6 +73,7 @@ Developed and funded by [[Sound Mind Games|Developer]], a Finnish nonprofit, Gno
 ## ⚙️ Game Configuration
 
 - **[[Settings]]** — GnollHack's modern ports have settings, which can be used to configure the game
+- **[[Key Bindings]]** — Choose which keyboard key runs each command, with presets such as WASD
 - **[[Accessibility]]** — Settings for larger text, dark menus, less motion, and sound
 - **[[Options]]** — You can configure GnollHack via a NetHack-style Options file
 - **[[Additional Options]]** — Additional options that you can configure via a NetHack-style Options file

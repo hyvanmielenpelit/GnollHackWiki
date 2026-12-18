@@ -1,0 +1,33 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Key Bindings keyboard</title>
+<link rel="stylesheet" href="common.css">
+<script src="gh.js"></script>
+<script src="deck.js"></script>
+<script src="keyboard-data.js"></script>
+<script src="keyboard.js"></script>
+</head>
+<body>
+<!-- The drawn keyboard of the Key Bindings screen, English (US), while playing, no modifier:
+     ?figure=default (GnollHack default, Full, with the legend), wasd (WASD with Shift moves far, Compact)
+     or vikeys (Vi-keys movement, Compact). The CSS sizes are those of the FIGURES entries in build_images.py. -->
+<svg id="figure" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+const NAME = new URLSearchParams(location.search).get("figure") || "default";
+const SIZES = { default: [860, 290], wasd: [640, 286], vikeys: [640, 286] };
+const SIZE = SIZES[NAME];
+
+GH.mount(SIZE[0], SIZE[1], () => {
+  const fig = KB.DATA.figures[NAME];
+  const width = SIZE[0] * 2;
+  const kb = KB.keyboard(fig, 0, 0, width);
+  let s = KB.defs() + kb.svg;
+  if (NAME === "default")
+    s += KB.legend(fig.legend, 0, kb.height + 24, width, 2, DECK.COLORS.label).svg;
+  return s;
+});
+</script>
+</body>
+</html>

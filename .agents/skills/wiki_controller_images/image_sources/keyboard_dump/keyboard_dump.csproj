@@ -1,0 +1,48 @@
+<Project Sdk="Microsoft.NET.Sdk">
+
+  <!-- Writes keyboard-data.js for the Key Bindings figures. The key binding code is the game's own,
+       linked from C:\hmp\GnollHack by absolute path in the same way as its unit test project links it.
+       Build output goes outside the repository; the command is in the skill's Rebuilding section. -->
+
+  <PropertyGroup>
+    <OutputType>Exe</OutputType>
+    <TargetFramework>net11.0</TargetFramework>
+    <ImplicitUsings>enable</ImplicitUsings>
+    <Nullable>disable</Nullable>
+    <LangVersion>latest</LangVersion>
+    <InvariantGlobalization>true</InvariantGlobalization>
+    <TreatWarningsAsErrors>false</TreatWarningsAsErrors>
+    <AllowUnsafeBlocks>true</AllowUnsafeBlocks>
+    <NoWarn>$(NoWarn);CS0162;CS0168;CS0219;CS0414;CS0649;CS8632</NoWarn>
+    <DefineConstants>$(DefineConstants);GNH_MAUI</DefineConstants>
+    <GnollHackRoot>C:\hmp\GnollHack</GnollHackRoot>
+    <KeyBindingSources>$(GnollHackRoot)\win\win32\xpl\GnollHackX\GnollHackX\KeyBindings</KeyBindingSources>
+    <CatalogFile>$(GnollHackRoot)\win\win32\xpl\GnollHackTests\GnollHackX.UnitTests\TestData\KeyBindingCatalog.txt</CatalogFile>
+  </PropertyGroup>
+
+  <ItemGroup>
+    <!-- Every key binding file except the SkiaSharp painter, GHKeyboardView.cs, as in the unit test project -->
+    <Compile Include="$(KeyBindingSources)\*.cs" Exclude="$(KeyBindingSources)\GHKeyboardView.cs" LinkBase="KeyBindings" />
+    <!-- What they use from the rest of the game: its enums and the atomic file writer -->
+    <Compile Include="$(GnollHackRoot)\win\win32\xpl\GnollHackX\GnollHackX\GHEnums.cs" Link="Shared\GHEnums.cs" />
+    <Compile Include="$(GnollHackRoot)\win\win32\xpl\GnollHackX\GnollHackX\Performance\GHAtomicFile.cs" Link="Shared\GHAtomicFile.cs" />
+  </ItemGroup>
+
+  <!-- Text widths for the screen's layout calculator, measured as the game measures them: with Skia and its Lato
+       fonts. The version is the one GnollHackM.csproj references. -->
+  <ItemGroup>
+    <PackageReference Include="SkiaSharp" Version="4.159.0" />
+  </ItemGroup>
+
+  <ItemGroup>
+    <AssemblyAttribute Include="System.Reflection.AssemblyMetadataAttribute">
+      <_Parameter1>FontDirectory</_Parameter1>
+      <_Parameter2>$(GnollHackRoot)\win\win32\xpl\GnollHackX\GnollHackX\Assets</_Parameter2>
+    </AssemblyAttribute>
+    <AssemblyAttribute Include="System.Reflection.AssemblyMetadataAttribute">
+      <_Parameter1>CatalogFile</_Parameter1>
+      <_Parameter2>$(CatalogFile)</_Parameter2>
+    </AssemblyAttribute>
+  </ItemGroup>
+
+</Project>

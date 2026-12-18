@@ -1,0 +1,74 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Key anatomy</title>
+<link rel="stylesheet" href="common.css">
+<script src="gh.js"></script>
+<script src="deck.js"></script>
+<script src="keyboard-data.js"></script>
+<script src="keyboard.js"></script>
+</head>
+<body>
+<!-- Left: the x key of the WASD figure enlarged, with its parts labeled. Right: one key in each state the drawn
+     keyboard shows, each with its caption. Every key comes from keyboard-data.js; Pending adds the clock mark to
+     a key, since the data has no running game, and Locked and Selected are drawn hovered and selected. -->
+<svg id="figure" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+GH.mount(860, 180, () => {
+  const D = KB.DATA.figures;
+  const find = (fig, key) => D[fig].keys.find(k => k.key === key);
+  /* One key alone on a piece of chassis, at a unit of 44 DIPs */
+  const single = (k, id) => ({ width: 1, height: 1, wells: [[-0.035, -0.035, 1.035, -0.035, 1.035, 1.035, -0.035, 1.035]],
+    keys: [Object.assign({}, k, { key: id, x: 0, y: 0, w: 1, h: 1 })] });
+  const UNIT = 44, DIP = UNIT + 2 * KB.L.inset;
+  let s = KB.defs();
+
+  /* The enlarged key */
+  const bigScale = 5;
+  const big = single(find("wasd", "KeyX"), "big");
+  const bx = 290, by = 40;
+  const kb = KB.keyboard(big, bx, by, DIP * bigScale, { scale: bigScale });
+  s += kb.svg;
+  const cap = kb.layout.caps[0];
+  const X = v => bx + v * bigScale, Y = v => by + v * bigScale;
+  const L = 260, R = X(cap.right) + 56, SIZE = 26;
+  const callout = (text, labelY, tx, ty, right) => {
+    s += DECK.leader(right ? R : L, labelY, tx, ty);
+    s += DECK.label(text, right ? R + 14 : L - 14, labelY, right ? "start" : "end", DECK.COLORS.label, SIZE);
+  };
+  const cornerMid = Y(cap.cornerBaseline - cap.cornerSize * 0.3);
+  const labelMid = Y(cap.labelBaseline - cap.labelSize * 0.3);
+  const labelLeft = (cap.labelLeft + cap.labelRight) / 2 - KB.measure(cap.label, cap.labelSize) / 2;
+  callout("Category color", Y(cap.top) - 8, X(cap.left + 10), Y((cap.top + cap.bandBottom) / 2));
+  callout("What the key types", cornerMid + 8, X(cap.cornerLeft) - 3, cornerMid);
+  callout("Action", labelMid + 8, X(labelLeft) - 14, labelMid);
+  const markSize = Math.max(6, Math.min(10, kb.unit * 0.2));
+  const markRight = cap.right - Math.max(2, kb.unit * 0.05);
+  const dotR = markSize * 0.3;
+  const dotY = Y(cap.bandBottom + 1.5 + markSize / 2);
+  callout("Changed mark", dotY, X(markRight) + 10, dotY, true);
+  /* The states */
+  const states = [
+    ["Bound", find("default", "KeyQ"), {}],
+    ["Free", find("default", "F1"), {}],
+    ["Modifier", find("default", "AltLeft"), {}],
+    ["Reserved", find("default", "Tab"), {}],
+    ["Locked", find("default", "Digit8"), { hover: true }],
+    ["Changed", find("wasd", "KeyW"), {}],
+    ["Pending", Object.assign({}, find("default", "KeyE"), { flags: ["Pending"] }), {}],
+    ["Selected", find("default", "KeyZ"), { focus: true }]
+  ];
+  const scale = 2, pitch = 108, sx = 830, sy = 112;
+  states.forEach((st, i) => {
+    const id = "s" + i;
+    const fig = single(st[1], id);
+    const x = sx + i * pitch;
+    s += KB.keyboard(fig, x, sy, DIP * scale, { scale: scale, focus: st[2].focus ? id : null, hover: st[2].hover ? id : null }).svg;
+    s += DECK.label(st[0], x + DIP * scale / 2, sy + DIP * scale + 28, "middle", DECK.COLORS.label, 22);
+  });
+  return s;
+});
+</script>
+</body>
+</html>

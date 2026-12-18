@@ -1,0 +1,323 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Key Bindings screen</title>
+<link rel="stylesheet" href="common.css">
+<script src="gh.js"></script>
+<script src="deck.js"></script>
+<script src="keyboard-data.js"></script>
+<script src="keyboard.js"></script>
+</head>
+<body>
+<!-- The Key Bindings screen in a 1440 x 900 window, light theme, as a labeled drawing: the keyboard and the Actions
+     rows are drawn from keyboard-data.js, the other controls as plain shapes with their captions from
+     KeyBindingsPage.xaml and KeyBindingsPage.xaml.cs. The keyboard column's rows (selectors, hint, keyboard,
+     legend, details bar) take the sizes GHKeyBindingsPageLayout computes for that window (KB.DATA.screen). The q key
+     is selected. Numbered markers label the parts; Key Bindings.md lists them in the same order. -->
+<svg id="figure" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+const WIN_W = 1440, WIN_H = 900, CSS_W = 860, CSS_H = 538;
+const S = CSS_W * 2 / WIN_W;
+
+/* Light theme colors (KeyBindingsStyle, GHSegmentedControl, GHFlatButton, GHColors) */
+const COL = {
+  parchment: "#D9BC90",                       /* the parchment under PopupFill's CardFill */
+  card: "rgba(255,250,240,0.55)",             /* CardFill */
+  header: "rgba(90,70,48,0.14)",              /* CardHeaderFill */
+  field: "rgba(255,255,255,0.55)",            /* FieldFill */
+  search: "rgba(90,70,48,0.10)",              /* SearchFill */
+  band: "rgba(0,0,0,0.055)",                  /* BandFill */
+  outline: "#5A4630",                         /* GHSegmentedControl.OutlineColor */
+  fadedOutline: "rgba(90,70,48,0.6)",
+  accent: "#8C6200",                          /* the selected segment */
+  text: "#000000",
+  secondary: "#333333",                       /* GHColors.DarkerGray */
+  disabled: "rgba(0,0,0,0.5)",
+  chipFill: "rgba(255,255,255,0.60)",
+  chipMuted: "rgba(0,0,0,0.25)",
+  divider: "rgba(0,0,0,0.15)"
+};
+
+const FONT = {
+  regular: GH.FONTS.lato, bold: GH.FONTS.latoBold, immortal: GH.FONTS.immortal,
+  diablo: { family: "GHDiablo", asc: 0.8, desc: 0.2, gap: 0, cap: 0.7 },
+  mono: { family: "GHDejaVuMono", asc: 0.76, desc: 0.24, gap: 0, cap: 0.73 }
+};
+
+const P = v => GH.n(v * S);
+const rect = (x, y, w, h, r, fill, stroke, sw) =>
+  `<rect x="${P(x)}" y="${P(y)}" width="${P(w)}" height="${P(h)}" rx="${P(r)}" fill="${fill || "none"}"` +
+  (stroke ? ` stroke="${stroke}" stroke-width="${P(sw || 1)}"` : "") + `/>`;
+/* Text centered on a line at y (its vertical middle), in DIPs */
+const text = (t, x, y, font, size, fill, anchor) => GH.text(t, x * S, (y + font.cap * size / 2) * S, font, size * S, fill, anchor);
+const width = (t, font, size) => GH.measure(t, font, size);
+
+/* A GHFlatButton: 36 high, padding 16, Lato 14 (bold when enabled), an optional glyph 6 before the text */
+function button(label, x, y, enabled, opts) {
+  opts = opts || {};
+  const pad = opts.padding || 16, size = opts.size || 14, h = 36;
+  const font = enabled ? FONT.bold : FONT.regular;
+  const glyph = opts.glyph ? 20 : 0;
+  const w = width(label, font, size) + 2 * pad + glyph + 2;
+  let s = rect(x, y, w, h, 6, enabled ? "rgba(0,0,0,0.0)" : "none", enabled ? COL.outline : COL.fadedOutline, 2);
+  let tx = x + pad + 1;
+  if (opts.glyph) {
+    s += text(opts.glyph, tx, y + h / 2, FONT.mono, 16, enabled ? COL.text : COL.disabled);
+    tx += glyph;
+  }
+  s += text(label, tx, y + h / 2, font, size, enabled ? COL.text : COL.disabled);
+  return { svg: s, w: w };
+}
+
+/* A GHSegmentedControl: 36 high, outline 2, dividers 1, the selected segment filled */
+function segments(items, x, y, selected, pad, size) {
+  const h = 36;
+  const ws = items.map(t => width(t, FONT.bold, size) + 2 * pad);
+  const w = ws.reduce((a, b) => a + b, 0) + (items.length - 1) + 2;
+  let s = "";
+  let sx = x + 1;
+  items.forEach((t, i) => {
+    if (i === selected) {
+      const r = i === 0 || i === items.length - 1 ? 5 : 0;
+      s += `<clipPath id="seg${x}-${i}">${rect(x + 1, y + 1, w - 2, h - 2, 5, "#000")}</clipPath>`;
+      s += `<g clip-path="url(#seg${x}-${i})">${rect(sx, y, ws[i], h, 0, COL.accent)}</g>`;
+    }
+    s += text(t, sx + ws[i] / 2, y + h / 2, i === selected ? FONT.bold : FONT.regular, size, i === selected ? "#FFFFFF" : COL.text, "middle");
+    sx += ws[i];
+    if (i < items.length - 1) {
+      s += `<line x1="${P(sx + 0.5)}" y1="${P(y)}" x2="${P(sx + 0.5)}" y2="${P(y + h)}" stroke="${COL.outline}" stroke-width="${P(1)}"/>`;
+      sx += 1;
+    }
+  });
+  s += rect(x + 1, y + 1, w - 2, h - 2, 6, "none", COL.outline, 2);
+  return { svg: s, w: w };
+}
+
+/* A picker: its caption above a field with the value and a chevron */
+function picker(caption, value, x, y) {
+  const w = width(value, FONT.regular, 14) + 44;
+  let s = text(caption, x, y + 7, FONT.regular, 12, COL.text);
+  s += rect(x, y + 19, w, 36, 6, COL.field, COL.fadedOutline, 1);
+  s += text(value, x + 10, y + 37, FONT.regular, 14, COL.text);
+  const cx = x + w - 16, cy = y + 37;
+  s += `<path d="M${P(cx - 5)} ${P(cy - 2.5)}L${P(cx)} ${P(cy + 2.5)}L${P(cx + 5)} ${P(cy - 2.5)}" fill="none" stroke="${COL.text}" stroke-width="${P(1.75)}" stroke-linecap="round" stroke-linejoin="round"/>`;
+  return { svg: s, w: w };
+}
+
+/* A key chip: Lato 12, 20 high, padding 6, radius 4; a muted chip has a faint outline and no fill */
+function chip(t, x, cy, muted) {
+  const w = width(t, FONT.regular, 12) + 12;
+  return { svg: rect(x, cy - 10, w, 20, 4, muted ? "none" : COL.chipFill, muted ? COL.chipMuted : COL.outline, 1) +
+    text(t, x + w / 2, cy, FONT.regular, 12, muted ? COL.secondary : COL.text, "middle"), w: w };
+}
+
+/* A numbered marker of the figure, in the wiki's colors */
+const markers = [];
+function marker(n, x, y) {
+  markers.push([n, x, y]);
+}
+function drawMarkers() {
+  return markers.map(m => {
+    const [n, x, y] = m;
+    const r = 13 * S / S;
+    return `<circle cx="${P(x)}" cy="${P(y)}" r="${P(13)}" fill="${DECK.COLORS.gold}" stroke="#12100d" stroke-width="${P(2.5)}"/>` +
+      GH.text(String(n), x * S, (y + GH.FONTS.wikiBold.cap * 15 / 2) * S, GH.FONTS.wikiBold, 15 * S, "#12100d", "middle");
+  }).join("");
+}
+
+function build() {
+  const D = KB.DATA;
+  const L = D.screen;
+  const fig = D.figures.default;
+  let s = KB.defs();
+
+  /* The window */
+  s += rect(0.5, 0.5, WIN_W - 1, WIN_H - 1, 10, COL.parchment, "#3B2E24", 1);
+
+  /* Title and the active preset */
+  s += text("Key Bindings", WIN_W / 2, 32, FONT.diablo, 24, COL.text, "middle");
+  s += text(fig.preset, WIN_W / 2, 56, FONT.regular, 13, COL.text, "middle");
+
+  /* Pickers and the command buttons */
+  const top = 74;
+  let x = 16;
+  const pk = picker("Keyboard", D.layout + " (detected)", x, top);
+  s += pk.svg; marker(1, x + pk.w - 14, top + 6); x += pk.w + 12;
+  const ps = picker("Size", "Full", x, top);
+  s += ps.svg; marker(2, x + ps.w - 14, top + 6); x += ps.w + 12;
+  const pm = picker("Movement keys", fig.movementKeys, x, top);
+  s += pm.svg; marker(3, x + pm.w - 14, top + 6);
+  const cmd = [["Presets", true], ["Save...", true], ["Undo", false], ["Redo", false]];
+  const cw = cmd.map(c => width(c[0], c[1] ? FONT.bold : FONT.regular, 14) + 34);
+  x = WIN_W - 16 - cw.reduce((a, b) => a + b, 0) - 8 * (cmd.length - 1);
+  const cy = top + 19;
+  cmd.forEach((c, i) => {
+    const b = button(c[0], x, cy, c[1]);
+    s += b.svg;
+    if (i === 1)
+      marker(4, x - 4, cy - 16);
+    if (i === 3)
+      marker(5, x - 4, cy - 16);
+    x += b.w + 8;
+  });
+
+  /* The content area */
+  const ct = 141, left = 16;
+  const col = L.columnWidth;
+
+  /* Selectors: CONTEXT and MODIFIER with their segmented controls on one row */
+  let y = ct;
+  const contexts = L.shortContext ? ["Playing", "Location", "Direction"] : ["While playing", "Choosing a location", "Choosing a direction"];
+  const capText = (t, cx) => `<text x="${P(cx)}" y="${P(y + 18 + FONT.bold.cap * 6)}" font-family="${FONT.bold.family}" font-size="${P(12)}" letter-spacing="${P(1)}" fill="${COL.text}">${t}</text>`;
+  s += capText("CONTEXT", left);
+  const seg1 = segments(contexts, left + L.captionWidth + 12, y, 0, L.segmentPadding, L.segmentFontSize);
+  s += seg1.svg;
+  marker(6, left + L.captionWidth + 12, y);
+  const mx = left + L.captionWidth + 12 + seg1.w + 24;
+  s += capText("MODIFIER", mx);
+  const seg2 = segments(["None", "Shift", "Ctrl", "Ctrl+Shift", "Alt", "Alt+Shift"], mx + L.captionWidth + 12, y, 0, L.segmentPadding, L.segmentFontSize);
+  s += seg2.svg;
+  marker(7, mx + L.captionWidth + 12, y);
+  y += 36;
+  if (L.hint === "OwnLine") {
+    y += 8;
+    s += text("Hold Shift, Ctrl or Alt to preview a modifier", left, y + 10, FONT.regular, 12, COL.secondary);
+    y += 20;
+  }
+  y += L.rowGap;
+
+  /* The keyboard with the q key selected */
+  const kb = KB.keyboard(fig, left * S, y * S, col * S, { scale: S, focus: "KeyQ" });
+  s += kb.svg;
+  marker(8, left + 2, y + 2);
+  y += L.keyboardHeight + L.rowGap;
+
+  /* The legend */
+  if (L.showLegend) {
+    const lg = KB.legend(fig.legend, left * S, y * S, col * S, S, COL.secondary);
+    s += lg.svg;
+    marker(9, left + lg.width / S + 24, y + 9);
+    y += lg.height / S + L.rowGap;
+  }
+
+  /* The details bar: the key, the action and its details, and the buttons */
+  const bh = L.inspectorHeight;
+  s += rect(left, y, col, bh, 8, COL.card, COL.divider, 1);
+  const midY = y + bh / 2;
+  const sel = fig.selected;
+  const keyChip = chip(sel.keyText, left + 12, midY, false);
+  s += keyChip.svg;
+  const btns = [["Change", true, "\u270E"], ["Add", false, "+"], ["Clear", true, "\u2715"], ["Restore", false, "\u21BA"]];
+  const bws = btns.map(b => width(b[0], b[1] ? FONT.bold : FONT.regular, L.inspectorButtonFontSize) + 2 * L.inspectorButtonPadding + 2 + (L.inspectorGlyphs ? 20 : 0));
+  let bx = left + col - 10 - bws.reduce((a, b) => a + b, 0) - L.inspectorButtonSpacing * (btns.length - 1);
+  const textRight = bx - 16;
+  let tx = left + 12 + keyChip.w + 12;
+  const spans = [[sel.title, FONT.bold, 15, COL.text]];
+  sel.parts.forEach(p => {
+    spans.push(["\u00A0\u00A0\u2022\u00A0\u00A0", FONT.regular, 14, COL.secondary]);
+    spans.push([p[0], FONT.regular, 14, p[1] ? COL.secondary : COL.text]);
+  });
+  for (const sp of spans) {
+    const room = textRight - tx;
+    let t = sp[0];
+    if (width(t, sp[1], sp[2]) > room) {
+      t = GH.ellipsize(t, sp[1], sp[2], room);
+      s += text(t, tx, midY, sp[1], sp[2], sp[3]);
+      break;
+    }
+    s += text(t, tx, midY, sp[1], sp[2], sp[3]);
+    tx += width(t, sp[1], sp[2]);
+  }
+  btns.forEach((b, i) => {
+    const r = button(b[0], bx, midY - 18, b[1], { glyph: L.inspectorGlyphs ? b[2] : null, padding: L.inspectorButtonPadding, size: L.inspectorButtonFontSize });
+    s += r.svg;
+    bx += r.w + L.inspectorButtonSpacing;
+  });
+  marker(10, left + 2, y + 2);
+
+  /* The Actions panel */
+  const px = left + col + L.sidePanelGap, pw = L.sidePanelWidth, ph = L.contentHeight;
+  s += rect(px, ct, pw, ph, 8, COL.card, COL.divider, 1);
+  s += `<clipPath id="panel-head">${rect(px, ct, pw, 40, 8, "#000")}${rect(px, ct + 20, pw, 20, 0, "#000")}</clipPath>`;
+  s += `<g clip-path="url(#panel-head)">${rect(px, ct, pw, 40, 0, COL.header)}</g>`;
+  s += text("Actions", px + 12, ct + 20, FONT.immortal, 18, COL.text);
+  let py = ct + 40 + 12;
+  s += rect(px + 12, py, pw - 24, 36, 6, COL.search, COL.fadedOutline, 1);
+  s += text("Search actions", px + 22, py + 18, FONT.regular, 14, "#808080");
+  const gx = px + pw - 24 - 12, gy = py + 18;
+  s += `<circle cx="${P(gx - 2)}" cy="${P(gy - 2)}" r="${P(6)}" fill="none" stroke="${COL.text}" stroke-width="${P(1.75)}"/>` +
+    `<line x1="${P(gx + 2.5)}" y1="${P(gy + 2.5)}" x2="${P(gx + 7)}" y2="${P(gy + 7)}" stroke="${COL.text}" stroke-width="${P(1.75)}" stroke-linecap="round"/>`;
+  marker(11, px + pw - 14, py + 2);
+  py += 36 + 8;
+  const filt = segments(["All", "Changed", "No key"], px + 12, py, 0, 16, 14);
+  s += filt.svg;
+  marker(12, px + 12 + filt.w + 16, py + 18);
+  py += 36 + 8;
+
+  /* The first rows of the list: the Movement header and its actions */
+  const rowW = pw - 24;
+  let band = false;
+  for (const row of fig.actions) {
+    if (py > ct + ph - 40)
+      break;
+    if (row.header) {
+      const hh = 30;
+      s += text(row.header, px + 12 + 12 + 16, py + hh / 2, FONT.bold, 14, COL.text);
+      s += rect(px + 12 + 12, py + hh / 2 - 6, 12, 12, 2, KB.rgb(KB.CATEGORY[row.header]));
+      py += hh;
+      continue;
+    }
+    /* GHKeyBindingsRowLayout: the chips share the name's line when both fit, else they get a line of their own under
+       it, with fewer chips and "+N" when even that line is too narrow */
+    const inner = rowW - 2 * 12 - 3;
+    const nameW = width(row.title, FONT.regular, 14);
+    const chipW = list => list.map(c => width(c, FONT.regular, 12) + 12).reduce((a, b) => a + b, 0) + 6 * Math.max(0, list.length - 1);
+    const fitChips = room => {
+      for (let n = Math.min(4, row.chips.length); n >= 0; n--) {
+        const shown = row.chips.slice(0, n);
+        const rest = row.chips.length - n;
+        const all = rest > 0 ? shown.concat(["+" + rest]) : shown;
+        if (chipW(all) <= room)
+          return all;
+      }
+      return [];
+    };
+    let items = fitChips(inner - nameW - 12);
+    const oneLine = items.length > 0 && items.length >= Math.min(row.chips.length, 4);
+    if (!oneLine)
+      items = fitChips(inner);
+    const hgt = oneLine ? 6 + 20 + 6 : 6 + 18 + 4 + 20 + 6;
+    if (band)
+      s += rect(px + 12, py, rowW, hgt, 0, COL.band);
+    band = !band;
+    s += rect(px + 12, py + 3, 3, hgt - 6, 1.5, KB.rgb(KB.CATEGORY.Movement));
+    const nameY = oneLine ? py + hgt / 2 : py + 6 + 9;
+    s += text(row.title, px + 12 + 12 + 3, nameY, FONT.regular, 14, COL.text);
+    const chipsY = oneLine ? py + hgt / 2 : py + 6 + 18 + 4 + 10;
+    let cx = px + 12 + rowW - 12 - chipW(items);
+    items.forEach(c => {
+      const muted = c.charAt(0) === "+" && c.length > 1 && /^\+\d+$/.test(c);
+      s += chip(c, cx, chipsY, muted).svg;
+      cx += width(c, FONT.regular, 12) + 12 + 6;
+    });
+    py += hgt;
+  }
+  marker(13, px + pw - 30, ct + 40 + 12 + 36 + 8 + 36 + 8 + 15);
+
+  /* The footer: Reset and Close */
+  const fy = ct + ph + 12;
+  const footer = (label, x, color) => rect(x, fy, 150, 44, 8, "#2E2A26", "#000000", 1) +
+    text(label, x + 75, fy + 22, FONT.diablo, 15, color, "middle");
+  s += footer("Reset", 16, "#FFAAAA");
+  s += footer("Close", WIN_W - 16 - 150, "#FFFFFF");
+  marker(14, 16 + 150, fy + 4);
+  marker(15, WIN_W - 16 - 150, fy + 4);
+
+  return s + drawMarkers();
+}
+
+Promise.all(["16px GHDiablo", "16px GHDejaVuMono"].map(f => document.fonts.load(f))).then(() => GH.mount(CSS_W, CSS_H, build));
+</script>
+</body>
+</html>

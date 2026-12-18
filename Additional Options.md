@@ -118,6 +118,8 @@ BINDINGS=key:command
 
 The command is the extended command name, such as `look` or `drop`, not the key that normally runs it.
 
+The [[Key Bindings]] screen shows these bindings, and a key you change there overrides its `BINDINGS` line.
+
 **Example:**
 
 ```

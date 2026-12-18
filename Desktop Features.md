@@ -4,7 +4,7 @@
 
 ## ⌨️ Keyboard Shortcuts
 
-On desktop, you can play the whole game with [[Keyboard Shortcuts]], as in NetHack.
+On desktop, you can play the whole game with [[Keyboard Shortcuts]], as in NetHack. You can change the keys on the [[Key Bindings]] screen.
 
 ## 🎮 Game Controllers
 

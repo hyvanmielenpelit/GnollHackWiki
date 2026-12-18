@@ -4,6 +4,8 @@
 
 > ℹ️ **Note:** Keyboard shortcuts on this wiki are written in lowercase notation. A single letter (e.g. `e`) represents the normal key. Combination shortcuts are written with a plus sign `+` and lowercase letters (e.g. `Shift+e`, `Alt+e`, `Alt+Shift+e`).
 
+This page lists the default keys. You can change them on the [[Key Bindings]] screen.
+
 ## ⌨️ Commands Bound to Letters
 
 ### ⌨️ Normal Key Commands
@@ -232,6 +234,8 @@ You can activate vi-keys in one of the following ways:
 
 - In [[settings]], **enable** **Default Vi-Keys** and ensure that **number_pad** is not set in [[options]].
 - In [[settings]], keep **Default Vi-Keys** **disabled** and set **number_pad:0** in [[options]].
+
+**Movement keys** on the [[Key Bindings]] screen is the same setting as **Default Vi-Keys**.
 
 When you have vi-keys enabled, you can use the following keys for movement:
 
