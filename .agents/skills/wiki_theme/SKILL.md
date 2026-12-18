@@ -1,6 +1,6 @@
 ---
 name: wiki_theme
-description: "How the GnollHack wiki theme is built and changed: gnollhack-theme.css, its fonts and background art, Primer variable overrides, the dark color mode in layout.mustache, the cookie consent notice and its script, automatic content-hash versioning with {{#asset_url}}, the cache rules, and the visual and contrast checks. Read before changing the wiki's look or anything in .gollum/."
+description: "How the GnollHack wiki theme is built and changed: gnollhack-theme.css, its fonts and background art, Primer variable overrides, the dark color mode in layout.mustache, the cookie consent notice and its script, the full-screen image viewer, automatic content-hash versioning with {{#asset_url}}, the cache rules, and the visual and contrast checks. Read before changing the wiki's look or anything in .gollum/."
 ---
 
 # GnollHack Wiki Theme
@@ -30,6 +30,8 @@ marketing site, GnollHack Account, and Gnoll Overseer. `wiki_editing` section 4 
   button (`#cookieSettings`, after the content); both start `hidden` (section 10).
 - `.gollum/js/gnollhack-consent.js`: the cookie consent script, loaded with `defer` right
   after the theme `<link>`; the only place Google Tag Manager is loaded (section 10).
+- `.gollum/js/gnollhack-image-viewer.js`: the full-screen image viewer, loaded with `defer`
+  right after the search script (section 11).
 
 The code that versions and caches these files is in the GnollHackWikiConfig repository
 (`lib/gnollhack_assets.rb`, `config.rb`).
@@ -152,8 +154,9 @@ is dark only; there is no light mode.
 Every theme rule except the `@font-face` rules, the `:root` tokens, and the code word-wrap
 rule is inside `@media screen`, so printing keeps Gollum's light print stylesheet. Keep new
 rules inside it. The one other exception is the `@media print` rule that hides the cookie
-consent notice and the Cookie Settings button (`.gh-consent`, `.gh-cookie-settings`), so a
-notice left open is not printed.
+consent notice, the Cookie Settings button and the image expand buttons (`.gh-consent`,
+`.gh-cookie-settings`, `.gh-image-expand`), so a notice left open is not printed, and
+neither are the buttons, which no screen rule styles there.
 
 ## 7. Accessibility and Visual Checks
 
@@ -175,15 +178,16 @@ notice left open is not printed.
   backgrounds from the root down over black, and compares the result with the element's
   text color.
 - Pages to check: Home, Download, an item page and a monster page, Skill Comparison
-  (tables), a Development page with code, Scoring (KaTeX), Options (ingress), search,
+  (tables), a Development page with code, Scoring (KaTeX), Options (ingress), Key Bindings
+  (wide images and their expand buttons, section 11), search,
   overview, latest changes, history, and a missing page. Check each at 1280px and 375px
   wide, and at 375px also the phone menu, open. At 375px there is no horizontal page
   scroll; wide tables scroll inside their container.
 - Desktop browser emulation reproduces neither iOS Safari's zoom on focused fields nor iOS
   font fallback; check those on a real iPhone.
 - The `@media (forced-colors: active)` block drops the background art, keeps the menu
-  button's masked icon in `ButtonText` and the heading link icon in `LinkText`; system
-  colors apply.
+  button's and the image expand button's masked icons in `ButtonText` and the heading link
+  icon in `LinkText`, and borders the image viewer; system colors apply.
 
 ## 8. Font Subset and Weights
 
@@ -238,3 +242,54 @@ pages; run the closing check in `wiki_editing` section 18. `.woff2` and `.webp` 
   only. When one of these changes, update the page.
 - To test Accept locally, use a container ID that does not exist (in a scratch clone), so
   no page view reaches the production property.
+
+## 11. Full-Screen Image Viewer
+
+- `gnollhack-image-viewer.js` gives every page image that the text column scales down an
+  expand button in its top-right corner. The button, or a click on the image, opens the
+  image in a modal `<dialog class="gh-lightbox">` that fills the window. Without JavaScript
+  nothing changes.
+- An image qualifies when all of these hold:
+  - it is in the page body (`#wiki-body .main-content > .markdown-body`), not the sidebar,
+    header or footer;
+  - it is not inside a link, which already owns the click;
+  - the author did not size it: no `width` or `height` attribute and no inline `style`
+    width or height (flags, rating badges, the 330px iOS screenshot);
+  - its natural width is more than 1px larger than its rendered width;
+  - the window matches the script's `MIN_VIEWPORT` constant, `(min-width: 1012px)`, the
+    desktop breakpoint. Phones and tablets get no button; their users can pinch-zoom.
+- The script wraps an image in `<span class="gh-image-frame">`, with its button, only when
+  it first qualifies, so small images in text are never touched. Afterwards a resize or a
+  change of `MIN_VIEWPORT` only hides or shows the button. The frame must not move or
+  resize the image: compare `getBoundingClientRect()` of each image with the script
+  blocked and with it.
+- With a mouse (`(hover: hover) and (pointer: fine)`) the button is transparent until the
+  pointer is over the image or the button has keyboard focus, so it does not cover the
+  image's corner while reading. Touch screens show it always. The image's `zoom-in` cursor
+  marks it as clickable either way.
+- The viewer fits the image to the window and never shows it past its natural size. There
+  is no pan or zoom.
+- Close paths: the Close button (`form method="dialog"`), Esc and the mobile back gesture
+  (native close requests of a modal dialog), and a click beside the image. A click on the
+  image inside the viewer does not close it. `closedby="any"` is not used: the dialog fills
+  the window, so there is no backdrop to click.
+- Focus is the browser's: `showModal()` contains it, `autofocus` puts it on Close, and
+  closing returns it to the expand button. Never add a manual focus trap, `role="dialog"`,
+  `aria-modal`, `inert` toggling or an Esc handler, and never set `overflow: hidden` on
+  `html` or `body`: Safari may scroll the page behind a little, which is accepted.
+- The button's name is `View image full screen: <alt>`; the dialog's name is the alt text.
+  Keep alt text on every page image.
+- The selector depends on Gollum's `wiki_content.mustache` structure; after a Gollum
+  upgrade, check that Key Bindings still gets its buttons.
+- Checks after a change:
+  - Key Bindings at 1280px and 1920px: each of its five images has a button, shown on
+    hover and on Tab focus, and the image boxes match the script-blocked page.
+  - Open with the button and with a click on the image; focus lands on Close; Tab stays in
+    the dialog; Close, Esc and a click beside the image close it; focus returns to the
+    button; the page has not scrolled.
+  - A page with author-sized images (the age rating badges, the iOS screenshot) and a
+    linked image: no buttons.
+  - Below 1012px the buttons disappear, and come back when the window widens; at 375px
+    there are none and no horizontal scroll.
+  - Keyboard only, print preview (no buttons), forced colors (button border and icon
+    visible, the dialog bordered).

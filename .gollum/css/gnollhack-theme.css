@@ -1167,6 +1167,132 @@
   .gh-link-button:hover {
     color: var(--gh-gold);
   }
+
+  /* -------------------------------------------------------------------------
+   * Full-screen image viewer
+   * ----------------------------------------------------------------------- */
+
+  /* gnollhack-image-viewer.js wraps a page image the column scales down in a frame
+     that holds its expand button. The frame takes the image's size and place. */
+  .gh-image-frame {
+    position: relative;
+    display: inline-block;
+    max-width: 100%;
+    vertical-align: top;
+  }
+
+  .gh-image-frame > img.gh-image-zoomable {
+    cursor: zoom-in;
+  }
+
+  /* The header color, translucent, so the button reads on light and dark images. */
+  .gh-image-expand {
+    position: absolute;
+    top: 8px;
+    right: 8px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 40px;
+    height: 40px;
+    padding: 0;
+    color: var(--gh-ivory);
+    background-color: rgba(14, 12, 10, 0.78);
+    border: 1px solid var(--gh-border-strong);
+    border-radius: 8px;
+    cursor: pointer;
+  }
+
+  .gh-image-expand[hidden] {
+    display: none;
+  }
+
+  .gh-image-expand::before {
+    content: "";
+    width: 20px;
+    height: 20px;
+    background-color: currentColor;
+    -webkit-mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M3 8V3h5M12 3h5v5M17 12v5h-5M8 17H3v-5' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 20px 20px no-repeat;
+    mask: url("data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 20 20'%3E%3Cpath d='M3 8V3h5M12 3h5v5M17 12v5h-5M8 17H3v-5' fill='none' stroke='%23000' stroke-width='2' stroke-linecap='round' stroke-linejoin='round'/%3E%3C/svg%3E") center / 20px 20px no-repeat;
+  }
+
+  .gh-image-expand:is(:hover, :focus-visible) {
+    color: var(--gh-gold);
+    border-color: var(--gh-gold);
+  }
+
+  /* With a mouse, the button shows while the pointer is over the image or the button
+     has keyboard focus, so it does not cover the image's corner otherwise. Touch
+     screens show it always. */
+  @media (hover: hover) and (pointer: fine) {
+    .gh-image-expand {
+      opacity: 0;
+    }
+
+    .gh-image-frame:hover > .gh-image-expand,
+    .gh-image-expand:focus-visible {
+      opacity: 1;
+    }
+  }
+
+  @media (prefers-reduced-motion: no-preference) {
+    .gh-image-expand {
+      transition: opacity 0.15s ease, border-color 0.15s ease, color 0.15s ease;
+    }
+  }
+
+  /* The viewer fills the window; the image fits inside it, never past its natural
+     size. */
+  dialog.gh-lightbox {
+    inset: 0;
+    width: 100%;
+    height: 100%;
+    max-width: none;
+    max-height: none;
+    margin: 0;
+    padding: 0;
+    color: var(--gh-prose);
+    background-color: rgba(0, 0, 0, 0.92);
+    border: 0;
+  }
+
+  dialog.gh-lightbox[open] {
+    display: grid;
+    grid-template-rows: auto minmax(0, 1fr);
+  }
+
+  dialog.gh-lightbox:modal {
+    overscroll-behavior: contain;
+  }
+
+  dialog.gh-lightbox::backdrop {
+    overflow: hidden;
+    overscroll-behavior: contain;
+    background-color: rgba(0, 0, 0, 0.92);
+  }
+
+  .gh-lightbox-bar {
+    display: flex;
+    justify-content: flex-end;
+    padding: 12px 16px;
+  }
+
+  .gh-lightbox-close {
+    min-height: 44px;
+    padding: 11px 16px;
+    font-size: 15px;
+    font-weight: 800;
+    line-height: 20px;
+  }
+
+  .gh-lightbox-image {
+    place-self: center;
+    width: auto;
+    height: auto;
+    max-width: calc(100% - 32px);
+    max-height: calc(100% - 16px);
+    object-fit: contain;
+  }
 }
 
 /* Desktop: the panel floats above the background art. */
@@ -1302,12 +1428,27 @@ pre, code {
     color: MarkText;
     background-color: Mark;
   }
+
+  .gh-image-expand {
+    border: 1px solid ButtonText;
+  }
+
+  .gh-image-expand::before {
+    forced-color-adjust: none;
+    background-color: ButtonText;
+  }
+
+  dialog.gh-lightbox {
+    background-color: Canvas;
+    border: 1px solid CanvasText;
+  }
 }
 
-/* A consent notice left open is not printed. */
+/* A consent notice left open and the image expand buttons are not printed. */
 @media print {
   .gh-consent,
-  .gh-cookie-settings {
+  .gh-cookie-settings,
+  .gh-image-expand {
     display: none !important;
   }
 }
