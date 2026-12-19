@@ -99,8 +99,8 @@ purged by hand, so an image whose content changes gets a new name instead:
 | `glyph.html` | One button badge, `?name=` from `GH.BUTTONS`; 41 glyphs | `GHGamepadHintRenderer.cs`, `GHGamepadGlyphs.cs` |
 | `steam-deck-front.html` | `steam-deck-front.webp` | |
 | `steam-deck-top-back.html` | `steam-deck-top-back.webp`, with the back grips' defaults | `GHApp.cs`, `DefaultGamepadGripCommand` |
-| `map-controls.html` | `map-controls.webp`, `map-controls-l1-v2.webp`, `map-controls-r1-v2.webp` (`?layer=alone`, `l1`, `r1`) | The "Controls on the Map" table of `Steam Deck Controls.md`; `GHApp.cs`, `DefaultGamepadTriggerCommand` and `DefaultGamepadTriggerSecondaryCommand` |
-| `hint-strip.html` | `hint-strip-v2.webp` | `Pages\Game\GamePage.Gamepad.cs`, `BuildGamepadHints` |
+| `map-controls.html` | `map-controls.webp`, `map-controls-l1-v3.webp`, `map-controls-r1-v2.webp` (`?layer=alone`, `l1`, `r1`) | The "Controls on the Map" table of `Steam Deck Controls.md`; `GHApp.cs`, `DefaultGamepadTriggerCommand` and `DefaultGamepadTriggerSecondaryCommand` |
+| `hint-strip.html` | `hint-strip-v3.webp` | `Pages\Game\GamePage.Gamepad.cs`, `BuildGamepadHints` |
 | `radial-actions.html` | `radial-actions-v2.webp` | `GamePage.Gamepad.cs`, `BuildGamepadActionsRadial`; `GHApp.cs`, `InitializeMoreCommandButtons` (page count) |
 | `radial-toggles.html` | `radial-toggles.webp` | `GamePage.Gamepad.cs`, `BuildGamepadTogglesRadial`; `Pages\Game\GamePage.Radial.cs`, `DrawRadialOrbIcon` |
 | `radial-quick.html` | `radial-quick.webp` | `GamePage.Gamepad.cs`, `BuildGamepadQuickRadial`; `GHApp.cs`, `_defaultGamepadLTSlots`, `_defaultGamepadRTSlots`, `SelectableShortcutButtons` |

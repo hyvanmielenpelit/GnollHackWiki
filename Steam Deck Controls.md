@@ -8,7 +8,7 @@
 
 Button names on this page follow the Steam Deck; see [[Button Names on Other Controllers|#button-names-on-other-controllers]]. A strip of button hints at the bottom of the screen always shows what each button does at the moment, and it changes when you hold L1 or R1.
 
-![The hint strip with no button held, with L1 held, and with R1 held](/uploads/Steam%20Deck%20Controls/hint-strip-v2.webp)
+![The hint strip with no button held, with L1 held, and with R1 held](/uploads/Steam%20Deck%20Controls/hint-strip-v3.webp)
 
 Touching the screen, using the mouse, or pressing a keyboard key returns the game to its usual on-screen buttons until you use the controller again.
 
@@ -68,7 +68,7 @@ L1 and R1 do nothing on their own. They are hold modifiers that change what the 
 
 ![What each control does on the map with no button held](/uploads/Steam%20Deck%20Controls/map-controls.webp)
 
-![What the controls do on the map while L1 is held](/uploads/Steam%20Deck%20Controls/map-controls-l1-v2.webp)
+![What the controls do on the map while L1 is held](/uploads/Steam%20Deck%20Controls/map-controls-l1-v3.webp)
 
 ![What the controls do on the map while R1 is held](/uploads/Steam%20Deck%20Controls/map-controls-r1-v2.webp)
 
@@ -86,7 +86,7 @@ L1 and R1 do nothing on their own. They are hold modifiers that change what the 
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-view.webp" alt="View" height="22" style="vertical-align: middle" /> **View** | Inventory (`i`) | | Equipment (`*`) |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-dpad.webp" alt="D-pad" height="22" style="vertical-align: middle" /> **D-pad** | Walk one step per press, repeating while held; press two directions together to walk diagonally | | Up and Down zoom, Left toggles the minimap, and Right returns to normal zoom |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-lstick.webp" alt="Left stick" height="22" style="vertical-align: middle" /> **Left stick** | Walk in eight directions; with [[Aim and Confirm|#aim-and-confirm]] on, aim, and A moves | | Run in that direction; with Aim and Confirm on, aim, and A runs |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-rstick.webp" alt="Right stick" height="22" style="vertical-align: middle" /> **Right stick** | Pan the map | | |
+| <img src="/uploads/Steam%20Deck%20Controls/glyph-rstick.webp" alt="Right stick" height="22" style="vertical-align: middle" /> **Right stick** | Pan the map | Look at the map with Look Far (`'`); see [[Looking with the Right Stick|#looking-with-the-right-stick]] | |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-l3.webp" alt="L3" height="22" style="vertical-align: middle" /> | Run: your next direction on the left stick or the D-pad runs, as the Run prefix (`Shift+g`) does; L3 again or B cancels | | Center the map on your character |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-r3.webp" alt="R3" height="22" style="vertical-align: middle" /> | Toggles radial menu | | |
 
@@ -121,16 +121,28 @@ L4, L5, R4, and R5 default to Pick-axe, Polearm, Cast Quick, and Zap Quick. You 
 
 With **Aim and Confirm** on in [[Settings]], under Controller, the left stick does not move your character. It aims instead: the square next to your character in that direction is outlined, in red when a hostile monster you can see is there. Press A to move there, and hold A to keep walking. To run, press R1 + A, or press L3 and then A. Releasing the stick ends the aim, and with the stick centered, A does what it usually does. The D-pad and the prompts for choosing a position or a direction work as before.
 
+### 👁️ Looking with the Right Stick
+
+From version 3.60, holding L1 and pushing the right stick firmly starts Look Far (`'`), when the game is waiting for a command. A light push does nothing, and the map does not pan while you hold L1.
+
+- **Moving the cursor:** The cursor starts on your character and moves in the direction you pushed. The right stick moves it the way the left stick does, and a full push jumps eight squares. The D-pad moves it one square per press. The map follows the cursor, even with Auto-Center off or Look Mode on, and the message line describes the square under it.
+- **Ending the look:** A describes the square, View opens its encyclopedia entry, and B cancels. Each of them ends the look, which takes no game time. Pushing the left stick firmly also ends the look, and if you keep pushing it for a moment, your character walks in that direction. A quick flick only ends the look.
+- **Monsters and interesting spots:** Releasing L1 or the right stick does not end the look, so you can let go and press L2 and R2 to jump between monsters, or L1 and R1 to jump between interesting spots. To start another look afterward, press L1 again.
+
+While More Messages or the Status Screen is open, the right stick scrolls it instead, and with both L1 and R1 held, the right stick pans the map. Look Far started in another way, such as from the Commands radial menu or a trigger set to Look Far, works like any other prompt for choosing a position.
+
 ### 📍 Choosing a Position
 
 When the game asks you to choose a position on the map:
 
 | Control | Action |
 | :------ | :----- |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-lstick.webp" alt="Left stick" height="22" style="vertical-align: middle" /> **Left stick** | Move the cursor; a full push jumps eight squares |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-rstick.webp" alt="Right stick" height="22" style="vertical-align: middle" /> **Right stick** | Pan the map |
+| <img src="/uploads/Steam%20Deck%20Controls/glyph-lstick.webp" alt="Left stick" height="22" style="vertical-align: middle" /> **Left stick** | Move the cursor; a full push jumps eight squares. In a look you started with L1 and the right stick, end the look and walk |
+| <img src="/uploads/Steam%20Deck%20Controls/glyph-rstick.webp" alt="Right stick" height="22" style="vertical-align: middle" /> **Right stick** | Pan the map; in a look you started with L1 and the right stick, move the cursor |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-a.webp" alt="A" height="22" style="vertical-align: middle" /> | Select |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> | Cancel |
+| <img src="/uploads/Steam%20Deck%20Controls/glyph-x.webp" alt="X" height="22" style="vertical-align: middle" /> | Next object |
+| <img src="/uploads/Steam%20Deck%20Controls/glyph-view.webp" alt="View" height="22" style="vertical-align: middle" /> **View** | When you are looking at the map, open the square's encyclopedia entry |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-l1.webp" alt="L1" height="22" style="vertical-align: middle" /> <img src="/uploads/Steam%20Deck%20Controls/glyph-r1.webp" alt="R1" height="22" style="vertical-align: middle" /> | Previous and next interesting spot |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-l2.webp" alt="L2" height="22" style="vertical-align: middle" /> <img src="/uploads/Steam%20Deck%20Controls/glyph-r2.webp" alt="R2" height="22" style="vertical-align: middle" /> | Previous and next monster |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-y.webp" alt="Y" height="22" style="vertical-align: middle" /> | Put the cursor on your character |
