@@ -106,7 +106,7 @@ A key binding belongs to the character a key types, not to its place on the keyb
 
 ### When the Key Is Already in Use
 
-A key has one action in each context. Before you assign, the popup tells you what you are replacing, for example "q is Drink now; it will be replaced." If the replaced action is left with no key, a message says so afterward, for example "q was Drink. Drink now has no key." The message has **Undo**, and **Swap** when the action you assigned already had a key: Swap makes the two keys trade actions instead, so the key you changed gets the new action, and the new action's other key gets the old one.
+A key has one action in each context. Before you assign, the popup tells you what you are replacing, for example "q is Drink now; it will be replaced." If the replaced action is left with no key, and it has a key by default, a message says so afterward, for example "q was Drink. Drink now has no key." The message has **Undo**, and **Swap** when the action you assigned already had a key: Swap makes the two keys trade actions instead, so the key you changed gets the new action, and the new action's other key gets the old one.
 
 Some special keys, such as the keys that repeat a command or start a count, are never left without a key: when you take their key, they move to a free key, and the message says where.
 
@@ -163,7 +163,7 @@ There is no button for saving key bindings: they are saved when you close the sc
 If you changed your keys and they differ from the preset in use, or no preset is in use, closing the screen opens **Unsaved Changes**:
 
 - **Close** keeps the new keys in use.
-- **Keep Editing** returns to the screen.
+- **Go Back** returns to the screen.
 - **Save...** saves the keys as a preset.
 - **Discard** puts back the keys you had when you opened the screen and closes it.
 
@@ -210,4 +210,4 @@ The `BINDINGS` lines of your [[options]] file are shown on the screen, and the d
 
 ## 📅 Validity
 
-As of version 3.60.
+As of the development code on `master`, December 19, 2026.
