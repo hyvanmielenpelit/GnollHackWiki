@@ -145,7 +145,7 @@ A fork of vanilla NetHack 5.0 ✅ that keeps the rules and saves unchanged and a
 
 A desktop client that connects to the NAO and Hardfought public servers and draws the game with tiles instead of text. It comes with tile sets only for vanilla NetHack 5.0 ✅ and 3.6.7 🕰️, so NetHack 3.4.3 and the variants on those servers are shown as text. Tiles need `OPTIONS=vt_tiledata` and `OPTIONS=windowtype:tty` in the options file on the server.
 
-- [GitHub](https://github.com/statico/nethack-tiles-client/releases): Windows ⭕, macOS (Apple silicon and Intel) 🔒, Linux
+- [GitHub](https://github.com/statico/nethack-tiles-client/releases): Windows ⭕, macOS (Apple silicon and Intel) 🛡️, Linux
 
 ## NetHackDS
 

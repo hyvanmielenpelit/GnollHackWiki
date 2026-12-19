@@ -13,7 +13,7 @@ The port lists below are ordered as follows:
 5. Projects marked ⌨️, which use an on-screen keypad or keyboard on a phone or tablet.
 6. Projects marked ⚠️, whose saved games can be lost.
 
-In the lists for iPhone or iPad, Android, Mac, and Windows, the projects within each group are ordered by signing: those marked 🔒 first, then those marked ❓, then those marked ⭕.
+In the lists for iPhone or iPad, Android, Mac, and Windows, the projects within each group are ordered by signing: those marked 🛡️ first, then those marked ❓, then those marked ⭕.
 
 ### Signs
 
@@ -29,7 +29,7 @@ In each list, a dash (—) separates a project's name, and any note in parenthes
 | 🖥️ | A browser version that needs a desktop computer (no touch support). |
 | 🎵 | Has both sound effects and music. |
 | 🎨 | Its graphics were made for it; see [[/Graphical NetHack Ports/Artwork and Credits]]. |
-| 🔒 | A download that passes the device's publisher check: Smart App Control on Windows, Gatekeeper on a Mac, Google's developer verification on Android, and the App Store on an iPhone or iPad; see [[Icons Used in This List|/Graphical NetHack Ports and Variants#icons-used-in-this-list]]. |
+| 🛡️ | A download that passes the device's publisher check: Smart App Control on Windows, Gatekeeper on a Mac, Google's developer verification on Android, and the App Store on an iPhone or iPad; see [[Icons Used in This List|/Graphical NetHack Ports and Variants#icons-used-in-this-list]]. |
 | ⭕ | A download that does not pass it, so the device blocks it or asks you to allow it. |
 | ❓ | A download whose signature has not been confirmed. |
 | 📱 | Runs on a Mac only as an iPad app. |
@@ -43,48 +43,48 @@ A project carries the same signs in every list it appears in, with these excepti
 | :-: | :-- |
 | 📱 | Shown only in the Mac list. |
 | ⌨️ | Shown only in the lists for phones, tablets, and mobile web browsers. |
-| 🔒 ❓ ⭕ | Shown only in the iPhone or iPad, Android, Mac, and Windows PC lists, for that device's download. |
+| 🛡️ ❓ ⭕ | Shown only in the iPhone or iPad, Android, Mac, and Windows PC lists, for that device's download. |
 | ✅ 🕰️ | In the lists for one version of vanilla NetHack, a project that plays several versions shows only the sign for that version. |
 | ☁️ | In the offline list, a browser version marked ☁️ elsewhere is marked ⚠️ instead, because its server cannot keep games played offline. |
 
-Projects are ordered by 📱, ⌨️, 🔒, ❓, and ⭕ only in the lists that show them.
+Projects are ordered by 📱, ⌨️, 🛡️, ❓, and ⭕ only in the lists that show them.
 
 ## 🔌 By Device
 
 **iPhone or iPad**
 
-1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] — ⭐ ⚡ 🎵 🎨 🔒
-2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] — ⚡ 🕰️ 🔒 ⌨️
+1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] — ⭐ ⚡ 🎵 🎨 🛡️
+2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] — ⚡ 🕰️ 🛡️ ⌨️
 
 **Android phone or tablet**
 
-1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] — ⭐ ⚡ 🎵 🎨 🔒
+1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] — ⭐ ⚡ 🎵 🎨 🛡️
 2. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] — ⭐ ✅ 🕰️ ⭕
 3. [[Amphitere|/Graphical NetHack Ports/Install on Your Device#amphitere]] — ✅ 🕰️ ⭕
 4. [[Pixel Nethack|/Graphical NetHack Ports/Install on Your Device#pixel-nethack]] — ✅ 🎨 ⭕
-5. [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] — ⚡ ✅ 🎵 🔒 ⌨️
+5. [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] — ⚡ ✅ 🎵 🛡️ ⌨️
 6. [[ANetHack|/Graphical NetHack Ports/Install on Your Device#anethack]] — ✅ ⭕ ⌨️
 7. [[Mazes of Menace|/Graphical NetHack Ports/Install on Your Device#mazes-of-menace]] — ✅ ⭕ ⌨️
-8. [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]] — ⚡ 🕰️ 🔒 ⌨️ ⚠️
+8. [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]] — ⚡ 🕰️ 🛡️ ⌨️ ⚠️
 9. [[EvilHack for Android|/Graphical NetHack Ports/Install on Your Device#evilhack-for-android]] — ⭕ ⌨️ ⚠️
 10. [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]] — ✅ ⭕ ⌨️ ⚠️
 
 **Mac**
 
-1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] — ⭐ ⚡ 🎵 🎨 🔒
+1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] — ⭐ ⚡ 🎵 🎨 🛡️
 2. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] (also Intel Macs) — ⭐ ✅ 🕰️ ⭕
-3. [[NetHack Tiles Client|/Graphical NetHack Ports/Install on Your Device#nethack-tiles-client]] (also Intel Macs) — ✅ 🕰️ 🔒
+3. [[NetHack Tiles Client|/Graphical NetHack Ports/Install on Your Device#nethack-tiles-client]] (also Intel Macs) — ✅ 🕰️ 🛡️
 4. [[Atlas for NetHack|/Graphical NetHack Ports/Install on Your Device#atlas-for-nethack]] (also Intel Macs) — ✅ ⭕
 5. [[BlissHack|/Graphical NetHack Ports/Install on Your Device#blisshack]] — ✅ ⭕
 6. [[NetHack Cocoa|/Graphical NetHack Ports/Install on Your Device#nethack-cocoa]] (also Intel Macs) — ✅ 🎨 ⭕
 7. [[Pixel Nethack|/Graphical NetHack Ports/Install on Your Device#pixel-nethack]] (also Intel Macs) — ✅ 🎨 ⭕
-8. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] — ⚡ 🕰️ 🔒 📱
+8. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] — ⚡ 🕰️ 🛡️ 📱
 
 All of these run on Macs with Apple silicon. Only the projects noted as "also Intel Macs" have a build for Intel Macs.
 
 **Windows PC**
 
-1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] — ⭐ ⚡ 🎵 🎨 🔒
+1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] — ⭐ ⚡ 🎵 🎨 🛡️
 2. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] — ⭐ ✅ 🕰️ ⭕
 3. [[EvilHack|/Graphical NetHack Ports/Install on Your Device#evilhack]] — ⭕
 4. [[NerfHack|/Graphical NetHack Ports/Install on Your Device#nerfhack]] — ⭕

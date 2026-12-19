@@ -1,6 +1,6 @@
 ---
 name: wiki_graphical_ports
-description: "Required before editing Graphical NetHack Ports and Variants.md, any page under Graphical NetHack Ports/, or their scan instructions, Development/AI/Graphical NetHack Ports Scan.md. Covers the seven pages of the list (the hub and its six subpages) and their sections, the link forms between the pages, every icon and where it may appear, the entry first-line format, the At a Glance tables, the art classes that say where a project's graphics come from, the code signing marks (🔒, ⭕, ❓) on downloads and where they go, the Artwork and Credits page with its tile set table and reader notes, the Which One to Pick lists (membership, group order, which icons each list shows, the device-only icons, the version lists, the web browser lists), servers and clients that host several games and the rule that only games shown with tiles count, keeping the pages' own sign explanations and the scan page in step, and check_ports_page.py, which verifies the seven pages against their own entries."
+description: "Required before editing Graphical NetHack Ports and Variants.md, any page under Graphical NetHack Ports/, or their scan instructions, Development/AI/Graphical NetHack Ports Scan.md. Covers the seven pages of the list (the hub and its six subpages) and their sections, the link forms between the pages, every icon and where it may appear, the entry first-line format, the At a Glance tables, the art classes that say where a project's graphics come from, the code signing marks (🛡️, ⭕, ❓) on downloads and where they go, the Artwork and Credits page with its tile set table and reader notes, the Which One to Pick lists (membership, group order, which icons each list shows, the device-only icons, the version lists, the web browser lists), servers and clients that host several games and the rule that only games shown with tiles count, keeping the pages' own sign explanations and the scan page in step, and check_ports_page.py, which verifies the seven pages against their own entries."
 ---
 
 # Graphical NetHack Ports and Variants
@@ -301,12 +301,12 @@ listed here.
 | 🖥️ | Browser version with no touch controls | Browser entry first line marks, Runs On after the platform, every list item that links to that browser entry. |
 | ☁️ | Browser saves can be lost, but a mode or setting keeps games on its server; replaces ⚠️ | Browser entry first line marks, Runs On after the platform, every list item that links to that entry, except in the offline list, where it becomes ⚠️. |
 | ⚠️ | Saved games can be lost | Entry first line marks, Runs On after the platform, every list item that links to that entry. |
-| 🔒 | Signed: passes the platform's publisher check | Link lines after a signable platform, Runs On after the platform (first mark), items of the iPhone or iPad, Android, Mac, and Windows PC lists only. See [Code Signing](#code-signing). |
-| ❓ | Signature not confirmed | Same places as 🔒. Never for iPhone or iPad. |
-| ⭕ | Not signed | Same places as 🔒. Never for iPhone or iPad. |
+| 🛡️ | Signed: passes the platform's publisher check | Link lines after a signable platform, Runs On after the platform (first mark), items of the iPhone or iPad, Android, Mac, and Windows PC lists only. See [Code Signing](#code-signing). |
+| ❓ | Signature not confirmed | Same places as 🛡️. Never for iPhone or iPad. |
+| ⭕ | Not signed | Same places as 🛡️. Never for iPhone or iPad. |
 
-- 🕰️, ⌨️, 🖥️, ☁️, ⚠️, and ⚖️ are always written with the emoji variation selector, U+FE0F, as
-  they appear on the pages. Copy them from a page; the checker flags a bare one.
+- 🕰️, ⌨️, 🖥️, ☁️, ⚠️, ⚖️, and 🛡️ are always written with the emoji variation selector, U+FE0F,
+  as they appear on the pages. Copy them from a page; the checker flags a bare one.
 - The definitions readers see are in the Icons Used in This List tables on the hub and in
   the Signs table on Which One to Pick. When the meaning of an icon changes, change both.
 - The Unmaintained and Not Listed table and running text outside the entries' descriptions
@@ -325,7 +325,7 @@ listed here.
 
 An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII mode. ... 📦 is for the NetHack Modern tile set and ⚖️ for Nevanda, two of its tile sets; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
 
-- [App Store](https://apps.apple.com/app/inethack2/id962114968): iPhone 🔒, iPad 🔒, macOS (as the iPhone and iPad app) 🔒
+- [App Store](https://apps.apple.com/app/inethack2/id962114968): iPhone 🛡️, iPad 🛡️, macOS (as the iPhone and iPad app) 🛡️
 ```
 
 - **Name.** The heading is a `##` heading that holds the project's name and no icon. Forks
@@ -382,10 +382,10 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
   - `Desktop web browsers, tablets held sideways` means tablets but not phones.
   - `Desktop web browsers` means it needs a keyboard or mouse; such an entry is marked 🖥️.
   - **Signing marks.** On an installable entry, every signable platform (see
-    [Code Signing](#code-signing)) is followed by exactly one mark, 🔒, ❓, or ⭕, after the
-    whole platform name, such as `- [Steam](...): Windows 🔒, macOS 🔒, Linux, Steam Deck` or
-    `- [GitHub](...): Windows ⭕, macOS (Apple silicon and Intel) 🔒, Linux`. iPhone and iPad
-    are always 🔒. No other platform gets a mark, and a browser entry gets none. Each link line
+    [Code Signing](#code-signing)) is followed by exactly one mark, 🛡️, ❓, or ⭕, after the
+    whole platform name, such as `- [Steam](...): Windows 🛡️, macOS 🛡️, Linux, Steam Deck` or
+    `- [GitHub](...): Windows ⭕, macOS (Apple silicon and Intel) 🛡️, Linux`. iPhone and iPad
+    are always 🛡️. No other platform gets a mark, and a browser entry gets none. Each link line
     is marked on its own evidence, because signing differs between a project's downloads.
 - **No source code references, no invented facts.** Every statement comes from the project's
   own pages; see `wiki_editing`.
@@ -431,10 +431,10 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
   order. The column is centered (`:-:`).
 - **Runs On.** The platforms of all the project's entries. Each platform whose version is
   marked gets its marks after it: the signing mark first, then 📱, ⌨️ or 🖥️, then ☁️ or ⚠️ last,
-  such as `Android 🔒 ⌨️ ⚠️` and `macOS 🔒 📱`. 📱 follows
+  such as `Android 🛡️ ⌨️ ⚠️` and `macOS 🛡️ 📱`. 📱 follows
   `macOS` only when the project has no native Mac app. Each signable platform carries the
-  **best** signing mark among the project's link lines for that platform, in the order 🔒, then
-  ❓, then ⭕: GnollHack's Windows is 🔒 because of Steam, although its GitHub MSIX is ⭕. No
+  **best** signing mark among the project's link lines for that platform, in the order 🛡️, then
+  ❓, then ⭕: GnollHack's Windows is 🛡️ because of Steam, although its GitHub MSIX is ⭕. No
   other platform carries one. `macOS` is written
   `macOS (Apple silicon and Intel)` when any of the project's entries names it, and never with
   the parenthesis `(as the iPhone and iPad app)`.
@@ -589,7 +589,7 @@ whether it passes that check, with one of three marks after each signable platfo
 
 | Mark | Name | Windows | macOS | Android | iPhone, iPad |
 | :-: | :-- | :-- | :-- | :-- | :-- |
-| 🔒 | Signed | Every program file (`.exe`, `.dll`, `.msi`, `.ps1`) has a valid signature from a certificate Windows trusts, so Smart App Control lets it run. A Microsoft Store download always counts; a package signed with a certificate that the player must install first does not. | Signed with an Apple Developer ID and notarized, or from the App Store, so Gatekeeper opens it. | On Google Play from the project's developer, or registered by a Google-verified developer for its package name and signing key, so it installs without the advanced flow. | Always: every app comes from the App Store. |
+| 🛡️ | Signed | Every program file (`.exe`, `.dll`, `.msi`, `.ps1`) has a valid signature from a certificate Windows trusts, so Smart App Control lets it run. A Microsoft Store download always counts; a package signed with a certificate that the player must install first does not. | Signed with an Apple Developer ID and notarized, or from the App Store, so Gatekeeper opens it. | On Google Play from the project's developer, or registered by a Google-verified developer for its package name and signing key, so it installs without the advanced flow. | Always: every app comes from the App Store. |
 | ⭕ | Not signed | Smart App Control, when it is on, blocks it, and it cannot be allowed for one program. | Gatekeeper blocks it until the player chooses Open Anyway in System Settings → Privacy & Security. | Not registered: once developer verification covers apps installed from outside stores, it installs only through the advanced flow or with ADB. | Never. |
 | ❓ | Not confirmed | No evidence either way yet. | Same. | Same. | Never. |
 
@@ -597,7 +597,7 @@ whether it passes that check, with one of three marks after each signable platfo
   a platform name, so `Windows (x64 and ARM64)`, `macOS (Apple silicon and Intel)`, and
   `macOS (as the iPhone and iPad app)` count. Linux, Steam Deck, Nintendo DS, Nintendo 3DS,
   MS-DOS, Meta Quest, and the web browser platforms never get a mark.
-- **Evidence for 🔒**: a store listing (App Store, Google Play, Microsoft Store), on any
+- **Evidence for 🛡️**: a store listing (App Store, Google Play, Microsoft Store), on any
   platform. On Windows, `Get-AuthenticodeSignature` returning `Valid` on every program file
   of the download, run by a person. On macOS, the project's own statement that the build is
   notarized, backed by its release workflow, or `spctl -a -vvv` reporting
@@ -610,7 +610,7 @@ whether it passes that check, with one of three marks after each signable platfo
   binary check returning `NotSigned` on any program file; for Android, the Status API
   answering `NOT_REGISTERED` or `REGISTERED_WITH_ANOTHER_CERTIFICATE_FINGERPRINT`.
 - **Everything else is ❓.** A project's silence is not evidence: it is ❓, never ⭕.
-- **Wording.** Neutral, as for the art classes. The 🔒 row of the Runs On icon table on the
+- **Wording.** Neutral, as for the art classes. The 🛡️ row of the Runs On icon table on the
   hub says that signing costs the developer money every year, so ⭕ reads as a fact about
   the download and not as a verdict on the project.
 - **Where to look, and what not to do**: the scan page's Code Signing section. An agent
@@ -681,13 +681,13 @@ In a list that does not show 📱 or ⌨️, an item is placed as if it did not 
 
 **Signing order, in the iPhone or iPad, Android phone or tablet, Mac, and Windows PC lists
 only.** Within each group above, items are sorted by their signing mark for that list's
-platform, 🔒, then ❓, then ⭕, and alphabetically within each mark. A project never leaves its
+platform, 🛡️, then ❓, then ⭕, and alphabetically within each mark. A project never leaves its
 group because of its mark: a ⭐ project marked ⭕ stays with the ⭐ items, ahead of an
-experiment marked 🔒. No other list sorts by signing.
+experiment marked 🛡️. No other list sorts by signing.
 
-Example, the Android list: GnollHack (⭐, 🔒) and NetHack 3D (⭐, ⭕), Amphitere and Pixel
-Nethack (Experiments, ⭕), DartHack (⌨️, 🔒), ANetHack and Mazes of Menace (⌨️, ⭕), NetHack
-Android (skwidge) (⌨️ and ⚠️, so with the ⚠️ items, 🔒), EvilHack for Android and NetHack
+Example, the Android list: GnollHack (⭐, 🛡️) and NetHack 3D (⭐, ⭕), Amphitere and Pixel
+Nethack (Experiments, ⭕), DartHack (⌨️, 🛡️), ANetHack and Mazes of Menace (⌨️, ⭕), NetHack
+Android (skwidge) (⌨️ and ⚠️, so with the ⚠️ items, 🛡️), EvilHack for Android and NetHack
 Android (JodiJodington) (⌨️ and ⚠️, ⭕).
 
 ### Icons on an Item
@@ -695,7 +695,7 @@ Android (JodiJodington) (⌨️ and ⚠️, ⭕).
 An item is `N. [[Name|Page#anchor]]`, where the page is the one that holds the entry (see
 [Links Between the Pages](#links-between-the-pages)), then an optional note in parentheses,
 then ` — ` (an em dash, U+2014, with one space on each side), then its icons in this order,
-separated by single spaces: ⭐ ⚡ ✅ 🕰️ 🌍 🖥️ 🎵 🎨 🔒/❓/⭕ 📱 ⌨️ ☁️ ⚠️. An item that carries
+separated by single spaces: ⭐ ⚡ ✅ 🕰️ 🌍 🖥️ 🎵 🎨 🛡️/❓/⭕ 📱 ⌨️ ☁️ ⚠️. An item that carries
 no icon, such as EvilHack in the variant list, ends after its name or its note, with no
 dash. Which of them it carries:
 
@@ -724,11 +724,11 @@ dash. Which of them it carries:
 Mark an item only for the version it links to. Examples from Which One to Pick, each with its list:
 
 - iPhone or iPad:
-  `2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] — ⚡ 🕰️ 🔒 ⌨️`
+  `2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] — ⚡ 🕰️ 🛡️ ⌨️`
 - Mac:
-  `8. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] — ⚡ 🕰️ 🔒 📱`
+  `8. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] — ⚡ 🕰️ 🛡️ 📱`
 - Android phone or tablet:
-  `5. [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] — ⚡ ✅ 🎵 🔒 ⌨️`
+  `5. [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] — ⚡ ✅ 🎵 🛡️ ⌨️`
 - An older version of vanilla NetHack:
   `2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] (NetHack 3.6.7) — ⚡ 🕰️`
 - Desktop web browser:
@@ -756,8 +756,8 @@ parts:
 - Under `### Signs`, the sentence that says a dash separates a project's name, and any note
   in parentheses, from its signs.
 - The Signs table, `| Sign | Meaning |`: one row for each sign a list item can carry, in the
-  order ⭐ ⚡ ✅ 🕰️ 🌍 🖥️ 🎵 🎨 🔒 ⭕ ❓ 📱 ⌨️ ☁️ ⚠️. The 🎨 row links the Artwork and Credits
-  page, and the 🔒 row links the icon tables on the hub.
+  order ⭐ ⚡ ✅ 🕰️ 🌍 🖥️ 🎵 🎨 🛡️ ⭕ ❓ 📱 ⌨️ ☁️ ⚠️. The 🎨 row links the Artwork and Credits
+  page, and the 🛡️ row links the icon tables on the hub.
 - The exceptions table, `| Signs | Exception |`, under the sentence "A project carries the
   same signs in every list it appears in, with these exceptions:". It says which signs
   appear only in some lists, that the version lists show only their own version's sign, and
@@ -824,7 +824,7 @@ directory given as its one argument. It prints one line per problem, as
 and list items; it exits 1 when there is any problem. It checks:
 
 - Each page: that the file exists, no BOM, CRLF only, a final CRLF, U+FE0F after 🕰️, ⌨️,
-  🖥️, ☁️, ⚠️, and ⚖️, the `H1` title on the first line of each subpage and none on the hub,
+  🖥️, ☁️, ⚠️, ⚖️, and 🛡️, the `H1` title on the first line of each subpage and none on the hub,
   and the Last web scan line, which must be the same on all seven pages.
 - That each section it reads is on its page: At a Glance on the hub, the tile set heading
   on Artwork and Credits, and no list item outside Which One to Pick.
@@ -842,7 +842,7 @@ and list items; it exits 1 when there is any problem. It checks:
   Runs On cell.
 - The signing marks: exactly one after each signable platform of an installable entry's link
   lines, directly after the platform name; none after another platform, on a browser entry, or
-  on an entry's first line; only 🔒 after iPhone or iPad; in each Runs On cell, the best mark of
+  on an entry's first line; only 🛡️ after iPhone or iPad; in each Runs On cell, the best mark of
   the project's link lines after each signable platform, before every other mark; no ❓ in an Art
   cell and no ❔ in a Runs On cell.
 - Alphabetical order of the entries on each entry page and of the rows of each At a Glance

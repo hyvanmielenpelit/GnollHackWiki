@@ -39,7 +39,7 @@ In the platform lists and the [[At a Glance|#at-a-glance]] tables, Mac and brows
 
 - **Mac:** Plain macOS means Macs with Apple silicon only. A version that also has a native build for Intel Macs is listed as macOS (Apple silicon and Intel); every other Mac version runs on Apple silicon only. The 📱 icon marks a project that has no native Mac app and runs on a Mac only as its iPhone and iPad app from the App Store.
 - **Web browsers:** A version listed for desktop web browsers is played with a keyboard or mouse and has no touch controls. A version listed for desktop and mobile web browsers can also be played by touch on a phone or tablet.
-- **Code signing:** Windows ([Smart App Control](https://support.microsoft.com/en-us/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions)), macOS ([Gatekeeper](https://support.apple.com/en-us/102445)), and Android ([developer verification](https://developer.android.com/developer-verification)) check who published a program. The 🔒, ⭕, and ❓ marks after a platform show whether a download passes that check. iPhone and iPad apps always do, and Linux and the Steam Deck have no such check.
+- **Code signing:** Windows ([Smart App Control](https://support.microsoft.com/en-us/windows/security/threat-malware-protection/smart-app-control-frequently-asked-questions)), macOS ([Gatekeeper](https://support.apple.com/en-us/102445)), and Android ([developer verification](https://developer.android.com/developer-verification)) check who published a program. The 🛡️, ⭕, and ❓ marks after a platform show whether a download passes that check. iPhone and iPad apps always do, and Linux and the Steam Deck have no such check.
 
 ## 🔣 Icons Used in This List
 
@@ -100,7 +100,7 @@ The first icon is the look the game starts with, and further icons are for other
 
 | Icon | Meaning |
 | :-: | :-- |
-| 🔒 | **Signed**: The download passes the platform's publisher check. On Windows, every program file has a valid signature from a certificate that Windows trusts, so Smart App Control lets it run; a Microsoft Store download always counts, and a package signed with a certificate that you must install first does not. On a Mac, it is signed with an Apple Developer ID and notarized, or comes from the App Store, so Gatekeeper opens it. On Android, it is on Google Play from the project's developer, or registered by a Google-verified developer for its package name and signing key, so it installs without the advanced flow. iPhone and iPad apps always have it, because they come from the App Store. Signing costs the developer money every year, and many free projects are not signed. |
+| 🛡️ | **Signed**: The download passes the platform's publisher check. On Windows, every program file has a valid signature from a certificate that Windows trusts, so Smart App Control lets it run; a Microsoft Store download always counts, and a package signed with a certificate that you must install first does not. On a Mac, it is signed with an Apple Developer ID and notarized, or comes from the App Store, so Gatekeeper opens it. On Android, it is on Google Play from the project's developer, or registered by a Google-verified developer for its package name and signing key, so it installs without the advanced flow. iPhone and iPad apps always have it, because they come from the App Store. Signing costs the developer money every year, and many free projects are not signed. |
 | ❓ | **Not confirmed**: No evidence yet of whether the download is signed. Never used for iPhone or iPad. |
 | ⭕ | **Not signed**: The download does not pass the platform's publisher check. On Windows, Smart App Control, when it is on, blocks it, and it cannot be allowed for one program. On a Mac, Gatekeeper blocks it until you choose Open Anyway in System Settings → Privacy & Security. On Android, it is not registered, so once developer verification covers apps installed from outside stores, it installs only through Android's advanced flow (developer options, a restart, and a one-day wait) or with ADB from a computer. Never used for iPhone or iPad. |
 | 📱 | Runs on a Mac with Apple silicon only as the iPhone and iPad app, not as a native Mac app. |
@@ -118,9 +118,9 @@ The first table lists the projects that have had public builds for at least nine
 | Port or Variant | Game | Get It | Status | Audio | Art | Price | Runs On |
 | :-- | :-- | :-: | :-: | :-: | :-: | :-- | :-- |
 | [[EvilHack|/Graphical NetHack Ports/Install on Your Device#evilhack]] | Variant | 💾 | 🟢 | 🔇 | 🧩 | Free | Windows ⭕ |
-| [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] ⭐ ⚡ | Variant | 🏪 💾 | 🟢 | 🎵 | 🎨 | Free | Windows 🔒, macOS 🔒, Linux, Steam Deck, Android 🔒, iPhone 🔒, iPad 🔒 |
+| [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] ⭐ ⚡ | Variant | 🏪 💾 | 🟢 | 🎵 | 🎨 | Free | Windows 🛡️, macOS 🛡️, Linux, Steam Deck, Android 🛡️, iPhone 🛡️, iPad 🛡️ |
 | [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]] | Vanilla 5.0 ✅, variants | 🌍 | 🟢 | 🔇 | 🧩 | Free | Desktop web browsers 🖥️ |
-| [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] ⚡ | Vanilla 3.6.7 🕰️ | 🏪 | 🟡 | 🔇 | 🧩 📦 ⚖️ | Free | iPhone 🔒 ⌨️, iPad 🔒 ⌨️, macOS 🔒 📱 |
+| [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] ⚡ | Vanilla 3.6.7 🕰️ | 🏪 | 🟡 | 🔇 | 🧩 📦 ⚖️ | Free | iPhone 🛡️ ⌨️, iPad 🛡️ ⌨️, macOS 🛡️ 📱 |
 | [[NAO web terminal|/Graphical NetHack Ports/Play in a Web Browser#nao-web-terminal]] | Vanilla 5.0 ✅ | 🌍 | 🟢 | 🔇 | 🧩 📦 | Free | Desktop web browsers 🖥️ |
 | [[Nehww|/Graphical NetHack Ports/Play in a Web Browser#nehww]] | Vanilla 5.0 ✅ | 🌍 | 🟢 | 🔇 | 🧩 | Free | Desktop and mobile web browsers ⌨️ ⚠️ |
 | [[NerfHack|/Graphical NetHack Ports/Install on Your Device#nerfhack]] | Variant | 💾 | 🟢 | 🔇 | 🧩 | Free | Windows ⭕ |
@@ -139,7 +139,7 @@ The first table lists the projects that have had public builds for at least nine
 | [[ANetHack|/Graphical NetHack Ports/Install on Your Device#anethack]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🔇 | 🧩 ⚖️ | Free | Android ⭕ ⌨️ |
 | [[Atlas for NetHack|/Graphical NetHack Ports/Install on Your Device#atlas-for-nethack]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🔇 | 🤖 🧩 | Free | macOS (Apple silicon and Intel) ⭕ |
 | [[BlissHack|/Graphical NetHack Ports/Install on Your Device#blisshack]] | Vanilla 5.0 ✅ | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#blisshack-web-version]] | 🧪 | 🔇 | 🧩 | Free | Windows ⭕, macOS ⭕, desktop and mobile web browsers ⚠️ |
-| [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] ⚡ | Vanilla 5.0 ✅ | 🏪 | 🧪 | 🎵 | 🧩 ⚖️ | Free, with ads | Android 🔒 ⌨️ |
+| [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] ⚡ | Vanilla 5.0 ✅ | 🏪 | 🧪 | 🎵 | 🧩 ⚖️ | Free, with ads | Android 🛡️ ⌨️ |
 | [[EvilHack for Android|/Graphical NetHack Ports/Install on Your Device#evilhack-for-android]] | Variant (EvilHack) | 💾 | 🧪 | 🔇 | 🧩 | Free | Android ⭕ ⌨️ ⚠️ |
 | [[Mazes of Menace|/Graphical NetHack Ports/Install on Your Device#mazes-of-menace]] | Vanilla 5.0 ✅ | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#mazes-of-menace-web-version]] | 🧪 | 🔇 | 🧩 | Free | Android ⭕ ⌨️, desktop and mobile web browsers ⌨️ ⚠️ |
 | [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | 🎨 | Free | Desktop and mobile web browsers ⌨️ ☁️ |
@@ -147,12 +147,12 @@ The first table lists the projects that have had public builds for at least nine
 | [[NetHack 5.0 for Nintendo 3DS|/Graphical NetHack Ports/Install on Your Device#nethack-5-0-for-nintendo-3ds]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🎵 | 🧩 | Free | Nintendo 3DS |
 | [[NetHack 5.0 Russian|/Graphical NetHack Ports/Install on Your Device#nethack-5-0-russian]] | Vanilla 5.0 ✅ (Russian) | 💾 | 🧪 | 🔇 | 🧩 | Free | Windows ⭕ |
 | [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🔇 | 🧩 ⚖️ | Free | Android ⭕ ⌨️ ⚠️ |
-| [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]] ⚡ | Vanilla 3.6.7 🕰️ | 🏪 💾 | 🧪 | 🔇 | 🧩 ⚖️ | Free | Android 🔒 ⌨️ ⚠️ |
+| [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]] ⚡ | Vanilla 3.6.7 🕰️ | 🏪 💾 | 🧪 | 🔇 | 🧩 ⚖️ | Free | Android 🛡️ ⌨️ ⚠️ |
 | [[NetHack Animated|/Graphical NetHack Ports/Online Stores#nethack-animated]] | Vanilla 3.6.7 🕰️ | 🏪 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#nethack-animated-web-version]] | 🧪 | 🔇 | 🤖 | Free, or pay what you want | Windows ⭕, desktop and mobile web browsers ⌨️ ⚠️ |
 | [[NetHack Cocoa|/Graphical NetHack Ports/Install on Your Device#nethack-cocoa]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🔇 | 🎨 🧩 | Free | macOS (Apple silicon and Intel) ⭕ |
 | [[NetHack Modern|/Graphical NetHack Ports/Install on Your Device#nethack-modern]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🎵 | 🧩 | Free | Windows ⭕, Linux |
 | [[NetHack Modern Rebalance|/Graphical NetHack Ports/Install on Your Device#nethack-modern-rebalance]] | Variant | 💾 | 🧪 | 🎵 | 🧩 | Free | Windows ⭕, Linux |
-| [[NetHack Tiles Client|/Graphical NetHack Ports/Install on Your Device#nethack-tiles-client]] | Vanilla 5.0 ✅, 3.6 🕰️ | 💾 | 🧪 | 🔇 | 🧩 | Free | Windows ⭕, macOS (Apple silicon and Intel) 🔒, Linux |
+| [[NetHack Tiles Client|/Graphical NetHack Ports/Install on Your Device#nethack-tiles-client]] | Vanilla 5.0 ✅, 3.6 🕰️ | 💾 | 🧪 | 🔇 | 🧩 | Free | Windows ⭕, macOS (Apple silicon and Intel) 🛡️, Linux |
 | [[nethack.app|/Graphical NetHack Ports/Play in a Web Browser#nethack-app]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | 🎨 🧩 | Free | Desktop web browsers 🖥️ ☁️ |
 | [[NetHackJP|/Graphical NetHack Ports/Install on Your Device#nethackjp]] | Vanilla 5.0 ✅ (Japanese) | 💾 | 🧪 | 🔇 | 🧩 | Free | Windows ⭕, Linux |
 | [[Pixel Nethack|/Graphical NetHack Ports/Install on Your Device#pixel-nethack]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🔇 | 🎨 🧩 📦 | Free | Windows ⭕, macOS (Apple silicon and Intel) ⭕, Linux, Android ⭕ |

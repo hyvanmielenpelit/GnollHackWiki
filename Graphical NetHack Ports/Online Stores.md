@@ -10,7 +10,7 @@ The icons in each entry's first line are explained in [[Icons Used in This List|
 
 A touch-optimized Android port of vanilla NetHack 5.0 ✅ with a choice of tile sets, support for custom ones, animations and floating text on the map, and English and Japanese text. It has sound effects, ambient sounds, and background music that changes with the dungeon level and the room you are in. Its customizable virtual gamepad is an on-screen direction pad with a shortcut keypad, shown by default, which can be switched to a full on-screen keyboard. ⚖️ is for Nevanda and ZeldHack, two of the tile sets you can select; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
 
-- [Google Play](https://play.google.com/store/apps/details?id=jp.satokiyo.darthack): Android 🔒
+- [Google Play](https://play.google.com/store/apps/details?id=jp.satokiyo.darthack): Android 🛡️
 
 ## GnollHack
 
@@ -18,10 +18,10 @@ A touch-optimized Android port of vanilla NetHack 5.0 ✅ with a choice of tile 
 
 A NetHack variant with an animated, high-resolution 2D interface, voice acting, and support for touch, mouse, keyboard, and game controllers. Its graphics are hand-drawn by the game's own team of artists; see [[/Credits]].
 
-- [Steam](https://store.steampowered.com/app/3558190/GnollHack/?utm_source=wiki): Windows 🔒, macOS 🔒, Linux, Steam Deck
-- [Google Play](https://play.google.com/store/apps/details?id=com.soundmindentertainment.gnollhack): Android 🔒
-- [App Store](https://apps.apple.com/app/gnollhack/id1626979951): iPhone 🔒, iPad 🔒
-- [GitHub](https://github.com/hyvanmielenpelit/GnollHack/releases): Windows ⭕, macOS 🔒, Linux, with builds that do not need a store: an MSIX installer and a legacy version for Windows, and an AppImage and an archive for Linux
+- [Steam](https://store.steampowered.com/app/3558190/GnollHack/?utm_source=wiki): Windows 🛡️, macOS 🛡️, Linux, Steam Deck
+- [Google Play](https://play.google.com/store/apps/details?id=com.soundmindentertainment.gnollhack): Android 🛡️
+- [App Store](https://apps.apple.com/app/gnollhack/id1626979951): iPhone 🛡️, iPad 🛡️
+- [GitHub](https://github.com/hyvanmielenpelit/GnollHack/releases): Windows ⭕, macOS 🛡️, Linux, with builds that do not need a store: an MSIX installer and a legacy version for Windows, and an AppImage and an archive for Linux
 
 ## iNethack2
 
@@ -29,7 +29,7 @@ A NetHack variant with an animated, high-resolution 2D interface, voice acting, 
 
 An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII mode. You move by tapping the map, and commands come from a shortcut bar and from the iOS keyboard, which the bar opens; a direction keypad appears when the game asks for a direction. It has no native macOS version; on a Mac with Apple silicon, it runs as the iPhone and iPad app. Last updated in March 2025. 📦 is for the NetHack Modern tile set and ⚖️ for Nevanda, two of its tile sets; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
 
-- [App Store](https://apps.apple.com/app/inethack2/id962114968): iPhone 🔒, iPad 🔒, macOS (as the iPhone and iPad app) 🔒
+- [App Store](https://apps.apple.com/app/inethack2/id962114968): iPhone 🛡️, iPad 🛡️, macOS (as the iPhone and iPad app) 🛡️
 
 ## NetHack Android (skwidge)
 
@@ -39,7 +39,7 @@ A 64-bit rebuild of the long-standing Android port of vanilla NetHack by gurrhac
 
 > ⚠️ **Warning:** This port saves games the same way as the original port by gurrhack, so a save can be lost as in [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]]: If Android closes the app in the middle of saving, the save file is cut short and cannot be loaded. It keeps no backup copy of the save.
 
-- [Google Play](https://play.google.com/store/apps/details?id=com.skwidge.nethack): Android 🔒
+- [Google Play](https://play.google.com/store/apps/details?id=com.skwidge.nethack): Android 🛡️
 - [GitHub](https://github.com/skwidge/NetHack-Android/releases): Android ⭕
 
 ## NetHack Animated
