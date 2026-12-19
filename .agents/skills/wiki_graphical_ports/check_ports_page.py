@@ -50,9 +50,9 @@ ART_GENERIC = "\U0001f4e6"
 ART_BORROWED = "\u2696"
 ART_UNSTATED = "\u2754"
 INFO = "\u2139"
-SIGNED = "\U0001f50f"
+SIGNED = "\U0001f512"
 SIGN_UNKNOWN = "\u2753"
-UNSIGNED = "\U0001f513"
+UNSIGNED = "\u2b55"
 
 # The signing marks, best first: signed, not confirmed, not signed.
 SIGN_MARKS = (SIGNED, SIGN_UNKNOWN, UNSIGNED)
