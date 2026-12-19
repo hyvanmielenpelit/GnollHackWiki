@@ -44,7 +44,7 @@ Output these fields:
 | **Event type** | From the table above |
 | **Title** | Short and in title case, for example "GnollHack Is Now Available on Linux" |
 | **Subtitle** | One short sentence |
-| **Summary** | One or two sentences that make a reader open the event |
+| **Summary** | One or two sentences that make a reader open the event. At most 180 characters, counting spaces and punctuation: the Steam event editor accepts no more |
 | **Body** | Steam BBCode, as described below |
 
 When adapting a source text for Steam:
@@ -404,6 +404,7 @@ Before delivering:
 2. Check that the logo, all text, and the subject's face are inside the safe band of the header, and that no text line touches the divider, another line, or the subject.
 3. Check that the script printed no warnings about text running past its limit. If it did, shorten the text or reduce the font size.
 4. Fix any unfinished part of the art that is still visible, for example by darkening it more.
+5. Count the characters of the summary with a script, not by eye. If it is over 180, shorten it and count again.
 
 Then deliver to the user:
 
