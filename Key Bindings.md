@@ -2,7 +2,7 @@
 
 > 👉 **On the Key Bindings screen, you choose which keyboard key runs each command, movement, and interface action.**
 
-The Key Bindings screen is available starting from version 3.59, on Windows, macOS, Linux, and the Steam Deck, and on Android and iOS while a hardware keyboard is connected. The keys the game starts with are listed on [[Keyboard Shortcuts]].
+The Key Bindings screen is available starting from version 3.60, on Windows, macOS, Linux, and the Steam Deck, and on Android and iOS while a hardware keyboard is connected. The keys the game starts with are listed on [[Keyboard Shortcuts]].
 
 ## 🚪 Opening the Screen
 
@@ -210,4 +210,4 @@ The `BINDINGS` lines of your [[options]] file are shown on the screen, and the d
 
 ## 📅 Validity
 
-As of version 3.59.
+As of version 3.60.
