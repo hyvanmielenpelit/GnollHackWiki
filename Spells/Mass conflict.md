@@ -23,3 +23,5 @@
 ## Description
 
 Monsters in view, including pets, attack each other and the caster. The effect can be ended early with the 'effects' command
+
+Casting the spell breaks the [[/Conducts/Conflictless]] conduct, unless you are already causing conflict.

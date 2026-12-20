@@ -40,5 +40,5 @@ You need the following devices to follow these instructions:
 ## 🛠️ CLI Build Command
 
 ```powershell
-dotnet build win/win32/xpl/GnollHackM/GnollHackM.csproj -c Debug -f net10.0-android
+dotnet build win/win32/xpl/GnollHackM/GnollHackM.csproj -c Debug -f net11.0-android
 ```

@@ -69,10 +69,10 @@ L1 and R1 are hold modifiers, and neither does anything on its own. L1 changes t
 | **R1** | Modifier | Right Quick radial, on release | |
 | **L1** | Modifier | | Left Quick radial, on release |
 | **Menu** | Game menu | Abilities (`Shift+a`) | |
-| **View** | Inventory (`i`) | | Equipment (`*`) |
+| **View** | Inventory (`i`) | | [[/Equipment Screen]] (`]`) |
 | **D-pad** | Walk one step, repeating while held | | Zoom, minimap |
 | **Left stick** | Walk in 8 directions; with Aim and Confirm, aim, and A moves | | Run; with Aim and Confirm, aim, and A runs |
-| **Right stick** | Pan the map | | |
+| **Right stick** | Pan the map | A firm push starts Look Far (`'`), and the right stick then moves the cursor; see [[Looking with the Right Stick|/Steam Deck Controls#looking-with-the-right-stick]] | |
 | **L3** | Run: the next direction runs, as the `Shift+g` prefix does; L3 again or B cancels | | Center the map on the hero |
 | **R3** | Toggles radial | | |
 | **L4, L5, R4, R5** | Configurable; by default Pick-axe (`Alt+Shift+x`), Polearm (`Alt+Shift+p`), Cast Quick and Zap Quick | | |
@@ -99,7 +99,7 @@ All of these are covered, and show their controls in a hint strip:
 
 - **Menus**: a gold focus selector, with row counts and row actions on a long A press, and X as OK. In an inventory menu, Menu flips between the item list and the equipment view.
 - **Yes/no prompts, message boxes, text windows, the count dialog and the tips**.
-- **Choosing a position**: the left stick moves the cursor, and the shoulder buttons and triggers jump between interesting spots and monsters.
+- **Choosing a position**: the left stick moves the cursor, and the shoulder buttons and triggers jump between interesting spots and monsters. In a look started with L1 and the right stick, the right stick moves the cursor, and a firm push of the left stick ends the look.
 - **Choosing a direction**: the direction radial; see above.
 - **Text prompts**, such as wishing or naming, as far as text can be entered; see [[Text Entry|#text-entry]].
 - **More Messages and the Status Screen**, which scroll while the left stick still walks.

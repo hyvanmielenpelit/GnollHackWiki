@@ -67,13 +67,13 @@ This builds the .NET MAUI version of the game. You need to repeat this step when
 
 ```powershell
 # Windows
-dotnet build win/win32/xpl/GnollHackM/GnollHackM.csproj -c Debug -f net10.0-windows10.0.19041.0
+dotnet build win/win32/xpl/GnollHackM/GnollHackM.csproj -c Debug -f net11.0-windows10.0.19041.0
 
 # Android
-dotnet build win/win32/xpl/GnollHackM/GnollHackM.csproj -c Debug -f net10.0-android
+dotnet build win/win32/xpl/GnollHackM/GnollHackM.csproj -c Debug -f net11.0-android
 
 # iOS
-dotnet build win/win32/xpl/GnollHackM/GnollHackM.csproj -c Debug -f net10.0-ios
+dotnet build win/win32/xpl/GnollHackM/GnollHackM.csproj -c Debug -f net11.0-ios
 ```
 
 > ℹ️ **Note:** The exact target framework monikers may change over time. Check `GnollHackM.csproj` for current values.
