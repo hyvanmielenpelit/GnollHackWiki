@@ -17,7 +17,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("keyboard_dump")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+a807ce52828597786486668ec3b363003af295ca")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ba9dec7b361b7fafc16d89bb45a626a49c2326f3")]
 [assembly: System.Reflection.AssemblyProductAttribute("keyboard_dump")]
 [assembly: System.Reflection.AssemblyTitleAttribute("keyboard_dump")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]
