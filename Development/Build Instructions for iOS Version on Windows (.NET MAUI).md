@@ -66,7 +66,7 @@ When building the native iOS library from the GnollHack solution, the build proc
 ## 🛠️ CLI Build Command
 
 ```powershell
-dotnet build win/win32/xpl/GnollHackM/GnollHackM.csproj -c Debug -f net10.0-ios
+dotnet build win/win32/xpl/GnollHackM/GnollHackM.csproj -c Debug -f net11.0-ios
 ```
 
 ## Troubleshooting

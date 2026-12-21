@@ -28,11 +28,13 @@ For other stackable items, the game rolls once against the chance below. If the 
 
 Elite, Celestial, Primordial, and Infernal weapons need non-negative luck. If the roll fails, you get a weapon of normal quality.
 
-| Quality Level | Success Chance |
-| :--- | :---: |
-| **Exceptional** | 100% |
-| **Elite** | 80% |
-| **Celestial / Primordial / Infernal** | 25% |
+| Quality Level | Standard Chance | Half Chance |
+| :--- | :---: | :---: |
+| **Exceptional** | 100% | 100% |
+| **Elite** | 80% | 40% |
+| **Celestial / Primordial / Infernal** | 25% | 12.5% |
+
+A weapon has the half chance when it is made of a material other than its usual one: a short sword, scimitar, broadsword, long sword, or two-handed sword made of hard crystal; a dwarvish spear, dwarvish axe, dwarvish short sword, or dwarvish mattock made of mithril; and a mace, morning star, or flail made of mithril or adamantium. The armor that counts as a weapon here (see *Armor Qualities*) gets it the same way: spiked shields, spiked gauntlets, gauntlets, and spiked boots made of mithril or adamantium, and shoes made of mithril.
 
 ## 🛡️ Armor Qualities
 
@@ -40,11 +42,13 @@ Armor gets a quality less often than weapons do. All armor qualities need non-ne
 
 | Quality Level | Standard Chance | Double Chance | Half Chance |
 | :--- | :---: | :---: | :---: |
-| **Exceptional** | 50% | 100% | 50% |
+| **Exceptional** | 50% | 100% | 25% |
 | **Elite** | 25% | 50% | 12.5% |
 | **Celestial / Primordial / Infernal** | 5% | 10% | 2.5% |
 
-These armors have the double chance: [[/Items/splint mail]], [[/Items/banded mail]], [[/Items/chain mail]], [[/Items/scale mail]], [[/Items/studded leather armor]], [[/Items/ring mail]], and [[/Items/leather armor]]. Armor made of *mithril, adamantium, orichalcum*, or *hard crystal* has the half chance. The half chance lowers only Elite and the higher qualities; Exceptional stays at 50%.
+These armors have the double chance: [[/Items/splint mail]], [[/Items/banded mail]], [[/Items/chain mail]], [[/Items/scale mail]], [[/Items/studded leather armor]], [[/Items/ring mail]], and [[/Items/leather armor]]. Plate mail, full plate mail, and field plate mail made of bronze have it too.
+
+Armor has the half chance when it is made of one of the following materials and that is not its usual material: plate mail, full plate mail, and field plate mail made of hard crystal, orichalcum, mithril, or adamantium; chain mail and ring mail made of orichalcum, mithril, or adamantium; small and large shields made of mithril or adamantium; and a dwarvish roundshield made of mithril. So a mithril plate mail has the half chance, but a dwarvish mithril-coat, which is always made of mithril, does not. A chain mail or ring mail made of orichalcum, mithril, or adamantium has both chances, and they cancel out: it uses the standard chance.
 
 ## ✨ Wand Qualities
 
@@ -135,7 +139,9 @@ Words such as `blessed` or `rustproof` in front of the item name set its conditi
 | **`20 arrows`** | Always 20 arrows. |
 | **`exceptional long sword`** | Always Exceptional. |
 | **`elite splint mail`** | Elite with a 50% chance (double chance). |
-| **`elite dwarvish mithril-coat`** | Elite with a 12.5% chance (half chance). |
+| **`elite mithril plate mail`** | Elite with a 12.5% chance (half chance). |
+| **`elite mithril chain mail`** | Elite with a 25% chance: the double and half chances cancel out. |
+| **`elite crystal long sword`** | Elite with a 40% chance (half chance), if the sword comes out made of hard crystal. |
 | **`blessed elite wand of fire`** | Elite with a 25% chance, if your luck is non-negative. |
 | **`freezing long sword`** | Always freezing, if your luck is non-negative. |
 | **`long sword of orc slaying`** | Always has the affix, which is Common. |
@@ -146,3 +152,7 @@ Words such as `blessed` or `rustproof` in front of the item name set its conditi
 | **`blessed +3 exceptional freezing long sword`** | Exceptional always (a weapon), and freezing always with non-negative luck. |
 | **`uncursed celestial splint mail of lightness`** | Celestial with a 10% chance instead of 5%, because splint mail has the double chance. The Common suffix always applies. |
 | **`blessed celestial Witch-King's plate mail of fire resistance`** | Celestial with a 5% chance and both affixes with an 11% chance. The two rolls are independent. |
+
+## 📅 Validity
+
+As of version 3.63. Before version 3.63, the half chance and the double chance from bronze did not apply: such weapons and armor used the standard chance, and chain mail and ring mail made of orichalcum, mithril, or adamantium used the double chance.

@@ -40,7 +40,7 @@ $msbuild = & "${env:ProgramFiles(x86)}\Microsoft Visual Studio\Installer\vswhere
 & $msbuild win/win32/vs/makedefsdroid.vcxproj /t:Build /p:Configuration=Debug /p:Platform=x64
 
 # Build MAUI solution
-dotnet build win/win32/xpl/GnollHackM/GnollHackM.csproj -c Debug -f net10.0-windows10.0.19041.0
+dotnet build win/win32/xpl/GnollHackM/GnollHackM.csproj -c Debug -f net11.0-windows10.0.19041.0
 ```
 
 See also: [[/Development/Troubleshooting Building GnollHack with .NET MAUI]]

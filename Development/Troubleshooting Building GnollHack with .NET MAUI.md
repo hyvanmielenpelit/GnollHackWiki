@@ -16,15 +16,15 @@ Try building on the command line:
 
 In the Developer PowerShell, type for Windows:
 
-`dotnet build .\GnollHackM.csproj -f:net10.0-windows10.0.19041.0 -c:Debug --no-incremental`
+`dotnet build .\GnollHackM.csproj -f:net11.0-windows10.0.19041.0 -c:Debug --no-incremental`
 
 For Android:
 
-`dotnet build .\GnollHackM.csproj -f:net10.0-android -c:Debug --no-incremental`
+`dotnet build .\GnollHackM.csproj -f:net11.0-android -c:Debug --no-incremental`
 
 For iOS:
 
-`dotnet build .\GnollHackM.csproj -f:net10.0-ios -c:Debug --no-incremental`
+`dotnet build .\GnollHackM.csproj -f:net11.0-ios -c:Debug --no-incremental`
 
 ### 2.2 Build Solution
 

@@ -39,7 +39,7 @@ This document outlines the organization of the GnollHack repository, including i
 
 | Project | Target / Platform | Description |
 | :--- | :--- | :--- |
-| **GnollHackM** | .NET 10.0 MAUI | Core cross-platform app project targeting Android, iOS, and Windows (WinUI 3). |
+| **GnollHackM** | .NET 11.0 MAUI | Core cross-platform app project targeting Android, iOS, and Windows (WinUI 3). |
 | **gnollhackwin** | Windows C Library | Native C game engine core library (`.dll`) used by the Windows WinUI 3 build. |
 
 ---

@@ -109,6 +109,10 @@ How many troubles get fixed is decided by a random roll, which is higher with go
 
 > 💡 **Tip:** If you are not on an altar, the maximum Action Level you can achieve is 3. If your Alignment Record is below 4 (Strident), the maximum Action Level is 1.
 
+### Reviving a Dead Pet
+
+If the corpse of a pet, or the statue of a pet turned to stone, lies on an altar of your own god, a safe prayer on that altar brings the pet back to life. One pet comes back per prayer. It is tame again unless it holds a grudge against you, because you killed it or abused it more than twice; mindless pets never hold a grudge. Summoned creatures, minions, and golems turned into statues, other than flesh golems, do not come back.
+
 ### Special Favors
 
 You get a special favor on Action Level 5, or when you pray with no troubles at all and an alignment record of at least 14 (Devout).

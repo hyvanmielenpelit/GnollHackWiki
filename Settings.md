@@ -29,6 +29,7 @@ The Settings screen itself is a single scrolling page. The headings below are th
 | **Show Zoom** | On / Off | Off | Displays a zoom icon in the status bar indicating the current zoom level of the map. |
 | **Windowed Mode** | On / Off | Off | *(Desktop only)* Determines if the game runs in windowed or fullscreen mode. |
 | **Edge to Edge** | On / Off | Off | *(Mobile only)* Determines whether the game expands to cover the safe area of the screen (such as screen cutouts or notches). Changing this setting requires you to restart the game to take effect. |
+| **Avoid Rounded Corners** | On / Off | On | *(Android only)* Moves the game's controls inward where the screen's rounded corners would cut them off, using the corner size the device reports. Tapping the setting's name shows the corner radius your device reports. |
 | **Silent Mode** | On / Off | Off | Game sounds and music are not played if turned on. |
 | **Dark Mode** | On / Off | Off | **Off (Light mode):** Menu and text window backgrounds are light and texts are black.<br>**On (Dark mode):** Menu and text window backgrounds are dark and texts are white. |
 | **Tournament Mode** | On / Off | Off | Toggles several other settings to values required by tournaments like [[Junethack]]. Also forces on [[Casual-Classic Mode]]. More info about [[Tournament Mode]]. |
@@ -128,7 +129,7 @@ The Settings screen itself is a single scrolling page. The headings below are th
 | **Ignore Stopping** | On / Off | Off | Prevents automated pathfinding travel from stopping when your character passes over items, closed doors, or engravings. Mirrors the `ignore_stopping` option. |
 | **Right Mouse Button** | Action | By Role | Configures the game command bound to a right mouse button click. The default "by role" setting triggers role-specific default actions. Mirrors the `right_click_command` option. |
 | **Middle Mouse Button** | Action | By Role | Configures the game command bound to a middle mouse button click. The default "by role" setting triggers role-specific default actions. Mirrors the `middle_click_command` option. |
-| **Quick Engrave Text** | Text String | None | The default text written when using the quick engrave command. Mirrors the `engrave_quicktext` option. |
+| **Quick Engrave Text** | Text String | None | The default text written when using the quick engrave command. Mirrors the `engrave_quicktext` option. The ▼ button next to the text field lists the last 20 texts you have used, newest first: select one to use it, × removes one, and **Clear History** removes them all from the device. |
 | **Quick Engrave Style** | Always ask / Always finger / Last item | Always ask | Selects which engraving method or tool is automatically chosen when executing the quick engrave command: ask every time, always use finger, or use last item. Mirrors the `engrave_quickstyle` option. |
 
 ## ⌨️ Keyboard Settings
