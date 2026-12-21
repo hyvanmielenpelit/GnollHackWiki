@@ -94,7 +94,6 @@ Players of one will recognize much of the other: unidentified items, hunger, sho
 
 ## 📖 References
 
-- [GnollHack official website](https://gnollhack.com/): The game's own site.
 - [Shiren the Wanderer: The Mystery Dungeon of Serpentcoil Island, official website](https://www.spike-chunsoft.co.jp/pages/shiren6/en/): The publisher's system pages and beginner's guide, for equipment, Synthesis, Fullness, identification, turns, Revival Grass, the Monster Dojo, the Notebook, Sacred items, and the rules for Rescues and Parallel Play. The [Japanese site](https://www.spike-chunsoft.co.jp/pages/shiren6/) lists the languages of the Japanese Nintendo Switch edition.
 - [Spike Chunsoft's page for the game](https://www.spike-chunsoft.com/games/shiren-the-wanderer-the-mystery-dungeon-of-serpentcoil-island/): What a collapse costs, the update history, and the contents of the Plus Pack.
 - [Spike Chunsoft's announcement of the mobile editions](https://www.spike-chunsoft.com/news/roguelike-rpg-shiren-the-wanderer-the-mystery-dungeon-of-serpentcoil-island-plus-available-now-for-ios-and-android/): The number of dungeons with all add-on content.
