@@ -4,7 +4,7 @@
 
 Both games are played one turn at a time on a grid, in dungeons that are generated anew for every attempt, and both are built around starting over after a defeat, although each softens that in its own way. Serpentcoil Island, released by Spike Chunsoft in 2024, is the sixth main game of the Shiren the Wanderer series and its latest. It is sold for the Nintendo Switch, for Windows on Steam, and for Android and iOS.
 
-The differences a player notices first are the price, the hero, and the shape of the game. GnollHack is free on every platform and keeps NetHack's rules: 13 character classes, 5 races, and one long dungeon. It expands the game with 200 spells and a choice of whether death is permanent, among other things. Serpentcoil Island costs $39.99 on Steam and on the Nintendo Switch, and about half of that on Android and iOS. It has one hero, Shiren, who starts every attempt at level 1, a story told in the villages between the dungeon floors, and more than thirty dungeons that open as the story advances.
+The differences a player notices first are the price, the hero, and the shape of the game. GnollHack is free on every platform and keeps most of NetHack's rules and design choices: 13 character classes, 5 races (gnolls replacing gnomes), and one long dungeon with various side branches. GnollHack expands the game with 200 spells and a choice of whether death is permanent, among other things. Serpentcoil Island costs $39.99 on Steam and on the Nintendo Switch, and about half of that on Android and iOS. It has one hero, Shiren, who starts every attempt at level 1, a story told in the villages between the dungeon floors, and more than thirty dungeons that open as the story advances.
 
 ## ⚡ At a Glance
 
