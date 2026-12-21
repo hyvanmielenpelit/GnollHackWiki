@@ -14,6 +14,7 @@
 
 - **[[GnollHack vs. Pathos vs. NetHack]]**
 - **[[Roguelike Comparison]]** — NetHack, GnollHack, Pathos, Shattered Pixel Dungeon, and Dungeon Crawl Stone Soup.
+- **[[GnollHack vs. Shiren the Wanderer]]** — GnollHack next to Serpentcoil Island, the latest game of Japan's Mystery Dungeon tradition: rules, what a defeat costs, platforms, and price.
 - **[[GnollHack's Production Value Compared]]** — GnollHack's graphics, sound, music, voice acting, and AI advisor next to the best-known free and paid roguelikes on mobile, Steam, and the Steam Deck.
 
 ### 🎮 To Other Games
