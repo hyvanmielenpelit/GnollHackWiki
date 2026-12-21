@@ -37,9 +37,13 @@
 
 * [[Development Information]]
 
+### Press and Media
+
+* [[Press Kit]]
+* [[Stream Kit]]
+
 ### Contact
 
 * [[Communities]]
 * [[Contact Information]]
 * [[Developer]]
-* [[Press Kit]]
