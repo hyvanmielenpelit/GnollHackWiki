@@ -7,11 +7,15 @@
 <script src="gh.js"></script>
 </head>
 <body>
-<!-- The map's hint strip in three states (GamePage.Gamepad.cs, BuildGamepadHints), drawn with the
-     Steam Deck badges at the game's label size of 14 CSS pixels -->
+<!-- The map's hint strip in each of its states (GamePage.Gamepad.cs, BuildGamepadHints), drawn with the
+     Steam Deck badges at the game's label size of 14 CSS pixels: without ?style the Traditional play
+     style, with ?style=directional the Directional one. The character is not a spellcaster, has
+     several actions on its square, and in the Directional style faces a hostile monster. In the
+     L1 + R1 rows L1 went down first and nothing else has been pressed. A row wider than the figure
+     takes two lines, as it does on a narrow screen. -->
 <svg id="figure" xmlns="http://www.w3.org/2000/svg"></svg>
 <script>
-const ROWS = [
+const TRADITIONAL = [
   ["Alone", [
     { buttons: ["a"], label: "Actions" }, { buttons: ["b"], label: "Search" }, { buttons: ["x"], label: "Pick up" },
     { buttons: ["y"], label: "Repeat" }, { buttons: ["l2"], label: "Kick" }, { buttons: ["r2"], label: "Fire" },
@@ -24,20 +28,58 @@ const ROWS = [
     { buttons: ["r1"], label: "Quick" }, { buttons: ["menu"], label: "Abilities" }, { buttons: ["rstick"], label: "Look" }]],
   ["R1 held", [
     { buttons: ["r1"], hold: true, highlight: true }, { buttons: ["view"], label: "Equipment" }, { buttons: ["l2"], label: "Throw" },
-    { buttons: ["l1"], label: "Quick" }, { buttons: ["dpad"], label: "Zoom" }, { buttons: ["lstick"], label: "Run" }, { buttons: ["l3"], label: "Center" }]]
+    { buttons: ["l1"], label: "Quick" }, { buttons: ["dpad"], label: "Zoom" }, { buttons: ["lstick"], label: "Run" }, { buttons: ["l3"], label: "Center" }]],
+  ["L1 + R1 held", [
+    { buttons: ["l1", "r1"], hold: true, highlight: true }, { buttons: ["a"], label: "Context" }, { buttons: ["y"], label: "Rest" },
+    { buttons: ["r1"], label: "Release: Right Quick" }]]
 ];
 
-GH.mount(920, 198, () => {
+const DIRECTIONAL = [
+  ["Alone", [
+    { buttons: ["a"], label: "Attack" }, { buttons: ["a", "b"], label: "Step" }, { buttons: ["x"], label: "Actions" },
+    { buttons: ["y"], label: "Repeat" }, { buttons: ["b"], label: "Inventory" }, { buttons: ["l1"], label: "Fire" },
+    { buttons: ["l2"], label: "Kick" }, { buttons: ["r2"], label: "Fire" },
+    { buttons: ["x"], label: "Turn", hold: true, lineBreakBefore: true }, { buttons: ["b"], label: "Run", hold: true },
+    { buttons: ["r1"], label: "Diagonal", hold: true }, { buttons: ["l1"], label: "More", hold: true },
+    { buttons: ["r3"], label: "Toggles" }, { buttons: ["view"], label: "Minimap" }, { buttons: ["menu"], label: "Game menu" }]],
+  ["X held", [
+    { buttons: ["x"], hold: true, highlight: true }, { buttons: ["lstick"], label: "Turn" }, { buttons: ["dpad"], label: "Turn" },
+    { buttons: ["r1"], label: "Up, Down, Rotate" }, { buttons: ["l1", "l3"], label: "Self" }, { buttons: ["view"], label: "Show line" },
+    { buttons: ["a"], label: "Attack" }]],
+  ["B held", [
+    { buttons: ["b"], hold: true, highlight: true }, { buttons: ["lstick"], label: "Run" }, { buttons: ["dpad"], label: "Run" },
+    { buttons: ["a"], label: "Step" }]],
+  ["L1 held", [
+    { buttons: ["l1"], hold: true, highlight: true }, { buttons: ["a"], label: "Commands" }, { buttons: ["b"], label: "Search" },
+    { buttons: ["x"], label: "Pick up" }, { buttons: ["y"], label: "Wait" }, { buttons: ["view"], label: "Equipment" },
+    { buttons: ["r2"], label: "Cast" }, { buttons: ["r1"], label: "Quick, Zoom" }, { buttons: ["menu"], label: "Abilities" },
+    { buttons: ["rstick"], label: "Look" }]],
+  ["R1 held", [
+    { buttons: ["r1"], hold: true, highlight: true }, { buttons: ["lstick"], label: "Diagonal" }, { buttons: ["dpad"], label: "Diagonal" },
+    { buttons: ["view"], label: "Zoom" }, { buttons: ["l2"], label: "Throw" }, { buttons: ["l3"], label: "Center" },
+    { buttons: ["l1"], label: "Quick, Zoom" }]],
+  ["L1 + R1 held", [
+    { buttons: ["l1", "r1"], hold: true, highlight: true }, { buttons: ["a"], label: "Context" }, { buttons: ["b"], label: "Search 20" },
+    { buttons: ["x"], label: "Stash" }, { buttons: ["y"], label: "Rest" }, { buttons: ["dpad"], label: "Zoom" },
+    { buttons: ["r1"], label: "Release: Right Quick" }]]
+];
+
+const directional = new URLSearchParams(location.search).get("style") === "directional";
+const ROWS = directional ? DIRECTIONAL : TRADITIONAL;
+const WIDTH = 1840, HEIGHT = directional ? 750 : 496;
+const LEFT = 236;
+
+GH.mount(WIDTH / 2, HEIGHT / 2, () => {
   const fontSize = 28;
   let body = "";
   let y = 34;
   ROWS.forEach(([name, hints]) => {
-    const row = GH.hintRow(hints, fontSize, 230, y);
+    const row = GH.hintRow(hints, fontSize, LEFT, y, WIDTH - LEFT - 24 - 2 * fontSize * GH.BACKING_PAD_OF_FONT);
     body += row.svg;
     body += GH.text(name, 44, y + row.height / 2 + GH.FONTS.wikiBold.cap * 30 / 2, GH.FONTS.wikiBold, 30, "#f3ce72");
     y += row.height + 26;
   });
-  return GH.panel(0, 0, 1840, 396).replace('fill="#12100d"', 'fill="#1a1713"') + body;
+  return GH.panel(0, 0, WIDTH, HEIGHT).replace('fill="#12100d"', 'fill="#1a1713"') + body;
 });
 </script>
 </body>

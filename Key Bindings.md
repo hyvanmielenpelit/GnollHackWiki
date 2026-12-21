@@ -1,4 +1,4 @@
-![The Key Bindings screen as a labeled drawing, with its parts numbered](/uploads/Key%20Bindings/key-bindings-screen.webp)
+![The Key Bindings screen as a labeled drawing, with its parts numbered](/uploads/Key%20Bindings/key-bindings-screen-v2.webp)
 
 > 👉 **On the Key Bindings screen, you choose which keyboard key runs each command, movement, and interface action.**
 
@@ -210,4 +210,4 @@ The `BINDINGS` lines of your [[options]] file are shown on the screen, and the d
 
 ## 📅 Validity
 
-As of the development code on `master`, December 19, 2026.
+As of version 3.63.

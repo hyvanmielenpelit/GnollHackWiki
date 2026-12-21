@@ -7,27 +7,30 @@
 <script src="gh.js"></script>
 </head>
 <body>
-<!-- The Toggles radial (GamePage.Gamepad.cs, BuildGamepadTogglesRadial) with Auto-Center
-     highlighted. States are the defaults: Auto-Center and Auto-Dig on, the others off. -->
+<!-- The Toggles radial (GamePage.Gamepad.cs, BuildGamepadTogglesRadial) on View, the first of its
+     two pages, with Auto-Center highlighted. States are the defaults: Auto-Center on, the others
+     off. Center on Hero is an action, so it has no state. -->
 <svg id="figure" xmlns="http://www.w3.org/2000/svg"></svg>
 <script>
-GH.mount(600, 600, () => {
-  const g = GH.radialGeometry(600, 600, 464);
+GH.mount(800, 600, () => {
+  const g = GH.radialGeometry(800, 600, 464);
   const def = {
-    id: "toggles", accent: "gold", title: "Toggles", highlight: 1,
+    id: "toggles", accent: "gold", title: "View", highlight: 1,
     slots: [
       { label: "Status Screen", icon: "you.png", toggle: false, description: "Shows the full status of your character" },
       { label: "Auto-Center", icon: "stone-autocenter-on.png", toggle: true, description: "Keeps the map centered on your character" },
       { label: "Max Hit Points", orb: "red", toggle: false, description: "Shows your maximum hit points in the health orb" },
-      { label: "Look Mode", icon: "stone-look-off.png", toggle: false, description: "Map clicks look instead of acting" },
+      { label: "Minimap", icon: "stone-minimap-off.png", toggle: false, description: "Shows the entire level" },
       { label: "More Messages", icon: "messages.png", toggle: false, description: "Shows the message history; the right stick scrolls it" },
-      { label: "Ignore Stopping", icon: "stone-ignore-off.png", toggle: false, description: "Traveling is not interrupted by items, doors or engravings" },
+      { label: "Alternative Zoom", icon: "stone-altmap-off.png", toggle: false, description: "Switches the map to the secondary zoom" },
       { label: "Max Mana", orb: "blue", toggle: false, description: "Shows your maximum mana in the mana orb" },
-      { label: "Auto-Dig", icon: "stone-autodig-on.png", toggle: true, description: "Moving digs when you wield a digging tool" }
+      { label: "Center on Hero", icon: "stone-autocenter-on.png", description: "Centers the map on your character" }
     ],
+    dots: { count: 2, current: 0 },
+    chips: { next: "Map Clicks & Moving" },
     hints: [["a", "Toggle"], ["b", "Close"]]
   };
-  return GH.panel(0, 0, 1200, 1200) + GH.radial(def, g);
+  return GH.panel(0, 0, 1600, 1200) + GH.radial(def, g);
 });
 </script>
 </body>

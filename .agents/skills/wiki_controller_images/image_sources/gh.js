@@ -447,12 +447,11 @@ GH.holdMark = function (left, centerY, badgeHeight, highlighted) {
     ` fill="none" stroke="${color}" stroke-width="${GH.n(GH.holdStroke(badgeHeight))}" stroke-linecap="round" stroke-linejoin="round"/>`;
 };
 
-/* A hint: { buttons: [name] or [name, name], label, hold, highlight, lineBreakBefore } */
+/* A hint: { buttons: one, two or three names, label, hold, highlight, lineBreakBefore } */
 GH.measureHintBadges = function (hint, height) {
   const pairGap = height * GH.PAIR_GAP_OF_FONT / GH.BADGE_HEIGHT_OF_FONT;
-  let w = GH.measureBadge(hint.buttons[0], height);
-  if (hint.buttons.length > 1)
-    w += pairGap + GH.measureBadge(hint.buttons[1], height);
+  let w = 0;
+  hint.buttons.forEach((b, i) => { w += (i > 0 ? pairGap : 0) + GH.measureBadge(b, height); });
   if (hint.hold)
     w += pairGap + GH.measureHoldMark(height);
   return w;
@@ -460,23 +459,26 @@ GH.measureHintBadges = function (hint, height) {
 
 GH.hintBadges = function (hint, left, centerY, height) {
   const pairGap = height * GH.PAIR_GAP_OF_FONT / GH.BADGE_HEIGHT_OF_FONT;
-  const b1 = GH.measureBadge(hint.buttons[0], height);
-  let s = GH.badge(hint.buttons[0], left + b1 * 0.5, centerY, height, hint.highlight);
-  let w = b1;
-  if (hint.buttons.length > 1) {
-    const b2 = GH.measureBadge(hint.buttons[1], height);
-    s += GH.badge(hint.buttons[1], left + b1 + pairGap + b2 * 0.5, centerY, height, hint.highlight);
-    w += pairGap + b2;
-  }
+  let s = "";
+  let w = 0;
+  hint.buttons.forEach((b, i) => {
+    const bw = GH.measureBadge(b, height);
+    if (i > 0)
+      w += pairGap;
+    s += GH.badge(b, left + w + bw * 0.5, centerY, height, hint.highlight);
+    w += bw;
+  });
   if (hint.hold)
     s += GH.holdMark(left + w + pairGap, centerY, height, hint.highlight);
   return s;
 };
 
-/* A hint row as the map's hint strip draws it (LayoutRow and DrawRow), at fontSize, with no width
-   limit: one line, or two when an entry other than the first has lineBreakBefore. Returns
-   { svg, width, height } for a row whose backing box has its top-left corner at (x, y). */
-GH.hintRow = function (hints, fontSize, x, y) {
+/* A hint row as the map's hint strip draws it (LayoutRow and DrawRow), at fontSize: one line, or
+   two when an entry other than the first has lineBreakBefore. Otherwise, a row wider than maxWidth
+   (none: unlimited) is split into two lines, the longer as short as possible and the first the
+   longer on a tie. Returns { svg, width, height } for a row whose backing box has its top-left
+   corner at (x, y). */
+GH.hintRow = function (hints, fontSize, x, y, maxWidth) {
   const size = fontSize;
   const badgeHeight = size * GH.BADGE_HEIGHT_OF_FONT;
   const labelGap = size * GH.LABEL_GAP_OF_FONT;
@@ -500,6 +502,17 @@ GH.hintRow = function (hints, fontSize, x, y) {
       w += entries[i].width + (i > from ? gap : 0);
     return w;
   };
+  if (breakAt === hints.length && maxWidth > 0 && lineWidth(0, hints.length) > maxWidth) {
+    let best = Infinity;
+    for (let i = 1; i < hints.length; i++) {
+      const first = lineWidth(0, i), second = lineWidth(i, hints.length);
+      const longer = Math.max(first, second);
+      if (longer < best || (longer === best && first >= second)) {
+        best = longer;
+        breakAt = i;
+      }
+    }
+  }
   const lines = breakAt < hints.length ? [[0, breakAt], [breakAt, hints.length]] : [[0, hints.length]];
   const widths = lines.map(l => lineWidth(l[0], l[1]));
   const rowWidth = Math.max.apply(null, widths);
@@ -646,9 +659,25 @@ GH.orb = function (id, dest, color, highlighted) {
     `<image href="${GH.ASSETS}orb_glass.png" x="${GH.n(ox)}" y="${GH.n(oy)}" width="${GH.n(ow)}" height="${GH.n(ow)}" preserveAspectRatio="none"/></g>`;
 };
 
+/* The buttons of a radial's hint bar entry [button or [buttons], label] */
+GH.radialHintButtons = function (h) {
+  return Array.isArray(h[0]) ? h[0] : [h[0]];
+};
+
+/* The width of a radial's hint bar */
+GH.radialHintBarWidth = function (hints, g) {
+  const fs = g.hintFont;
+  let total = 0;
+  hints.forEach((h, i) => {
+    total += GH.measureHintBadges({ buttons: GH.radialHintButtons(h) }, g.badgeHeight) + fs * 0.4 +
+      GH.measure(h[1], GH.FONTS.lato, fs) + (i > 0 ? fs * 1.4 : 0);
+  });
+  return total;
+};
+
 /* def: { id, accent: "gold" | "violet", seeThrough, title, slots: [item or null] (8), highlight: slot or -1,
    dots: { count, current } or null, chips: { prev, next } or null, idleName, idleLine, promptVerb,
-   hints: [[button, label]] }
+   centerLabels: the labels of a direction prompt's center items, hints: [[button or [buttons], label]] }
    item: { label, icon (file name in Assets/UI), orb: "red" | "blue", toggle: true | false (on), description } */
 GH.radial = function (def, g) {
   const id = def.id;
@@ -695,7 +724,7 @@ GH.radial = function (def, g) {
   {
     const fs = g.hintFont;
     const small = fs * 0.4, large = fs * 1.4;
-    const entries = def.hints.map(h => ({ hint: { buttons: [h[0]] }, label: h[1] }));
+    const entries = def.hints.map(h => ({ hint: { buttons: GH.radialHintButtons(h) }, label: h[1] }));
     entries.forEach(e => {
       e.bw = GH.measureHintBadges(e.hint, g.badgeHeight);
       e.lw = GH.measure(e.label, F.lato, fs);
@@ -812,6 +841,7 @@ GH.radial = function (def, g) {
     let topSize = Math.min(GH.fitSize("Tilt to aim", F.lato, topBase, topBase * 0.7, topWidth),
       GH.fitSize("Point to choose", F.lato, topBase, topBase * 0.7, topWidth));
     def.slots.forEach(it => { if (it) topSize = Math.min(topSize, GH.fitSize(it.label, F.lato, topBase, topBase * 0.7, topWidth)); });
+    (def.centerLabels || []).forEach(label => { topSize = Math.min(topSize, GH.fitSize(label, F.lato, topBase, topBase * 0.7, topWidth)); });
     const top = item ? item.label : "Tilt to aim";
     s += GH.text(top, GH.snap(g.cx), GH.snap(topCenterY + (F.lato.asc - F.lato.desc) * topSize / 2), F.lato, topSize, pal.title, "middle");
     s += GH.text(def.promptVerb, GH.snap(g.cx), GH.snap(verbBaseline), F.immortal, verbSize, "#FFFFFF", "middle");

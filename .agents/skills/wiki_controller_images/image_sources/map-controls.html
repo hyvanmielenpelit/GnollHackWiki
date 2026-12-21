@@ -8,9 +8,12 @@
 <script src="deck.js"></script>
 </head>
 <body>
-<!-- What each control does on the map: ?layer=alone, l1 (L1 held) or r1 (R1 held). The callouts
-     shorten the "Controls on the Map" table of Steam Deck Controls.md. Every callout keeps its place
-     in all three images; a held layer dims the controls it does not change. -->
+<!-- What each control does on the map. Without ?style, the Traditional play style: ?layer=alone,
+     l1 (L1 held) or r1 (R1 held), whose callouts shorten the "Controls on the Map" table of
+     Traditional Play Style.md. With ?style=directional, the Directional play style: ?layer=alone,
+     x, b, l1, r1 or l1r1, whose callouts shorten the tables of Directional Play Style.md. A button
+     with a tap and a hold names both. Every callout keeps its place in all images; a held layer
+     dims the controls it does not change. -->
 <svg id="figure" xmlns="http://www.w3.org/2000/svg"></svg>
 <script>
 const LAYERS = {
@@ -37,29 +40,86 @@ const LAYERS = {
   }
 };
 
+const DIRECTIONAL = {
+  alone: {
+    title: "Alone",
+    lines: {
+      l2: "Kick", l1: "Fire · More (hold)", view: "Minimap", dpad: "Walk", lstick: "Walk", l3: "Run",
+      r2: "By Role", r1: "Diagonals (hold)", menu: "Game menu", a: "Attack or talk", b: "Inventory · Run (hold)",
+      x: "Act · Turn (hold)", y: "Repeat", rstick: "Pan the map", r3: "Toggles radial"
+    }
+  },
+  x: {
+    title: "Hold", held: "x",
+    lines: {
+      x: "Held", l1: "Face yourself", view: "Show or hide the line", dpad: "Turn in place", lstick: "Turn in place",
+      l3: "Face yourself", r1: "Up, down, rotate", a: "Attack or talk"
+    }
+  },
+  b: {
+    title: "Hold", held: "b",
+    lines: { b: "Held", dpad: "Run", lstick: "Run", a: "Step in place" }
+  },
+  l1: {
+    title: "Hold", held: "l1",
+    lines: {
+      l1: "Held", view: "Equipment", r2: "Cast", r1: "Right Quick radial", menu: "Abilities", a: "Commands radial",
+      b: "Search", x: "Pick Up", y: "Wait", rstick: "Look"
+    }
+  },
+  r1: {
+    title: "Hold", held: "r1",
+    lines: {
+      r1: "Held", l2: "Throw", l1: "Left Quick radial", view: "Alternative zoom", dpad: "Walk diagonally",
+      lstick: "Walk diagonally", l3: "Center the map"
+    }
+  },
+  l1r1: {
+    title: "Hold", held: ["l1", "r1"],
+    lines: {
+      l1: "Held", r1: "Held", dpad: "Zoom and minimap", a: "Actions on your square", b: "Search 20 times",
+      x: "Pick Up and Stash", y: "Rest"
+    }
+  }
+};
+
 const CONTROLS = ["l1", "l2", "r1", "r2", "view", "menu", "dpad", "lstick", "rstick", "ltrackpad", "rtrackpad", "steam", "qam", "a", "b", "x", "y"];
 
 GH.mount(860, 300, () => {
-  const layer = LAYERS[new URLSearchParams(location.search).get("layer") || "alone"];
+  const query = new URLSearchParams(location.search);
+  const layers = query.get("style") === "directional" ? DIRECTIONAL : LAYERS;
+  const layer = layers[query.get("layer") || "alone"];
   const lines = layer.lines;
-  const color = layer.held ? DECK.COLORS.gold : DECK.COLORS.label;
+  const held = layer.held ? [].concat(layer.held) : [];
+  const color = held.length ? DECK.COLORS.gold : DECK.COLORS.label;
   /* Controls with a callout stay bright; in a held layer the rest are dimmed */
   const lit = { l1: ["l1"], l2: ["l2"], r1: ["r1"], r2: ["r2"], view: ["view"], menu: ["menu"], dpad: ["dpad"],
     lstick: ["lstick"], l3: ["lstick"], rstick: ["rstick"], r3: ["rstick"], a: ["a"], b: ["b"], x: ["x"], y: ["y"] };
   let bright = [];
   Object.keys(lines).forEach(k => { bright = bright.concat(lit[k]); });
-  const dim = layer.held ? CONTROLS.filter(c => bright.indexOf(c) < 0) : [];
-  const deck = DECK.front({ id: "map", x: 430, y: 200, width: 860, shoulders: true, dim, gold: layer.held ? [layer.held] : [] });
+  const dim = held.length ? CONTROLS.filter(c => bright.indexOf(c) < 0) : [];
+  const deck = DECK.front({ id: "map", x: 430, y: 200, width: 860, shoulders: true, dim, gold: held });
   const P = DECK.C;
   let s = deck.svg;
 
-  /* Title */
-  if (layer.held) {
+  /* Title: "Alone", or "Hold" and the held badges, joined by a plus sign */
+  if (held.length) {
     const w = GH.measure(layer.title, GH.FONTS.wikiBold, 36);
-    const bw = GH.measureBadge(layer.held, 44);
-    const x = 860 - (w + 16 + bw) / 2;
-    s += GH.text(layer.title, x, 58 + GH.FONTS.wikiBold.cap * 18, GH.FONTS.wikiBold, 36, DECK.COLORS.gold);
-    s += GH.badge(layer.held, x + w + 16 + bw / 2, 58, 44, true);
+    const plus = GH.measure("+", GH.FONTS.wikiBold, 36);
+    const widths = held.map(b => GH.measureBadge(b, 44));
+    const badges = widths.reduce((a, b) => a + b, 0) + (held.length - 1) * (plus + 24);
+    let x = 860 - (w + 16 + badges) / 2;
+    const baseline = 58 + GH.FONTS.wikiBold.cap * 18;
+    s += GH.text(layer.title, x, baseline, GH.FONTS.wikiBold, 36, DECK.COLORS.gold);
+    x += w + 16;
+    held.forEach((b, i) => {
+      if (i > 0) {
+        s += GH.text("+", x + 12, baseline, GH.FONTS.wikiBold, 36, DECK.COLORS.gold);
+        x += plus + 24;
+      }
+      s += GH.badge(b, x + widths[i] / 2, 58, 44, true);
+      x += widths[i];
+    });
   } else {
     s += GH.text(layer.title, 860, 58 + GH.FONTS.wikiBold.cap * 18, GH.FONTS.wikiBold, 36, DECK.COLORS.label, "middle");
   }
@@ -81,7 +141,7 @@ GH.mount(860, 300, () => {
         return;
       if (leaderY === null)
         leaderY = y;
-      s += GH.badge(e[0], badgeCenter, y, badgeH, layer.held === e[0]);
+      s += GH.badge(e[0], badgeCenter, y, badgeH, held.indexOf(e[0]) >= 0);
       s += DECK.label(lines[e[1]], textEdge, y, side === "left" ? "end" : "start", color);
     });
     const t = deck.at(target[0], target[1]);

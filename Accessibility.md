@@ -4,7 +4,9 @@ All the settings below are on the [[Settings]] screen. Tap or click a setting's 
 
 ## 🔠 Larger Text and Buttons
 
-**Screen Scale**, in General Settings, makes the game's text and buttons larger or smaller. It goes from 50% to 500%, and the default is 100%.
+**Screen Scale**, in General Settings, makes the game's text and buttons larger or smaller. It goes from 50% to 250%, and the default is 100%.
+
+**Menu and Text Size**, also in General Settings, makes only the text in menus, text windows, and the message window larger, from 100% to 200%. It works on top of Screen Scale and leaves the rest of the game screen as it is.
 
 With a game controller, **Hint Size** in Controller Settings makes the button hints larger, from 100% to 200%. The rest of the text follows Screen Scale.
 

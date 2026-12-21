@@ -19,7 +19,9 @@ GH.mount(600, 600, () => {
   const def = {
     id: "dir", accent: "violet", seeThrough: true, title: "Direction", highlight: 2, promptVerb: "Fire",
     slots: names.map((n, i) => ({ label: n, icon: icons[i] + ".png" })),
-    hints: [["a", "Select"], ["b", "Cancel"], ["dpad-up", "Upwards"], ["dpad-down", "Downwards"], ["y", "Self"]]
+    centerLabels: ["Self", "Upwards", "Downwards"],
+    hints: [["a", "Select"], ["b", "Cancel"], [["r1", "dpad-up"], "Up"], [["r1", "dpad-down"], "Down"],
+      [["r1", "dpad-left", "dpad-right"], "Rotate"], ["y", "Self"]]
   };
   let grid = "";
   for (let v = 64; v < 1200; v += 64)

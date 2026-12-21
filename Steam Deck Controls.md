@@ -2,13 +2,11 @@
 
 ![Steam Deck front view with every control labeled](/uploads/Steam%20Deck%20Controls/steam-deck-front.webp)
 
-![The top edge with L1, L2, R1, and R2, and the back with the back grips and their default commands](/uploads/Steam%20Deck%20Controls/steam-deck-top-back.webp)
+![The top edge with L1, L2, R1, and R2, and the back with the back grips](/uploads/Steam%20Deck%20Controls/steam-deck-top-back-v2.webp)
 
 *Controls of the Steam Deck.*
 
-Button names on this page follow the Steam Deck; see [[Button Names on Other Controllers|#button-names-on-other-controllers]]. A strip of button hints at the bottom of the screen always shows what each button does at the moment, and it changes when you hold L1 or R1.
-
-![The hint strip with no button held, with L1 held, and with R1 held](/uploads/Steam%20Deck%20Controls/hint-strip-v3.webp)
+Button names on this page follow the Steam Deck; see [[Button Names on Other Controllers|#button-names-on-other-controllers]]. A strip of button hints at the bottom of the screen always shows what each button does at the moment.
 
 Touching the screen, using the mouse, or pressing a keyboard key returns the game to its usual on-screen buttons until you use the controller again.
 
@@ -62,35 +60,22 @@ The buttons work by position: A is the bottom face button, B the right, X the le
 
 On Nintendo controllers, the letters follow the buttons' positions, so the bottom face button reads B.
 
-## 🗺️ Controls on the Map
+## 🕹️ Play Styles
 
-L1 and R1 do nothing on their own. They are hold modifiers that change what the other buttons do. The one exception: holding one of them, pressing the other, and releasing either with nothing pressed in between opens a Quick radial menu. The game's commands and their keyboard shortcuts are listed in [[Commands]].
+There are two ways to move and fight on the map with a controller. Choose between them with **Play Style** in [[Settings]], under Controller.
 
-![What each control does on the map with no button held](/uploads/Steam%20Deck%20Controls/map-controls.webp)
+| | [[Directional Play Style]] (default) | [[Traditional Play Style]] |
+| :-- | :-- | :-- |
+| **Moving** | The left stick or the D-pad walks, and your character faces the way it walks. Walking into a monster stops and faces it | The left stick or the D-pad walks, and walking into a monster attacks it |
+| **Attacking** | A attacks the square in front of your character, or talks to a peaceful creature there | Walk into the monster. A does what is possible on your own square |
+| **Choosing a direction** | Commands go the way your character faces, and holding X turns it in place | The Direction radial menu opens |
+| **Running** | Hold B and push a direction | Hold R1 and push the left stick |
 
-![What the controls do on the map while L1 is held](/uploads/Steam%20Deck%20Controls/map-controls-l1-v3.webp)
+The play styles are available starting from version 3.63. Earlier versions have only the controls of the Traditional play style.
 
-![What the controls do on the map while R1 is held](/uploads/Steam%20Deck%20Controls/map-controls-r1-v2.webp)
+## 🗺️ On the Map in Both Styles
 
-| Control | Alone | With L1 Held | With R1 Held |
-| :------ | :---- | :----------- | :----------- |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-a.webp" alt="A" height="22" style="vertical-align: middle" /> | The action available on your square; opens the Actions radial menu if there are several | Commands radial menu | |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> | Search (`s`); first closes an open overlay, and interrupts an ongoing activity | Search 20 times | |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-x.webp" alt="X" height="22" style="vertical-align: middle" /> | Pick Up (`,`) | Pick Up and Stash (`;`) | |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-y.webp" alt="Y" height="22" style="vertical-align: middle" /> | Repeat (`Ctrl+a`) | Wait (`.`) | |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-r2.webp" alt="R2" height="22" style="vertical-align: middle" /> | R2's command, by default By Role: Cast Quick for spellcasters, Polearm for Knights, Fire for the others | L1 + R2 Action, by default Cast (`Shift+z`), which opens the [[Spells radial menu|#spells-radial]] | |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-l2.webp" alt="L2" height="22" style="vertical-align: middle" /> | L2's command, by default Kick (`k`) | | R1 + L2 Action, by default Throw (`t`) |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-r1.webp" alt="R1" height="22" style="vertical-align: middle" /> | Hold modifier | Right Quick radial menu, when you release a shoulder button | |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-l1.webp" alt="L1" height="22" style="vertical-align: middle" /> | Hold modifier | | Left Quick radial menu, when you release a shoulder button |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-menu.webp" alt="Menu" height="22" style="vertical-align: middle" /> **Menu** | Game menu | Abilities (`Shift+a`) | |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-view.webp" alt="View" height="22" style="vertical-align: middle" /> **View** | Inventory (`i`) | | Equipment (`*`) |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-dpad.webp" alt="D-pad" height="22" style="vertical-align: middle" /> **D-pad** | Walk one step per press, repeating while held; press two directions together to walk diagonally | | Up and Down zoom, Left toggles the minimap, and Right returns to normal zoom |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-lstick.webp" alt="Left stick" height="22" style="vertical-align: middle" /> **Left stick** | Walk in eight directions; with [[Aim and Confirm|#aim-and-confirm]] on, aim, and A moves | | Run in that direction; with Aim and Confirm on, aim, and A runs |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-rstick.webp" alt="Right stick" height="22" style="vertical-align: middle" /> **Right stick** | Pan the map | Look at the map with Look Far (`'`); see [[Looking with the Right Stick|#looking-with-the-right-stick]] | |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-l3.webp" alt="L3" height="22" style="vertical-align: middle" /> | Run: your next direction on the left stick or the D-pad runs, as the Run prefix (`Shift+g`) does; L3 again or B cancels | | Center the map on your character |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-r3.webp" alt="R3" height="22" style="vertical-align: middle" /> | Toggles radial menu | | |
-
-Holding both L1 and R1 and pressing Y makes your character rest, and pressing R2 or L2 runs that trigger's command. Pressing Y there also keeps the Quick radial menu from opening when you release the shoulder buttons. Clicking the left trackpad does the same as pressing L3.
+The triggers, the Quick radial menus, the back grips, looking with the right stick, and choosing a position work in the same way in both play styles.
 
 ### 🎯 Trigger Commands
 
@@ -98,11 +83,11 @@ R2 and L2 each run a command when you press them alone, by default Fire and Kick
 
 When a trigger's command is Cast Quick, its button hint names your quick spell, such as Cast Minor Healing. While R2 is Cast Quick, the hint strip also shows the L1 + R2 command.
 
-If the command asks for a direction while you still hold the trigger, the **Direction** radial menu opens. See [[Choosing a Direction|#choosing-a-direction]]. Force Fight does not open it, because it is a prefix: press the trigger, then a direction on the left stick or the D-pad. Any other button after it gives an invalid direction message.
+If the command asks for a direction, it takes the direction your character faces in the [[Directional Play Style]]. In the [[Traditional Play Style]], the **Direction** radial menu opens while you still hold the trigger. See [[Choosing a Direction|Traditional Play Style#choosing-a-direction]]. Force Fight does neither, because it is a prefix: press the trigger, then a direction on the left stick or the D-pad. Any other button after it gives an invalid direction message.
 
 ### ⚙️ Quick Radials
 
-Hold L1, press R1, and release either of them to open the **Right Quick** radial menu. Hold R1, press L1, and release either of them to open the **Left Quick** radial menu. Pressing another button while you hold both, such as Y to rest, keeps the radial menu from opening. The action that you choose runs at once, and if it asks for a direction, the Direction radial menu opens. Pressing the shoulder button that you pressed second again closes the radial menu. You can change their eight actions in [[Settings]], under Quick Radials. You choose them the same way.
+Hold L1, press R1, and release either of them to open the **Right Quick** radial menu. Hold R1, press L1, and release either of them to open the **Left Quick** radial menu. Pressing another button while you hold both, such as Y to rest, keeps the radial menu from opening. The action that you choose runs at once. If it asks for a direction, it takes the direction your character faces in the Directional play style, and the Direction radial menu opens in the Traditional play style. Pressing the shoulder button that you pressed second again closes the radial menu. You can change their eight actions in [[Settings]], under Quick Radials. You choose them the same way.
 
 ![The Left Quick and Right Quick radial menus with their default actions](/uploads/Steam%20Deck%20Controls/radial-quick.webp)
 
@@ -113,19 +98,15 @@ Hold L1, press R1, and release either of them to open the **Right Quick** radial
 
 ### 🕹️ Back Grips
 
-L4, L5, R4, and R5 default to Pick-axe, Polearm, Cast Quick, and Zap Quick. You can change them in [[Settings]], under Controller.
+L4, L5, R4, and R5 run no command by default. You can set a command for each in [[Settings]], under Controller.
 
-![The top edge with L1, L2, R1, and R2, and the back with the back grips and their default commands](/uploads/Steam%20Deck%20Controls/steam-deck-top-back.webp)
-
-### 🚶 Aim and Confirm
-
-With **Aim and Confirm** on in [[Settings]], under Controller, the left stick does not move your character. It aims instead: the square next to your character in that direction is outlined, in red when a hostile monster you can see is there. Press A to move there, and hold A to keep walking. To run, press R1 + A, or press L3 and then A. Releasing the stick ends the aim, and with the stick centered, A does what it usually does. The D-pad and the prompts for choosing a position or a direction work as before.
+![The top edge with L1, L2, R1, and R2, and the back with the back grips](/uploads/Steam%20Deck%20Controls/steam-deck-top-back-v2.webp)
 
 ### 👁️ Looking with the Right Stick
 
 From version 3.60, holding L1 and pushing the right stick firmly starts Look Far (`'`), when the game is waiting for a command. A light push does nothing, and the map does not pan while you hold L1.
 
-- **Moving the cursor:** The cursor starts on your character and moves in the direction you pushed. The right stick moves it the way the left stick does, and a full push jumps eight squares. The D-pad moves it one square per press. The map follows the cursor, even with Auto-Center off or Look Mode on, and the message line describes the square under it.
+- **Moving the cursor:** The cursor starts on your character and moves in the direction you pushed. The right stick moves it the way the left stick does, and a full push jumps eight squares. The D-pad moves it one square per press. The map follows the cursor, even with Auto-Center off or Look Mode on, and the message line describes the square under it. The same description is shown on the map above the cursor.
 - **Ending the look:** A describes the square, View opens its encyclopedia entry, and B cancels. Each of them ends the look, which takes no game time. Pushing the left stick firmly also ends the look, and if you keep pushing it for a moment, your character walks in that direction. A quick flick only ends the look.
 - **Monsters and interesting spots:** Releasing L1 or the right stick does not end the look, so you can let go and press L2 and R2 to jump between monsters, or L1 and R1 to jump between interesting spots. To start another look afterward, press L1 again.
 
@@ -147,27 +128,11 @@ When the game asks you to choose a position on the map:
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-l2.webp" alt="L2" height="22" style="vertical-align: middle" /> <img src="/uploads/Steam%20Deck%20Controls/glyph-r2.webp" alt="R2" height="22" style="vertical-align: middle" /> | Previous and next monster |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-y.webp" alt="Y" height="22" style="vertical-align: middle" /> | Put the cursor on your character |
 
-### 🧭 Choosing a Direction
-
-When the game asks for a direction, the violet **Direction** radial menu opens:
-
-<img src="/uploads/Steam%20Deck%20Controls/radial-direction.webp" alt="The Direction radial menu for Fire, with East selected" width="600" />
-
-| Control | Action |
-| :------ | :----- |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-lstick.webp" alt="Left stick" height="22" style="vertical-align: middle" /> <img src="/uploads/Steam%20Deck%20Controls/glyph-rstick.webp" alt="Right stick" height="22" style="vertical-align: middle" /> <img src="/uploads/Steam%20Deck%20Controls/glyph-dpad-left.webp" alt="D-pad Left" height="22" style="vertical-align: middle" /> <img src="/uploads/Steam%20Deck%20Controls/glyph-dpad-right.webp" alt="D-pad Right" height="22" style="vertical-align: middle" /> **Either stick, or D-pad Left and Right** | Select a direction |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-a.webp" alt="A" height="22" style="vertical-align: middle" /> | Confirm the selected direction |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-dpad-up.webp" alt="D-pad Up" height="22" style="vertical-align: middle" /> <img src="/uploads/Steam%20Deck%20Controls/glyph-dpad-down.webp" alt="D-pad Down" height="22" style="vertical-align: middle" /> **D-pad Up and Down** | Choose up (`<`) or down (`>`) at once |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-y.webp" alt="Y" height="22" style="vertical-align: middle" /> | Choose yourself at once |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> | Cancel the action |
-
-If you hold L2 or R2, alone or with a shoulder button, and its command asks for a direction, releasing the trigger confirms the selected direction, or cancels the action if none is selected, and a stick you are already pushing counts at once.
-
 ## ⭕ Radial Menus
 
-A radial menu stays open until you choose an item or close it. The exception is the Direction radial menu while its trigger is held, described in [[Choosing a Direction|#choosing-a-direction]].
+A radial menu stays open until you choose an item or close it. The exception is the Direction radial menu of the Traditional play style while its trigger is held, described in [[Choosing a Direction|Traditional Play Style#choosing-a-direction]].
 
-![The Actions radial menu on its Quick Commands page, with Rest selected and its parts labeled](/uploads/Steam%20Deck%20Controls/radial-actions-v2.webp)
+![The Actions radial menu on its Quick Commands page, with Rest selected and its parts labeled](/uploads/Steam%20Deck%20Controls/radial-actions-v3.webp)
 
 - Select an item with either stick, or step between items with D-pad Left and Right. D-pad Up and Down jump to the top and bottom items. The center of the menu describes what the selected command does.
 - A activates the item, and B closes the menu. Menu closes the menu and opens the game menu. In a Quick radial menu, the shoulder button that you pressed second to open it also closes it.
@@ -175,12 +140,12 @@ A radial menu stays open until you choose an item or close it. The exception is 
 
 The radial menus on the map are:
 
-- **Actions:** The actions available on your square, followed by pages of commands. The first of them is the **Quick Commands** page: Rest, Search 20, and Extended, followed by the buttons on the left side of the screen when they are available: Monster, Polearm, Effects, Wield Last or Unwield, and Skills. Each of these keeps its own slot, so a slot is empty while its button is not shown. Monster uses an ability of your polymorphed form or your steed, and Effects pauses, resumes, or ends your spell effects. The other commands follow in alphabetical order. X switches between the actions on your square and the Quick Commands page.
-- **Toggles:** More Messages, Status Screen, Auto-Center, Look Mode, Auto-Dig, Ignore Stopping, Max Hit Points, and Max Mana.
+- **Actions:** The actions available on your square, followed by pages of commands. The first of them is the **Quick Commands** page: Rest, Search 20, and Extended, followed by the buttons on the left side of the screen when they are available: Monster, Polearm, Effects, Wield Last or Unwield, and Skills. Each of these keeps its own slot, so a slot is empty while its button is not shown. Monster uses an ability of your polymorphed form or your steed, and Effects pauses, resumes, or ends your spell effects. The other commands follow in alphabetical order on the Commands pages. X goes back to the actions on your square, Y goes to the Quick Commands page, and L2 and R2 jump to the first and the last Commands page.
+- **Toggles:** Two pages. **View** has Status Screen, Auto-Center, Max Hit Points, Minimap, More Messages, Alternative Zoom, Max Mana, and Center on Hero, which centers the map on your character and closes the menu. **Map Clicks & Moving** has Travel Mode, Look Mode, Ignore Stopping, and Auto-Dig.
 
-  <img src="/uploads/Steam%20Deck%20Controls/radial-toggles.webp" alt="The Toggles radial menu, with Auto-Center selected" width="600" />
+  <img src="/uploads/Steam%20Deck%20Controls/radial-toggles-v2.webp" alt="The Toggles radial menu on its View page, with Auto-Center selected" width="800" />
 
-  *The Toggles radial menu, with Auto-Center selected.*
+  *The Toggles radial menu on its View page, with Auto-Center selected.*
 
 - **Left Quick and Right Quick:** The radial menus described in [[Quick Radials|#quick-radials]].
 - **Spells:** The Cast menu while you use the controller, described in [[Spells Radial|#spells-radial]].
@@ -229,8 +194,8 @@ Favorites also show in the spell lists. The Cast, Mix Spells, View Spells, and S
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> | Cancel, close, or go back |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-x.webp" alt="X" height="22" style="vertical-align: middle" /> | Accept the selection in menus |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-y.webp" alt="Y" height="22" style="vertical-align: middle" /> | Select or unselect all items in menus that allow selecting several |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-l1.webp" alt="L1" height="22" style="vertical-align: middle" /> <img src="/uploads/Steam%20Deck%20Controls/glyph-r1.webp" alt="R1" height="22" style="vertical-align: middle" /> | Jump between sections in menus |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-l2.webp" alt="L2" height="22" style="vertical-align: middle" /> <img src="/uploads/Steam%20Deck%20Controls/glyph-r2.webp" alt="R2" height="22" style="vertical-align: middle" /> | First or last row in menus |
+| <img src="/uploads/Steam%20Deck%20Controls/glyph-l1.webp" alt="L1" height="22" style="vertical-align: middle" /> <img src="/uploads/Steam%20Deck%20Controls/glyph-r1.webp" alt="R1" height="22" style="vertical-align: middle" /> | Jump between sections in menus; page up and down in menus without sections and in text windows |
+| <img src="/uploads/Steam%20Deck%20Controls/glyph-l2.webp" alt="L2" height="22" style="vertical-align: middle" /> <img src="/uploads/Steam%20Deck%20Controls/glyph-r2.webp" alt="R2" height="22" style="vertical-align: middle" /> | First or last row in menus; top or end of a text window |
 
 In a yes/no prompt, Y answers Yes and X answers No when the prompt offers them.
 
@@ -240,11 +205,15 @@ During a replay, A pauses, L1 and R1 or L2 and R2 change the speed, D-pad Right 
 
 ## ⌨️ Typing Text
 
-In Gaming Mode, pressing A on a text field opens Steam's on-screen keyboard. The keyboard's Enter confirms the text, and B ends the editing. When the game asks you to type something, such as a wish or a name, the keyboard opens by itself, and Y opens it again.
+In Gaming Mode, pressing A on a text field opens Steam's on-screen keyboard. The keyboard's Enter confirms the text, and B ends the editing. When the game asks you to type something, such as a name for a monster or an engraving, the keyboard opens by itself, and Y opens it again.
 
 In Desktop Mode, pressing A only focuses the field. Press the Steam button and X to open the keyboard by hand.
 
 On Android and iOS, pressing A on a text field opens the system's own on-screen keyboard, and a prompt to type something opens it by itself, as in Gaming Mode. It does not open while a hardware keyboard is connected. Typing on it keeps the game in controller mode.
+
+In a text prompt, A is OK and B is Cancel, and X opens the prompt's list of choices when it has one. A wish works differently: the keyboard does not open by itself. Press X for **Suggest**, a menu of item kinds to wish for, which also has Type the wish, Random item, and No item. Press Y to open the keyboard and type the wish. B at a wish gives you a random item at once, without asking.
+
+On the page where you name your character, Y fills in a ready-made name, such as Adventurer. L2 and R2 step through the other names, and L1 and R1 lower and raise a number after the name. A then accepts the name.
 
 ## 🌐 The Wiki and Web Pages
 
@@ -296,3 +265,7 @@ In Gaming Mode, and on Windows, Linux, and macOS while you are using the control
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-menu.webp" alt="Menu" height="22" style="vertical-align: middle" /> **Menu** | Cancel |
 
 Files can be attached and imported from Pictures, GnollHack Screenshots, Documents, Downloads, and SD cards. Saved files go to a `GnollHack` folder under Documents, Downloads, or an SD card, and saving never overwrites an existing file.
+
+## 📅 Validity
+
+As of version 3.63.
