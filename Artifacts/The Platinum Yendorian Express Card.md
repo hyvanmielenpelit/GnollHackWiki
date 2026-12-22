@@ -2,7 +2,7 @@
 
 - **Weight:**                 0.1 lbs
 - **Base value:**             7000 gold
-- **Material:**               Plastic
+- **Material:**               Platinum
 
 ## Artifact properties
 

@@ -2,7 +2,7 @@
 
 - **Weight:**                 6.2 lbs
 - **Base value:**             2500 gold
-- **Material:**               Glass
+- **Material:**               Brittle crystal
 - **Maximum charges:**        7
 - **Recharging type:**        Rechargeable as crystal ball
 - **Cooldown time:**          25 rounds

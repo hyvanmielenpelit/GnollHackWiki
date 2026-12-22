@@ -23,7 +23,10 @@
     * Effect is switchable on and off
 7. Intelligent
 8. Stealth when carried
+9. Regeneration when carried
 
 ## Notes
 
 The Heart of Ahriman is Barbarian Quest Artifact.
+
+Unlike a [[/Items/ring of regeneration]], the Heart of Ahriman does not consume extra nutrition for its regeneration.

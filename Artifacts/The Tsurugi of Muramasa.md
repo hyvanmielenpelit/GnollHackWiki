@@ -1,8 +1,8 @@
-## Melee Weapon: Tsurugi - Artifact
+## Melee Weapon: Tsurugi - Quest Artifact
 
 - **Weight:**                 6.2 lbs
 - **Base value:**             4500 gold
-- **Material:**               Metal
+- **Material:**               Steel
 - **Hands to use:**           Two-handed
 - **Skill:**                  Sword
 - **Throw distance:**         3 squares

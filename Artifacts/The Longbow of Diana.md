@@ -1,4 +1,4 @@
-## Ranged Weapon: Long bow - Artifact
+## Ranged Weapon: Long bow - Quest Artifact
 
 - **Weight:**       2.5 lbs
 - **Base value:**   4000 gold
