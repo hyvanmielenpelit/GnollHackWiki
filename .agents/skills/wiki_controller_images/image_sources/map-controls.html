@@ -13,7 +13,9 @@
      Traditional Play Style.md. With ?style=directional, the Directional play style: ?layer=alone,
      x, b, l1, r1 or l1r1, whose callouts shorten the tables of Directional Play Style.md. A button
      with a tap and a hold names both. Every callout keeps its place in all images; a held layer
-     dims the controls it does not change. -->
+     dims the controls it does not change. With no button held, ?title= replaces the title "Alone":
+     the comparison page's GnollHack image is the Directional layer alone, titled with the game's
+     name like the other two games' images. -->
 <svg id="figure" xmlns="http://www.w3.org/2000/svg"></svg>
 <script>
 const LAYERS = {
@@ -121,7 +123,7 @@ GH.mount(860, 300, () => {
       x += widths[i];
     });
   } else {
-    s += GH.text(layer.title, 860, 58 + GH.FONTS.wikiBold.cap * 18, GH.FONTS.wikiBold, 36, DECK.COLORS.label, "middle");
+    s += GH.text(query.get("title") || layer.title, 860, 58 + GH.FONTS.wikiBold.cap * 18, GH.FONTS.wikiBold, 36, DECK.COLORS.label, "middle");
   }
 
   const L = 390, R = 1330;

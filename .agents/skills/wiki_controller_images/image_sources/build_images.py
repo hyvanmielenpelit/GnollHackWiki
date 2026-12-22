@@ -68,6 +68,7 @@ FIGURES = [
     (STEAM_DECK, "radial-spells-favorites.html", "", 800, 500, "radial-spells-favorites.webp", False),
     (STEAM_DECK, "radial-spells-known.html", "", 800, 500, "radial-spells-known.webp", False),
     (STEAM_DECK, "radial-spells-actions.html", "", 800, 500, "radial-spells-actions.webp", False),
+    (COMPARISON, "map-controls.html", "style=directional&layer=alone&title=GnollHack", 860, 300, "controls-gnollhack.webp", True),
     (COMPARISON, "comparison-controls.html", "game=qud", 860, 300, "controls-caves-of-qud.webp", True),
     (COMPARISON, "comparison-controls.html", "game=shiren", 860, 300, "controls-shiren.webp", True),
     (KEY_BINDINGS, "key-bindings-screen.html", "", 860, 538, "key-bindings-screen-v2.webp", False),

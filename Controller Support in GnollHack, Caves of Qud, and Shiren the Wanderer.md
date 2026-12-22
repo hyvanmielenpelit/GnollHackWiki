@@ -40,7 +40,7 @@ GnollHack reads the buttons by position, so with a Nintendo controller its hints
 
 All three games run on the Steam Deck, so each layout is drawn here on the same device, with no button held.
 
-![What each control does on the map in GnollHack's Directional play style with no button held](/uploads/Steam%20Deck%20Controls/map-controls-directional.webp)
+![What each control of a Steam Deck does in GnollHack's Directional play style with no button held](/uploads/Controller%20Support%20in%20GnollHack,%20Caves%20of%20Qud,%20and%20Shiren%20the%20Wanderer/controls-gnollhack.webp)
 
 *GnollHack, Directional play style.*
 
