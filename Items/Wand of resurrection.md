@@ -9,4 +9,4 @@
 
 ## Description
 
-Raises dead monsters from the dead.
+Raises dead monsters from the dead. This works on a dead pet too, but a pet that comes back may no longer be tame. One that you killed yourself or mistreated more than twice usually is not.

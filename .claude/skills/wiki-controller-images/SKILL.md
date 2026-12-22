@@ -1,6 +1,6 @@
 ---
 name: wiki-controller-images
-description: "Required before editing Steam Deck Controls.md, Key Bindings.md, or any image under uploads/Steam Deck Controls/ or uploads/Key Bindings/: those images are rendered from HTML templates in this skill with headless Chrome and Pillow, never edited by hand. Covers rebuilding them, the keyboard data generator, the -vN file naming that keeps caches fresh, and updating a template when the game's controls, defaults, hint strip, radial menus, default keys, key binding presets, or Key Bindings screen change."
+description: "Required before editing Steam Deck Controls.md, Directional Play Style.md, Traditional Play Style.md, Key Bindings.md, Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer.md, or any image under uploads/Steam Deck Controls/, uploads/Key Bindings/, or uploads/Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer/: those images are rendered from HTML templates in this skill with headless Chrome and Pillow, never edited by hand. Covers rebuilding them, the keyboard data generator, the -vN file naming that keeps caches fresh, and updating a template when the game's controls, play styles, defaults, hint strip, facing marker, radial menus, default keys, key binding presets, or Key Bindings screen change, or when the comparison page's layouts of Caves of Qud or Shiren the Wanderer change."
 ---
 
 The full skill lives in this repository's tool-neutral agent directory (`.agents/`),

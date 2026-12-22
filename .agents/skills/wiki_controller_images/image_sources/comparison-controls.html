@@ -1,0 +1,94 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Controls of other games on a Steam Deck</title>
+<link rel="stylesheet" href="common.css">
+<script src="gh.js"></script>
+<script src="deck.js"></script>
+</head>
+<body>
+<!-- What each control of a Steam Deck does in another game with no button held: ?game=qud (Caves of
+     Qud) or shiren (Shiren the Wanderer: The Mystery Dungeon of Serpentcoil Island). The callouts
+     shorten the layouts that "Controller Support in GnollHack, Caves of Qud, and Shiren the
+     Wanderer.md" states. Caves of Qud follows the Steam Deck table of the Caves of Qud Wiki's
+     Controls page; L1 has no callout, because sources disagree on its default. Shiren follows the
+     Gamers-high controls list for the Nintendo Switch, with each action on the Steam Deck control in
+     the same position, so the badges show the Steam Deck's letters. A button with a tap and a hold
+     names both. The callouts keep the places they have in map-controls.html. -->
+<svg id="figure" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+const GAMES = {
+  qud: {
+    title: "Caves of Qud",
+    lines: {
+      l2: "More (hold)", view: "Main menu", dpad: "Abilities · Stairs", lstick: "Point", l3: "Points of interest",
+      r2: "Take the step", r1: "Fire", menu: "Character info", a: "Use", b: "Wait", x: "Use ability",
+      y: "Move to edge", rstick: "Look around"
+    }
+  },
+  shiren: {
+    title: "Shiren the Wanderer",
+    lines: {
+      l2: "Projectiles (hold)", l1: "Floor map", view: "Live Display", dpad: "Walk", lstick: "Walk",
+      r2: "Shortcuts (hold)", r1: "Diagonals (hold)", menu: "How to Play", a: "Inventory · Dash (hold)",
+      b: "Attack or talk", x: "Face · Turn (hold)", y: "Menu", rstick: "Look around"
+    }
+  }
+};
+
+GH.mount(860, 300, () => {
+  const query = new URLSearchParams(location.search);
+  const game = GAMES[query.get("game") || "qud"];
+  const lines = game.lines;
+  const color = DECK.COLORS.label;
+  const deck = DECK.front({ id: "map", x: 430, y: 200, width: 860, shoulders: true, dim: [], gold: [] });
+  const P = DECK.C;
+  let s = deck.svg;
+
+  /* Title: the game's name */
+  s += GH.text(game.title, 860, 58 + GH.FONTS.wikiBold.cap * 18, GH.FONTS.wikiBold, 36, DECK.COLORS.label, "middle");
+
+  const L = 390, R = 1330;
+  const badgeH = 38;
+  /* One callout block: its lines [button, key in lines], the line its leader starts from, the target */
+  const block = (side, y0, entries, target) => {
+    const present = entries.filter(e => lines[e[1]]);
+    if (present.length === 0)
+      return;
+    const edge = side === "left" ? L : R;
+    const badgeCenter = side === "left" ? edge - 30 : edge + 30;
+    const textEdge = side === "left" ? edge - 64 : edge + 64;
+    let leaderY = null;
+    entries.forEach((e, i) => {
+      const y = y0 + i * 44;
+      if (!lines[e[1]])
+        return;
+      if (leaderY === null)
+        leaderY = y;
+      s += GH.badge(e[0], badgeCenter, y, badgeH, false);
+      s += DECK.label(lines[e[1]], textEdge, y, side === "left" ? "end" : "start", color);
+    });
+    const t = deck.at(target[0], target[1]);
+    s += DECK.leader(edge, leaderY, t[0], t[1]);
+  };
+  const stickEdge = (p, deg) => [p.x + Math.sin(deg * Math.PI / 180) * p.cap, p.y - Math.cos(deg * Math.PI / 180) * p.cap];
+
+  /* The shoulders have one leader per line */
+  const shoulder = (side, y, button, key, target) => block(side, y, [[button, key]], target);
+  shoulder("left", 106, "l2", "l2", [100, -22]);
+  shoulder("left", 150, "l1", "l1", [44, 0]);
+  shoulder("right", 106, "r2", "r2", [900, -22]);
+  shoulder("right", 150, "r1", "r1", [956, 0]);
+
+  block("left", 230, [["view", "view"]], [P.view.x - P.view.w / 2 + 3, P.view.y]);
+  block("left", 277, [["dpad", "dpad"]], [P.dpad.x - P.dpad.arm, P.dpad.y]);
+  block("left", 324, [["lstick", "lstick"], ["l3", "l3"]], stickEdge(P.lstick, 225));
+  block("right", 230, [["menu", "menu"]], [P.menu.x + P.menu.w / 2 - 3, P.menu.y]);
+  block("right", 277, [["b", "b"], ["a", "a"], ["x", "x"], ["y", "y"]], [P.abxy.x + P.abxy.d + P.abxy.r, P.abxy.y]);
+  block("right", 453, [["rstick", "rstick"], ["r3", "r3"]], stickEdge(P.rstick, 135));
+  return s;
+});
+</script>
+</body>
+</html>

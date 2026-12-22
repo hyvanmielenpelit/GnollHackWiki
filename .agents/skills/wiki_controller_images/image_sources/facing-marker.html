@@ -1,0 +1,119 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Facing marker</title>
+<link rel="stylesheet" href="common.css">
+<script src="gh.js"></script>
+</head>
+<body>
+<!-- The Directional play style's facing marker in each of its forms (GamePage.PaintMap.cs,
+     DrawGamepadFacingMarker): a chevron on the edge of the character's square, at its corner for a
+     diagonal; a ring with a small ring for the character itself; the ring with a double chevron for
+     up and down; and the line ahead while X is held. The map is schematic: a square grid and a plain
+     token for the character, no game tiles. -->
+<svg id="figure" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+const POINTER = "rgba(255,208,64,0.961)";       /* 255, 208, 64 at 245 */
+const OUTLINE = "rgba(24,16,0,0.863)";          /* 24, 16, 0 at 220 */
+const LINE = "rgba(255,208,64,0.376)";          /* 255, 208, 64 at 96 */
+const SELF = 8, UP = 9, DOWN = 10;
+const DX = [0, 1, 1, 1, 0, -1, -1, -1];
+const DY = [-1, -1, 0, 1, 1, 1, 0, -1];
+
+const TILE = 72;
+const stroked = (d, width) => {
+  const outline = width + Math.max(2, width * 0.6);
+  const at = (w, c) => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${GH.n(w)}" stroke-linecap="round"/>`;
+  return at(outline, OUTLINE) + at(width, POINTER);
+};
+const ring = (cx, cy, r, width) => {
+  const outline = width + Math.max(2, width * 0.6);
+  const at = (w, c) => `<circle cx="${GH.n(cx)}" cy="${GH.n(cy)}" r="${GH.n(r)}" fill="none" stroke="${c}" stroke-width="${GH.n(w)}"/>`;
+  return at(outline, OUTLINE) + at(width, POINTER);
+};
+const P = (x, y) => GH.n(x) + " " + GH.n(y);
+
+/* The marker for a facing, on the square whose center is (cx, cy); with end, the line runs to it */
+const marker = (sector, cx, cy, end) => {
+  const tile = TILE;
+  if (sector >= SELF) {
+    let s = ring(cx, cy, tile * 0.42, Math.max(2, tile * 0.05));
+    const markStroke = Math.max(2, tile * 0.075);
+    if (sector === SELF)
+      return s + ring(cx, cy, tile * 0.11, markStroke);
+    const sign = sector === UP ? -1 : 1;
+    const armX = tile * 0.16, armY = tile * 0.13, gap = tile * 0.16;
+    let d = "";
+    for (let k = 0; k < 2; k++) {
+      const tipY = cy + sign * (k * gap - (gap - armY) * 0.5);
+      d += `M${P(cx - armX, tipY - sign * armY)}L${P(cx, tipY)}L${P(cx + armX, tipY - sign * armY)}`;
+    }
+    return s + stroked(d, markStroke);
+  }
+  const dx = DX[sector], dy = DY[sector];
+  let s = "";
+  if (end)
+    s += `<path d="M${P(cx, cy)}L${P(end[0], end[1])}" fill="none" stroke="${LINE}" stroke-width="${GH.n(Math.max(2, tile * 0.10))}" stroke-linecap="round"/>`;
+  const edgeX = dx * tile * 0.5, edgeY = dy * tile * 0.5;
+  const length = Math.hypot(edgeX, edgeY);
+  const nx = edgeX / length, ny = edgeY / length;
+  const size = tile * 0.25;
+  const tipX = cx + edgeX + nx * size * 0.3, tipY = cy + edgeY + ny * size * 0.3;
+  const backX = tipX - nx * size * 0.75, backY = tipY - ny * size * 0.75;
+  const sideX = -ny * size * 0.6, sideY = nx * size * 0.6;
+  const d = `M${P(backX + sideX, backY + sideY)}L${P(tipX, tipY)}L${P(backX - sideX, backY - sideY)}`;
+  return s + stroked(d, Math.max(2, size * 0.30));
+};
+
+/* A piece of map of cols x rows squares with its top-left corner at (x, y) and the character at
+   (hx, hy) */
+const map = (x, y, cols, rows, hx, hy, sector, line) => {
+  let s = `<rect x="${x}" y="${y}" width="${cols * TILE}" height="${rows * TILE}" rx="6" fill="#221e19"/>`;
+  for (let c = 0; c <= cols; c++)
+    s += `<path d="M${x + c * TILE} ${y}V${y + rows * TILE}" stroke="rgba(255,255,255,0.09)" stroke-width="2"/>`;
+  for (let r = 0; r <= rows; r++)
+    s += `<path d="M${x} ${y + r * TILE}H${x + cols * TILE}" stroke="rgba(255,255,255,0.09)" stroke-width="2"/>`;
+  const center = (cx, cy) => [x + (cx + 0.5) * TILE, y + (cy + 0.5) * TILE];
+  const token = (p, fill, stroke) => `<circle cx="${p[0]}" cy="${p[1] - TILE * 0.13}" r="${TILE * 0.13}" fill="${fill}" stroke="${stroke}" stroke-width="2"/>` +
+    `<path d="M${p[0] - TILE * 0.2} ${p[1] + TILE * 0.28}C${p[0] - TILE * 0.2} ${p[1] - TILE * 0.02} ${p[0] + TILE * 0.2} ${p[1] - TILE * 0.02} ${p[0] + TILE * 0.2} ${p[1] + TILE * 0.28}Z"` +
+    ` fill="${fill}" stroke="${stroke}" stroke-width="2"/>`;
+  const h = center(hx, hy);
+  s += token(h, "#b9c2cf", "rgba(0,0,0,0.5)");
+  let end = null;
+  if (line) {
+    let ex = hx, ey = hy;
+    while (ex + DX[sector] >= 0 && ex + DX[sector] < cols && ey + DY[sector] >= 0 && ey + DY[sector] < rows) {
+      ex += DX[sector];
+      ey += DY[sector];
+    }
+    end = center(ex, ey);
+  }
+  return s + marker(sector, h[0], h[1], end);
+};
+
+GH.mount(860, 168, () => {
+  /* Label, columns, the character's column, facing, with the line */
+  const figures = [
+    ["East", 3, 1, 2, false],
+    ["Northeast", 3, 1, 1, false],
+    ["Yourself", 3, 1, SELF, false],
+    ["Up", 3, 1, UP, false],
+    ["Down", 3, 1, DOWN, false],
+    ["The line, with X held", 5, 0, 2, true]
+  ];
+  const top = 40, rows = 3, gap = 30;
+  const total = figures.reduce((a, f) => a + f[1] * TILE, 0) + gap * (figures.length - 1);
+  let x = Math.round((1720 - total) / 2);
+  let s = GH.panel(0, 0, 1720, 336);
+  figures.forEach(f => {
+    const cols = f[1];
+    s += map(x, top, cols, rows, f[2], 1, f[3], f[4]);
+    s += GH.text(f[0], x + cols * TILE / 2, top + rows * TILE + 26 + GH.FONTS.wiki.cap * 30, GH.FONTS.wiki, 30, "#ede7db", "middle");
+    x += cols * TILE + gap;
+  });
+  return s;
+});
+</script>
+</body>
+</html>

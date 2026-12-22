@@ -12,6 +12,7 @@ Mine Town is a guaranteed special level.
   - A guaranteed Temple with an [[aligned priest|/Monsters/Aligned priest]] (useful for buying protection and identifying BUC status of items).
   - A lighting store (sells [[lamps|/Items/Oil lamp]] and candles).
   - A general store, and typically one or more specialized stores (like a bookstore or delicatessen).
+- **Hidden Chest:** Every variant has a locked, trapped chest that holds a [[/Items/shirt of sound mindedness]], [[/Items/sunglasses]] and a ring. In Orcish Town it is buried in a random building. In Grotto Town, the cave variant, it is not buried but stands in a tiny closet behind a secret door in the east wall of the quantum mechanic's room, and a second, ordinary chest is in a small locked room. In the other five variants it is buried in the quantum mechanic's room.
 
 ## 👹 Orcish Town
 

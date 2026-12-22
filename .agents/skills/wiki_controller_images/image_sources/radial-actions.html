@@ -27,7 +27,7 @@ GH.mount(860, 450, () => {
     ],
     dots: { count: 10, current: 0 },
     chips: { prev: "Context", next: "Commands 1/9" },
-    hints: [["a", "Select"], ["b", "Close"], ["x", "Context"]]
+    hints: [["a", "Select"], ["b", "Close"], ["x", "Context"], ["y", "Quick"], [["l2", "r2"], "First/Last"]]
   };
   let s = GH.panel(300, 20, 1120, 860) + GH.radial(def, g);
 
@@ -43,14 +43,7 @@ GH.mount(860, 450, () => {
   const titleY = g.pageTitleBaseline - F.immortal.cap * titleSize / 2;
   const chipY = g.cy - g.hintFont * 0.6;
   const bw = GH.measureBadge("l1", g.badgeHeight);
-  const hintTotal = (() => {
-    const fs = g.hintFont;
-    let total = 0;
-    def.hints.forEach((h, i) => {
-      total += GH.measureBadge(h[0], g.badgeHeight) + fs * 0.4 + GH.measure(h[1], F.lato, fs) + (i > 0 ? fs * 1.4 : 0);
-    });
-    return total;
-  })();
+  const hintTotal = GH.radialHintBarWidth(def.hints, g);
   const at = (deg, r) => GH.polar(g.cx, g.cy, deg, r);
 
   callout("Page title", "left", titleY, [g.cx - titleW / 2 - 10, titleY]);

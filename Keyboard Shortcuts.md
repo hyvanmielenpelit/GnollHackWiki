@@ -171,6 +171,8 @@ This page lists the default keys. You can change them on the [[Key Bindings]] sc
 | + | Spell menu | Open the spell menu to view or cast spells. | New in GnollHack. |
 | ( | List tools | Display a list of tools you are currently using. | |
 | ) | Show weapon | Display the weapon you are currently wielding. | |
+| Alt+( | Face | Turn to face a direction without moving. | New in GnollHack. |
+| Alt+) | Engage | Attack in a direction, or chat with a peaceful creature you see there. | New in GnollHack. |
 | = | Show worn rings | Display the rings you are currently wearing. | |
 | [ | Show worn armor | Display all pieces of armor you are currently wearing. | |
 | } | Character details (Describe your character) | Display detailed information, statistics, and attributes of your character. | New in GnollHack. |

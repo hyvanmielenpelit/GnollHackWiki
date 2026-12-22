@@ -7,6 +7,8 @@
 
 ## Allowed Classes
 
+These roles can train the skill of this school. Any other role can still learn and cast its spells, but only as if Unskilled in it, and that never improves. Items that give a bonus to casting *unrestricted school spells* do not help such a role with this school.
+
 - [[/Roles/Archaeologist]]
 - [[/Roles/Rogue]]
 - [[/Roles/Tourist]]

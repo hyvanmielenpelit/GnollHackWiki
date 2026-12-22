@@ -39,3 +39,5 @@
 While carrying the Ruling Ring of Yendor, there is a chance that a wraith-type monster is generated with a +25% higher than normal difficulty.
 
 May be carried by halflings.
+
+The ring looks plain until fire reveals its inscription. While you carry or wear it, fiery letters can appear on it when the flames of a fire trap engulf you, even if you are immune to fire. They also appear when you fall into lava and burn, if something such as life saving brings you back; if you are immune to fire, lava does not reveal them. Applying a [[/Items/wand of fire]] to the ring reveals them too, unless the wand slips, which can happen when it is cursed or you are fumbling. Unless you are blind, you read the inscription as it appears, which breaks the [[/Conducts/Illiterate]] conduct. Reading the ring yourself shows nothing.

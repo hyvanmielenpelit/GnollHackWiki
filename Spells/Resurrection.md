@@ -19,4 +19,4 @@
 
 ## Description
 
-Brings a corpse back to life
+Brings a corpse back to life. This works on a dead pet too, but a pet that comes back may no longer be tame. One that you killed yourself or mistreated more than twice usually is not.

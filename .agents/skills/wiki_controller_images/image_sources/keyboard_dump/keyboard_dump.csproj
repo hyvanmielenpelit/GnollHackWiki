@@ -23,8 +23,9 @@
   <ItemGroup>
     <!-- Every key binding file except the SkiaSharp painter, GHKeyboardView.cs, as in the unit test project -->
     <Compile Include="$(KeyBindingSources)\*.cs" Exclude="$(KeyBindingSources)\GHKeyboardView.cs" LinkBase="KeyBindings" />
-    <!-- What they use from the rest of the game: its enums and the atomic file writer -->
+    <!-- What they use from the rest of the game: its enums, the contrast math and the atomic file writer -->
     <Compile Include="$(GnollHackRoot)\win\win32\xpl\GnollHackX\GnollHackX\GHEnums.cs" Link="Shared\GHEnums.cs" />
+    <Compile Include="$(GnollHackRoot)\win\win32\xpl\GnollHackX\GnollHackX\GHContrast.cs" Link="Shared\GHContrast.cs" />
     <Compile Include="$(GnollHackRoot)\win\win32\xpl\GnollHackX\GnollHackX\Performance\GHAtomicFile.cs" Link="Shared\GHAtomicFile.cs" />
   </ItemGroup>
 

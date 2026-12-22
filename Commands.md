@@ -25,6 +25,7 @@ Commands used for attacking, shooting, throwing, and managing active weapons or 
 | **Swap Weapons** | ![Swap](/uploads/Commands/swap.webp) | `x` | Swap your primary wielded weapon with your secondary/alternate weapon. | |
 | **Quiver** | ![Quiver](/uploads/Commands/quiver.webp) | `Shift+q` | Select ammunition (arrows, daggers, etc.) to load into your quiver for firing. | |
 | **Fight** | ![Fight](/uploads/Commands/fight.webp) | `Shift+f` | Attack/fight in a specified direction, even if you do not see a monster (forces an attack on a tile, useful for invisible foes). | |
+| **Engage** | | `Alt+)` | Attack in a specified direction, or chat with a peaceful creature you see there. | New in GnollHack. Chats as Chat (`Shift+c`) does, and attacks as Fight (`Shift+f`) does. |
 | **Dual Weapon Mode** | ![Dual Wield](/uploads/Commands/twoweap.webp) | `Ctrl+x` | Toggle dual-wielding mode (two-weapon combat) on or off. | |
 | **Apply Polearm** | ![Polearm](/uploads/Commands/polearm.webp) | `Alt+Shift+p` | Strike a monster from a distance of two tiles using a wielded polearm or lance (can also be a swap weapon). | New in GnollHack. |
 | **Wield Previous** | ![Wield Previous](/uploads/Commands/unwield.webp) | `Alt+Shift+w` | Wield the weapon you previously wielded (useful after using a tool). | New in GnollHack. |
@@ -90,6 +91,7 @@ Commands to navigate the dungeon, climb stairs, travel, and jump.
 | **Go Up** | ![Go Up](/uploads/Commands/stairs-up.webp) | `<` | Go up a staircase or ladder to the previous level. | Away from an up staircase or ladder, it resumes a paused [[/Spells/Levitation]] spell. |
 | **Travel** | ![Travel](/uploads/Commands/travel.webp) | `_` | Automatically travel to a selected map tile using a pathfinding algorithm. | |
 | **Jump** | ![Jump](/uploads/Commands/jump.webp) | `j` | Jump to a nearby tile (requires jumping ability). | Alternate hotkey: `Alt+j`. |
+| **Face** | | `Alt+(` | Turn to face a specified direction without moving. Takes no game time. | New in GnollHack. |
 
 ## 🗣️ Communication and Interaction with NPCs and Pets
 

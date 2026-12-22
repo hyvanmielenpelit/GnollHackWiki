@@ -9,7 +9,7 @@
 </head>
 <body>
 <!-- Left: the top edge with L1, L2, R1 and R2. Right: the back, seen from behind, with the back
-     grips and their default commands (GHApp.DefaultGamepadGripCommand). -->
+     grips, which run no command by default (GHApp.DefaultGamepadGripCommand). -->
 <svg id="figure" xmlns="http://www.w3.org/2000/svg"></svg>
 <script>
 GH.mount(860, 210, () => {
@@ -36,7 +36,7 @@ GH.mount(860, 210, () => {
   /* Back, seen from behind */
   const back = DECK.back({ id: "tb", x: 880, y: 70, width: 600 });
   s += back.svg;
-  const grip = (button, command, side, labelY) => {
+  const grip = (button, side, labelY) => {
     const p = DECK.PADDLES[button];
     const t = back.at(side === "left" ? p.x : p.x + p.w, p.y + p.h / 2);
     const edge = side === "left" ? 850 : 1510;
@@ -44,12 +44,11 @@ GH.mount(860, 210, () => {
     const bw = GH.measureBadge(button, 38);
     const cx = side === "left" ? edge - 12 - bw / 2 : edge + 12 + bw / 2;
     s += GH.badge(button, cx, labelY, 38, false);
-    s += DECK.label(command, side === "left" ? edge - 12 : edge + 12, labelY + 42, side === "left" ? "end" : "start");
   };
-  grip("r4", "Cast Quick", "left", 150);
-  grip("r5", "Zap Quick", "left", 280);
-  grip("l4", "Pick-axe", "right", 150);
-  grip("l5", "Polearm", "right", 280);
+  grip("r4", "left", 150);
+  grip("r5", "left", 280);
+  grip("l4", "right", 150);
+  grip("l5", "right", 280);
   s += DECK.label("Back, seen from behind", 1180, 384, "middle", C.muted, 28);
   return s;
 });

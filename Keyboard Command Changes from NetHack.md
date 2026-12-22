@@ -45,6 +45,8 @@ If you lack a number pad on your keyboard, you can use the following keys for mo
 - Commands menu (`Alt+c`)
 - Dig (`Ctrl+g`) (useful in garden rooms for finding roots)
 - Effects (`Alt+Shift+z`) (pause, resume, or end spell effects)
+- Engage (`Alt+)`) (attack in a direction, or chat with a peaceful creature you see there)
+- Face (`Alt+(`) (turn to face a direction without moving)
 - Character details (`}`)
 - Mix spells (`Shift+x`)
 - Examine (`Alt+x`)

@@ -11,4 +11,4 @@
 
 ## Description
 
-Frightens and deals damage to a target undead creature.
+Frightens and deals damage to a target undead creature. It does not revive corpses; a [[/Items/wand of resurrection]] does.

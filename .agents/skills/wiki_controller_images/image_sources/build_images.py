@@ -1,4 +1,4 @@
-"""Renders the Steam Deck Controls and Key Bindings images from the HTML templates in this directory.
+"""Renders the Steam Deck Controls, Key Bindings and controller comparison images from the HTML templates in this directory.
 
 Usage: python build_images.py <output directory> [name ...]
 
@@ -43,23 +43,34 @@ GLYPHS = {
 
 STEAM_DECK = "Steam Deck Controls"
 KEY_BINDINGS = "Key Bindings"
+COMPARISON = "Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer"
 
 # (upload folder, template, query, CSS width, CSS height, output file, lossless)
 FIGURES = [
     (STEAM_DECK, "steam-deck-front.html", "", 860, 280, "steam-deck-front.webp", True),
-    (STEAM_DECK, "steam-deck-top-back.html", "", 860, 210, "steam-deck-top-back.webp", True),
+    (STEAM_DECK, "steam-deck-top-back.html", "", 860, 210, "steam-deck-top-back-v2.webp", True),
     (STEAM_DECK, "map-controls.html", "layer=alone", 860, 300, "map-controls.webp", True),
     (STEAM_DECK, "map-controls.html", "layer=l1", 860, 300, "map-controls-l1-v3.webp", True),
     (STEAM_DECK, "map-controls.html", "layer=r1", 860, 300, "map-controls-r1-v2.webp", True),
-    (STEAM_DECK, "hint-strip.html", "", 920, 198, "hint-strip-v3.webp", True),
-    (STEAM_DECK, "radial-actions.html", "", 860, 450, "radial-actions-v2.webp", False),
-    (STEAM_DECK, "radial-toggles.html", "", 600, 600, "radial-toggles.webp", False),
+    (STEAM_DECK, "map-controls.html", "style=directional&layer=alone", 860, 300, "map-controls-directional.webp", True),
+    (STEAM_DECK, "map-controls.html", "style=directional&layer=x", 860, 300, "map-controls-directional-x.webp", True),
+    (STEAM_DECK, "map-controls.html", "style=directional&layer=b", 860, 300, "map-controls-directional-b.webp", True),
+    (STEAM_DECK, "map-controls.html", "style=directional&layer=l1", 860, 300, "map-controls-directional-l1.webp", True),
+    (STEAM_DECK, "map-controls.html", "style=directional&layer=r1", 860, 300, "map-controls-directional-r1.webp", True),
+    (STEAM_DECK, "map-controls.html", "style=directional&layer=l1r1", 860, 300, "map-controls-directional-l1-r1.webp", True),
+    (STEAM_DECK, "hint-strip.html", "", 920, 248, "hint-strip-v4.webp", True),
+    (STEAM_DECK, "hint-strip.html", "style=directional", 920, 375, "hint-strip-directional.webp", True),
+    (STEAM_DECK, "facing-marker.html", "", 860, 168, "facing-marker.webp", True),
+    (STEAM_DECK, "radial-actions.html", "", 860, 450, "radial-actions-v3.webp", False),
+    (STEAM_DECK, "radial-toggles.html", "", 800, 600, "radial-toggles-v2.webp", False),
     (STEAM_DECK, "radial-quick.html", "", 860, 450, "radial-quick.webp", False),
-    (STEAM_DECK, "radial-direction.html", "", 600, 600, "radial-direction.webp", False),
+    (STEAM_DECK, "radial-direction.html", "", 600, 600, "radial-direction-v2.webp", False),
     (STEAM_DECK, "radial-spells-favorites.html", "", 800, 500, "radial-spells-favorites.webp", False),
     (STEAM_DECK, "radial-spells-known.html", "", 800, 500, "radial-spells-known.webp", False),
     (STEAM_DECK, "radial-spells-actions.html", "", 800, 500, "radial-spells-actions.webp", False),
-    (KEY_BINDINGS, "key-bindings-screen.html", "", 860, 538, "key-bindings-screen.webp", False),
+    (COMPARISON, "comparison-controls.html", "game=qud", 860, 300, "controls-caves-of-qud.webp", True),
+    (COMPARISON, "comparison-controls.html", "game=shiren", 860, 300, "controls-shiren.webp", True),
+    (KEY_BINDINGS, "key-bindings-screen.html", "", 860, 538, "key-bindings-screen-v2.webp", False),
     (KEY_BINDINGS, "key-anatomy.html", "", 860, 180, "key-anatomy.webp", True),
     (KEY_BINDINGS, "keyboard.html", "figure=default", 860, 290, "keyboard-default.webp", False),
     (KEY_BINDINGS, "keyboard.html", "figure=wasd", 640, 286, "keyboard-wasd.webp", False),

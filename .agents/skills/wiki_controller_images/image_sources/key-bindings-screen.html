@@ -20,20 +20,21 @@
 const WIN_W = 1440, WIN_H = 900, CSS_W = 860, CSS_H = 538;
 const S = CSS_W * 2 / WIN_W;
 
-/* Light theme colors (KeyBindingsStyle, GHSegmentedControl, GHFlatButton, GHColors) */
+/* Light theme colors (KeyBindingsStyle, GHKeyBindingsPalette, GHSegmentedControl, GHFlatButton, GHColors) */
 const COL = {
-  parchment: "#D9BC90",                       /* the parchment under PopupFill's CardFill */
+  parchment: "#DEC6A1",                       /* the parchment, its dark tones lifted (LiftedParchment), as one flat color */
   card: "rgba(255,250,240,0.55)",             /* CardFill */
   header: "rgba(90,70,48,0.14)",              /* CardHeaderFill */
-  field: "rgba(255,255,255,0.55)",            /* FieldFill */
+  plate: "rgba(246,238,223,0.878)",           /* ControlPlate: buttons, unselected segments and picker fields */
   search: "rgba(90,70,48,0.10)",              /* SearchFill */
   band: "rgba(0,0,0,0.055)",                  /* BandFill */
   outline: "#5A4630",                         /* GHSegmentedControl.OutlineColor */
   fadedOutline: "rgba(90,70,48,0.6)",
   accent: "#8C6200",                          /* the selected segment */
   text: "#000000",
-  secondary: "#333333",                       /* GHColors.DarkerGray */
-  disabled: "rgba(0,0,0,0.5)",
+  secondary: "#333333",                       /* GHColors.DarkerGray: text on cards */
+  pageSecondary: "#2B1F14",                   /* PageSecondaryText: captions and hints directly on the page */
+  disabled: "#8A7B6E",                        /* DisabledText */
   chipFill: "rgba(255,255,255,0.60)",
   chipMuted: "rgba(0,0,0,0.25)",
   divider: "rgba(0,0,0,0.15)"
@@ -53,14 +54,14 @@ const rect = (x, y, w, h, r, fill, stroke, sw) =>
 const text = (t, x, y, font, size, fill, anchor) => GH.text(t, x * S, (y + font.cap * size / 2) * S, font, size * S, fill, anchor);
 const width = (t, font, size) => GH.measure(t, font, size);
 
-/* A GHFlatButton: 36 high, padding 16, Lato 14 (bold when enabled), an optional glyph 6 before the text */
+/* A GHFlatButton: 36 high, padding 16, Lato 14 on the plate, an optional glyph 6 before the text; a disabled one dims its text */
 function button(label, x, y, enabled, opts) {
   opts = opts || {};
   const pad = opts.padding || 16, size = opts.size || 14, h = 36;
-  const font = enabled ? FONT.bold : FONT.regular;
+  const font = FONT.regular;
   const glyph = opts.glyph ? 20 : 0;
   const w = width(label, font, size) + 2 * pad + glyph + 2;
-  let s = rect(x, y, w, h, 6, enabled ? "rgba(0,0,0,0.0)" : "none", enabled ? COL.outline : COL.fadedOutline, 2);
+  let s = rect(x + 0.5, y + 0.5, w - 1, h - 1, 6, COL.plate, COL.outline, 1);
   let tx = x + pad + 1;
   if (opts.glyph) {
     s += text(opts.glyph, tx, y + h / 2, FONT.mono, 16, enabled ? COL.text : COL.disabled);
@@ -70,12 +71,12 @@ function button(label, x, y, enabled, opts) {
   return { svg: s, w: w };
 }
 
-/* A GHSegmentedControl: 36 high, outline 2, dividers 1, the selected segment filled */
+/* A GHSegmentedControl: 36 high, outline 1, dividers 1, the segments on the plate and the selected one filled */
 function segments(items, x, y, selected, pad, size) {
   const h = 36;
   const ws = items.map(t => width(t, FONT.bold, size) + 2 * pad);
   const w = ws.reduce((a, b) => a + b, 0) + (items.length - 1) + 2;
-  let s = "";
+  let s = rect(x + 0.5, y + 0.5, w - 1, h - 1, 6, COL.plate);
   let sx = x + 1;
   items.forEach((t, i) => {
     if (i === selected) {
@@ -86,19 +87,19 @@ function segments(items, x, y, selected, pad, size) {
     s += text(t, sx + ws[i] / 2, y + h / 2, i === selected ? FONT.bold : FONT.regular, size, i === selected ? "#FFFFFF" : COL.text, "middle");
     sx += ws[i];
     if (i < items.length - 1) {
-      s += `<line x1="${P(sx + 0.5)}" y1="${P(y)}" x2="${P(sx + 0.5)}" y2="${P(y + h)}" stroke="${COL.outline}" stroke-width="${P(1)}"/>`;
+      s += `<line x1="${P(sx + 0.5)}" y1="${P(y)}" x2="${P(sx + 0.5)}" y2="${P(y + h)}" stroke="${COL.fadedOutline}" stroke-width="${P(1)}"/>`;
       sx += 1;
     }
   });
-  s += rect(x + 1, y + 1, w - 2, h - 2, 6, "none", COL.outline, 2);
+  s += rect(x + 0.5, y + 0.5, w - 1, h - 1, 6, "none", COL.outline, 1);
   return { svg: s, w: w };
 }
 
 /* A picker: its caption above a field with the value and a chevron */
 function picker(caption, value, x, y) {
   const w = width(value, FONT.regular, 14) + 44;
-  let s = text(caption, x, y + 7, FONT.regular, 12, COL.text);
-  s += rect(x, y + 19, w, 36, 6, COL.field, COL.fadedOutline, 1);
+  let s = text(caption, x, y + 7, FONT.regular, 12, COL.pageSecondary);
+  s += rect(x, y + 19, w, 36, 6, COL.plate, COL.outline, 1);
   s += text(value, x + 10, y + 37, FONT.regular, 14, COL.text);
   const cx = x + w - 16, cy = y + 37;
   s += `<path d="M${P(cx - 5)} ${P(cy - 2.5)}L${P(cx)} ${P(cy + 2.5)}L${P(cx + 5)} ${P(cy - 2.5)}" fill="none" stroke="${COL.text}" stroke-width="${P(1.75)}" stroke-linecap="round" stroke-linejoin="round"/>`;
@@ -137,7 +138,7 @@ function build() {
 
   /* Title and the active preset */
   s += text("Key Bindings", WIN_W / 2, 32, FONT.diablo, 24, COL.text, "middle");
-  s += text(fig.preset, WIN_W / 2, 56, FONT.regular, 13, COL.text, "middle");
+  s += text(fig.preset, WIN_W / 2, 56, FONT.regular, 13, COL.pageSecondary, "middle");
 
   /* Pickers and the command buttons */
   const top = 74;
@@ -149,7 +150,7 @@ function build() {
   const pm = picker("Movement keys", fig.movementKeys, x, top);
   s += pm.svg; marker(3, x + pm.w - 14, top + 6);
   const cmd = [["Presets", true], ["Save...", true], ["Undo", false], ["Redo", false]];
-  const cw = cmd.map(c => width(c[0], c[1] ? FONT.bold : FONT.regular, 14) + 34);
+  const cw = cmd.map(c => width(c[0], FONT.regular, 14) + 34);
   x = WIN_W - 16 - cw.reduce((a, b) => a + b, 0) - 8 * (cmd.length - 1);
   const cy = top + 19;
   cmd.forEach((c, i) => {
@@ -182,7 +183,7 @@ function build() {
   y += 36;
   if (L.hint === "OwnLine") {
     y += 8;
-    s += text("Hold Shift, Ctrl or Alt to preview a modifier", left, y + 10, FONT.regular, 12, COL.secondary);
+    s += text("Hold Shift, Ctrl or Alt to preview a modifier", left, y + 10, FONT.regular, 12, COL.pageSecondary);
     y += 20;
   }
   y += L.rowGap;
@@ -195,7 +196,7 @@ function build() {
 
   /* The legend */
   if (L.showLegend) {
-    const lg = KB.legend(fig.legend, left * S, y * S, col * S, S, COL.secondary);
+    const lg = KB.legend(fig.legend, left * S, y * S, col * S, S, COL.pageSecondary);
     s += lg.svg;
     marker(9, left + lg.width / S + 24, y + 9);
     y += lg.height / S + L.rowGap;
@@ -209,7 +210,7 @@ function build() {
   const keyChip = chip(sel.keyText, left + 12, midY, false);
   s += keyChip.svg;
   const btns = [["Change", true, "\u270E"], ["Add", false, "+"], ["Clear", true, "\u2715"], ["Restore", false, "\u21BA"]];
-  const bws = btns.map(b => width(b[0], b[1] ? FONT.bold : FONT.regular, L.inspectorButtonFontSize) + 2 * L.inspectorButtonPadding + 2 + (L.inspectorGlyphs ? 20 : 0));
+  const bws = btns.map(b => width(b[0], FONT.regular, L.inspectorButtonFontSize) + 2 * L.inspectorButtonPadding + 2 + (L.inspectorGlyphs ? 20 : 0));
   let bx = left + col - 10 - bws.reduce((a, b) => a + b, 0) - L.inspectorButtonSpacing * (btns.length - 1);
   const textRight = bx - 16;
   let tx = left + 12 + keyChip.w + 12;

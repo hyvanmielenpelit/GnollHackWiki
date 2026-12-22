@@ -1,5 +1,9 @@
 .vs
 .vscode
 
+# .NET build output
+.agents/skills/wiki_controller_images/image_sources/keyboard_dump/bin/
+.agents/skills/wiki_controller_images/image_sources/keyboard_dump/obj/
+
 # AI Agent Plans
 .plans/

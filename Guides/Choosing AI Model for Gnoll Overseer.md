@@ -9,13 +9,11 @@ Three free system models are available. The Overseer's models are benchmarked wi
 | Model | Thinking Level | Provider | Intelligence | Speed | Cost | Best For |
 | :---- | :------------- | :------- | :----------- | :---- | :--- | :------- |
 | **GPT-6 Luna** | **High** | OpenAI | 🟡 Medium | 🟡 Medium | 🟢 Very low | Most questions |
-| **GPT-5.6 Luna** | **Max** | OpenAI | 🟡 Medium | 🔴 Slow | 🟢 Low | Most questions |
-| **Gemini 4 Hydrogen** | **Medium** | Google | 🟢 High | 🟢 Fast | 🟡 Medium | Hard questions |
-| **Claude Sonnet 5.5** | **Xhigh** | Anthropic | 🟢 High | 🟡 Medium | 🔴 High | Hard questions |
+| **Claude Sonnet 5.6** | **High** | Anthropic | 🟢 High | 🟡 Medium | 🔴 High | Hard questions |
 
 ## 🎯 Choosing the Right Model
 
-Start with **GPT-6 Luna (High)** or **GPT-5.6 Luna (Max)**. They answer most common questions accurately. For a difficult question that they fail to answer correctly, try **Gemini 4 Hydrogen (Medium)** or **Claude Sonnet 5.5 (Xhigh)**.
+Please start with **GPT-6 Luna (High)**. It answers most common questions accurately. For a difficult question that it fails to answer correctly, please then try **Claude Sonnet 5.6 (High)**.
 
 ## 🔀 Switching Models
 

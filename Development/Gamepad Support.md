@@ -55,7 +55,11 @@ Several controllers can be connected at once, but they do not play separately. T
 
 ### 🗺️ On the Map
 
-L1 and R1 are hold modifiers, and neither does anything on its own. L1 changes the right-side controls and R1 the left-side controls. A hint strip always shows the current layer. Holding one shoulder, pressing the other and releasing either with nothing pressed in between opens a Quick radial: L1 then R1 opens Right Quick, and R1 then L1 opens Left Quick. Any other press while both are held, such as Y for Rest, cancels that.
+The map has two play styles, chosen with **Play Style** in Settings: Directional, the default starting from version 3.63, and Traditional, the only one before it. Their controls are listed in [[/Directional Play Style]] and [[/Traditional Play Style]].
+
+In the Directional style, the hero faces a compass direction, itself, up or down. A attacks the faced square or talks to a peaceful creature there through the Engage command (`Alt+)`), holding X turns in place through the Face command (`Alt+(`), holding B runs, holding R1 locks the left stick and the D-pad to the diagonals, and every direction prompt is answered with the facing, so the direction radial does not open. X, B and L1 act as taps when released unused: the context command, Inventory and Fire. A step toward a creature it would attack, or toward a remembered unseen monster, stops and faces it instead.
+
+The rest of this section describes the Traditional style. L1 and R1 are hold modifiers, and neither does anything on its own. L1 changes the right-side controls and R1 the left-side controls. A hint strip always shows the current layer. Holding one shoulder, pressing the other and releasing either with nothing pressed in between opens a Quick radial: L1 then R1 opens Right Quick, and R1 then L1 opens Left Quick. Any other press while both are held, such as Y for Rest, cancels that.
 
 | Control | Alone | L1 held | R1 held |
 |:--------|:------|:--------|:--------|
@@ -64,6 +68,7 @@ L1 and R1 are hold modifiers, and neither does anything on its own. L1 changes t
 | **X** | Pick Up (`,`) | Pick Up and Stash (`;`) | |
 | **Y** | Repeat (`Ctrl+a`) | Wait (`.`) | |
 | **L1 + R1 + Y** | Rest | | |
+| **L1 + R1 + A** | Actions radial on its context page | | |
 | **R2** | Command set in Settings, by default By Role: Cast Quick, Polearm or Fire | L1 + R2 Action, by default Cast (`Shift+z`) | |
 | **L2** | Command set in Settings, by default Kick (`k`) | | R1 + L2 Action, by default Throw (`t`) |
 | **R1** | Modifier | Right Quick radial, on release | |
@@ -75,17 +80,17 @@ L1 and R1 are hold modifiers, and neither does anything on its own. L1 changes t
 | **Right stick** | Pan the map | A firm push starts Look Far (`'`), and the right stick then moves the cursor; see [[Looking with the Right Stick|/Steam Deck Controls#looking-with-the-right-stick]] | |
 | **L3** | Run: the next direction runs, as the `Shift+g` prefix does; L3 again or B cancels | | Center the map on the hero |
 | **R3** | Toggles radial | | |
-| **L4, L5, R4, R5** | Configurable; by default Pick-axe (`Alt+Shift+x`), Polearm (`Alt+Shift+p`), Cast Quick and Zap Quick | | |
+| **L4, L5, R4, R5** | Configurable; no command by default | | |
 
 ### ⚙️ Radial Menus and Quick Actions
 
 Radial menus stay open until an item is chosen or they are closed, except for the direction radial while its trigger is held. Either stick selects, or D-pad Left/Right step and Up/Down jump to the top and bottom slots. The center hub describes the highlighted command. A activates, B closes, Menu closes the radial and opens the game menu, and L1/R1 change the page. In a Quick radial, the shoulder pressed second to open it closes it.
 
-- **Actions radial**: the current context commands, followed by the commands pages, eight slots per page. The first is the **Quick Commands** page: Rest, Search 20 and Extended, then, from Southeast to Northwest, Monster, Polearm, Effects, Wield Last or Unwield, and Skills, in the order of the buttons on the left side of the screen. Each sits in its own slot when its button would show, whether or not the others do. The other commands of the commands page follow in alphabetical order. This is how commands without a button of their own are reached. On the map it has all of them except Back to Game, the count pad and, outside wizard mode, the wizard commands. X switches between the context page and the Quick Commands page. In position prompts, L3 opens it without the commands.
-- **Toggles radial**: More Messages, Status Screen, Auto-Center, Look Mode, Auto-Dig, Ignore Stopping, Max Hit Points and Max Mana.
+- **Actions radial**: the current context commands, followed by the commands pages, eight slots per page. The first is the **Quick Commands** page: Rest, Search 20 and Extended, then, from Southeast to Northwest, Monster, Polearm, Effects, Wield Last or Unwield, and Skills, in the order of the buttons on the left side of the screen. Each sits in its own slot when its button would show, whether or not the others do. The other commands of the commands page follow in alphabetical order. This is how commands without a button of their own are reached. On the map it has all of them except Back to Game, the count pad and, outside wizard mode, the wizard commands. X returns to the context page, Y goes to the Quick Commands page, and L2/R2 jump to the first and last commands pages. In position prompts, L3 opens it without the commands.
+- **Toggles radial**: two pages. View has Status Screen, Auto-Center, Max Hit Points, Minimap, More Messages, Alternative Zoom, Max Mana and Center on Hero, an action that centers the map and closes the radial. Map Clicks & Moving has Travel Mode, Look Mode, Ignore Stopping and Auto-Dig.
 - **Quick radials**: Holding L1 and pressing R1 opens Right Quick, and holding R1 and pressing L1 opens Left Quick, when a shoulder is released. Pressing the second shoulder again closes them. Each has eight actions, set in Settings, and runs the chosen one at once, with the direction radial if it asks for a direction.
 - **Trigger commands**: R2 and L2 alone run their own commands, set with the R2 Action and L2 Action settings. With the other side's shoulder held, each runs a secondary command, set with L1 + R2 Action and R1 + L2 Action. When a trigger's command is Cast Quick, its hint names the quick spell, and while R2 is Cast Quick, the hint strip also shows L1 + R2's command.
-- **Direction radial**: when a command asks for a direction, a violet, see-through radial opens. Select with a stick and press A to confirm. D-pad Up answers up (`<`), D-pad Down answers down (`>`) and Y answers self. While a trigger is held through its own command's prompt, alone or with a shoulder, a stick already pushed when the radial opens counts at once, releasing the trigger confirms, and releasing with nothing selected cancels the command. Force Fight, a prefix, does not open it.
+- **Direction radial**: in the Traditional style, when a command asks for a direction, a violet, see-through radial opens. Select with a stick or the D-pad and press A to confirm. L1 selects self, R1 + D-pad Up and Down select up (`<`) and down (`>`), R1 + D-pad Left and Right step through the directions and those three, and Y answers self at once. While a trigger is held through its own command's prompt, alone or with a shoulder, a stick already pushed when the radial opens counts at once, releasing the trigger confirms, and releasing with nothing selected cancels the command. Force Fight, a prefix, does not open it.
 - **Command radial**: A on a picker of commands in Settings shows its commands, eight per page, opening on the page with the current one. L1/R1 change the page, a stick or the D-pad selects, A sets and B closes.
 
 | Radial | Actions by default |
@@ -133,10 +138,11 @@ The **Controller** section of Settings appears only when a controller can be use
 - **Use Controller** turns the whole feature off.
 - **Hide Command Bar**, on by default, hides the command bar and the menus' OK and Cancel buttons while the controller is the active input. They keep their space, so nothing on the screen moves.
 - **Hint Size**, from 100% to 200%, enlarges every hint strip, the hint bar below radial menus and their L1/R1 page chips. A game page strip that runs out of width shrinks back toward 100%, and the one-line strips of the Wiki, the Overseer and the file dialogs first drop their last hints.
-- **Aim and Confirm** makes the left stick only aim on the map: the square next to the hero in that direction is outlined, red over a hostile monster in view. A moves there, and holding A keeps walking. R1 + A, or L3 and then A, runs once. Releasing the stick ends the aim. The D-pad and the position and direction prompts are unchanged.
+- **Play Style** chooses between the Directional and the Traditional style; see [[On the Map|#on-the-map]].
+- **Aim and Confirm**, used only in the Traditional style, makes the left stick only aim on the map: a gold chevron on the edge of the hero's square points at the square next to the hero in that direction, and a hostile monster in view there is tinted red, with its name above it. A moves there, and holding A keeps walking. R1 + A, or L3 and then A, runs once. Releasing the stick ends the aim. The D-pad and the position and direction prompts are unchanged.
 - **R2 Action and L2 Action** set what the triggers run when pressed alone, to any command the bar buttons can hold, None, or **By Role**, R2's default, which runs Cast Quick for Healers, Monks, Priests and Wizards, Polearm for Knights, and Fire for the others.
 - **L1 + R2 Action and R1 + L2 Action** set each trigger's secondary command, run with the other side's shoulder held, by default Cast (`Shift+z`) and Throw (`t`). They take the same choices as R2 Action and L2 Action.
-- **Back Grip L4, L5, R4 and R5** set the grips' commands, and appear only when the controller has grips.
+- **Back Grip L4, L5, R4 and R5** set the grips' commands, None by default, and appear only when the controller has grips.
 - **Quick Radials** is a section of its own, between Controller and Bar Commands, setting the eight actions of each Quick radial to any command the bar buttons can hold. It appears while the Controller section is shown and Use Controller is on. Bar Commands is then hidden if Hide Command Bar is on, and shown next to it if off.
 
 ## ❌ What Is Not Covered
@@ -303,4 +309,4 @@ Setting up a Deck for testing is explained in [[/Development/Testing Avalonia Li
 
 ## 📅 Validity
 
-As of version 3.42.
+As of version 3.63.

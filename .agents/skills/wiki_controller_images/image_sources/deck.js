@@ -178,9 +178,12 @@ DECK.front = function (opts) {
   /* A, B, X and Y */
   {
     const p = P.abxy;
-    const btn = (name, cx, cy, letter) => `<g${DECK.op(opts, name)}><circle cx="${cx}" cy="${cy + 1.5}" r="${p.r}" fill="#000" opacity="0.4"/>` +
-      `<circle cx="${cx}" cy="${cy}" r="${p.r}" fill="${C.control}" stroke="${C.controlEdge}" stroke-width="${sw(1.5)}"/>` +
-      GH.text(letter, cx, cy + 3.9, GH.FONTS.latoBold, 11, C.legend, "middle") + `</g>`;
+    const btn = (name, cx, cy, letter) => {
+      const hi = opts.gold && opts.gold.indexOf(name) >= 0;
+      return `<g${DECK.op(opts, name)}><circle cx="${cx}" cy="${cy + 1.5}" r="${p.r}" fill="#000" opacity="0.4"/>` +
+        `<circle cx="${cx}" cy="${cy}" r="${p.r}" fill="${hi ? "#6b5418" : C.control}" stroke="${hi ? C.gold : C.controlEdge}" stroke-width="${sw(hi ? 2 : 1.5)}"/>` +
+        GH.text(letter, cx, cy + 3.9, GH.FONTS.latoBold, 11, hi ? C.gold : C.legend, "middle") + `</g>`;
+    };
     s += btn("y", p.x, p.y - p.d, "Y") + btn("x", p.x - p.d, p.y, "X") + btn("b", p.x + p.d, p.y, "B") + btn("a", p.x, p.y + p.d, "A");
   }
   s += `</g>`;

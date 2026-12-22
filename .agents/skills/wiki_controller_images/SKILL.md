@@ -1,24 +1,29 @@
 ---
 name: wiki_controller_images
-description: "Required before editing Steam Deck Controls.md, Key Bindings.md, or any image under uploads/Steam Deck Controls/ or uploads/Key Bindings/: those images are rendered from HTML templates in this skill with headless Chrome and Pillow, never edited by hand. Covers rebuilding them, the keyboard data generator, the -vN file naming that keeps caches fresh, and updating a template when the game's controls, defaults, hint strip, radial menus, default keys, key binding presets, or Key Bindings screen change."
+description: "Required before editing Steam Deck Controls.md, Directional Play Style.md, Traditional Play Style.md, Key Bindings.md, Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer.md, or any image under uploads/Steam Deck Controls/, uploads/Key Bindings/, or uploads/Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer/: those images are rendered from HTML templates in this skill with headless Chrome and Pillow, never edited by hand. Covers rebuilding them, the keyboard data generator, the -vN file naming that keeps caches fresh, and updating a template when the game's controls, play styles, defaults, hint strip, facing marker, radial menus, default keys, key binding presets, or Key Bindings screen change, or when the comparison page's layouts of Caves of Qud or Shiren the Wanderer change."
 ---
 
 # Controller Images
 
-The templates in `image_sources\` draw every image under `uploads/Steam Deck Controls/` and
-`uploads/Key Bindings/`: the Steam Deck drawings, the map-control diagrams, the hint strip, the
-radial menus, the button badges, the drawn keyboards of the Key Bindings screen, and the labeled
-drawing of that screen. Each template is an HTML page with an inline SVG that headless Chrome
+The templates in `image_sources\` draw every image under `uploads/Steam Deck Controls/`,
+`uploads/Key Bindings/`, and
+`uploads/Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer/`: the Steam Deck drawings, the map-control diagrams, the hint strips, the
+facing marker, the radial menus, the button badges, the drawn keyboards of the Key Bindings screen, the labeled
+drawing of that screen, and the Steam Deck drawings of the two other games on
+`Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer.md`. Each template is an HTML page with an inline SVG that headless Chrome
 renders at device scale factor 2; Pillow crops the result and saves it as WebP. Never edit or
 replace one of those images by hand.
 
 ## When to Use
 
-Use this skill when one of these changes in the game or on `Steam Deck Controls.md`:
+Use this skill when one of these changes in the game or on `Steam Deck Controls.md`,
+`Directional Play Style.md` or `Traditional Play Style.md`:
 
-- The "Controls on the Map" table.
+- The "Controls on the Map" table of either play style, or the Directional style's tables of
+  turning and of taps and holds.
+- The Directional style's facing marker or its line.
 - The trigger defaults, the secondary trigger defaults, or the Quick radial defaults.
-- The hint strip on the map.
+- The hint strip on the map, in either play style.
 - A radial menu, including the Spells radial and its Actions radial.
 - A spell or command tile in the `GnollHackTileSet` repository that the Spells radial images show.
 - A button badge.
@@ -27,6 +32,7 @@ Use this skill when one of these changes in the game or on `Steam Deck Controls.
 - The drawn keyboard of the Key Bindings screen: its colors, marks, arrows or text fitting.
 - The Key Bindings screen's layout or captions: its pickers, buttons, selectors, details bar,
   Actions panel or footer.
+- The default controls of Caves of Qud or Shiren, as the comparison page states them.
 
 Update the matching template (see the Files table), rebuild only what changed, and look at each
 PNG under `<output directory>\png\` before copying the WebP files.
@@ -44,8 +50,10 @@ python image_sources\build_images.py <output directory>
 ```
 
 The WebP files land in `<output directory>\webp\<upload folder>\`; copy those under
-`webp\Steam Deck Controls\` to `C:\hmp\GnollHackWiki\uploads\Steam Deck Controls\`, and those
-under `webp\Key Bindings\` to `C:\hmp\GnollHackWiki\uploads\Key Bindings\`. Extra arguments
+`webp\Steam Deck Controls\` to `C:\hmp\GnollHackWiki\uploads\Steam Deck Controls\`, those
+under `webp\Key Bindings\` to `C:\hmp\GnollHackWiki\uploads\Key Bindings\`, and those under
+`webp\Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer\` to the folder of
+the same name under `C:\hmp\GnollHackWiki\uploads\`. Extra arguments
 limit the run to the outputs whose file name contains one of them, for example
 `python image_sources\build_images.py <output directory> radial-`. A rebuild from unchanged
 sources gives byte-identical files on the same machine, except `radial-spells-favorites.webp`
@@ -95,26 +103,28 @@ purged by hand, so an image whose content changes gets a new name instead:
 | `build_images.py` | Runs every template and writes the WebP files into a folder per upload folder: glyphs, diagrams and `key-anatomy.webp` lossless; radial renders, the Key Bindings screen and the three keyboards at quality 90, which keeps their text clean and their files near or under 100 KB | |
 | `common.css` | Font faces (wiki Lato and Cinzel, game Immortal, Lato, Underwood, Diablo and DejaVu Sans Mono) and the wiki theme tokens | |
 | `gh.js` | Badges, hint rows and radial menus, ported to SVG | `win\win32\xpl\GnollHackX\GnollHackX\Gamepad\GHGamepadHintRenderer.cs`, `Gamepad\GHGamepadGlyphs.cs`, `Radial\GHRadialMenuRenderer.cs`, `Radial\GHRadialGeometry.cs`, `Radial\GHRadialTuning.cs` |
-| `deck.js` | The Steam Deck drawing (front, top edge, back) and the leader-line callouts | An original drawing; proportions checked against Valve's tech-specs page |
+| `deck.js` | The Steam Deck drawing (front, top edge, back), with held controls in gold, and the leader-line callouts | An original drawing; proportions checked against Valve's tech-specs page |
 | `glyph.html` | One button badge, `?name=` from `GH.BUTTONS`; 41 glyphs | `GHGamepadHintRenderer.cs`, `GHGamepadGlyphs.cs` |
 | `steam-deck-front.html` | `steam-deck-front.webp` | |
-| `steam-deck-top-back.html` | `steam-deck-top-back.webp`, with the back grips' defaults | `GHApp.cs`, `DefaultGamepadGripCommand` |
-| `map-controls.html` | `map-controls.webp`, `map-controls-l1-v3.webp`, `map-controls-r1-v2.webp` (`?layer=alone`, `l1`, `r1`) | The "Controls on the Map" table of `Steam Deck Controls.md`; `GHApp.cs`, `DefaultGamepadTriggerCommand` and `DefaultGamepadTriggerSecondaryCommand` |
-| `hint-strip.html` | `hint-strip-v3.webp` | `Pages\Game\GamePage.Gamepad.cs`, `BuildGamepadHints` |
-| `radial-actions.html` | `radial-actions-v2.webp` | `GamePage.Gamepad.cs`, `BuildGamepadActionsRadial`; `GHApp.cs`, `InitializeMoreCommandButtons` (page count) |
-| `radial-toggles.html` | `radial-toggles.webp` | `GamePage.Gamepad.cs`, `BuildGamepadTogglesRadial`; `Pages\Game\GamePage.Radial.cs`, `DrawRadialOrbIcon` |
+| `steam-deck-top-back.html` | `steam-deck-top-back-v2.webp`; the back grips have no default commands | `GHApp.Gamepad.cs`, `DefaultGamepadGripCommand` |
+| `map-controls.html` | The Traditional play style: `map-controls.webp`, `map-controls-l1-v3.webp`, `map-controls-r1-v2.webp` (`?layer=alone`, `l1`, `r1`). The Directional play style, with `?style=directional`: `map-controls-directional.webp`, `-directional-x.webp`, `-directional-b.webp`, `-directional-l1.webp`, `-directional-r1.webp`, `-directional-l1-r1.webp` (`layer=alone`, `x`, `b`, `l1`, `r1`, `l1r1`) | The "Controls on the Map" table of `Traditional Play Style.md`, and the tables of `Directional Play Style.md`; `Pages\Game\GamePage.Gamepad.cs`, `HandleNormalGamepadButton`; `GHApp.Gamepad.cs`, `DefaultGamepadTriggerCommand` and `DefaultGamepadTriggerSecondaryCommand` |
+| `comparison-controls.html` | `controls-caves-of-qud.webp` and `controls-shiren.webp` (`?game=qud`, `shiren`), in the comparison page's upload folder: what each control of a Steam Deck does in the other game with no button held. Shiren's actions sit on the Steam Deck control in the same position as on a Nintendo Switch | Not a game file: the Steam Deck table of the Caves of Qud Wiki's Controls page (`https://wiki.cavesofqud.com/wiki/Controls`), and the Gamers-high controls list (`https://gamers-high.com/shiren6/basis/control.html`); the callouts must match the tables of `Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer.md` |
+| `hint-strip.html` | `hint-strip-v4.webp` (Traditional), `hint-strip-directional.webp` (`?style=directional`): one row per held state | `Pages\Game\GamePage.Gamepad.cs`, `BuildGamepadHints`; `Gamepad\GHGamepadHintRenderer.cs`, `LayoutRow` (a row too wide takes two lines) |
+| `facing-marker.html` | `facing-marker.webp`: the Directional style's facing marker for a straight and a diagonal direction, yourself, up and down, and the line ahead, on a schematic map | `Pages\Game\GamePage.PaintMap.cs`, `DrawGamepadFacingMarker` and its colors |
+| `radial-actions.html` | `radial-actions-v3.webp` | `GamePage.Gamepad.cs`, `BuildGamepadActionsRadial`; `GHApp.cs`, `InitializeMoreCommandButtons` (page count) |
+| `radial-toggles.html` | `radial-toggles-v2.webp`: the View page, the first of two | `GamePage.Gamepad.cs`, `BuildGamepadTogglesRadial`; `Pages\Game\GamePage.Radial.cs`, `DrawRadialOrbIcon` |
 | `radial-quick.html` | `radial-quick.webp` | `GamePage.Gamepad.cs`, `BuildGamepadQuickRadial`; `GHApp.cs`, `_defaultGamepadLTSlots`, `_defaultGamepadRTSlots`, `SelectableShortcutButtons` |
-| `radial-direction.html` | `radial-direction.webp` | `GamePage.Gamepad.cs`, `BuildGamepadDirectionRadial` |
+| `radial-direction.html` | `radial-direction-v2.webp` | `GamePage.Gamepad.cs`, `BuildGamepadDirectionRadial` |
 | `spells.js` | The Spells radial on top of `gh.js`: set tabs, glyph tiles, slot badges, hub runs with symbols, the description band, the fixed hub item; the example spells and the Steam Deck screen frame (800 x 500 CSS pixels at a device-independent pixel scale of 1.25). Spell and command tiles load from `UI\spell-tile\` and `UI\command-tile\` of the `GnollHackTileSet` repository | `Radial\GHRadialMenuRenderer.cs`, `Radial\GHRadialGeometry.cs`, `Pages\Game\GamePage.SpellRadial.cs`, `Spells\GHSpellHotbar.cs`; the example spells' levels and mana costs follow the wiki's spell pages |
 | `radial-spells-favorites.html` | `radial-spells-favorites.webp`: Favorites 1/3 with Fireball highlighted, a NEW badge, a spell cooling down, an empty slot | `GamePage.SpellRadial.cs`, `BuildGamepadSpellBrowseDefinition` |
 | `radial-spells-known.html` | `radial-spells-known.webp`: the Known Spells ring of schools, Arcane highlighted | `GamePage.SpellRadial.cs`, `AddGamepadSpellKnownPages` |
 | `radial-spells-actions.html` | `radial-spells-actions.webp`: the Actions radial of a favorite, Move in Favorites highlighted | `GamePage.SpellRadial.cs`, `BuildGamepadSpellActionsDefinition`; `src\spell.c`, `doaltspellmenu` |
-| `keyboard_dump\keyboard_dump.csproj`, `keyboard_dump\Program.cs` | Writes `keyboard-data.js`: for the figures `default` (GnollHack default, Full), `wasd` (WASD with Shift moves far, Compact) and `vikeys` (Vi-keys, Compact), each key's place, corner text, label, category, arrows and flags, the wells, the legend, the first Actions rows and the selected key's details line; and the screen's layout for a 1440 x 900 window | `win\win32\xpl\GnollHackX\GnollHackX\KeyBindings\` (linked); `Pages\MainScreen\KeyBindingsPage.xaml.cs` (`CreateEditor`, `CreateActionItems`, `RefreshDetails`), `KeyBindingsPage.Layout.cs` (`CreateLayoutInput`) |
+| `keyboard_dump\keyboard_dump.csproj`, `keyboard_dump\Program.cs` | Writes `keyboard-data.js`, compiling the linked key binding files and the files they use from the rest of the game, as the unit test project lists them: for the figures `default` (GnollHack default, Full), `wasd` (WASD with Shift moves far, Compact) and `vikeys` (Vi-keys, Compact), each key's place, corner text, label, category, arrows and flags, the wells, the legend, the first Actions rows and the selected key's details line; and the screen's layout for a 1440 x 900 window | `win\win32\xpl\GnollHackX\GnollHackX\KeyBindings\` (linked); `Pages\MainScreen\KeyBindingsPage.xaml.cs` (`CreateEditor`, `CreateActionItems`, `RefreshDetails`), `KeyBindingsPage.Layout.cs` (`CreateLayoutInput`) |
 | `keyboard-data.js` | Generated; never edited by hand | |
 | `keyboard.js` | The drawn keyboard in SVG on top of `gh.js`: cap layout and text fitting, chassis, wells, beveled caps, category band and tint, marks, arrows, the selected key, and the legend | `KeyBindings\GHKeyboardViewLayout.cs`, `KeyBindings\GHKeyboardView.cs` (light theme), `KeyBindingsPage.Layout.cs` (`ApplyLegend`), `KeyBindings\GHKeyBindingsPageLayout.cs` (legend sizes) |
 | `keyboard.html` | `keyboard-default.webp` (with the legend), `keyboard-wasd.webp`, `keyboard-vi-keys.webp` (`?figure=default`, `wasd`, `vikeys`) | |
 | `key-anatomy.html` | `key-anatomy.webp`: the x key of the WASD figure enlarged with its parts labeled, and one key per state | |
-| `key-bindings-screen.html` | `key-bindings-screen.webp`: the screen as a labeled drawing with numbered markers, which `Key Bindings.md` lists in the same order | `Pages\MainScreen\KeyBindingsPage.xaml` (captions, fonts), `KeyBindingsPage.xaml.cs` (`KeyBindingsStyle`, the details line), `Controls\GHFlatButton.cs`, `Controls\GHSegmentedControl.cs` |
+| `key-bindings-screen.html` | `key-bindings-screen-v2.webp`: the screen as a labeled drawing with numbered markers, which `Key Bindings.md` lists in the same order | `Pages\MainScreen\KeyBindingsPage.xaml` (captions, fonts), `KeyBindingsPage.xaml.cs` (`KeyBindingsStyle`, the details line), `KeyBindings\GHKeyBindingsPalette.cs`, `Controls\GHFlatButton.cs`, `Controls\GHSegmentedControl.cs` |
 
 ## Conventions
 

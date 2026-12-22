@@ -12,6 +12,8 @@
 2. Claw, physical 1d3
 3. Claw, physical 1d3
 
+The GnollHack app turns the demonic seduction off. There, the incubus and its female form, the succubus, attack with two claws for 1d3 damage each and a bite for 2d6 damage that also drains an [[/experience level]], unless your [[/Magic Cancellation]] blocks the drain or you resist it.
+
 ## Attribute scores
 
 St:15 Dx:15 Co:15 In:16 Wi:13 Ch:18

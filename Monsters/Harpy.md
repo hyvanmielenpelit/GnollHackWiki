@@ -13,6 +13,8 @@
 3. Claw, physical 1d6
 4. Claw, physical 1d6
 
+The seduction works like a nymph's: the harpy charms you into giving up one of your items, and then teleports away if it can.
+
 ## Attribute scores
 
 St:16 Dx:18 Co:16 In:14 Wi:15 Ch:18
