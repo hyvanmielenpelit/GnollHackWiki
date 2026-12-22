@@ -27,6 +27,7 @@
 2. Artifact is associated with priests
 3. Full fire resistance when carried
 4. Mana replenishment when invoked
+    * Restores half of spent mana, up to 240 mana
     * Repowers over 150 rounds
 5. Intelligent
 6. Magical protection when worn

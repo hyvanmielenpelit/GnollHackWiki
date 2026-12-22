@@ -117,6 +117,7 @@ Immunity to level drain attacks.
 - [[/Artifacts/Excalibur]]
 - [[/Artifacts/Mournblade]]
 - [[/Artifacts/Stormbringer]]
+- [[/Artifacts/The Staff of Aesculapius]]
 
 ### Granted by Spells
 - [[/Spells/Protection from life draining]]

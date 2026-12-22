@@ -26,6 +26,7 @@
     * Expends one charge
     * Repowers over 300 rounds
 8. Intelligent
+9. Attack bonus applies to non-lawful monsters
 
 ## Notes
 

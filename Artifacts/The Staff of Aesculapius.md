@@ -27,12 +27,13 @@
 
 1. Alignment is neutral
 2. Artifact is associated with healers
-3. Drain resistance when wielded
-4. Healing when invoked
+3. Poison resistance when wielded
+4. Sickness resistance when carried
+5. Healing when invoked
+    * Restores half of lost hit points
     * Repowers over 150 rounds
-5. Intelligent
-6. Drains life levels on hit
-7. Regeneration when wielded
+6. Intelligent
+7. Drains life levels on hit
 
 ## Notes
 
