@@ -75,7 +75,7 @@ The browser version of [[NetHack 3D|/Graphical NetHack Ports/Install on Your Dev
 
 🧪 **Experiment** · Free · 🔇 · 🤖 · ⌨️ ⚠️
 
-The browser version of [[NetHack Animated|/Graphical NetHack Ports/Online Stores#nethack-animated]]. It plays vanilla NetHack 3.6.7 🕰️ on its itch.io page, with nothing to install. On a phone, touching the screen brings up an on-screen gamepad, with a direction pad on the left and the controller's buttons on the right. Saves, bones files, and high scores are kept in the browser.
+The browser version of [[NetHack Animated|/Graphical NetHack Ports/Online Stores#nethack-animated]]. It plays vanilla NetHack 3.6.7 🕰️ on its itch.io page, with nothing to install. On a phone, touching the screen brings up an on-screen gamepad, with a direction pad on the left and the controller's buttons on the right. It has the same bones codes as the download, and it saves automatically at every level change. Saves, bones files, and high scores are kept in the browser, with no export.
 
 - [itch.io](https://ishmokin.itch.io/nethack-animated-mystery-dungeon-style): Desktop and mobile web browsers
 

@@ -44,11 +44,11 @@ A 64-bit rebuild of the long-standing Android port of vanilla NetHack by gurrhac
 
 ## NetHack Animated
 
-🧪 **Experiment** · Free, or pay what you want · 🔇 · 🤖
+🧪 **Experiment** · Free, or pay what you want · 🔇 · 🤖 · ⚠️
 
-Vanilla NetHack 3.6.7 🕰️ with animated cartoon graphics, a paper-doll hero that shows the armor, cloak, and weapon you have on, and item art that does not give away unidentified items. It is made to be played with a game controller, in the style of Shiren the Wanderer, with an Interact button that does the most likely action; a keyboard also works. It has synthesized sound effects but no music. Its itch.io page discloses that the graphics, like the code, sounds, and text, were made with AI assistance, with design and direction by Ishmokin. The Windows download is started with its Play.bat file. In alpha, with frequent new builds.
+Vanilla NetHack 3.6.7 🕰️ with animated cartoon graphics, a paper-doll hero that shows the armor, cloak, and weapon you have on, and item art that does not give away unidentified items. It is made to be played with a game controller, in the style of Shiren the Wanderer, with an Interact button that does the most likely action and a choice of Xbox or Nintendo button layouts; a keyboard also works. When your character dies and leaves bones, you get a code that other players can paste into their own game, where your ghost, grave, and belongings may then turn up. It has synthesized sound effects but no music. Its itch.io page discloses that the graphics, like the code, sounds, and text, were made with AI assistance, with design and direction by Ishmokin. The download opens the game in your web browser: Start it with Play.bat on Windows, Play.command on a Mac, or play.sh on Linux, and keep the launcher's window open while you play. The Mac and Linux launchers need Python 3, which macOS offers to install. Saves are kept in that browser, with no export, so clearing its data deletes them. The game also saves automatically at every level change, so a crash loses only what you did on the current level. In alpha, with frequent new builds.
 
-- [itch.io](https://ishmokin.itch.io/nethack-animated-mystery-dungeon-style): Windows ⭕
+- [itch.io](https://ishmokin.itch.io/nethack-animated-mystery-dungeon-style): Windows ⭕, macOS ⭕, Linux
 
 ## VoxHack
 

@@ -740,7 +740,7 @@ Mark an item only for the version it links to. Examples from Which One to Pick, 
 - Desktop web browser:
   `10. [[BlissHack (web version)|/Graphical NetHack Ports/Play in a Web Browser#blisshack-web-version]] — ✅ 🌍 ⚠️`
 - Playing without an internet connection:
-  `28. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] (after one visit online) — ✅ 🌍 🎨 ⚠️`
+  `27. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] (after one visit online) — ✅ 🌍 🎨 ⚠️`
 - Original artwork:
   `1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] — ⭐ ⚡ 🎵 🎨`
 - Mac:
@@ -777,7 +777,7 @@ update every one of these, not only the entry:
 - On the hub:
   - The At a Glance row.
   - The ⚠️ row of the Runs On icon table, which names the Android ports whose saves can be
-    cut short.
+    cut short and the download that keeps its saves in the browser.
 - On Unmaintained and Not Listed: the table, when the project leaves or returns, in the form
   of its existing rows, and any row that links the project's entry.
 - On Artwork and Credits:
