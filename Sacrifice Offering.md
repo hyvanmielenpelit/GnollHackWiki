@@ -31,6 +31,8 @@ An accepted corpse disappears with one of these messages:
 | **Lawful** | ❌ | ❌ | *"Your sacrifice is consumed in a flash of light!"* |
 | **Neutral** or **Chaotic** | Any | ❌ | *"Your sacrifice is consumed in a burst of flame!"* |
 
+This message only says that the corpse was accepted. If no other message follows it on an altar of your own alignment, your god was not angry, your alignment record was not negative and your prayer timeout was already 0. There was no gift either. Your Luck did not rise, because the corpse was worth too little to raise it or your Luck was already at its maximum.
+
 ## 🎚️ Corpse Value
 
 Every effect below scales with the corpse's value:

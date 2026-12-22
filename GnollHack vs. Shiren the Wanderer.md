@@ -89,6 +89,7 @@ Players of one will recognize much of the other: unidentified items, hunger, sho
 
 ## 📖 See Also
 
+- **[[Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer]]** — How GnollHack's controller play styles compare with Serpentcoil Island and Caves of Qud.
 - **[[Roguelike Comparison]]** — GnollHack next to NetHack, Pathos, Shattered Pixel Dungeon, and Dungeon Crawl Stone Soup.
 - **[[Comparisons to Other Games]]**
 

@@ -73,6 +73,8 @@ There are two ways to move and fight on the map with a controller. Choose betwee
 
 The play styles are available starting from version 3.63. Earlier versions have only the controls of the Traditional play style.
 
+Players coming from Shiren the Wanderer or Caves of Qud can see how the controls compare in [[Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer]].
+
 ## 🗺️ On the Map in Both Styles
 
 The triggers, the Quick radial menus, the back grips, looking with the right stick, and choosing a position work in the same way in both play styles.

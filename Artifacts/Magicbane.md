@@ -44,3 +44,4 @@ Source: https://nethackwiki.com/wiki/Magicbane
 ## Notes
 
 - Magicbane absorbs 95% of incoming curses when wielded.
+- If you are a [[/Roles/Wizard]], neutral or chaotic, Magicbane is always your first [[sacrifice gift|/Sacrifice Gifts]], as long as it does not exist yet and you still have the alignment you started with.

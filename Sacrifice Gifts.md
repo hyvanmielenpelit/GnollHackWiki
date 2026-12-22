@@ -36,18 +36,18 @@ Your god says *"Use my gift wisely!"* and the item appears at your feet.
 
 ## 👑 Guaranteed First Gifts
 
-A few roles have an artifact that their god always picks first, as long as it does not exist yet. The artifact must match the altar's alignment, so only characters of that alignment get it:
+Four roles have an artifact that their god always picks first, as long as it does not exist yet. The artifact takes the alignment you started the game with, so you get it with any starting alignment your role allows, but not after you have changed your alignment:
 
-| Role | Alignment | Guaranteed Gift |
+| Role | Starting Alignment | Guaranteed Gift |
 | :--- | :--- | :--- |
-| **Barbarian** | Neutral | [[/Artifacts/Cleaver]] |
+| **Barbarian** | Neutral or chaotic | [[/Artifacts/Cleaver]] |
 | **Samurai** | Lawful | [[/Artifacts/Snickersnee]], then [[/Artifacts/the Kusanagi]] |
-| **Valkyrie** | Neutral | [[/Artifacts/Mjollnir]] |
-| **Wizard** | Neutral | [[/Artifacts/Magicbane]] |
+| **Valkyrie** | Lawful or neutral | [[/Artifacts/Mjollnir]] |
+| **Wizard** | Neutral or chaotic | [[/Artifacts/Magicbane]] |
 
-A chaotic Barbarian or Wizard and a lawful Valkyrie get random gifts. A Samurai gets the Kusanagi as soon as Snickersnee exists, so it is the second gift, or the first if Snickersnee was already found elsewhere.
+A Samurai gets the Kusanagi as soon as Snickersnee exists, so it is the second gift, or the first if Snickersnee was already found elsewhere.
 
-Gnolls have no guaranteed sacrifice gift. The [[/Artifacts/Howling Flail]] is a Gnoll [[crowning]] gift; by sacrifice it is only one of the random unaligned gifts.
+Being a Gnoll gives you no guaranteed sacrifice gift of its own. The [[/Artifacts/Howling Flail]] is a Gnoll [[crowning]] gift; by sacrifice it is only one of the random unaligned gifts.
 
 ### Monk Weapon Restriction
 

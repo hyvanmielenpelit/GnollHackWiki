@@ -17,4 +17,4 @@
 
 ## Description
 
-Teleports the caster to the chosen level
+Teleports the caster to the chosen level. The GnollHack app does not accept a negative level number. When you play in a terminal, for example on a public server, a negative number takes you out of the dungeon and ends the game. You fall to your death unless you are levitating or flying, in which case you escape the dungeon alive, and -10 or lower kills you in either case.

@@ -124,6 +124,8 @@ Food counts as rotten because of its curse status or its age.
 
 Once an item has rolled a successful rotting check, it is permanently marked as rotten.
 
+Tins do not spoil with age, but they can still be rotten: a cursed tin always is, unless it holds spinach, and an uncursed tin made with a [[/Items/tinning kit]] turns out rotten 1 time in 7 when you open it. A blessed homemade tin does not go bad on its own. A tin of a monster whose corpse never rots, such as a [[/Monsters/lizard]], is never rotten.
+
 #### First-Bite Consequences
 
 A bite of rotten or cursed food prints *"Blecch! Rotten [food]!"* and halves the food's remaining nutrition. Then the game checks for the ailments below in order, and the first one that triggers ends the check:

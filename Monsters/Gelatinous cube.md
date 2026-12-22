@@ -11,6 +11,8 @@
 1. Touch, paralyzing 2d4
 2. Passive defense, paralyzing 1d4
 
+The cube's passive defense also breaks missiles. An arrow, crossbow bolt, sling-bullet, dart, shuriken or boomerang that hits the cube and is made of a material that can rust, corrode, burn or rot breaks at least two times in three, and a blessed one at least one time in three.
+
 ## Attribute scores
 
 St:12 Dx:7 Co:20 In:1 Wi:1 Ch:1

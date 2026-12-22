@@ -45,6 +45,7 @@ The [[Starting Guide for Beginners]] tells you to rely on your pet. To keep it a
 - Intelligent pets with hands can wield weapons and wear armor. You hand them equipment with Chat (`Shift+c`).
 - Like you, pets gain intrinsic resistances, such as fire, cold, shock, or poison resistance, by eating the right corpses.
 - If your pet wanders off, Yell (`Alt+y`) calls it back to you.
+- A pet that steps on a polymorph trap can turn into a random monster for 500 to 999 turns, unless magic resistance or polymorph resistance protects it. The trap is not used up, unlike when it polymorphs you. An unleashed dog or cat rarely steps on a trap you have already found, but a weak intelligent pet, such as a [[/Monsters/gnoll]], may jump onto a polymorph trap on purpose, and then resistance does not help.
 
 ## ⚔️ Combat, Dangers and Resistances
 
