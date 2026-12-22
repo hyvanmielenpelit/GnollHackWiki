@@ -81,7 +81,7 @@ The triggers, the Quick radial menus, the back grips, looking with the right sti
 
 ### 🎯 Trigger Commands
 
-R2 and L2 each run a command when you press them alone, by default Fire and Kick. Each trigger also has a second command, which runs when you press it with the other side's shoulder button held: **L1 + R2 Action**, by default Cast (`Shift+z`), and **R1 + L2 Action**, by default Throw (`t`). You can set all four to any command, or None, in [[Settings]], under Controller. To choose one, press A on the row: a radial menu of every command opens. L1 and R1 change the page, a stick selects, A sets it, and B closes. Left and Right on the row step through the commands one at a time.
+R2 and L2 each run a command when you press them alone, by default By Role and Kick. By Role runs Cast Quick for Healers, Monks, Priests, and Wizards, Polearm for Knights, and Fire for the other roles. Each trigger also has a second command, which runs when you press it with the other side's shoulder button held: **L1 + R2 Action**, by default Cast (`Shift+z`), and **R1 + L2 Action**, by default Throw (`t`). You can set all four to any command, or None, in [[Settings]], under Controller. To choose one, press A on the row: a radial menu of every command opens. L1 and R1 change the page, a stick selects, A sets it, and B closes. Left and Right on the row step through the commands one at a time.
 
 When a trigger's command is Cast Quick, its button hint names your quick spell, such as Cast Minor Healing. While R2 is Cast Quick, the hint strip also shows the L1 + R2 command.
 

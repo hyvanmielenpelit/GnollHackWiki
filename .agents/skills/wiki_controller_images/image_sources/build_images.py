@@ -1,4 +1,4 @@
-"""Renders the Steam Deck Controls and Key Bindings images from the HTML templates in this directory.
+"""Renders the Steam Deck Controls, Key Bindings and controller comparison images from the HTML templates in this directory.
 
 Usage: python build_images.py <output directory> [name ...]
 
@@ -43,6 +43,7 @@ GLYPHS = {
 
 STEAM_DECK = "Steam Deck Controls"
 KEY_BINDINGS = "Key Bindings"
+COMPARISON = "Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer"
 
 # (upload folder, template, query, CSS width, CSS height, output file, lossless)
 FIGURES = [
@@ -67,6 +68,8 @@ FIGURES = [
     (STEAM_DECK, "radial-spells-favorites.html", "", 800, 500, "radial-spells-favorites.webp", False),
     (STEAM_DECK, "radial-spells-known.html", "", 800, 500, "radial-spells-known.webp", False),
     (STEAM_DECK, "radial-spells-actions.html", "", 800, 500, "radial-spells-actions.webp", False),
+    (COMPARISON, "comparison-controls.html", "game=qud", 860, 300, "controls-caves-of-qud.webp", True),
+    (COMPARISON, "comparison-controls.html", "game=shiren", 860, 300, "controls-shiren.webp", True),
     (KEY_BINDINGS, "key-bindings-screen.html", "", 860, 538, "key-bindings-screen-v2.webp", False),
     (KEY_BINDINGS, "key-anatomy.html", "", 860, 180, "key-anatomy.webp", True),
     (KEY_BINDINGS, "keyboard.html", "figure=default", 860, 290, "keyboard-default.webp", False),

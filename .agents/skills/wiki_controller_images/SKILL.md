@@ -1,14 +1,16 @@
 ---
 name: wiki_controller_images
-description: "Required before editing Steam Deck Controls.md, Directional Play Style.md, Traditional Play Style.md, Key Bindings.md, or any image under uploads/Steam Deck Controls/ or uploads/Key Bindings/: those images are rendered from HTML templates in this skill with headless Chrome and Pillow, never edited by hand. Covers rebuilding them, the keyboard data generator, the -vN file naming that keeps caches fresh, and updating a template when the game's controls, play styles, defaults, hint strip, facing marker, radial menus, default keys, key binding presets, or Key Bindings screen change."
+description: "Required before editing Steam Deck Controls.md, Directional Play Style.md, Traditional Play Style.md, Key Bindings.md, Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer.md, or any image under uploads/Steam Deck Controls/, uploads/Key Bindings/, or uploads/Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer/: those images are rendered from HTML templates in this skill with headless Chrome and Pillow, never edited by hand. Covers rebuilding them, the keyboard data generator, the -vN file naming that keeps caches fresh, and updating a template when the game's controls, play styles, defaults, hint strip, facing marker, radial menus, default keys, key binding presets, or Key Bindings screen change, or when the comparison page's layouts of Caves of Qud or Shiren the Wanderer change."
 ---
 
 # Controller Images
 
-The templates in `image_sources\` draw every image under `uploads/Steam Deck Controls/` and
-`uploads/Key Bindings/`: the Steam Deck drawings, the map-control diagrams, the hint strips, the
-facing marker, the radial menus, the button badges, the drawn keyboards of the Key Bindings screen, and the labeled
-drawing of that screen. Each template is an HTML page with an inline SVG that headless Chrome
+The templates in `image_sources\` draw every image under `uploads/Steam Deck Controls/`,
+`uploads/Key Bindings/`, and
+`uploads/Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer/`: the Steam Deck drawings, the map-control diagrams, the hint strips, the
+facing marker, the radial menus, the button badges, the drawn keyboards of the Key Bindings screen, the labeled
+drawing of that screen, and the Steam Deck drawings of the two other games on
+`Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer.md`. Each template is an HTML page with an inline SVG that headless Chrome
 renders at device scale factor 2; Pillow crops the result and saves it as WebP. Never edit or
 replace one of those images by hand.
 
@@ -30,6 +32,7 @@ Use this skill when one of these changes in the game or on `Steam Deck Controls.
 - The drawn keyboard of the Key Bindings screen: its colors, marks, arrows or text fitting.
 - The Key Bindings screen's layout or captions: its pickers, buttons, selectors, details bar,
   Actions panel or footer.
+- The default controls of Caves of Qud or Shiren, as the comparison page states them.
 
 Update the matching template (see the Files table), rebuild only what changed, and look at each
 PNG under `<output directory>\png\` before copying the WebP files.
@@ -47,8 +50,10 @@ python image_sources\build_images.py <output directory>
 ```
 
 The WebP files land in `<output directory>\webp\<upload folder>\`; copy those under
-`webp\Steam Deck Controls\` to `C:\hmp\GnollHackWiki\uploads\Steam Deck Controls\`, and those
-under `webp\Key Bindings\` to `C:\hmp\GnollHackWiki\uploads\Key Bindings\`. Extra arguments
+`webp\Steam Deck Controls\` to `C:\hmp\GnollHackWiki\uploads\Steam Deck Controls\`, those
+under `webp\Key Bindings\` to `C:\hmp\GnollHackWiki\uploads\Key Bindings\`, and those under
+`webp\Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer\` to the folder of
+the same name under `C:\hmp\GnollHackWiki\uploads\`. Extra arguments
 limit the run to the outputs whose file name contains one of them, for example
 `python image_sources\build_images.py <output directory> radial-`. A rebuild from unchanged
 sources gives byte-identical files on the same machine, except `radial-spells-favorites.webp`
@@ -103,6 +108,7 @@ purged by hand, so an image whose content changes gets a new name instead:
 | `steam-deck-front.html` | `steam-deck-front.webp` | |
 | `steam-deck-top-back.html` | `steam-deck-top-back-v2.webp`; the back grips have no default commands | `GHApp.Gamepad.cs`, `DefaultGamepadGripCommand` |
 | `map-controls.html` | The Traditional play style: `map-controls.webp`, `map-controls-l1-v3.webp`, `map-controls-r1-v2.webp` (`?layer=alone`, `l1`, `r1`). The Directional play style, with `?style=directional`: `map-controls-directional.webp`, `-directional-x.webp`, `-directional-b.webp`, `-directional-l1.webp`, `-directional-r1.webp`, `-directional-l1-r1.webp` (`layer=alone`, `x`, `b`, `l1`, `r1`, `l1r1`) | The "Controls on the Map" table of `Traditional Play Style.md`, and the tables of `Directional Play Style.md`; `Pages\Game\GamePage.Gamepad.cs`, `HandleNormalGamepadButton`; `GHApp.Gamepad.cs`, `DefaultGamepadTriggerCommand` and `DefaultGamepadTriggerSecondaryCommand` |
+| `comparison-controls.html` | `controls-caves-of-qud.webp` and `controls-shiren.webp` (`?game=qud`, `shiren`), in the comparison page's upload folder: what each control of a Steam Deck does in the other game with no button held. Shiren's actions sit on the Steam Deck control in the same position as on a Nintendo Switch | Not a game file: the Steam Deck table of the Caves of Qud Wiki's Controls page (`https://wiki.cavesofqud.com/wiki/Controls`), and the Gamers-high controls list (`https://gamers-high.com/shiren6/basis/control.html`); the callouts must match the tables of `Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer.md` |
 | `hint-strip.html` | `hint-strip-v4.webp` (Traditional), `hint-strip-directional.webp` (`?style=directional`): one row per held state | `Pages\Game\GamePage.Gamepad.cs`, `BuildGamepadHints`; `Gamepad\GHGamepadHintRenderer.cs`, `LayoutRow` (a row too wide takes two lines) |
 | `facing-marker.html` | `facing-marker.webp`: the Directional style's facing marker for a straight and a diagonal direction, yourself, up and down, and the line ahead, on a schematic map | `Pages\Game\GamePage.PaintMap.cs`, `DrawGamepadFacingMarker` and its colors |
 | `radial-actions.html` | `radial-actions-v3.webp` | `GamePage.Gamepad.cs`, `BuildGamepadActionsRadial`; `GHApp.cs`, `InitializeMoreCommandButtons` (page count) |
