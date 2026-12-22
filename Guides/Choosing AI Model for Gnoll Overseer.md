@@ -2,9 +2,7 @@
 
 > 👉 **The Gnoll Overseer supports AI models from Anthropic, Google, and OpenAI, either as free system models or with your own API key.**
 
-## 🧠 Available Models
-
-Three free system models are available. The Overseer's models are benchmarked with [[/GnollBench]].
+## 🧠 Free System Models
 
 | Model | Thinking Level | Provider | Intelligence | Speed | Cost | Best For |
 | :---- | :------------- | :------- | :----------- | :---- | :--- | :------- |
@@ -13,7 +11,7 @@ Three free system models are available. The Overseer's models are benchmarked wi
 
 ## 🎯 Choosing the Right Model
 
-Please start with **GPT-6 Luna (High)**. It answers most common questions accurately. For a difficult question that it fails to answer correctly, please then try **Claude Sonnet 5.6 (High)**.
+Please start with **GPT-6 Luna (High)**. It answers most common questions accurately. For difficult questions that it fails to answer correctly, please then try **Claude Sonnet 5.6 (High)**.
 
 ## 🔀 Switching Models
 
@@ -30,7 +28,7 @@ If the system models are not enough for you, add your own API key and use a mode
 
 1. Open the **API Keys** page in the Overseer and add your key.
 2. Open **Models** and select **Add Model**.
-3. Pick a model for that key. A ⭐ marks the recommended models.
+3. Pick a model for that key.
 4. Select your new model under **Your Models** in the model picker.
 
 Your API key is stored encrypted on the Overseer server. If you use Confidential chats, you can also declare on the **API Keys** page what your provider has agreed to about your data, as described in [[/Guides/Chat Confidentiality Modes in Gnoll Overseer]].
