@@ -36,22 +36,22 @@ const TRADITIONAL = [
 
 const DIRECTIONAL = [
   ["Alone", [
-    { buttons: ["a"], label: "Attack" }, { buttons: ["a", "b"], label: "Step" }, { buttons: ["x"], label: "Actions" },
-    { buttons: ["y"], label: "Repeat" }, { buttons: ["b"], label: "Inventory" }, { buttons: ["l1"], label: "Fire" },
+    { buttons: ["a"], label: "Attack" }, { buttons: ["b", "a"], label: "Wait" }, { buttons: ["x"], label: "Actions" },
+    { buttons: ["y"], label: "Pick up" }, { buttons: ["b"], label: "Inventory" }, { buttons: ["l1"], label: "Fire" },
     { buttons: ["l2"], label: "Kick" }, { buttons: ["r2"], label: "Fire" },
     { buttons: ["x"], label: "Turn", hold: true, lineBreakBefore: true }, { buttons: ["b"], label: "Run", hold: true },
     { buttons: ["r1"], label: "Diagonal", hold: true }, { buttons: ["l1"], label: "More", hold: true },
     { buttons: ["r3"], label: "Toggles" }, { buttons: ["view"], label: "Minimap" }, { buttons: ["menu"], label: "Game menu" }]],
   ["X held", [
     { buttons: ["x"], hold: true, highlight: true }, { buttons: ["lstick"], label: "Turn" }, { buttons: ["dpad"], label: "Turn" },
-    { buttons: ["r1"], label: "Up, Down, Rotate" }, { buttons: ["l1", "l3"], label: "Self" }, { buttons: ["view"], label: "Show line" },
+    { buttons: ["r1"], label: "Up, Down, Rotate" }, { buttons: ["l1"], label: "Next creature" }, { buttons: ["l3"], label: "Self" }, { buttons: ["view"], label: "Show line" },
     { buttons: ["a"], label: "Attack" }]],
   ["B held", [
     { buttons: ["b"], hold: true, highlight: true }, { buttons: ["lstick"], label: "Run" }, { buttons: ["dpad"], label: "Run" },
-    { buttons: ["a"], label: "Step" }]],
+    { buttons: ["a"], label: "Wait" }, { buttons: ["y"], label: "Messages" }]],
   ["L1 held", [
     { buttons: ["l1"], hold: true, highlight: true }, { buttons: ["a"], label: "Commands" }, { buttons: ["b"], label: "Search" },
-    { buttons: ["x"], label: "Pick up" }, { buttons: ["y"], label: "Wait" }, { buttons: ["view"], label: "Equipment" },
+    { buttons: ["x"], label: "Repeat" }, { buttons: ["y"], label: "Stash" }, { buttons: ["view"], label: "Equipment" },
     { buttons: ["r2"], label: "Cast" }, { buttons: ["r1"], label: "Quick, Zoom" }, { buttons: ["menu"], label: "Abilities" },
     { buttons: ["rstick"], label: "Look" }]],
   ["R1 held", [
@@ -60,7 +60,7 @@ const DIRECTIONAL = [
     { buttons: ["l1"], label: "Quick, Zoom" }]],
   ["L1 + R1 held", [
     { buttons: ["l1", "r1"], hold: true, highlight: true }, { buttons: ["a"], label: "Context" }, { buttons: ["b"], label: "Search 20" },
-    { buttons: ["x"], label: "Stash" }, { buttons: ["y"], label: "Rest" }, { buttons: ["dpad"], label: "Zoom" },
+    { buttons: ["x"], label: "Rest" }, { buttons: ["y"], label: "Wait" }, { buttons: ["dpad"], label: "Zoom" },
     { buttons: ["r1"], label: "Release: Right Quick" }]]
 ];
 

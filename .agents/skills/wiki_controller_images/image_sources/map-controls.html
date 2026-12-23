@@ -48,25 +48,25 @@ const DIRECTIONAL = {
     lines: {
       l2: "Kick", l1: "Fire · More (hold)", view: "Minimap", dpad: "Walk", lstick: "Walk", l3: "Run",
       r2: "By Role", r1: "Diagonals (hold)", menu: "Game menu", a: "Attack or talk", b: "Inventory · Run (hold)",
-      x: "Act · Turn (hold)", y: "Repeat", rstick: "Pan the map", r3: "Toggles radial"
+      x: "Act · Turn (hold)", y: "Pick Up", rstick: "Pan the map", r3: "Toggles radial"
     }
   },
   x: {
     title: "Hold", held: "x",
     lines: {
-      x: "Held", l1: "Face yourself", view: "Show or hide the line", dpad: "Turn in place", lstick: "Turn in place",
+      x: "Held", l1: "Face next creature", view: "Show or hide the line", dpad: "Turn in place", lstick: "Turn in place",
       l3: "Face yourself", r1: "Up, down, rotate", a: "Attack or talk"
     }
   },
   b: {
     title: "Hold", held: "b",
-    lines: { b: "Held", dpad: "Run", lstick: "Run", a: "Step in place" }
+    lines: { b: "Held", dpad: "Run", lstick: "Run", a: "Wait", y: "More Messages" }
   },
   l1: {
     title: "Hold", held: "l1",
     lines: {
       l1: "Held", view: "Equipment", r2: "Cast", r1: "Right Quick radial", menu: "Abilities", a: "Commands radial",
-      b: "Search", x: "Pick Up", y: "Wait", rstick: "Look"
+      b: "Search", x: "Repeat", y: "Pick Up and Stash", rstick: "Look"
     }
   },
   r1: {
@@ -80,7 +80,7 @@ const DIRECTIONAL = {
     title: "Hold", held: ["l1", "r1"],
     lines: {
       l1: "Held", r1: "Held", dpad: "Zoom and minimap", a: "Actions on your square", b: "Search 20 times",
-      x: "Pick Up and Stash", y: "Rest"
+      x: "Rest", y: "Wait"
     }
   }
 };

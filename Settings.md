@@ -95,6 +95,7 @@ The Settings screen itself is a single scrolling page. The headings below are th
 | **Colored X-Ray Vision** | On / Off | On | Determines whether tiles and creatures seen through X-Ray Vision are highlighted with a semi-transparent blue overlay tint. |
 | **Draw Wall Ends** | On / Off | On | Determines if the game draws wall end graphics. Can be disabled to save processor time. |
 | **Breathing Animations** | On / Off | On | Determines if the game shows the breathing animations of various creatures. |
+| **Item Twinkles** | On / Off | On | **Off:** Items never twinkle.<br>**On:** Wands, rings, amulets, gems, coins, items of gold, platinum, orichalcum, mithril, adamantium, or crystal, and exceptional, mythic, or elementally enchanted items twinkle now and then, less often once you have seen them up close. Weapons twinkle only when they are one of those. Keys, candles, and other small items that you have not examined twinkle a few times each. |
 
 ## 📏 Format Settings
 
@@ -144,7 +145,7 @@ The Settings screen itself is a single scrolling page. The headings below are th
 
 ## 🎮 Controller Settings
 
-These settings appear on the Steam Deck, and on desktop Linux, macOS, and Windows once a controller has been detected. See [[Steam Deck Controls]].
+These settings appear on the Steam Deck, and on desktop Linux, macOS, Windows, Android, and iOS once a controller has been detected. See [[Steam Deck Controls]].
 
 | Setting Name | Options / Values | Default | Description |
 | :----------- | :--------------: | :-----: | :---------- |
@@ -209,7 +210,7 @@ This section enables you to specify which commands are displayed in the command 
 | :----------- | :--------------: | :-----: | :---------- |
 | **Record Game** | On / Off | Off | Determines whether the game records a replay of your game. |
 | **Show Recording** | On / Off | On | Determines whether a red dot appears on the status bar to indicate that game recording is on. |
-| **Auto-Upload to Cloud** | On / Off | Off | Determines whether the saved replay is automatically uploaded to an Azure cloud storage. |
+| **Auto-Upload to Cloud** | On / Off | Off | Determines whether the saved replay is automatically uploaded to an Azure cloud storage. Needs a GnollHack account under **Server Posting**, or a custom **Cloud Storage**. |
 | **Cloud Storage** | URL / Edit | None | Specifies a custom Azure cloud storage connection string to upload replays to. |
 
 ## 🐺 Gnoll Overseer Settings
@@ -237,6 +238,7 @@ These settings control the core in-game behavior of the [[Gnoll Overseer|/Guides
 | **Debug Post Channel** | On / Off | Off | Use an alternative post channel instead of the one specified under Post Game Progress. |
 | **Show Memory** | On / Off | Off | Shows the current managed memory usage on the game screen. |
 | **Low Disk Space Warning** | On / Off | On | Displays a warning if free disk space is low (less than 5 GB) to prevent save game corruption. |
+| **Crash Info Warnings** | On / Off | On | *(Android only)* Shows a notice when GnollHack starts if Android closed it during the previous session because the device ran out of memory, with advice on freeing memory. Not shown on the first start after an update or a fresh install. |
 | **Load Sound Banks** | On / Off | On | Determines if the sound banks are loaded. Can be disabled to save memory, but the game will have no sounds. |
 | **Streaming Banks to Memory** | On / Off | Off | **Off:** Streamed from their default location (or to disk).<br>**On:** Read to memory and streamed from there (uses more memory). |
 | **Streaming Banks to Disk** | On / Off | Off | **Off:** Streamed from their default location (or to memory).<br>**On:** Copied to the storage and streamed from there (uses more storage space). |
