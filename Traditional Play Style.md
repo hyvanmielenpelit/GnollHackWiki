@@ -34,11 +34,11 @@ L1 and R1 do nothing on their own. They are hold modifiers that change what the 
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-l3.webp" alt="L3" height="22" style="vertical-align: middle" /> | Run: your next direction on the left stick or the D-pad runs, as the Run prefix (`Shift+g`) does; L3 again or B cancels | | Center the map on your character |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-r3.webp" alt="R3" height="22" style="vertical-align: middle" /> | Toggles radial menu | | |
 
-Holding both L1 and R1 and pressing Y makes your character rest, pressing A opens the Actions radial menu on the actions of your square, and pressing R2 or L2 runs that trigger's command. Pressing Y or A there also keeps the Quick radial menu from opening when you release the shoulder buttons. Clicking the left trackpad does the same as pressing L3.
+Holding both L1 and R1 and pressing Y makes your character rest, and pressing A opens the Actions radial menu on the actions of your square. R2, L2, and the back grips do nothing then. Pressing Y or A there also keeps the Quick radial menu from opening when you release the shoulder buttons. Clicking the left trackpad does the same as pressing L3.
 
 ### 🚶 Aim and Confirm
 
-With **Aim and Confirm** on in [[Settings]], under Controller, the left stick does not move your character. It aims instead: a gold chevron on the edge of your square points at the square next to your character in that direction, and a hostile monster that you can see there is tinted red, with its name above it. Press A to move there, and hold A to keep walking. To run, press R1 + A, or press L3 and then A. Releasing the stick ends the aim, and with the stick centered, A does what it usually does. The D-pad and the prompts for choosing a position or a direction work as before.
+With **Aim and Confirm** on in [[Settings]], under Controller, the left stick does not move your character. It aims instead: a gold chevron on the edge of your square points at the square next to your character in that direction, and a hostile monster that you can see there is tinted red, with its name above it. Press A to move there, and hold A to keep walking. To run, press R1 + A, or press L3 and then A. Releasing the stick ends the aim, and with the stick centered, A does what it usually does. The D-pad and the prompts for choosing a position or a direction work as before. The chevron is orange while you are confused, when one direction in five turns into a random one, and red while you are stunned, when every direction does.
 
 ### 🧭 Choosing a Direction
 
@@ -63,4 +63,4 @@ If you hold L2 or R2, alone or with a shoulder button, and its command asks for 
 
 ## 📅 Validity
 
-As of version 3.64.
+As of the development code on `master`, December 24, 2026.

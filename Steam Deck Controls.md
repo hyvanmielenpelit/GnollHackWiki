@@ -81,7 +81,7 @@ The triggers, the Quick radial menus, the back grips, looking with the right sti
 
 ### 🎯 Trigger Commands
 
-R2 and L2 each run a command when you press them alone, by default By Role and Kick. By Role runs Cast Quick for Healers, Monks, Priests, and Wizards, Polearm for Knights, and Fire for the other roles. Each trigger also has a second command, which runs when you press it with the other side's shoulder button held: **L1 + R2 Action**, by default Cast (`Shift+z`), and **R1 + L2 Action**, by default Throw (`t`). You can set all four to any command, or None, in [[Settings]], under Controller. To choose one, press A on the row: a radial menu of every command opens. L1 and R1 change the page, a stick selects, A sets it, and B closes. Left and Right on the row step through the commands one at a time.
+R2 and L2 each run a command when you press them alone, by default By Role and Kick. By Role runs Cast Quick for Healers, Monks, Priests, and Wizards, Polearm for Knights, and Fire for the other roles. Each trigger also has a second command, which runs when you press it with the other side's shoulder button held: **L1 + R2 Action**, by default Cast (`Shift+z`), and **R1 + L2 Action**, by default Throw (`t`). With both shoulder buttons held, the triggers do nothing. You can set all four commands to any command, or None, in [[Settings]], under Controller. To choose one, press A on the row: a radial menu of every command opens. L1 and R1 change the page, a stick selects, A sets it, and B closes. Left and Right on the row step through the commands one at a time.
 
 When a trigger's command is Cast Quick, its button hint names your quick spell, such as Cast Minor Healing. While R2 is Cast Quick, the hint strip also shows the L1 + R2 command.
 
@@ -89,7 +89,7 @@ If the command asks for a direction, it takes the direction your character faces
 
 ### ⚙️ Quick Radials
 
-Hold L1, press R1, and release either of them to open the **Right Quick** radial menu. Hold R1, press L1, and release either of them to open the **Left Quick** radial menu. Pressing another button while you hold both, such as A for the Actions radial menu, keeps the radial menu from opening. The action that you choose runs at once. If it asks for a direction, it takes the direction your character faces in the Directional play style, and the Direction radial menu opens in the Traditional play style. Pressing the shoulder button that you pressed second again closes the radial menu. You can change their eight actions in [[Settings]], under Quick Radials. You choose them the same way.
+Hold L1, press R1, and release either of them to open the **Right Quick** radial menu. Hold R1, press L1, and release either of them to open the **Left Quick** radial menu. Pressing another button while you hold both, such as A for the Actions radial menu, keeps the radial menu from opening. L2, R2, and the back grips do nothing then and do not keep it from opening. The action that you choose runs at once. If it asks for a direction, it takes the direction your character faces in the Directional play style, and the Direction radial menu opens in the Traditional play style. Pressing the shoulder button that you pressed second again closes the radial menu. You can change their eight actions in [[Settings]], under Quick Radials. You choose them the same way.
 
 ![The Left Quick and Right Quick radial menus with their default actions](/uploads/Steam%20Deck%20Controls/radial-quick.webp)
 
@@ -100,7 +100,7 @@ Hold L1, press R1, and release either of them to open the **Right Quick** radial
 
 ### 🕹️ Back Grips
 
-L4, L5, R4, and R5 run no command by default. You can set a command for each in [[Settings]], under Controller.
+L4, L5, R4, and R5 run no command by default. You can set a command for each in [[Settings]], under Controller. A back grip does nothing while you hold L1 or R1, or B in the Directional play style, so an accidental squeeze costs nothing.
 
 ![The top edge with L1, L2, R1, and R2, and the back with the back grips](/uploads/Steam%20Deck%20Controls/steam-deck-top-back-v2.webp)
 
@@ -142,7 +142,7 @@ A radial menu stays open until you choose an item or close it. The exception is 
 
 The radial menus on the map are:
 
-- **Actions:** The actions available on your square, followed by pages of commands. The first of them is the **Quick Commands** page: Rest, Search 20, and Extended, followed by the buttons on the left side of the screen when they are available: Monster, Polearm, Effects, Wield Last or Unwield, and Skills. Each of these keeps its own slot, so a slot is empty while its button is not shown. Monster uses an ability of your polymorphed form or your steed, and Effects pauses, resumes, or ends your spell effects. The other commands follow in alphabetical order on the Commands pages. X goes back to the actions on your square, Y goes to the Quick Commands page, and L2 and R2 jump to the first and the last Commands page.
+- **Actions:** The actions available on your square, and in the Directional play style also those of [[the square you face|Directional Play Style#the-square-you-face]], followed by pages of commands. The first of them is the **Quick Commands** page: Rest, Search 20, and Extended, followed by these buttons of the game screen when they are available: Monster, Polearm, Effects, Wield Last or Unwield, and Skills. Each of these keeps its own slot, so a slot is empty while its button is not shown. Monster uses an ability of your polymorphed form or your steed, and Effects pauses, resumes, or ends your spell effects. The other commands follow in alphabetical order on the Commands pages. X goes back to the available actions, Y goes to the Quick Commands page, and L2 and R2 jump to the first and the last Commands page.
 - **Toggles:** Two pages. **View** has Status Screen, Auto-Center, Max Hit Points, Minimap, More Messages, Alternative Zoom, Max Mana, and Center on Hero, which centers the map on your character and closes the menu. **Map Clicks & Moving** has Travel Mode, Look Mode, Ignore Stopping, and Auto-Dig.
 
   <img src="/uploads/Steam%20Deck%20Controls/radial-toggles-v2.webp" alt="The Toggles radial menu on its View page, with Auto-Center selected" width="800" />
@@ -270,4 +270,4 @@ Files can be attached and imported from Pictures, GnollHack Screenshots, Documen
 
 ## 📅 Validity
 
-As of version 3.64.
+As of the development code on `master`, December 24, 2026.
