@@ -2,22 +2,25 @@
 
 ## ℹ️ Introduction
 
-Both games are played one turn at a time on a grid, in dungeons that are generated anew for every attempt, and both are built around starting over after a defeat, although each softens that in its own way. Serpentcoil Island, released by Spike Chunsoft in 2024, is the sixth main game of the Shiren the Wanderer series and its latest. It is sold for the Nintendo Switch, for Windows on Steam, and for Android and iOS.
+Shiren the Wanderer: The Mystery Dungeon of Serpentcoil Island (不思議のダンジョン 風来のシレン６ とぐろ島探検録) is the sixth main game of Spike Chunsoft's Shiren the Wanderer series and its latest, released in 2024. It is a paid game for the Nintendo Switch, for Windows on Steam, and for Android and iOS. It has one hero, Shiren, who starts every attempt at level 1, a story told in the villages between the dungeon floors, and 24 dungeons, or 34 with its paid add-on, that open as the story advances.
 
-The differences a player notices first are the price, the hero, and the shape of the game. GnollHack is free on every platform and keeps most of NetHack's rules and design choices: 13 character classes, 5 races (gnolls replacing gnomes), and one long dungeon with various side branches. GnollHack expands the game with over 200 spells and a choice of whether death is permanent, among other things. Serpentcoil Island costs $39.99 on Steam and on the Nintendo Switch, and about half of that on Android and iOS. It has one hero, Shiren, who starts every attempt at level 1, a story told in the villages between the dungeon floors, and 24 dungeons, or 34 with its paid add-on, that open as the story advances.
+GnollHack is a **free**, open-source game by Sound Mind Games, a Finnish nonprofit. It is built on NetHack, which descends from Rogue as the Mystery Dungeon games do, and it adds hand-drawn animated graphics, sound, music, and voice acting to NetHack's rules. It runs on Android, iOS, Windows, macOS, Linux, and the Steam Deck. Its text and voices are in English only; see [[Language|#language]].
+
+The two are the same kind of game from two branches of one family. Both are played one turn at a time on a grid, in dungeons that are generated anew for every attempt, with unidentified items, hunger, shops, and traps, and both are built around starting over after a defeat, although each softens that in its own way. GnollHack's default controller controls were also modeled on Shiren's. A Shiren player therefore knows much of GnollHack before starting it. What differs most is the price, the hero, the size of the rule set, and the language.
 
 ## ⚡ At a Glance
 
 | Feature | GnollHack | Shiren the Wanderer: Serpentcoil Island |
 | :--- | :--- | :--- |
+| **Price** | **Free** on every platform, with no ads or purchases | From $19.99, depending on the platform, with a paid add-on, the Plus Pack; see [[Platforms and Price|#platforms-and-price]] |
+| **Languages** | English only; see [[Language|#language]] | English, Japanese, and Traditional Chinese, depending on the edition; see [[Language|#language]] |
 | **Developer** | [[Sound Mind Games|Developer]], a Finnish nonprofit | Spike Chunsoft, which also publishes the game. Reef Entertainment published the boxed version in Europe |
 | **First Release** | 2023 on mobile, 2025 on desktop, and 2026 on the Steam Deck | January 2024 on the Nintendo Switch in Japan and February 2024 elsewhere, December 2024 on Steam, and February 2026 on Android and iOS |
-| **Price** | Free on every platform, with no ads or purchases | From $19.99, depending on the platform, with a paid add-on, the Plus Pack; see [[Platforms and Price|#platforms-and-price]] |
 | **Graphics** | Hand-drawn 2D tiles with [[animations]] | 3D graphics seen from above |
 | **Audio** | Over 1,100 sounds and 38 [[music]] tracks, 14 of them composed for the game | A soundtrack by Keisuke Ito of Noisycroak. The soundtrack album on Steam, which also credits Yasufumi Fukuda, has 109 tracks from the game and the Plus Pack |
 | **Voice Acting** | 96 voice actors and over 5,000 recorded lines in English; see [[Voiceovers]] | None listed<sup>1</sup> |
 | **Help for Beginners** | Stats and hints in the game, the [[Gnoll Overseer]] AI advisor, and the [[tutorials]] of this wiki | A How to Play section, a Monster Dojo for practice with a Basic Training mode, and a Notebook that records the monsters, items, and traps you have met |
-| **Languages** | English only | English, Japanese, and Traditional Chinese on Steam, Android, and iOS. On the Nintendo Switch, the American edition is in English only, and the Japanese edition is in Japanese and Traditional Chinese |
+| **Controller** | Controls modeled on Shiren's, with radial menus for the larger command set; see [[Controller Controls|#controller-controls]] | Made for a controller; the Steam edition keeps the Nintendo Switch button positions by default |
 
 - <sup>1</sup> Steam lists no language with full audio for the game, and its staff credits name no voice actors. This does not rule out short voiced sounds.
 
@@ -42,7 +45,36 @@ On the other side, Koichi Nakamura, the founder of the Japanese studio Chunsoft 
 | **Shops** | [[/Rooms/Shops]] run by shopkeepers, who also identify items for a fee | Shops inside the dungeons and in the villages, and blacksmiths that upgrade weapons and shields |
 | **Difficulty** | 7 [[difficulty levels]], from *Standard* to *Grand Master* | Set by the dungeon: The store page says that each dungeon has its own difficulty |
 
+## 🎮 Controller Controls
+
+GnollHack's default controller play style, the [[Directional Play Style]], took Shiren as its inspiration. Your character keeps facing the way it last moved or turned, A attacks or talks in that direction, and held buttons handle diagonals, running, and turning in place. Walking into a monster does not attack it. Controllers work on the Steam Deck, Windows, Linux, macOS, Android, and iOS, and a strip of button hints on the screen shows what each button does.
+
+Shiren's buttons are named here as on a Nintendo Switch, and GnollHack's as on a Steam Deck:
+
+| Action | Shiren | GnollHack |
+| :--- | :--- | :--- |
+| **Walk in eight directions** | Control Stick or +Control Pad | Left stick or D-pad |
+| **Attack or talk** | A, in the direction you face | A, in the direction you face |
+| **Walk only diagonally** | Hold R | Hold R1 |
+| **Dash or run** | Hold B and push a direction | Hold B and push a direction |
+| **Turn in place** | Hold Y and push a direction | Hold X and push a direction |
+| **Pass turns in place** | Hold A + B | Hold A + B, which searches |
+| **Inventory** | Tap B | Tap B |
+| **Shoot** | ZL and a face button | Tap L1 |
+| **Magic** | Scrolls, staves, and other items from the inventory | L1 + R2 opens the Spells radial menu |
+
+The letters match, but the positions do not. GnollHack's A is the bottom face button and its B the right one, and a Switch has them the other way around, so attack and run trade places. GnollHack reads the buttons by position, so with a Nintendo controller its hints show that controller's letters. Commands that have no button of their own are in radial menus.
+
+[[Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer]] has the full button tables and a drawing of each game's layout.
+
 ## ⚰️ What a Defeat Costs
+
+| After a Defeat | GnollHack, Modern Mode | GnollHack, Classic Mode | Shiren |
+| :--- | :--- | :--- | :--- |
+| **What happens** | Your character resurrects at the starting altar or another checkpoint | The game is over, as in NetHack | The attempt ends, and Shiren returns to the first village |
+| **Level and carried items** | Kept | Lost with the character | Lost: Shiren restarts at level 1 without his money and items |
+| **What stays** | The whole game in progress | Nothing, unless the level turns up in another player's game through [[Bones Sharing]] | Story events, unlocked companions, shortcuts, the Notebook, and stored items |
+| **Help from other players** | None | None | A Rescue, up to three requests in one attempt |
 
 GnollHack lets you choose. In [[Classic Mode]], death is permanent, as it is in NetHack. In [[Modern Mode]], the default, a character who dies resurrects at the starting altar or another checkpoint. [[Casual Mode]] and [[Casual-Classic Mode]] are the same two modes with saved games that can be loaded more than once.
 
@@ -54,42 +86,81 @@ With Parallel Play, a player can also upload a copy of an attempt in progress, a
 
 GnollHack's online feature for dead characters is a different thing. With [[Bones Sharing]], the level where a character died in Classic Mode can appear in another player's game. A Rescue gives a failed run back to its own player, and a bones level hands a finished one on to somebody else.
 
+## 🌍 Language
+
+GnollHack is in English only at the moment: its text, its voice acting, and this wiki. The game shows a great deal of text, including item descriptions and the messages of every turn, so playing it takes reading English.
+
+GnollHack is open source. Its code is under the NetHack General Public License, and anyone may change it, so a Japanese version of the text can be made by the community. None has been made yet. NetHack, the game that GnollHack is built on, has an unofficial Japanese translation, [[NetHackJP|/Graphical NetHack Ports/Install on Your Device#nethackjp]].
+
+The developers of GnollHack would prefer to build language support into the game itself, so that one version of the game can show its text in several languages, over keeping a separate copy of the game's code for each language.
+
+On a Japanese keyboard, turn the input method off while you play, so that keys reach the game as keys; see [[Key Bindings]].
+
+Serpentcoil Island is in English, Japanese, and Traditional Chinese on Steam, Android, and iOS. On the Nintendo Switch, the American edition is in English only, and the Japanese edition is in Japanese and Traditional Chinese.
+
 ## 💻 Platforms and Price
 
-GnollHack is free on every platform, Steam included, with no ads or purchases; see [[Download]]. Serpentcoil Island is a paid game everywhere. Its Plus Pack add-on has ten more dungeons and two more playable characters. These are the regular US prices:
+**GnollHack is free on every platform, Steam included.** There is nothing to buy: no purchase price, no ads, and no purchases inside the game. Serpentcoil Island is a paid game everywhere. Its Plus Pack add-on has ten more dungeons and two more playable characters. These are the regular US prices:
 
 | What You Buy | Where | Price |
 | :--- | :--- | :--- |
-| **The game** | Steam and the Nintendo eShop | $39.99 |
+| **GnollHack, the whole game** | Every store | **Free** |
+| **Serpentcoil Island** | Steam and the Nintendo eShop | $39.99 |
 | **The Plus Pack** | Steam | $14.99 |
-| **The game with the Plus Pack** | Nintendo eShop | $49.99 |
-| **The game with the Plus Pack content included** | Google Play and the App Store | $19.99 |
-| **The soundtrack** | Steam | $24.99 |
+| **Serpentcoil Island with the Plus Pack** | Nintendo eShop | $49.99 |
+| **Serpentcoil Island with the Plus Pack content included** | Google Play and the App Store | $19.99 |
+| **Serpentcoil Island's soundtrack** | Steam | $24.99 |
 
 | Platform | GnollHack | Shiren |
 | :--- | :--- | :--- |
-| **Android** | ✅ Google Play (free) | ✅ Google Play ($19.99), for Android 13 or later |
-| **iOS (iPhone / iPad)** | ✅ App Store (free) | ✅ App Store ($19.99), for iOS 17 or later |
-| **Windows** | ✅ Steam (free), or an MSIX package from GitHub. The ZIP file on GitHub is the [[Legacy Windows Version]] | ✅ Steam ($39.99) |
-| **macOS** | ✅ Native app for Apple Silicon Macs, on Steam (free) and as a DMG from GitHub | ❌ |
-| **Linux** | ✅ Native [[Linux Version]] on Steam (free), also available as an AppImage | ❌ |
-| **Steam Deck** | ✅ Native on Steam (free), with built-in [[Steam Deck Controls]]. Valve's rating is Unknown, which means that Valve has not tested the game | ✅ The Windows version on Steam ($39.99). Valve's rating is Verified |
-| **Nintendo Switch** | ❌ | ✅ Nintendo eShop ($39.99) and retail stores. The eShop lists the game as supported on the Nintendo Switch 2 |
-| **Game Controllers** | ✅ A controller interface with radial menus and on-screen button hints, on the Steam Deck, Windows, Linux, macOS, Android, and iOS | ✅ On the Nintendo Switch and on Steam, which lists full controller support. The mobile editions have a virtual on-screen gamepad and also work with physical controllers |
+| **Android** | ✅ [Google Play](https://play.google.com/store/apps/details?id=com.soundmindentertainment.gnollhack) (**free**) | ✅ [Google Play](https://play.google.com/store/apps/details?id=com.SpikeChunsoft.ShirenTheWanderer6Plus.ww) ($19.99), for Android 13 or later |
+| **iOS (iPhone / iPad)** | ✅ [App Store](https://apps.apple.com/app/gnollhack/id1626979951) (**free**) | ✅ [App Store](https://apps.apple.com/us/app/id6754688764) ($19.99), for iOS 17 or later |
+| **Windows** | ✅ [Steam](https://store.steampowered.com/app/3558190/GnollHack/?utm_source=wiki) (**free**), or an MSIX package from [GitHub](https://github.com/hyvanmielenpelit/GnollHack/releases). The ZIP file on GitHub is the [[Legacy Windows Version]] | ✅ [Steam](https://store.steampowered.com/app/2178480/) ($39.99) |
+| **macOS** | ✅ Native app for Apple Silicon Macs, on [Steam](https://store.steampowered.com/app/3558190/GnollHack/?utm_source=wiki) (**free**) and as a DMG from [GitHub](https://github.com/hyvanmielenpelit/GnollHack/releases) | ❌ |
+| **Linux** | ✅ Native [[Linux Version]] on [Steam](https://store.steampowered.com/app/3558190/GnollHack/?utm_source=wiki) (**free**), also available as an AppImage | ❌ |
+| **Steam Deck** | ✅ Native on [Steam](https://store.steampowered.com/app/3558190/GnollHack/?utm_source=wiki) (**free**), with built-in [[Steam Deck Controls]]. Valve's rating is Unknown, which means that Valve has not tested the game | ✅ The Windows version on [Steam](https://store.steampowered.com/app/2178480/) ($39.99). Valve's rating is Verified |
+| **Nintendo Switch** | ❌ | ✅ [Nintendo eShop](https://www.nintendo.com/us/store/products/shiren-the-wanderer-the-mystery-dungeon-of-serpentcoil-island-switch/) ($39.99) and retail stores. The eShop lists the game as supported on the Nintendo Switch 2 |
+| **Game Controllers** | ✅ A controller interface with radial menus and on-screen button hints, on the Steam Deck, Windows, Linux, macOS, Android, and iOS; see [[Controller Controls|#controller-controls]] | ✅ On the Nintendo Switch and on Steam, which lists full controller support. The mobile editions have a virtual on-screen gamepad and also work with physical controllers |
 | **Cross-Device Saves** | ✅ [[Save File Transfer]] through the cloud between all six platforms, with a [[GnollHack Account]] | Steam Cloud on Steam, and Save Data Cloud on the Nintendo Switch with a Nintendo Switch Online membership. None of the store pages mentions moving a saved game between the Switch, Steam, and mobile editions |
-| **Languages** | English only | English, Japanese, and Traditional Chinese, but English only in the American Nintendo Switch edition |
 
-## 💡 Which One to Play
+Google Play, the App Store, and Steam list GnollHack in Japan too. [[Download]] has the details for each of GnollHack's platforms.
 
-If you want a long game with many ways to build a character, GnollHack has 13 classes, 5 races, over 200 spells, and NetHack's whole dungeon, for free, on a phone, a PC, a Mac, or a Steam Deck. It also has voice acting, seven [[difficulty levels]], a choice of whether death is permanent, and the in-game [[AI advisor|Gnoll Overseer]] to ask when you are stuck. [[Starting Guide for Beginners]] covers the first steps.
+## 💡 Summary for Shiren Players
 
-Serpentcoil Island is the one to pick for a Nintendo Switch, where GnollHack is not available, and it is the one of the two that Valve has rated Verified on the Steam Deck. It has a hero with a story and a cast of characters, 3D graphics, Japanese and Traditional Chinese text in some editions, 34 dungeons with rules of their own when the Plus Pack is included, and other players who can rescue a failed run. Every attempt starts at level 1, so progress comes from what you have learned about its monsters and items, and its Notebook and Monster Dojo are there to help with that.
+Coming from Shiren or another Mystery Dungeon game, you will recognize much of GnollHack, find a larger rule set, and miss a few things that Serpentcoil Island has.
 
-Players of one will recognize much of the other: unidentified items, hunger, shops, traps, and monsters that act only when you do. Coming from Shiren or another Mystery Dungeon game, the main new things in GnollHack are character creation, spells, and the larger set of equipment. Its default Modern Mode resurrects a character at a checkpoint and does not end the run.
+### What Carries Over
+
+- Turn-based play on a grid, where monsters act only when you do
+- Unidentified items, hunger, and traps
+- Shops that can be robbed
+- On a controller, a character that faces a direction, and a button that attacks in that direction
+
+### What Is New
+
+- Character creation, with 13 [[character classes]] and 5 [[races]], where gnolls take the place of NetHack's gnomes
+- Over 200 [[spells]] and 22 [[equipment slots]]
+- One long dungeon with side branches instead of many separate dungeons
+- A choice of whether death is permanent: [[Modern Mode]], the default, resurrects the character at a checkpoint and does not end the run
+- Voice acting, seven [[difficulty levels]], and the in-game [[AI advisor|Gnoll Overseer]] to ask when you are stuck
+- Versions for macOS and Linux, and a native Steam Deck version
+- No price
+
+### What GnollHack Does Not Have
+
+- Japanese or Traditional Chinese text
+- A Nintendo Switch version
+- Valve's Verified rating on the Steam Deck: GnollHack's rating is Unknown, which means that Valve has not tested the game
+- A hero with a story and a cast of characters
+- 3D graphics
+- Rescues and Parallel Play
+- 34 separate dungeons with rules of their own, which is Serpentcoil Island's count with the Plus Pack
+- The Notebook and the Monster Dojo
+
+[[Starting Guide for Beginners]] covers the first steps.
 
 ## 📖 See Also
 
-- **[[Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer]]** — How GnollHack's controller play styles compare with Serpentcoil Island and Caves of Qud.
 - **[[Roguelike Comparison]]** — GnollHack next to NetHack, Pathos, Shattered Pixel Dungeon, and Dungeon Crawl Stone Soup.
 - **[[Comparisons to Other Games]]**
 
@@ -98,7 +169,7 @@ Players of one will recognize much of the other: unidentified items, hunger, sho
 - [Shiren the Wanderer: The Mystery Dungeon of Serpentcoil Island, official website](https://www.spike-chunsoft.co.jp/pages/shiren6/en/): The publisher's system pages and beginner's guide, for equipment, Synthesis, Fullness, identification, turns, Revival Grass, the Monster Dojo, the Notebook, Sacred items, and the rules for Rescues and Parallel Play. The [Japanese site](https://www.spike-chunsoft.co.jp/pages/shiren6/) lists the languages of the Japanese Nintendo Switch edition.
 - [Spike Chunsoft's page for the game](https://www.spike-chunsoft.com/games/shiren-the-wanderer-the-mystery-dungeon-of-serpentcoil-island/): What a collapse costs, the update history, and the contents of the Plus Pack.
 - [Spike Chunsoft's announcement of the mobile editions](https://www.spike-chunsoft.com/news/roguelike-rpg-shiren-the-wanderer-the-mystery-dungeon-of-serpentcoil-island-plus-available-now-for-ios-and-android/): The number of dungeons with all add-on content.
-- [Steam store page](https://store.steampowered.com/app/2178480/): Price, release date, platforms, languages, controller support, Steam Cloud, and the Steam Deck rating. The prices of the [Plus Pack](https://store.steampowered.com/app/2862840/) and the [soundtrack](https://store.steampowered.com/app/3193460/) are from their own pages, and so are the soundtrack's credits.
+- [Steam store page](https://store.steampowered.com/app/2178480/): Price, release date, platforms, languages, controller support, Steam Cloud, the Steam Deck rating, and the game's Japanese title. The prices of the [Plus Pack](https://store.steampowered.com/app/2862840/) and the [soundtrack](https://store.steampowered.com/app/3193460/) are from their own pages, and so are the soundtrack's credits.
 - [Nintendo eShop page](https://www.nintendo.com/us/store/products/shiren-the-wanderer-the-mystery-dungeon-of-serpentcoil-island-switch/): Price, the bundle with the Plus Pack, languages, Save Data Cloud, and Nintendo Switch 2 support.
 - [App Store page](https://apps.apple.com/us/app/id6754688764) and [Google Play page](https://play.google.com/store/apps/details?id=com.SpikeChunsoft.ShirenTheWanderer6Plus.ww): Price, release date, system requirements, and the contents of the mobile editions.
 - [Pocket Gamer review](https://www.pocketgamer.com/shiren-serpentcoil-island/review): Controller support in the mobile editions.
@@ -107,6 +178,8 @@ Players of one will recognize much of the other: unidentified items, hunger, sho
 - [Mystery Dungeon Franchise Wiki](https://mysterydungeonwiki.com/wiki/Shiren_the_Wanderer:_The_Mystery_Dungeon_of_Serpentcoil_Island): The length of the main dungeon, the list of dungeons, travel companions, storage, shops, the graphics, and the staff credits.
 - [RPGFan review by Ben Love](https://www.rpgfan.com/review/shiren-the-wanderer-the-mystery-dungeon-of-serpentcoil-island/): What is lost in a defeat, and which facilities open after the main dungeon.
 - [Nintendo Life review by Mitch Vogel](https://www.nintendolife.com/reviews/nintendo-switch/shiren-the-wanderer-the-mystery-dungeon-of-serpentcoil-island): Starting each attempt at level 1, and what a defeat leaves in place.
+- [Steam store page: GnollHack](https://store.steampowered.com/app/3558190/GnollHack/): Price, languages, and platforms.
+- [GnollHack's license](https://github.com/hyvanmielenpelit/GnollHack/blob/master/LICENSE.md): The NetHack General Public License.
 
 ## 📅 Validity
 

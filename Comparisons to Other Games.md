@@ -14,7 +14,7 @@
 
 - **[[GnollHack vs. Pathos vs. NetHack]]**
 - **[[Roguelike Comparison]]** — NetHack, GnollHack, Pathos, Shattered Pixel Dungeon, and Dungeon Crawl Stone Soup.
-- **[[GnollHack vs. Shiren the Wanderer]]** — GnollHack next to Serpentcoil Island, the latest Shiren game in Japan's Mystery Dungeon series: rules, what a defeat costs, platforms, and price.
+- **[[GnollHack vs. Shiren the Wanderer]]** — GnollHack next to Serpentcoil Island, the latest Shiren game in Japan's Mystery Dungeon series, for Shiren players: rules, controller controls, what a defeat costs, language, platforms, and price.
 - **[[Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer]]** — How GnollHack's Directional and Traditional controller styles compare with Caves of Qud and Shiren the Wanderer: Serpentcoil Island, with transition tables for players coming from either game.
 - **[[GnollHack's Production Value Compared]]** — GnollHack's graphics, sound, music, voice acting, and AI advisor next to the best-known free and paid roguelikes on mobile, Steam, and the Steam Deck.
 
