@@ -47,23 +47,50 @@ On the other side, Koichi Nakamura, the founder of the Japanese studio Chunsoft 
 
 ## 🎮 Controller Controls
 
-GnollHack's default controller play style, the [[Directional Play Style]], took Shiren as its inspiration. Your character keeps facing the way it last moved or turned, A attacks or talks in that direction, and held buttons handle diagonals, running, and turning in place. Walking into a monster does not attack it. Controllers work on the Steam Deck, Windows, Linux, macOS, Android, and iOS, and a strip of button hints on the screen shows what each button does.
+GnollHack's default controller play style, the [[Directional Play Style]], took Shiren as its inspiration. Your character keeps facing the way it last moved or turned, <img src="/uploads/Steam%20Deck%20Controls/glyph-a.webp" alt="A" height="22" style="vertical-align: middle" /> attacks or talks in that direction, and held buttons handle diagonals, running, and turning in place. Walking into a monster does not attack it. Controllers work on the Steam Deck, Windows, Linux, macOS, Android, and iOS, and a strip of button hints on the screen shows what each button does.
 
-Shiren's buttons are named here as on a Nintendo Switch, and GnollHack's as on a Steam Deck:
+### Button Names
 
-| Action | Shiren | GnollHack |
+Shiren's Steam edition, which is the same game on Windows and on the Steam Deck, keeps every action on the button in the same position as on a Nintendo Switch by default, and its Controller Settings can reassign the buttons. The letters on those buttons differ:
+
+| Position | Nintendo Switch | Steam Deck |
 | :--- | :--- | :--- |
-| **Walk in eight directions** | Control Stick or +Control Pad | Left stick or D-pad |
-| **Attack or talk** | A, in the direction you face | A, in the direction you face |
-| **Walk only diagonally** | Hold R | Hold R1 |
-| **Dash or run** | Hold B and push a direction | Hold B and push a direction |
-| **Turn in place** | Hold Y and push a direction | Hold X and push a direction |
-| **Pass turns in place** | Hold A + B | Hold A + B, which searches |
-| **Inventory** | Tap B | Tap B |
-| **Shoot** | ZL and a face button | Tap L1 |
-| **Magic** | Scrolls, staves, and other items from the inventory | L1 + R2 opens the Spells radial menu |
+| **Bottom face button** | <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> | <img src="/uploads/Steam%20Deck%20Controls/glyph-a.webp" alt="A" height="22" style="vertical-align: middle" /> |
+| **Right face button** | <img src="/uploads/Steam%20Deck%20Controls/glyph-a.webp" alt="A" height="22" style="vertical-align: middle" /> | <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> |
+| **Left face button** | <img src="/uploads/Steam%20Deck%20Controls/glyph-y.webp" alt="Y" height="22" style="vertical-align: middle" /> | <img src="/uploads/Steam%20Deck%20Controls/glyph-x.webp" alt="X" height="22" style="vertical-align: middle" /> |
+| **Top face button** | <img src="/uploads/Steam%20Deck%20Controls/glyph-x.webp" alt="X" height="22" style="vertical-align: middle" /> | <img src="/uploads/Steam%20Deck%20Controls/glyph-y.webp" alt="Y" height="22" style="vertical-align: middle" /> |
+| **Shoulder buttons** | <img src="/uploads/Steam%20Deck%20Controls/glyph-n-l.webp" alt="L" height="22" style="vertical-align: middle" /> and <img src="/uploads/Steam%20Deck%20Controls/glyph-n-r.webp" alt="R" height="22" style="vertical-align: middle" /> | <img src="/uploads/Steam%20Deck%20Controls/glyph-l1.webp" alt="L1" height="22" style="vertical-align: middle" /> and <img src="/uploads/Steam%20Deck%20Controls/glyph-r1.webp" alt="R1" height="22" style="vertical-align: middle" /> |
+| **Triggers** | <img src="/uploads/Steam%20Deck%20Controls/glyph-zl.webp" alt="ZL" height="22" style="vertical-align: middle" /> and <img src="/uploads/Steam%20Deck%20Controls/glyph-zr.webp" alt="ZR" height="22" style="vertical-align: middle" /> | <img src="/uploads/Steam%20Deck%20Controls/glyph-l2.webp" alt="L2" height="22" style="vertical-align: middle" /> and <img src="/uploads/Steam%20Deck%20Controls/glyph-r2.webp" alt="R2" height="22" style="vertical-align: middle" /> |
 
-The letters match, but the positions do not. GnollHack's A is the bottom face button and its B the right one, and a Switch has them the other way around, so attack and run trade places. GnollHack reads the buttons by position, so with a Nintendo controller its hints show that controller's letters. Commands that have no button of their own are in radial menus.
+An Xbox controller has the Steam Deck's letters on its face buttons, and it calls the shoulder buttons <img src="/uploads/Steam%20Deck%20Controls/glyph-lb.webp" alt="LB" height="22" style="vertical-align: middle" /> and <img src="/uploads/Steam%20Deck%20Controls/glyph-rb.webp" alt="RB" height="22" style="vertical-align: middle" /> and the triggers <img src="/uploads/Steam%20Deck%20Controls/glyph-lt.webp" alt="LT" height="22" style="vertical-align: middle" /> and <img src="/uploads/Steam%20Deck%20Controls/glyph-rt.webp" alt="RT" height="22" style="vertical-align: middle" />. GnollHack reads the buttons by position, so with a Nintendo controller its hints show that controller's letters.
+
+### Shiren's Controls in GnollHack
+
+The two columns on the right use the Steam Deck's button names:
+
+| Action | Shiren on a Nintendo Switch | Shiren on Steam | GnollHack |
+| :--- | :--- | :--- | :--- |
+| **Walk in eight directions** | <img src="/uploads/Steam%20Deck%20Controls/glyph-lstick.webp" alt="Left stick" height="22" style="vertical-align: middle" /> Left stick or <img src="/uploads/Steam%20Deck%20Controls/glyph-dpad.webp" alt="D-pad" height="22" style="vertical-align: middle" /> D-pad | <img src="/uploads/Steam%20Deck%20Controls/glyph-lstick.webp" alt="Left stick" height="22" style="vertical-align: middle" /> Left stick or <img src="/uploads/Steam%20Deck%20Controls/glyph-dpad.webp" alt="D-pad" height="22" style="vertical-align: middle" /> D-pad | <img src="/uploads/Steam%20Deck%20Controls/glyph-lstick.webp" alt="Left stick" height="22" style="vertical-align: middle" /> Left stick or <img src="/uploads/Steam%20Deck%20Controls/glyph-dpad.webp" alt="D-pad" height="22" style="vertical-align: middle" /> D-pad |
+| **Attack or talk in the direction you face** | <img src="/uploads/Steam%20Deck%20Controls/glyph-a.webp" alt="A" height="22" style="vertical-align: middle" /> | <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> | <img src="/uploads/Steam%20Deck%20Controls/glyph-a.webp" alt="A" height="22" style="vertical-align: middle" /> |
+| **Walk only diagonally** | Hold <img src="/uploads/Steam%20Deck%20Controls/glyph-n-r.webp" alt="R" height="22" style="vertical-align: middle" /> and push a direction | Hold <img src="/uploads/Steam%20Deck%20Controls/glyph-r1.webp" alt="R1" height="22" style="vertical-align: middle" /> and push a direction | Hold <img src="/uploads/Steam%20Deck%20Controls/glyph-r1.webp" alt="R1" height="22" style="vertical-align: middle" /> and push a direction |
+| **Run** | Hold <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> and push a direction | Hold <img src="/uploads/Steam%20Deck%20Controls/glyph-a.webp" alt="A" height="22" style="vertical-align: middle" /> and push a direction | Hold <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> and push a direction |
+| **Turn in place** | Hold <img src="/uploads/Steam%20Deck%20Controls/glyph-y.webp" alt="Y" height="22" style="vertical-align: middle" /> and push a direction | Hold <img src="/uploads/Steam%20Deck%20Controls/glyph-x.webp" alt="X" height="22" style="vertical-align: middle" /> and push a direction | Hold <img src="/uploads/Steam%20Deck%20Controls/glyph-x.webp" alt="X" height="22" style="vertical-align: middle" /> and push a direction |
+| **Face a monster next to you** | Tap <img src="/uploads/Steam%20Deck%20Controls/glyph-y.webp" alt="Y" height="22" style="vertical-align: middle" /> | Tap <img src="/uploads/Steam%20Deck%20Controls/glyph-x.webp" alt="X" height="22" style="vertical-align: middle" /> | Hold <img src="/uploads/Steam%20Deck%20Controls/glyph-x.webp" alt="X" height="22" style="vertical-align: middle" /> and tap <img src="/uploads/Steam%20Deck%20Controls/glyph-l1.webp" alt="L1" height="22" style="vertical-align: middle" /> |
+| **Pass turns in place** | Hold <img src="/uploads/Steam%20Deck%20Controls/glyph-a.webp" alt="A" height="22" style="vertical-align: middle" /> + <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> | Hold <img src="/uploads/Steam%20Deck%20Controls/glyph-a.webp" alt="A" height="22" style="vertical-align: middle" /> + <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> | Hold <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" />, then press and hold <img src="/uploads/Steam%20Deck%20Controls/glyph-a.webp" alt="A" height="22" style="vertical-align: middle" /> |
+| **Open the inventory** | Tap <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> | Tap <img src="/uploads/Steam%20Deck%20Controls/glyph-a.webp" alt="A" height="22" style="vertical-align: middle" /> | Tap <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> |
+| **Shoot** | Hold <img src="/uploads/Steam%20Deck%20Controls/glyph-zl.webp" alt="ZL" height="22" style="vertical-align: middle" /> and press a face button | Hold <img src="/uploads/Steam%20Deck%20Controls/glyph-l2.webp" alt="L2" height="22" style="vertical-align: middle" /> and press a face button | Tap <img src="/uploads/Steam%20Deck%20Controls/glyph-l1.webp" alt="L1" height="22" style="vertical-align: middle" /> |
+| **Use magic** | Items from the inventory | Items from the inventory | <img src="/uploads/Steam%20Deck%20Controls/glyph-l1.webp" alt="L1" height="22" style="vertical-align: middle" /> + <img src="/uploads/Steam%20Deck%20Controls/glyph-r2.webp" alt="R2" height="22" style="vertical-align: middle" /> |
+
+Coming from a Nintendo Switch, the letters for attacking, running, and the inventory are the ones you know, in other places: GnollHack's <img src="/uploads/Steam%20Deck%20Controls/glyph-a.webp" alt="A" height="22" style="vertical-align: middle" /> is the bottom face button and its <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> the right one. Coming from Shiren on a Steam Deck, those two buttons trade places, and diagonal walking and turning in place stay where they were.
+
+The games have their own names for some of these actions, and four of the actions work differently:
+
+- **Run:** Shiren calls it Dash.
+- **Left stick and D-pad:** Nintendo's names are the Control Stick and the +Control Pad.
+- **Face a monster next to you:** In GnollHack, this is a tap of <img src="/uploads/Steam%20Deck%20Controls/glyph-l1.webp" alt="L1" height="22" style="vertical-align: middle" /> while you hold the button that turns you in place. Each further tap faces the next creature, the hostile ones first.
+- **Pass turns in place:** Shiren's guide calls it running in place. In GnollHack, it is Wait (`.`). Hold <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> first, because <img src="/uploads/Steam%20Deck%20Controls/glyph-a.webp" alt="A" height="22" style="vertical-align: middle" /> alone attacks at once, and keep both held to keep waiting.
+- **Shoot:** Shiren has Projectile Shortcuts: An arrow, a rock, or a staff is registered to a face button, and that button uses it while <img src="/uploads/Steam%20Deck%20Controls/glyph-zl.webp" alt="ZL" height="22" style="vertical-align: middle" /> is held. GnollHack has Fire (`f`), which fires what you have readied, in the direction you face.
+- **Use magic:** Shiren has no spells, and its magic comes from the scrolls, staves, grasses, pots, and incense in the inventory. In GnollHack, <img src="/uploads/Steam%20Deck%20Controls/glyph-l1.webp" alt="L1" height="22" style="vertical-align: middle" /> + <img src="/uploads/Steam%20Deck%20Controls/glyph-r2.webp" alt="R2" height="22" style="vertical-align: middle" /> is Cast (`Shift+z`), which opens the Spells radial menu.
 
 [[Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer]] has the full button tables and a drawing of each game's layout.
 
@@ -183,4 +210,4 @@ Coming from Shiren or another Mystery Dungeon game, you will recognize much of G
 
 ## 📅 Validity
 
-As of version 3.63, with store data read on December 21, 2026.
+As of version 3.64, with store data read on December 21, 2026.
