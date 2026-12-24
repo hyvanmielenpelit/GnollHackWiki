@@ -95,6 +95,7 @@ The Settings screen itself is a single scrolling page. The headings below are th
 | **Colored X-Ray Vision** | On / Off | On | Determines whether tiles and creatures seen through X-Ray Vision are highlighted with a semi-transparent blue overlay tint. |
 | **Draw Wall Ends** | On / Off | On | Determines if the game draws wall end graphics. Can be disabled to save processor time. |
 | **Breathing Animations** | On / Off | On | Determines if the game shows the breathing animations of various creatures. |
+| **Item Twinkles** | On / Off | On | **Off:** Items never twinkle.<br>**On:** Wands, rings, amulets, gems, coins, items of gold, platinum, orichalcum, mithril, adamantium, or crystal, and exceptional, mythic, or elementally enchanted items twinkle now and then, less often once you have seen them up close. Weapons twinkle only when they are one of those. Keys, candles, and other small items that you have not examined twinkle a few times each. |
 
 ## 📏 Format Settings
 
@@ -144,13 +145,14 @@ The Settings screen itself is a single scrolling page. The headings below are th
 
 ## 🎮 Controller Settings
 
-These settings appear on the Steam Deck, and on desktop Linux, macOS, and Windows once a controller has been detected. See [[Steam Deck Controls]].
+These settings appear on the Steam Deck, and on desktop Linux, macOS, Windows, Android, and iOS once a controller has been detected. See [[Steam Deck Controls]].
 
 | Setting Name | Options / Values | Default | Description |
 | :----------- | :--------------: | :-----: | :---------- |
 | **Use Controller** | On / Off | On | Determines if you can play with a game controller or the Steam Deck's built-in controls. |
 | **Hide Command Bar** | On / Off | On | Hides the command bar and the OK and Cancel buttons of menus while you are using the controller. They keep their space, so nothing on the screen moves. When off, the **Bar Commands** section is also shown. |
 | **Play Style** | Directional / Traditional | Directional | How you move and fight on the map with the controller.<br>**Directional:** Your character faces a direction. A attacks or talks to what is in front, holding X turns in place, and a command that asks for a direction goes the way you face. See [[Directional Play Style]].<br>**Traditional:** Walking into a monster attacks it, A does what is possible on your own square, and a radial menu asks for directions. See [[Traditional Play Style]]. |
+| **Grid While Turning** | On / Off | On | Shown only while **Play Style** is Directional.<br>**On:** While you hold X to turn, the map shows its grid, which helps you line up a direction and count squares. **Grid Opacity** sets how strong the grid is.<br>**Off:** The grid shows only when **Grid** is on.<br>The grid is not drawn in ASCII graphics. |
 | **Aim and Confirm** | On / Off | Off | Shown only while **Play Style** is Traditional.<br>**On:** Tilting the left stick aims at the square next to you in that direction without moving: a gold chevron points at it, and a hostile monster there is tinted red. A moves there, and holding A keeps moving. R1 + A, or L3 and then A, runs. With the stick centered, A works as usual, and the D-pad still moves at once.<br>**Off:** The left stick moves as soon as you tilt it. |
 | **Hint Size** | 100% to 200% | 100% | The size of the controller button hints: the strip at the bottom of the game screen, the hints in the Wiki, Overseer and file dialogs, and the hints below radial menus. Menus, text windows and messages also follow **Menu and Text Size**; the rest of the game's text follows **Screen Scale**. |
 | **R2 Action** | Command | By Role | The command R2 runs when pressed alone. If the command asks for a direction, it goes the way you face in the Directional play style. In the Traditional play style, keep R2 held to choose the direction in a radial, and release R2 to confirm. **By Role** runs Cast Quick for Healers, Monks, Priests and Wizards, whose new games start with Magic Arrow or Minor Healing as the quick spell, or Cast while no quick spell is set; Polearm for Knights; and Fire for the others. |
@@ -208,7 +210,7 @@ This section enables you to specify which commands are displayed in the command 
 | :----------- | :--------------: | :-----: | :---------- |
 | **Record Game** | On / Off | Off | Determines whether the game records a replay of your game. |
 | **Show Recording** | On / Off | On | Determines whether a red dot appears on the status bar to indicate that game recording is on. |
-| **Auto-Upload to Cloud** | On / Off | Off | Determines whether the saved replay is automatically uploaded to an Azure cloud storage. |
+| **Auto-Upload to Cloud** | On / Off | Off | Determines whether the saved replay is automatically uploaded to an Azure cloud storage. Needs a GnollHack account under **Server Posting**, or a custom **Cloud Storage**. |
 | **Cloud Storage** | URL / Edit | None | Specifies a custom Azure cloud storage connection string to upload replays to. |
 
 ## 🐺 Gnoll Overseer Settings
@@ -236,6 +238,7 @@ These settings control the core in-game behavior of the [[Gnoll Overseer|/Guides
 | **Debug Post Channel** | On / Off | Off | Use an alternative post channel instead of the one specified under Post Game Progress. |
 | **Show Memory** | On / Off | Off | Shows the current managed memory usage on the game screen. |
 | **Low Disk Space Warning** | On / Off | On | Displays a warning if free disk space is low (less than 5 GB) to prevent save game corruption. |
+| **Crash Info Warnings** | On / Off | On | *(Android only)* Shows a notice when GnollHack starts if Android closed it during the previous session because the device ran out of memory, with advice on freeing memory. Not shown on the first start after an update or a fresh install. |
 | **Load Sound Banks** | On / Off | On | Determines if the sound banks are loaded. Can be disabled to save memory, but the game will have no sounds. |
 | **Streaming Banks to Memory** | On / Off | Off | **Off:** Streamed from their default location (or to disk).<br>**On:** Read to memory and streamed from there (uses more memory). |
 | **Streaming Banks to Disk** | On / Off | Off | **Off:** Streamed from their default location (or to memory).<br>**On:** Copied to the storage and streamed from there (uses more storage space). |

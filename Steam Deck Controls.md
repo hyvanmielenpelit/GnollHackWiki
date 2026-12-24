@@ -89,7 +89,7 @@ If the command asks for a direction, it takes the direction your character faces
 
 ### ⚙️ Quick Radials
 
-Hold L1, press R1, and release either of them to open the **Right Quick** radial menu. Hold R1, press L1, and release either of them to open the **Left Quick** radial menu. Pressing another button while you hold both, such as Y to rest, keeps the radial menu from opening. The action that you choose runs at once. If it asks for a direction, it takes the direction your character faces in the Directional play style, and the Direction radial menu opens in the Traditional play style. Pressing the shoulder button that you pressed second again closes the radial menu. You can change their eight actions in [[Settings]], under Quick Radials. You choose them the same way.
+Hold L1, press R1, and release either of them to open the **Right Quick** radial menu. Hold R1, press L1, and release either of them to open the **Left Quick** radial menu. Pressing another button while you hold both, such as A for the Actions radial menu, keeps the radial menu from opening. The action that you choose runs at once. If it asks for a direction, it takes the direction your character faces in the Directional play style, and the Direction radial menu opens in the Traditional play style. Pressing the shoulder button that you pressed second again closes the radial menu. You can change their eight actions in [[Settings]], under Quick Radials. You choose them the same way.
 
 ![The Left Quick and Right Quick radial menus with their default actions](/uploads/Steam%20Deck%20Controls/radial-quick.webp)
 
@@ -270,4 +270,4 @@ Files can be attached and imported from Pictures, GnollHack Screenshots, Documen
 
 ## 📅 Validity
 
-As of version 3.63.
+As of version 3.64.

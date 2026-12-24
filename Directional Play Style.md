@@ -4,7 +4,7 @@ Directional is the default play style with a controller, starting from version 3
 
 The hint strip at the bottom of the screen shows what each button does at the moment, and it changes when you hold X, B, L1, or R1.
 
-![The hint strip of the Directional play style with no button held, and with X, B, L1, R1, and both L1 and R1 held](/uploads/Steam%20Deck%20Controls/hint-strip-directional.webp)
+![The hint strip of the Directional play style with no button held, and with X, B, L1, R1, and both L1 and R1 held](/uploads/Steam%20Deck%20Controls/hint-strip-directional-v2.webp)
 
 ## 🧭 Facing
 
@@ -12,7 +12,7 @@ Your character faces one of the eight compass directions, itself, up, or down. E
 
 A gold marker on the map shows the direction:
 
-![The facing marker when facing east, northeast, yourself, up, and down, and the line ahead while X is held](/uploads/Steam%20Deck%20Controls/facing-marker.webp)
+![The facing marker when facing east, northeast, yourself, up, and down, the white arrows while R1 is held, and the line ahead while X is held](/uploads/Steam%20Deck%20Controls/facing-marker-v2.webp)
 
 - **A compass direction:** A chevron on the edge of your square, or on its corner for a diagonal, points at the square in front.
 - **Yourself:** A ring around your character with a small ring in its middle.
@@ -24,16 +24,16 @@ Every command that asks for a direction takes the one you face, and the game doe
 
 ## 🗺️ Controls on the Map
 
-![What each control does on the map in the Directional play style with no button held](/uploads/Steam%20Deck%20Controls/map-controls-directional.webp)
+![What each control does on the map in the Directional play style with no button held](/uploads/Steam%20Deck%20Controls/map-controls-directional-v2.webp)
 
 X, B, and L1 do one thing when you tap them and another while you hold them. See [[Taps and Holds|#taps-and-holds]]. The game's commands and their keyboard shortcuts are listed in [[Commands]].
 
 | Control | Alone | With L1 Held | With R1 Held | With L1 and R1 Held |
 | :------ | :---- | :----------- | :----------- | :------------------ |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-a.webp" alt="A" height="22" style="vertical-align: middle" /> | Attack the square you face, or talk to a peaceful creature there | Commands radial menu | Nothing | Actions radial menu, on the actions of your square |
+| <img src="/uploads/Steam%20Deck%20Controls/glyph-a.webp" alt="A" height="22" style="vertical-align: middle" /> | Attack the square you face, or talk to a peaceful creature there. With B held: Wait (`.`) | Commands radial menu | Nothing | Actions radial menu, on the actions of your square |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> | Tap: Inventory (`i`). Hold: Run. A press first closes an open overlay, and interrupts an ongoing activity | Search (`s`) | | Search 20 times |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-x.webp" alt="X" height="22" style="vertical-align: middle" /> | Tap: The action available on your square; the Actions radial menu if there are several, and its commands if there is none. Hold: Turn in place | Pick Up (`,`) | | Pick Up and Stash (`;`) |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-y.webp" alt="Y" height="22" style="vertical-align: middle" /> | Repeat (`Ctrl+a`) | Wait (`.`) | | Rest |
+| <img src="/uploads/Steam%20Deck%20Controls/glyph-x.webp" alt="X" height="22" style="vertical-align: middle" /> | Tap: The action available on your square; the Actions radial menu if there are several, and its commands if there is none. Hold: Turn in place | Repeat (`Ctrl+a`), in the direction the command had | | Rest |
+| <img src="/uploads/Steam%20Deck%20Controls/glyph-y.webp" alt="Y" height="22" style="vertical-align: middle" /> | Pick Up (`,`). With B held: Show or hide More Messages | Pick Up and Stash (`;`) | | Wait (`.`) |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-r2.webp" alt="R2" height="22" style="vertical-align: middle" /> | R2's command, by default By Role: Cast Quick for spellcasters, Polearm for Knights, Fire for the others | L1 + R2 Action, by default Cast (`Shift+z`), which opens the [[Spells radial menu|Steam Deck Controls#spells-radial]] | Nothing | R2's command |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-l2.webp" alt="L2" height="22" style="vertical-align: middle" /> | L2's command, by default Kick (`k`) | Nothing | R1 + L2 Action, by default Throw (`t`) | L2's command |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-l1.webp" alt="L1" height="22" style="vertical-align: middle" /> | Tap: Fire (`f`) the way you face. Hold: Changes what the other buttons do | | Left Quick radial menu, when you release a shoulder button | |
@@ -48,11 +48,11 @@ X, B, and L1 do one thing when you tap them and another while you hold them. See
 
 Clicking the left trackpad does the same as pressing L3.
 
-![What the controls do on the map in the Directional play style while L1 is held](/uploads/Steam%20Deck%20Controls/map-controls-directional-l1.webp)
+![What the controls do on the map in the Directional play style while L1 is held](/uploads/Steam%20Deck%20Controls/map-controls-directional-l1-v2.webp)
 
 ![What the controls do on the map in the Directional play style while R1 is held](/uploads/Steam%20Deck%20Controls/map-controls-directional-r1.webp)
 
-![What the controls do on the map in the Directional play style while L1 and R1 are held](/uploads/Steam%20Deck%20Controls/map-controls-directional-l1-r1.webp)
+![What the controls do on the map in the Directional play style while L1 and R1 are held](/uploads/Steam%20Deck%20Controls/map-controls-directional-l1-r1-v2.webp)
 
 Holding L1 and R1 and releasing either with nothing pressed in between opens a Quick radial menu, as in the other style. See [[Quick Radials|Steam Deck Controls#quick-radials]].
 
@@ -68,11 +68,11 @@ While you hallucinate, every step goes ahead as it does with a keyboard, so walk
 
 To run, hold B and push the left stick or the D-pad, or press L3 and then a direction. A run toward a creature next to you stops in the same way as a step.
 
-![What the controls do on the map in the Directional play style while B is held](/uploads/Steam%20Deck%20Controls/map-controls-directional-b.webp)
+![What the controls do on the map in the Directional play style while B is held](/uploads/Steam%20Deck%20Controls/map-controls-directional-b-v2.webp)
 
-While you hold R1, the left stick and the D-pad move only diagonally. A push straight up, down, left, or right does nothing.
+While you hold R1, the left stick and the D-pad move only diagonally. A push straight up, down, left, or right does nothing. White arrows at the corners of your square show that you can move only diagonally, not that the squares there are free. When you face a corner, the gold marker takes the place of its arrow.
 
-Pressing A and B together makes your character step in place: it searches (`s`) for one turn. Holding both keeps passing turns. Pressing A while you hold B does the same.
+Hold B and press A to wait (`.`) for one turn. Keep both held to keep waiting. Hold B and press Y to show or hide More Messages. Press B first: without it, A attacks and Y picks up as soon as you press them.
 
 ### ⚔️ Attacking and Talking
 
@@ -89,7 +89,7 @@ Tapping L1 fires (`f`) the way you face. L2 and R2 run their commands, and so do
 
 Hold X to turn without moving. Turning takes no game time.
 
-![What the controls do on the map in the Directional play style while X is held](/uploads/Steam%20Deck%20Controls/map-controls-directional-x.webp)
+![What the controls do on the map in the Directional play style while X is held](/uploads/Steam%20Deck%20Controls/map-controls-directional-x-v2.webp)
 
 | Control, with X Held | Action |
 | :------------------- | :----- |
@@ -97,9 +97,14 @@ Hold X to turn without moving. Turning takes no game time.
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-dpad.webp" alt="D-pad" height="22" style="vertical-align: middle" /> **D-pad** | Face its direction; press two directions together for a diagonal |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-r1.webp" alt="R1" height="22" style="vertical-align: middle" /> + <img src="/uploads/Steam%20Deck%20Controls/glyph-dpad-left.webp" alt="D-pad Left" height="22" style="vertical-align: middle" /> <img src="/uploads/Steam%20Deck%20Controls/glyph-dpad-right.webp" alt="D-pad Right" height="22" style="vertical-align: middle" /> **R1 + D-pad Left and Right** | Step through the eight directions, yourself, up, and down, repeating while held |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-r1.webp" alt="R1" height="22" style="vertical-align: middle" /> + <img src="/uploads/Steam%20Deck%20Controls/glyph-dpad-up.webp" alt="D-pad Up" height="22" style="vertical-align: middle" /> <img src="/uploads/Steam%20Deck%20Controls/glyph-dpad-down.webp" alt="D-pad Down" height="22" style="vertical-align: middle" /> **R1 + D-pad Up and Down** | Face up or down |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-l1.webp" alt="L1" height="22" style="vertical-align: middle" /> <img src="/uploads/Steam%20Deck%20Controls/glyph-l3.webp" alt="L3" height="22" style="vertical-align: middle" /> | Face yourself |
+| <img src="/uploads/Steam%20Deck%20Controls/glyph-l1.webp" alt="L1" height="22" style="vertical-align: middle" /> | Face the next creature beside you |
+| <img src="/uploads/Steam%20Deck%20Controls/glyph-l3.webp" alt="L3" height="22" style="vertical-align: middle" /> | Face yourself; R1 + L1 does the same |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-view.webp" alt="View" height="22" style="vertical-align: middle" /> **View** | Show or hide the line ahead |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-a.webp" alt="A" height="22" style="vertical-align: middle" /> | Attack or talk, as without X |
+
+L1 goes through the creatures in the eight squares around you: first the hostile ones, clockwise from north, and then the peaceful ones and your pets in the same way. Each press faces the next one, and each time you hold X again, L1 starts from the first. It skips a monster that you only remember. While you hallucinate, all creatures are in a single clockwise order.
+
+While you hold X, the map also shows its grid, which helps you line up a direction and count squares. You can turn this off with **Grid While Turning** in [[Settings]], under Controller. The grid is not drawn in ASCII graphics.
 
 With the line switched on, a translucent gold line runs from your character to the edge of the map in the direction you face while you hold X. The game remembers the choice.
 
@@ -115,7 +120,7 @@ X, B, and L1 are both a button to tap and a button to hold:
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> | Inventory | Run |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-l1.webp" alt="L1" height="22" style="vertical-align: middle" /> | Fire | Changes what the other buttons do |
 
-A tap acts when you release the button, and only if you release it quickly and did nothing else in between. A B that you held to run, an X that you held to turn, and an L1 that you held for another button, a look, or while you moved do nothing when released. View also acts when you release it.
+A tap acts when you release the button, and only if you release it quickly and did nothing else in between. A B that you held to run, an X that you held to turn, and an L1 that you held for another button, a look, or while you moved do nothing when released. View also acts when you release it. A and Y act as soon as you press them. When a press of B closes More Messages or the Status Screen, A and Y do nothing until you release B.
 
 Aim and Confirm is not used in this play style, and the Direction radial menu does not open, because the direction you face answers instead.
 
@@ -123,4 +128,4 @@ With a keyboard, Face (`Alt+(`) turns your character as holding X and pushing a 
 
 ## 📅 Validity
 
-As of version 3.63.
+As of version 3.64.

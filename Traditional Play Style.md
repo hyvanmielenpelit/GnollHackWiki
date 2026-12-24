@@ -63,4 +63,4 @@ If you hold L2 or R2, alone or with a shoulder button, and its command asks for 
 
 ## 📅 Validity
 
-As of version 3.63.
+As of version 3.64.

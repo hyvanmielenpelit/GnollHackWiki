@@ -10,18 +10,20 @@
 <!-- The Directional play style's facing marker in each of its forms (GamePage.PaintMap.cs,
      DrawGamepadFacingMarker): a chevron on the edge of the character's square, at its corner for a
      diagonal; a ring with a small ring for the character itself; the ring with a double chevron for
-     up and down; and the line ahead while X is held. The map is schematic: a square grid and a plain
-     token for the character, no game tiles. -->
+     up and down; the diagonal lock's white arrows while R1 is held (DrawGamepadDiagonalLockArrows),
+     with the chevron in place of the arrow at the faced corner; and the line ahead while X is held.
+     The map is schematic: a square grid and a plain token for the character, no game tiles. -->
 <svg id="figure" xmlns="http://www.w3.org/2000/svg"></svg>
 <script>
 const POINTER = "rgba(255,208,64,0.961)";       /* 255, 208, 64 at 245 */
 const OUTLINE = "rgba(24,16,0,0.863)";          /* 24, 16, 0 at 220 */
 const LINE = "rgba(255,208,64,0.376)";          /* 255, 208, 64 at 96 */
+const ARROW = "rgba(248,248,248,0.961)";       /* 248, 248, 248 at 245 */
 const SELF = 8, UP = 9, DOWN = 10;
 const DX = [0, 1, 1, 1, 0, -1, -1, -1];
 const DY = [-1, -1, 0, 1, 1, 1, 0, -1];
 
-const TILE = 72;
+const TILE = 66;
 const stroked = (d, width) => {
   const outline = width + Math.max(2, width * 0.6);
   const at = (w, c) => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${GH.n(w)}" stroke-linecap="round"/>`;
@@ -66,9 +68,27 @@ const marker = (sector, cx, cy, end) => {
   return s + stroked(d, Math.max(2, size * 0.30));
 };
 
+/* The diagonal lock's arrows on the square whose center is (cx, cy), without the faced corner's */
+const lockArrows = (sector, cx, cy) => {
+  const length = Math.max(8, TILE * 0.30);
+  const outline = Math.max(2, TILE * 0.045) / length;
+  const distance = Math.hypot(TILE, TILE) * 0.5 + 0.42 * length;
+  const d = "M0 0L-0.57 0.42L-0.57 0.15L-1 0.15L-1 -0.15L-0.57 -0.15L-0.57 -0.42Z";
+  let s = "";
+  for (let k = 1; k < 8; k += 2) {
+    if (k === sector)
+      continue;
+    const deg = Math.atan2(DY[k], DX[k]) * 180 / Math.PI;
+    s += `<g transform="translate(${P(cx, cy)}) rotate(${GH.n(deg)}) translate(${GH.n(distance)} 0) scale(${GH.n(length)})">` +
+      `<path d="${d}" fill="none" stroke="${OUTLINE}" stroke-width="${outline}" stroke-linejoin="round"/>` +
+      `<path d="${d}" fill="${ARROW}"/></g>`;
+  }
+  return s;
+};
+
 /* A piece of map of cols x rows squares with its top-left corner at (x, y) and the character at
    (hx, hy) */
-const map = (x, y, cols, rows, hx, hy, sector, line) => {
+const map = (x, y, cols, rows, hx, hy, sector, line, lock) => {
   let s = `<rect x="${x}" y="${y}" width="${cols * TILE}" height="${rows * TILE}" rx="6" fill="#221e19"/>`;
   for (let c = 0; c <= cols; c++)
     s += `<path d="M${x + c * TILE} ${y}V${y + rows * TILE}" stroke="rgba(255,255,255,0.09)" stroke-width="2"/>`;
@@ -89,18 +109,21 @@ const map = (x, y, cols, rows, hx, hy, sector, line) => {
     }
     end = center(ex, ey);
   }
+  if (lock)
+    s += lockArrows(sector, h[0], h[1]);
   return s + marker(sector, h[0], h[1], end);
 };
 
 GH.mount(860, 168, () => {
-  /* Label, columns, the character's column, facing, with the line */
+  /* Label, columns, the character's column, facing, with the line, with the arrows */
   const figures = [
     ["East", 3, 1, 2, false],
     ["Northeast", 3, 1, 1, false],
     ["Yourself", 3, 1, SELF, false],
     ["Up", 3, 1, UP, false],
     ["Down", 3, 1, DOWN, false],
-    ["The line, with X held", 5, 0, 2, true]
+    ["Arrows, R1 held", 3, 1, 1, false, true],
+    ["The line, X held", 4, 0, 2, true]
   ];
   const top = 40, rows = 3, gap = 30;
   const total = figures.reduce((a, f) => a + f[1] * TILE, 0) + gap * (figures.length - 1);
@@ -108,7 +131,7 @@ GH.mount(860, 168, () => {
   let s = GH.panel(0, 0, 1720, 336);
   figures.forEach(f => {
     const cols = f[1];
-    s += map(x, top, cols, rows, f[2], 1, f[3], f[4]);
+    s += map(x, top, cols, rows, f[2], 1, f[3], f[4], f[5]);
     s += GH.text(f[0], x + cols * TILE / 2, top + rows * TILE + 26 + GH.FONTS.wiki.cap * 30, GH.FONTS.wiki, 30, "#ede7db", "middle");
     x += cols * TILE + gap;
   });
