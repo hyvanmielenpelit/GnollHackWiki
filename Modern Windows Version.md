@@ -53,7 +53,7 @@ Select the app for your installation type and choose its **GPU Preference**:
 ## ⚙️ Recommended Graphics Settings
 
 - **GPU Acceleration:** On
-- **Map FPS:** 60
+- **Map FPS:** Default
 - **Screen Resolution:** Recommended (Default) — _Maximum Resolution @ Maximum Refresh Rate_
 - **Screen Scale:** Default
 - **Platform Render Loop:** On
