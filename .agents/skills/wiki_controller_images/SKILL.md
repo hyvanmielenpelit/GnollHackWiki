@@ -34,6 +34,9 @@ Use this skill when one of these changes in the game or on `Steam Deck Controls.
   Actions panel or footer.
 - The default controls of Caves of Qud or Shiren, as the comparison page states them.
 
+`Gamepad Support.md` restates, in its Play Styles table, what the buttons of each play style do
+with no button held; update it when either "Controls on the Map" table changes.
+
 Update the matching template (see the Files table), rebuild only what changed, and look at each
 PNG under `<output directory>\png\` before copying the WebP files.
 

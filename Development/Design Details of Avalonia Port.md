@@ -90,7 +90,7 @@ Every flavor defines `GNH_MAUI`, `GNH_AVALONIA`, `USE_SPAN_FOR_SUBSTRING` and `C
 
 - **Keyboard**: `GHAvaloniaKeyboard` gives special keys and Ctrl and Alt combinations to the game when the key goes down, with the WinUI 3 version's key tables, and characters from Avalonia's text input, so layouts, dead keys and AltGr work. The system keeps `Win`/`Super`/`Cmd` combinations, `Alt+Tab` and `Alt+F4`.
 - **Mouse**: the WinUI 3 version's desktop code, for hover, cursors and the wheel.
-- **Game controllers**: one backend per flavor, registered by `GHAvaloniaGamepad`: evdev on Linux, Apple's GameController framework on macOS, XInput on Windows. The rest is shared with the other clients; see [[/Development/Gamepad Support]].
+- **Game controllers**: one backend per flavor, registered by `GHAvaloniaGamepad`: evdev on Linux, Apple's GameController framework on macOS, XInput on Windows. The rest is shared with the other clients; see [[/Development/Design Details of Gamepad Support]].
 
 ## 🧰 Essentials
 
@@ -238,7 +238,7 @@ Avalonia, Avalonia.Controls.Maui, .NET MAUI, SkiaSharp and Sentry have defects t
 - [[/Development/Design Details of macOS Avalonia Port]]
 - [[/Development/Design Details of Windows Avalonia Port]]
 - [[/Development/Design Details of Native Crash Reporting]]
-- [[/Development/Gamepad Support]]
+- [[/Development/Design Details of Gamepad Support]]
 - [[/Development/Design Details]]
 
 ## 🔗 External Links

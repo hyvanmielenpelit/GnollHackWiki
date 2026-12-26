@@ -60,7 +60,7 @@ Only what differs from the shared [[Startup|/Development/Design Details of Avalo
 
 - **`Cmd` combinations** stay with the system and the menu bar; the game never sees them.
 - **`Option`** is the game's `Alt`. With Allow Option Keys off, the default and shown only on macOS, `Option` with a letter is the meta command of the letter the key types in the current layout, which `GHMacKeyboardLayout` asks macOS for; with it on, `Option` types the layout's printable ASCII character. `Ctrl+Option` counts as AltGr.
-- **Game controllers**: `GHGameControllerBackend` reads Apple's GameController framework through the Objective-C runtime, with no binding library. The rest is shared; see [[/Development/Gamepad Support]].
+- **Game controllers**: `GHGameControllerBackend` reads Apple's GameController framework through the Objective-C runtime, with no binding library. The rest is shared; see [[/Development/Design Details of Gamepad Support]].
 - **Supported controllers**: those with an extended gamepad profile. Rumble, back paddles and the Home button, which keeps its macOS action, are not supported.
 
 ## 🔊 Game Engine and Sound
