@@ -4,7 +4,7 @@
 
 GnollHack can be played from start to finish with a game controller on the **Steam Deck**, which is the primary target. The same controls also work with an **Xbox controller** on **Windows**, with a controller on **desktop Linux** and on **macOS**, with a USB or Bluetooth controller on **Android**, and with any controller that iOS supports on **iOS**.
 
-Controller support is built into the shared C# frontend, so all platforms use the same controls, radial menus and on-screen hints. Each platform only adds a small backend that reads the controller. The game never takes input away from the other devices: the first controller press switches the game into controller mode, and touch, the mouse, a key or disconnecting the controller switches it back.
+Controller support is built into the shared C# frontend, so all platforms use the same controls, radial menus and on-screen hints. Each platform only adds a small backend that reads the controller. The game never takes input away from the other devices: the first controller press switches the game into controller mode, and touch (except on a button drawn on the map), the mouse, a key or disconnecting the controller switches it back.
 
 > ℹ️ **Note:** Windows and desktop Linux support was added on November 1, 2026, macOS support on November 5, 2026, Android support on November 17, 2026, and iOS support on November 18, 2026. Steam Deck support came first.
 
@@ -106,7 +106,7 @@ Radial menus stay open until an item is chosen or they are closed, except for th
 
 All of these are covered, and show their controls in a hint strip:
 
-- **Menus**: a gold focus selector, with row counts and row actions on a long A press, and X as OK. In an inventory menu, Menu flips between the item list and the equipment view.
+- **Menus**: a gold focus selector, with row counts and row actions on a long A press, and X as OK. In an inventory menu, Menu flips between the item list and the equipment view. In menus with [[stash marks|/Auto-Stashing Algorithm#stash-marks-in-menus]], Menu marks the focused item and View is Stash all.
 - **Yes/no prompts, message boxes, text windows, the count dialog and the tips**.
 - **Choosing a position**: the left stick moves the cursor, and the shoulder buttons and triggers jump between interesting spots and monsters. In a look started with L1 and the right stick, the right stick moves the cursor, and a firm push of the left stick ends the look.
 - **Choosing a direction**: the direction radial; see above.
@@ -262,7 +262,7 @@ If a frame fails, the error is logged at most once every 10 seconds, and 30 fail
 
 ### 👁️ Controller Mode
 
-The service tracks whether the last input came from the controller, and pages use this to show or hide the controller's interface. On pages and in dialogs, the press that enters controller mode only reveals the focus and the hints, so it cannot activate something the player did not see. On the map, in radial menus, targeting prompts and replays, and on pages that use the keyboard adapter, the first press already acts, and so do the sticks. While editing a web page's text field, A, B, L1/R1 and L2/R2 act too. Touch, moving the mouse or a key leaves controller mode, and a controller press returns to it. Typing on Steam's, Android's or the iOS keyboard keeps controller mode. On Avalonia, the first pointer move after the pointer re-enters the window does not end it, as happens when Steam's overlay goes away.
+The service tracks whether the last input came from the controller, and pages use this to show or hide the controller's interface. On pages and in dialogs, the press that enters controller mode only reveals the focus and the hints, so it cannot activate something the player did not see. On the map, in radial menus, targeting prompts and replays, and on pages that use the keyboard adapter, the first press already acts, and so do the sticks. While editing a web page's text field, A, B, L1/R1 and L2/R2 act too. Touch, moving the mouse or a key leaves controller mode, and a controller press returns to it. A tap or click on a visible button drawn on the map is an exception: the buttons below the orbs, the context buttons, the orbs, the status bar and the pets work, and controller mode stays. A tap that just misses a group of buttons does nothing and keeps it too. In Gaming Mode, the Steam Deck reports a tap as a mouse move followed by a press, so a pointer move leaves controller mode only when no press follows it within a tenth of a second. Typing on Steam's, Android's or the iOS keyboard keeps controller mode. On Avalonia, the first pointer move after the pointer re-enters the window does not end it, as happens when Steam's overlay goes away.
 
 ### 🌐 Web Pages
 
@@ -316,4 +316,4 @@ Setting up a Deck for testing is explained in [[/Development/Testing Avalonia Li
 
 ## 📅 Validity
 
-As of the development code on `master`, December 24, 2026.
+As of the development code on `master`, December 25, 2026.
