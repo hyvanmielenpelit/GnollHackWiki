@@ -19,6 +19,24 @@ Several commands are available to interact with the stashing system:
 
 > 💡 **Tip:** You can also use the Loot (`l` or `Alt+l`) command to manually take items out of or put items into containers.
 
+## 🎒 Stash Marks in Menus
+
+In the modern UI, you can choose item by item what to stash. When you carry a container that can take items, a backpack icon appears on each item in the Pick Up and Pick Up and Stash menus, and in the Take Out menu of a container on the floor. When you accept the menu, the selected items with a lit icon are stashed, and the other selected items go into your main inventory. In the Pick Up and Stash menu, the icon lights up when you select an item. In the other two, it stays off until you turn it on.
+
+| Action | Touch or Mouse | Keyboard | Controller |
+| :--- | :--- | :---: | :---: |
+| **Mark or unmark one item** | Tap its backpack icon | `Alt` + the item's letter | Menu |
+| **Stash all** | Tap the chest in the top-right corner | `;` | View |
+| **Select or unselect all** | Tap the check mark in the top-left corner | `.` | Y |
+
+Marking an item also selects it. What Stash all does depends on the items you have selected:
+
+- **Nothing selected:** it selects every item and marks them all to be stashed.
+- **Some selected items not marked:** it marks all the selected items.
+- **All selected items marked:** it unmarks them, and they stay selected.
+
+Stash all does not change the counts you have set, so you can stash only part of a stack. Selecting or unselecting all items returns the icons to how the menu started.
+
 ## 🧠 The Auto-Stashing Algorithm
 
 When you pick up items with the Pick Up and Stash (`;`) command or run the Autostash (`#autostash`) command, GnollHack determines the "best container" for each item. The game automatically searches your inventory for a valid (proper, unlocked, and open) container based on the following priority list:

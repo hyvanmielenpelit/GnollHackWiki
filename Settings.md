@@ -128,8 +128,6 @@ The Settings screen itself is a single scrolling page. The headings below are th
 | **Hover in Get Position** | On / Off | On *(Desktop)* / Off *(Mobile)* | **On:** In every location prompt without arrows, moving the mouse or a hovering pen moves the cursor, and a click or tap picks the square under it. Over the game's buttons, orbs and status bar the cursor stays where it is. A prompt that uses arrows (**Get Position Arrows**, **Look Arrows**) is moved with the arrows instead. Hovering works on the desktop versions; elsewhere the cursor moves with keys, the controller or the arrows.<br>**Off:** Hovering does not move the cursor. While aiming an area spell or scroll, the first click or tap moves the cursor and its preview, and a click or tap on the cursor's square casts. Holding does nothing. |
 | **Auto-Dig** | On / Off | On | Automatically attempts to dig through solid rock or walls when moving into, clicking, or tapping them if wielding a suitable digging tool (like a pick-axe or mattock). Mirrors the `autodig` option. |
 | **Ignore Stopping** | On / Off | Off | Prevents automated pathfinding travel from stopping when your character passes over items, closed doors, or engravings. Mirrors the `ignore_stopping` option. |
-| **Right Mouse Button** | Action | By Role | Configures the game command bound to a right mouse button click. The default "by role" setting triggers role-specific default actions. Mirrors the `right_click_command` option. |
-| **Middle Mouse Button** | Action | By Role | Configures the game command bound to a middle mouse button click. The default "by role" setting triggers role-specific default actions. Mirrors the `middle_click_command` option. |
 | **Quick Engrave Text** | Text String | None | The default text written when using the quick engrave command. Mirrors the `engrave_quicktext` option. The ▼ button next to the text field lists the last 20 texts you have used, newest first: select one to use it, × removes one, and **Clear History** removes them all from the device. |
 | **Quick Engrave Style** | Always ask / Always finger / Last item | Always ask | Selects which engraving method or tool is automatically chosen when executing the quick engrave command: ask every time, always use finger, or use last item. Mirrors the `engrave_quickstyle` option. |
 
@@ -143,6 +141,15 @@ The Settings screen itself is a single scrolling page. The headings below are th
 | **Disable Windows Key** | On / Off | Off | *(Windows only)* Prevents the Windows key from opening the Start menu, to avoid accidental focus loss during gameplay. |
 | **Allow Option Keys** | On / Off | Off | *(macOS only)* **Off:** Option works as Alt, so Option and a key is that key's Alt command.<br>**On:** Option and a key types the character your keyboard layout puts there when it is a regular character, such as `@` on Option+2 in the Finnish layout. Other Option combinations remain Alt commands. |
 
+## 🖱️ Mouse Settings
+
+These settings appear only on the desktop versions, including the Steam Deck. [[Desktop Features]] describes each action and the default actions of each role.
+
+| Setting Name | Options / Values | Default | Description |
+| :----------- | :--------------: | :-----: | :---------- |
+| **Right Mouse Button** | Action | By Role | Configures the game command bound to a right mouse button click. The default "by role" setting triggers role-specific default actions. Mirrors the `right_click_command` option. |
+| **Middle Mouse Button** | Action | By Role | Configures the game command bound to a middle mouse button click. The default "by role" setting triggers role-specific default actions. Mirrors the `middle_click_command` option. |
+
 ## 🎮 Controller Settings
 
 These settings appear on the Steam Deck, and on desktop Linux, macOS, Windows, Android, and iOS once a controller has been detected. See [[Steam Deck Controls]].
@@ -150,8 +157,8 @@ These settings appear on the Steam Deck, and on desktop Linux, macOS, Windows, A
 | Setting Name | Options / Values | Default | Description |
 | :----------- | :--------------: | :-----: | :---------- |
 | **Use Controller** | On / Off | On | Determines if you can play with a game controller or the Steam Deck's built-in controls. |
-| **Hide Command Bar** | On / Off | On | Hides the command bar and the OK and Cancel buttons of menus while you are using the controller. They keep their space, so nothing on the screen moves. Touch, the mouse, a key, or disconnecting the controller brings them back. When off, the **Bar Commands** section is also shown. |
-| **Hide Stone Buttons** | On / Off | On | Hides the image buttons in the top-right corner of the game screen, such as Menu, Cancel, and Minimap, while you are using the controller. Touch, the mouse, a key, or disconnecting the controller brings them back. |
+| **Hide Command Bar** | On / Off | On | Hides the command bar and the OK and Cancel buttons of menus while you are using the controller. They keep their space, so nothing on the screen moves. A touch outside the visible buttons, the mouse, a key, or disconnecting the controller brings them back. When off, the **Bar Commands** section is also shown. |
+| **Hide Stone Buttons** | On / Off | On | Hides the image buttons in the top-right corner of the game screen, such as Menu, Cancel, and Minimap, while you are using the controller. A touch outside the visible buttons, the mouse, a key, or disconnecting the controller brings them back. |
 | **Move Left Buttons** | On / Off | On | Available only while **Hide Stone Buttons** is on. Affects only a landscape screen, while you are using the controller.<br>**On:** The buttons below the health and mana orbs (Monster, Polearm, Effects, Wield Last, and Skills) move to the top-right corner, where the hidden stone buttons were, so that they do not cover the messages. At most four of them show there.<br>**Off:** They stay below the orbs, as they always do on a portrait screen. |
 | **Play Style** | Directional / Traditional | Directional | How you move and fight on the map with the controller.<br>**Directional:** Your character faces a direction. A attacks or talks to what is in front, holding X turns in place, and a command that asks for a direction goes the way you face. See [[Directional Play Style]].<br>**Traditional:** Walking into a monster attacks it, A does what is possible on your own square, and a radial menu asks for directions. See [[Traditional Play Style]]. |
 | **Grid While Turning** | On / Off | On | Shown only while **Play Style** is Directional.<br>**On:** While you hold X to turn, the map shows its grid, which helps you line up a direction and count squares. **Grid Opacity** sets how strong the grid is.<br>**Off:** The grid shows only when **Grid** is on.<br>The grid is not drawn in ASCII graphics. |

@@ -8,7 +8,7 @@
 
 Button names on this page follow the Steam Deck; see [[Button Names on Other Controllers|#button-names-on-other-controllers]]. A strip of button hints at the bottom of the screen always shows what each button does at the moment.
 
-Touching the screen, using the mouse, or pressing a keyboard key returns the game to its usual on-screen buttons until you use the controller again.
+Touching the screen, using the mouse, or pressing a keyboard key returns the game to its usual on-screen buttons until you use the controller again. The buttons drawn on the map are an exception: you can tap Skills, an action button on the right side of the map, an orb, the status bar, or a pet, and the controller's view stays.
 
 To make the button hints larger, set **Hint Size** in [[Settings]], under Controller, from 100% to 200%.
 
@@ -198,6 +198,10 @@ Favorites also show in the spell lists. The Cast, Mix Spells, View Spells, and S
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-y.webp" alt="Y" height="22" style="vertical-align: middle" /> | Select or unselect all items in menus that allow selecting several |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-l1.webp" alt="L1" height="22" style="vertical-align: middle" /> <img src="/uploads/Steam%20Deck%20Controls/glyph-r1.webp" alt="R1" height="22" style="vertical-align: middle" /> | Jump between sections in menus; page up and down in menus without sections and in text windows |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-l2.webp" alt="L2" height="22" style="vertical-align: middle" /> <img src="/uploads/Steam%20Deck%20Controls/glyph-r2.webp" alt="R2" height="22" style="vertical-align: middle" /> | First or last row in menus; top or end of a text window |
+| <img src="/uploads/Steam%20Deck%20Controls/glyph-menu.webp" alt="Menu" height="22" style="vertical-align: middle" /> **Menu** | Mark the focused item to be stashed, or unmark it, in the Pick Up, Pick Up and Stash, and Take Out menus. In an inventory menu, switch between the item list and the equipment view |
+| <img src="/uploads/Steam%20Deck%20Controls/glyph-view.webp" alt="View" height="22" style="vertical-align: middle" /> **View** | Stash all in the same menus: mark all selected items, or unmark them if all are marked. With nothing selected, select and mark every item. In an inventory menu, close it |
+
+The [[stash marks|Auto-Stashing Algorithm#stash-marks-in-menus]] show when you carry a container that can take items.
 
 In a yes/no prompt, Y answers Yes and X answers No when the prompt offers them.
 

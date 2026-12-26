@@ -4,7 +4,7 @@ Directional is the default play style with a controller, starting from version 3
 
 The hint strip at the bottom of the screen shows what each button does at the moment, and it changes when you hold X, B, L1, or R1.
 
-![The hint strip of the Directional play style with no button held, and with X, B, L1, R1, and both L1 and R1 held](/uploads/Steam%20Deck%20Controls/hint-strip-directional-v2.webp)
+![The hint strip of the Directional play style with no button held, and with X, B, L1, R1, and both L1 and R1 held](/uploads/Steam%20Deck%20Controls/hint-strip-directional-v3.webp)
 
 ## 🧭 Facing
 
@@ -33,7 +33,7 @@ X, B, and L1 do one thing when you tap them and another while you hold them. See
 | Control | Alone | With L1 Held | With R1 Held | With L1 and R1 Held |
 | :------ | :---- | :----------- | :----------- | :------------------ |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-a.webp" alt="A" height="22" style="vertical-align: middle" /> | Attack the square you face, or talk to a peaceful creature there. With B held: Wait (`.`) | Commands radial menu | Nothing | Actions radial menu, on the actions of your square and the square you face |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> | Tap: Inventory (`i`). Hold: Run. A press first closes an open overlay, and interrupts an ongoing activity | Search (`s`) | | Search 20 times |
+| <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> | Tap: Inventory (`i`). Hold: Run. A press first closes an open overlay, and interrupts an ongoing activity | Search (`s`) | Tap: [[Equipment Screen]] (`]`). Hold: Run diagonally | Search 20 times |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-x.webp" alt="X" height="22" style="vertical-align: middle" /> | Tap: The action available on your square or the square you face; the Actions radial menu if there are several, and its commands if there is none. See [[The Square You Face|#the-square-you-face]]. Hold: Turn in place | Repeat (`Ctrl+a`), in the direction the command had | | Rest |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-y.webp" alt="Y" height="22" style="vertical-align: middle" /> | Pick Up (`,`). With B held: Show or hide More Messages | Pick Up and Stash (`;`) | | Wait (`.`) |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-r2.webp" alt="R2" height="22" style="vertical-align: middle" /> | R2's command, by default By Role: Cast Quick for spellcasters, Polearm for Knights, Fire for the others | L1 + R2 Action, by default Cast (`Shift+z`), which opens the [[Spells radial menu|Steam Deck Controls#spells-radial]] | Nothing | Nothing |
@@ -41,7 +41,7 @@ X, B, and L1 do one thing when you tap them and another while you hold them. See
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-l1.webp" alt="L1" height="22" style="vertical-align: middle" /> | Tap: Fire (`f`) the way you face. Hold: Changes what the other buttons do | | Left Quick radial menu, when you release a shoulder button | |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-r1.webp" alt="R1" height="22" style="vertical-align: middle" /> | Hold: The left stick and the D-pad walk only diagonally | Right Quick radial menu, when you release a shoulder button | | |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-menu.webp" alt="Menu" height="22" style="vertical-align: middle" /> **Menu** | Game menu | Abilities (`Shift+a`) | | |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-view.webp" alt="View" height="22" style="vertical-align: middle" /> **View** | Toggle the minimap | [[Equipment Screen]] (`]`) | Alternative zoom | |
+| <img src="/uploads/Steam%20Deck%20Controls/glyph-view.webp" alt="View" height="22" style="vertical-align: middle" /> **View** | Toggle the minimap | Nothing | Alternative zoom | |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-dpad.webp" alt="D-pad" height="22" style="vertical-align: middle" /> **D-pad** | Walk one step per press, repeating while held; press two directions together to walk diagonally | | Walk diagonally: two directions together | Up and Down zoom, Left toggles the minimap, and Right returns to normal zoom |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-lstick.webp" alt="Left stick" height="22" style="vertical-align: middle" /> **Left stick** | Walk in eight directions | | Walk diagonally | |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-rstick.webp" alt="Right stick" height="22" style="vertical-align: middle" /> **Right stick** | Pan the map | Look at the map with Look Far (`'`); see [[Looking with the Right Stick|Steam Deck Controls#looking-with-the-right-stick]] | | |
@@ -50,9 +50,9 @@ X, B, and L1 do one thing when you tap them and another while you hold them. See
 
 Clicking the left trackpad does the same as pressing L3.
 
-![What the controls do on the map in the Directional play style while L1 is held](/uploads/Steam%20Deck%20Controls/map-controls-directional-l1-v2.webp)
+![What the controls do on the map in the Directional play style while L1 is held](/uploads/Steam%20Deck%20Controls/map-controls-directional-l1-v3.webp)
 
-![What the controls do on the map in the Directional play style while R1 is held](/uploads/Steam%20Deck%20Controls/map-controls-directional-r1.webp)
+![What the controls do on the map in the Directional play style while R1 is held](/uploads/Steam%20Deck%20Controls/map-controls-directional-r1-v2.webp)
 
 ![What the controls do on the map in the Directional play style while L1 and R1 are held](/uploads/Steam%20Deck%20Controls/map-controls-directional-l1-r1-v3.webp)
 
@@ -133,7 +133,7 @@ X, B, and L1 are both a button to tap and a button to hold:
 | Button | Tap | Hold |
 | :----- | :-- | :--- |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-x.webp" alt="X" height="22" style="vertical-align: middle" /> | The action on your square or the square you face, or the Actions radial menu | Turn in place |
-| <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> | Inventory | Run |
+| <img src="/uploads/Steam%20Deck%20Controls/glyph-b.webp" alt="B" height="22" style="vertical-align: middle" /> | Inventory, or the [[Equipment Screen]] if you held R1 when you pressed B | Run |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-l1.webp" alt="L1" height="22" style="vertical-align: middle" /> | Fire | Changes what the other buttons do |
 
 A tap acts when you release the button, and only if you release it quickly and did nothing else in between. A B that you held to run, an X that you held to turn, and an L1 that you held for another button, a look, or while you moved do nothing when released. View also acts when you release it. A and Y act as soon as you press them. When a press of B closes More Messages or the Status Screen, A, Y, L1, L2, R2, L3, and the back grips do nothing until you release B.
@@ -144,4 +144,4 @@ With a keyboard, Face (`Alt+(`) turns your character as holding X and pushing a 
 
 ## 📅 Validity
 
-As of the development code on `master`, December 24, 2026.
+As of the development code on `master`, December 25, 2026.
