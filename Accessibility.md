@@ -31,7 +31,8 @@ Monsters and items have tiles of their own, so you can tell them apart by shape.
 
 These settings turn off animations:
 
-- **Breathing Animations**, in Drawing Settings, stops the breathing animations of creatures.
+- **Breathing Animations**, in Effects Settings, stops the breathing animations of creatures.
+- **Critical Health Glow** and **Critical Status Glow**, in Effects Settings, turn off the slowly pulsing glows at the edges of the map. **Orb Effects**, in the same section, turns off those around the health orb. **Damage Flash**, which flashes the edges of the map, is off by default.
 - **Equipment Flip Animation**, in Menu Appearance Settings, turns off the 3D flip between the inventory and equipment screens.
 - **Menu Fade Effects**, in Menu Appearance Settings, turns off the fading of text in menus. It is only on Android.
 

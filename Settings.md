@@ -17,7 +17,7 @@ The Settings screen itself is a single scrolling page. The headings below are th
 | :----------- | :--------------: | :-----: | :---------- |
 | **GPU Acceleration** | On / Off | On | Enables and disables the GPU acceleration of the game. If disabled, the game uses CPU for rendering graphics. Note that GPU acceleration can cause crashes on some systems. |
 | **Graphics** | Tiles / ASCII | Tiles | Shows the game in 2D tile graphics or in ASCII text. |
-| **Map FPS** | Default / The display's refresh rate and its whole-number divisions of 20 FPS or more | Default | Determines the max refresh rate of the game map. A lower value saves battery, and a higher one makes the game smoother. The values depend on the display: 20, 30, and 60 FPS at 60 Hz; 30, 45, and 90 FPS at 90 Hz; 20, 24, 30, 40, 60, and 120 FPS at 120 Hz. A display below 60 Hz counts as 60 Hz. **Default** shows its value in the list: 60 FPS at 60 Hz and 120 Hz, 45 FPS at 90 Hz, and 72 FPS at 144 Hz, and at most 60 FPS when **Platform Render Loop** is off. |
+| **Map FPS** | Default / The display's refresh rate, half of it, and its other whole-number divisions of 20 FPS or more | Default | Determines the max refresh rate of the game map. A lower value saves battery, and a higher one makes the game smoother. The values depend on the display: 20, 30, and 60 FPS at 60 Hz; 30, 45, and 90 FPS at 90 Hz; 20, 24, 30, 40, 60, and 120 FPS at 120 Hz. A display below 60 Hz counts as 60 Hz. **Default** shows its value in the list: 60 FPS at 60 Hz and 120 Hz, 36 FPS at 72 Hz, 37.5 FPS at 75 Hz, 45 FPS at 90 Hz, and 48 FPS at 144 Hz, and at most 60 FPS when **Platform Render Loop** is off. |
 | **Screen Resolution** | Multiple resolutions | Native | *(Windows only)* Determines the rendering resolution of the game map. |
 | **Screen Scale** | Default / 50% to 250% | Default | Custom scale to make UI components larger or smaller than normal. Default is the same as 100%. |
 | **Menu and Text Size** | 100% to 200% | 100% | Makes the text in menus, text windows and the message window larger, on top of **Screen Scale**, without enlarging the rest of the game screen. |
@@ -94,6 +94,15 @@ The Settings screen itself is a single scrolling page. The headings below are th
 | **Lighter Unlit Areas** | On / Off | On | **Off:** Unlit areas are darker.<br>**On:** Unlit areas are lighter. |
 | **Colored X-Ray Vision** | On / Off | On | Determines whether tiles and creatures seen through X-Ray Vision are highlighted with a semi-transparent blue overlay tint. |
 | **Draw Wall Ends** | On / Off | On | Determines if the game draws wall end graphics. Can be disabled to save processor time. |
+
+## ✨ Effects Settings
+
+| Setting Name | Options / Values | Default | Description |
+| :----------- | :--------------: | :-----: | :---------- |
+| **Damage Flash** | On / Off | Off | **Off:** The map edges do not flash.<br>**On:** The edges of the map flash red when you lose hit points, stronger with the share of your maximum hit points that you lose. Quick hits add up. If you lose a level, the flash is violet. The edges flash at most twice a second. |
+| **Critical Health Glow** | On / Off | On | **Off:** The map edges do not glow for critical health.<br>**On:** The edges of the map glow red for as long as the critical mark is shown. The glow slowly swells and ebbs, faster as your hit points run out, and is dark red if you have mummy rot. With more than one danger, the colors alternate. |
+| **Critical Status Glow** | On / Off | On | **Off:** The map edges do not glow for deadly conditions.<br>**On:** The edges of the map glow slowly in the color of the condition: golden for petrification, green for slime, blue for strangulation, cyan for suffocation, white for food poisoning, and crimson for terminal illness. With more than one danger, the colors alternate. |
+| **Orb Effects** | On / Off | On | **Off:** The health orb shows only your hit points.<br>**On:** The glass of the health orb flashes red when you lose hit points, and violet when you lose a level. The orb glows red when your health is critical, and in the color of a condition that is about to kill you. With more than one danger, the colors alternate. Has no effect when the orbs are hidden. |
 | **Breathing Animations** | On / Off | On | Determines if the game shows the breathing animations of various creatures. |
 | **Item Twinkles** | On / Off | On | **Off:** Items never twinkle.<br>**On:** Wands, rings, amulets, gems, coins, items of gold, platinum, orichalcum, mithril, adamantium, or crystal, and exceptional, mythic, or elementally enchanted items twinkle now and then, less often once you have seen them up close. Weapons twinkle only when they are one of those. Keys, candles, and other small items that you have not examined twinkle a few times each. |
 
