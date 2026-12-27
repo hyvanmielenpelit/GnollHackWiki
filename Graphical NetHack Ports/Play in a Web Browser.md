@@ -18,7 +18,7 @@ The browser version of [[BlissHack|/Graphical NetHack Ports/Install on Your Devi
 
 🟢 **In active development** · Free · 🔇 · 🧩 · 🖥️
 
-Browser play on the Hardfought public servers in North America, Europe, and Australia, with vanilla NetHack 5.0 ✅ and many variants. Tile sets are offered for vanilla NetHack 5.0 and for EvilHack, SpliceHack, TNNT, UnNetHack, and xNetHack, when `OPTIONS=vt_tiledata` is set in the options file. The servers also host the older vanilla versions 3.6 and 3.4.3 and other variants, such as GnollHack, but the web terminal shows them as text only. It is a terminal played with a keyboard, with no touch controls. Requires a free account.
+Browser play on the Hardfought public servers in North America, Europe, and Australia, with vanilla NetHack 5.0.1 ✅ and many variants. Tile sets are offered for vanilla NetHack 5.0 and for EvilHack, SpliceHack, TNNT, UnNetHack, and xNetHack, when `OPTIONS=vt_tiledata` is set in the options file. The servers also host the older vanilla versions 3.6 and 3.4.3 and other variants, such as GnollHack, but the web terminal shows them as text only. It is a terminal played with a keyboard, with no touch controls. Requires a free account.
 
 - [Hardfought](https://www.hardfought.org/hterm/): Desktop web browsers
 
@@ -34,7 +34,7 @@ The browser version of [[Mazes of Menace|/Graphical NetHack Ports/Install on You
 
 🟢 **In active development** · Free · 🔇 · 🧩 📦 · 🖥️
 
-Browser play on the nethack.alt.org (NAO) public server, with vanilla NetHack 5.0 ✅ and a choice of tile sets. Every new game is NetHack 5.0; the server keeps NetHack 3.6 only for continuing games saved before May 2026. It is a terminal played with a keyboard, with no touch controls. Requires a free account. 📦 is for Tower Hufham's NetHack Modern tile set, one of the tile sets you can select; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
+Browser play on the nethack.alt.org (NAO) public server, with vanilla NetHack 5.0.1 ✅ and a choice of tile sets. Every new game is NetHack 5.0.1; the server keeps NetHack 5.0.0 and 3.6.7 only for continuing unfinished games. It is a terminal played with a keyboard, with no touch controls. Requires a free account. 📦 is for Tower Hufham's NetHack Modern tile set, one of the tile sets you can select; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
 
 - [NAO](https://alt.org/nethack/hterm/): Desktop web browsers
 
@@ -58,7 +58,7 @@ Vanilla NetHack 5.0 ✅ in the web browser, drawn with animated pixel-art sprite
 
 🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ ⚠️
 
-Vanilla NetHack 5.0 ✅ in the web browser, laid out after the windows of gurrhack's NetHack Android port. It starts in ASCII, and NetHack's stock tiles can be selected. On a phone, you move by tapping the map, and commands come from a row of buttons and from an on-screen keyboard that the row opens. Saves are kept in the browser, with no export. After one visit with a connection, it can be played offline. The itch.io page plays the same site.
+Vanilla NetHack 5.0.1 ✅ in the web browser, laid out after the windows of gurrhack's NetHack Android port. It starts in ASCII, and NetHack's stock tiles can be selected. On a phone, you move by tapping the map, and commands come from a row of buttons and from an on-screen keyboard that the row opens. Saves are kept in the browser, with no export. After one visit with a connection, it can be played offline. The itch.io page plays the same site.
 
 - [nethack.vineyardtechnologies.org](https://nethack.vineyardtechnologies.org/): Desktop and mobile web browsers
 - [itch.io](https://vineyardtechnologies.itch.io/nethack): Desktop and mobile web browsers

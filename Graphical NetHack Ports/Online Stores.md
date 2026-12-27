@@ -8,7 +8,7 @@ The icons in each entry's first line are explained in [[Icons Used in This List|
 
 ⚡ 🧪 **Experiment** · Free, with ads · 🎵 · 🧩 ⚖️ · ⌨️
 
-A touch-optimized Android port of vanilla NetHack 5.0 ✅ with a choice of tile sets, support for custom ones, animations and floating text on the map, and English and Japanese text. It has sound effects, ambient sounds, and background music that changes with the dungeon level and the room you are in. Its customizable virtual gamepad is an on-screen direction pad with a shortcut keypad, shown by default, which can be switched to a full on-screen keyboard. ⚖️ is for Nevanda and ZeldHack, two of the tile sets you can select; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
+A touch-optimized Android port of vanilla NetHack 5.0.1 ✅ with a choice of tile sets, support for custom ones, animations and floating text on the map, and English and Japanese text. It has sound effects, ambient sounds, and background music that changes with the dungeon level and the room you are in. Its customizable virtual gamepad is an on-screen direction pad with a shortcut keypad, shown by default, which can be switched to a full on-screen keyboard. ⚖️ is for Nevanda and ZeldHack, two of the tile sets you can select; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
 
 - [Google Play](https://play.google.com/store/apps/details?id=jp.satokiyo.darthack): Android 🛡️
 
