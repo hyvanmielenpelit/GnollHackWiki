@@ -311,10 +311,16 @@ listed here.
   the Signs table on Which One to Pick. When the meaning of an icon changes, change both.
 - The Unmaintained and Not Listed table and running text outside the entries' descriptions
   get no version icons.
-- When the DevTeam publishes a new release: every older version moves to 🕰️ (entries, Game
-  cells, list items), the Game table in Icons Used in This List names the new version, the
-  title of the current-version list (now "Vanilla NetHack 5.0") and the ✅ row of the Signs
-  table name it, and the projects that do not play it move to the older-version list.
+- ✅ covers every release of the current version line, now NetHack 5.0.x: a port of NetHack
+  5.0.0 keeps ✅ after 5.0.1 is out. An entry's description names the exact release, such as
+  "NetHack 5.0.1 ✅", once the project's own pages or its public games confirm that it plays
+  the final release; development code from before the release does not count. The Game cells
+  and list titles name the version line only, such as `Vanilla 5.0 ✅`.
+- When the DevTeam publishes a release of a new version line, such as one after 5.0.x: every
+  older version moves to 🕰️ (entries, Game cells, list items), the Game table in Icons Used
+  in This List names the new version, the title of the current-version list (now "Vanilla
+  NetHack 5.0") and the ✅ row of the Signs table name it, and the projects that do not play
+  it move to the older-version list.
 
 ## Entries
 
