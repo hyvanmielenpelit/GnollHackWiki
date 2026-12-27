@@ -9,9 +9,9 @@ six subpages in the "Graphical NetHack Ports" folder. They are found under root,
 which defaults to the repository root, three directories above this file. Each
 problem is printed on its own line as path:line: message, and the exit code is 1
 when there is any. The script checks the pages' format and internal consistency:
-the entry headings, the entries' first lines and the signing marks of their link
-lines, the two At a Glance tables, the
-artwork table, the lists on the Which One to Pick page, and the links between the
+the entry headings, the entries' first lines, their bodies (the lead, the labeled
+fact bullets, and the Get it line), and the signing marks of their link lines, the
+two At a Glance tables, the artwork table, the lists on the Which One to Pick page, and the links between the
 seven pages. It cannot check facts about the projects.
 
 The icons are written as escapes so that this file stays ASCII.
@@ -68,6 +68,16 @@ SIGN_LISTS = {
     "Mac": ("macOS",),
     "Windows PC": ("Windows",),
 }
+# The line that stands before the link list of every entry.
+GET_IT = "**Get it:**"
+# The labels of an entry's fact bullets, in the order they appear in an entry.
+ENTRY_LABELS = (
+    "Game", "Graphics", "Art icons", "Features", "Sound", "Languages", "Controls", "Saves",
+    "Online play", "Offline play", "Requirements", "Install", "Development", "Name")
+# The most visible characters a lead and the text of a fact bullet may have.
+LEAD_MAX = 300
+BULLET_MAX = 400
+LABEL_BULLET = re.compile(r"^- \*\*([^*:]+):\*\* (.+)$")
 # A platform list is split at the commas that are not inside parentheses.
 PLATFORM_SPLIT = re.compile(r", (?![^(]*\))")
 
@@ -165,12 +175,13 @@ OLDER_LIST = "An older version of vanilla NetHack"
 VARIANT_LIST = "A NetHack variant"
 PUBLIC_SERVER_LIST = "Playing on a public server"
 # Holds every installable entry except the clients in the public server list,
-# and the browser entries that say they work without a connection.
+# and the browser entries that have an Offline play bullet.
 OFFLINE_LIST = "Playing without an internet connection"
 # Holds every project whose first art icon is the original-artwork icon.
 ORIGINAL_ART_LIST = "Original artwork"
 ART_TABLE = "Artwork and Credits"
 NOTE_CALLOUT = f"> {INFO}{VS16} **Note:**"
+WARNING_CALLOUT = f"> {WARNING}{VS16} **Warning:**"
 
 # A link to a heading: [[Text|#anchor]] on the same page, or [[Text|Page#anchor]].
 LINK = re.compile(r"\[\[([^|\]]+)\|([^\]|#]*)#([^\]]+)\]\]")
@@ -224,6 +235,13 @@ def show(icons):
     return " ".join(i + VS16 if i in NEEDS_VS16 else i for i in icons)
 
 
+def visible(text):
+    """Return the text a reader sees: each link is replaced with its text."""
+    text = re.sub(r"\[\[([^|\]]+)\|[^\]]+\]\]", r"\1", text)
+    text = re.sub(r"\[\[([^\]]+)\]\]", r"\1", text)
+    return re.sub(r"\[([^\]]+)\]\([^)]+\)", r"\1", text)
+
+
 def section_name(title):
     return re.sub(r"^[^\w]+", "", title).strip()
 
@@ -248,6 +266,8 @@ class Entry:
         self.intel = False
         # The signing marks of the link lines, by signable platform.
         self.signs = {}
+        # The labels of the fact bullets, in the order they appear.
+        self.labels = []
 
     def best_sign(self, platforms):
         marks = [m for p in platforms for m in self.signs.get(p, [])]
@@ -361,10 +381,95 @@ def parse_entry(e):
         problem(e.page, line_no, f"Entry '{e.name}': \u2601\ufe0f replaces \u26a0\ufe0f; an entry never has both.")
     if e.bolt and e.kind != "store":
         problem(e.page, line_no, f"Entry '{e.name}': only an Online Stores entry can start with \u26a1.")
+    check_entry_body(e)
+
+
+def check_entry_body(e):
+    """Check the lead, the fact bullets, and the Get it line of an entry, and
+    record the labels of its fact bullets."""
+    first_no = e.first[0]
+    who = f"Entry '{e.name}'"
+    order_text = ", ".join(ENTRY_LABELS)
+    started = False
+    callout = False
+    get_it = None
+    early_links = []
+    last = -1
+    texts = {}
+    for n, line in enumerate(e.body, first_no + 1):
+        if not line.strip():
+            continue
+        label = LABEL_BULLET.match(line)
+        if not started:
+            started = True
+            if line.startswith(("- ", ">", "|", "**")):
+                problem(e.page, n, f"{who} has no lead: a paragraph of one or two sentences follows the first line.")
+            else:
+                size = len(visible(line))
+                if size > LEAD_MAX:
+                    problem(e.page, n, f"{who}: the lead has {size} visible characters; the limit is {LEAD_MAX}.")
+                continue
+        if line == GET_IT:
+            if get_it is None:
+                get_it = n
+            else:
+                problem(e.page, n, f"{who}: '{GET_IT}' stands only once, before the link list.")
+        elif LINK_LINE.match(line):
+            if get_it is None:
+                early_links.append(n)
+        elif get_it is not None:
+            problem(e.page, n, f"{who}: only the link list follows '{GET_IT}'.")
+        elif label:
+            name, text = label.groups()
+            if name not in ENTRY_LABELS:
+                problem(e.page, n, f"{who}: '{name}' is not a label; the labels are {order_text}.")
+                continue
+            if name in texts:
+                problem(e.page, n, f"{who}: the label '{name}' is used twice.")
+            elif ENTRY_LABELS.index(name) < last:
+                problem(e.page, n, f"{who}: the bullet '{name}' is out of order; the labels go in the order "
+                                   f"{order_text}.")
+            last = max(last, ENTRY_LABELS.index(name))
+            texts.setdefault(name, text)
+            e.labels.append(name)
+            size = len(visible(text))
+            if size > BULLET_MAX:
+                problem(e.page, n, f"{who}: the bullet '{name}' has {size} visible characters; the limit is "
+                                   f"{BULLET_MAX}.")
+        elif line.startswith("- "):
+            problem(e.page, n, f"{who}: a bullet is a fact bullet, '- **Label:** text', or a link line.")
+        elif line.startswith(">"):
+            callout = True
+            if not line.startswith(WARNING_CALLOUT):
+                problem(e.page, n, f"{who}: the only callout of an entry is '{WARNING_CALLOUT}'.")
+        elif line.startswith("|"):
+            problem(e.page, n, f"{who}: an entry holds no table.")
+        else:
+            problem(e.page, n, f"{who} has a second paragraph; every fact after the lead goes in a labeled bullet.")
+    if get_it is None:
+        problem(e.page, first_no, f"{who}: '{GET_IT}' must stand on its own line before the link list.")
+    for n in early_links if get_it is not None else ():
+        problem(e.page, n, f"{who}: a link line goes after '{GET_IT}'.")
+
+    def need(name, why):
+        if name not in texts:
+            problem(e.page, first_no, f"{who}: {why} needs a '{name}' bullet.")
+
+    if e.kind == "web":
+        need("Controls", "a browser entry")
+        if WARNING in e.marks or CLOUD in e.marks:
+            need("Saves", "a browser entry marked \u26a0\ufe0f or \u2601\ufe0f")
+    else:
+        if KEYPAD in e.marks:
+            need("Controls", "an entry marked \u2328\ufe0f")
+        if WARNING in e.marks and not callout:
+            need("Saves", "an entry marked \u26a0\ufe0f that has no warning callout")
+        if "Offline play" in texts:
+            problem(e.page, first_no, f"{who}: only a browser entry has an 'Offline play' bullet.")
     tile_set_link = f"|{pages['art'].link}#{TILE_SET_ANCHOR}]]"
-    if ART_BORROWED in e.art[1:] and tile_set_link not in "\n".join(e.body):
-        problem(e.page, line_no, f"Entry '{e.name}': a later \u2696\ufe0f needs a sentence in the description that names "
-                                 f"the tile set and links {tile_set_link[1:-2]}.")
+    if ART_BORROWED in e.art[1:] and tile_set_link not in texts.get("Art icons", ""):
+        problem(e.page, first_no, f"{who}: a later \u2696\ufe0f needs an 'Art icons' bullet that names the tile set "
+                                  f"and links {tile_set_link[1:-2]}.")
 
 
 def split_row(line):
@@ -696,6 +801,12 @@ def check_offline(line_no, listed, clients, entries):
         problem("pick", line_no, f"[{OFFLINE_LIST}] is missing '{entries[a].name}', an installable version that is not a public server client.")
     for a in sorted(listed & clients):
         problem("pick", line_no, f"[{OFFLINE_LIST}] lists '{entries[a].name}', which is in the public server list.")
+    web = {a for a, e in entries.items() if e.kind == "web"}
+    offline = {a for a in web if "Offline play" in entries[a].labels}
+    for a in sorted(offline - listed):
+        problem("pick", line_no, f"[{OFFLINE_LIST}] is missing '{entries[a].name}', a browser version whose entry has an 'Offline play' bullet.")
+    for a in sorted((listed & web) - offline):
+        problem("pick", line_no, f"[{OFFLINE_LIST}] lists '{entries[a].name}', a browser version whose entry has no 'Offline play' bullet.")
 
 
 def check_original_art(line_no, listed, linked, entries):

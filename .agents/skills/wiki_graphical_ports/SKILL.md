@@ -1,6 +1,6 @@
 ---
 name: wiki_graphical_ports
-description: "Required before editing Graphical NetHack Ports and Variants.md, any page under Graphical NetHack Ports/, or their scan instructions, Development/AI/Graphical NetHack Ports Scan.md. Covers the seven pages of the list (the hub and its six subpages) and their sections, the link forms between the pages, every icon and where it may appear, the entry first-line format, the At a Glance tables, the art classes that say where a project's graphics come from, the code signing marks (🛡️, ⭕, ❓) on downloads and where they go, the Artwork and Credits page with its tile set table and reader notes, the Which One to Pick lists (membership, group order, which icons each list shows, the device-only icons, the version lists, the web browser lists), servers and clients that host several games and the rule that only games shown with tiles count, keeping the pages' own sign explanations and the scan page in step, and check_ports_page.py, which verifies the seven pages against their own entries."
+description: "Required before editing Graphical NetHack Ports and Variants.md, any page under Graphical NetHack Ports/, or their scan instructions, Development/AI/Graphical NetHack Ports Scan.md. Covers the seven pages of the list (the hub and its six subpages) and their sections, the link forms between the pages, every icon and where it may appear, the entry format (first line, lead, labeled fact bullets, and the Get it line), the At a Glance tables, the art classes that say where a project's graphics come from, the code signing marks (🛡️, ⭕, ❓) on downloads and where they go, the Artwork and Credits page with its tile set table and reader notes, the Which One to Pick lists (membership, group order, which icons each list shows, the device-only icons, the version lists, the web browser lists), servers and clients that host several games and the rule that only games shown with tiles count, keeping the pages' own sign explanations and the scan page in step, and check_ports_page.py, which verifies the seven pages against their own entries."
 ---
 
 # Graphical NetHack Ports and Variants
@@ -329,7 +329,14 @@ listed here.
 
 ⚡ 🟡 Maintained · Free · 🔇 · 🧩 📦 ⚖️ · 📱 ⌨️
 
-An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII mode. ... 📦 is for the NetHack Modern tile set and ⚖️ for Nevanda, two of its tile sets; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
+An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII mode.
+
+- **Art icons:** 📦 is for the NetHack Modern tile set and ⚖️ for Nevanda, two of its tile sets; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
+- **Controls:** You move by tapping the map, and commands come from a shortcut bar and from the iOS keyboard, which the bar opens; a direction keypad appears when the game asks for a direction.
+- **Requirements:** It has no native macOS version; on a Mac with Apple silicon, it runs as the iPhone and iPad app.
+- **Development:** Last updated in March 2025.
+
+**Get it:**
 
 - [App Store](https://apps.apple.com/app/inethack2/id962114968): iPhone 🛡️, iPad 🛡️, macOS (as the iPhone and iPad app) 🛡️
 ```
@@ -361,18 +368,36 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
     version only: an installable entry does not get the ⚠️ of its browser version. 🖥️ and ☁️
     are only for browser entries, and an entry never has both ☁️ and ⚠️.
   - The first line never holds a signing mark.
-- **Description.** One or two sentences on what the project is, which version or variant it
-  plays, and what is special about its graphics. Each vanilla version it shows with graphics is
-  followed by its icon, such as "vanilla NetHack 5.0 ✅, NetHack 3.6.7 🕰️, and SLASH'EM". A
-  browser entry also says how it is played on a phone, or that it needs a keyboard, and where
-  its saves are kept and how to export them. A risk other than browser saves gets a
-  `> ⚠️ **Warning:**` callout after the description.
+- **Lead.** One paragraph of one or two sentences, at most 300 visible characters, directly
+  after the first line. It says what the project is, which version or variant it plays, and
+  the one or two things that set it apart from the other projects on the list: features the
+  project's own pages state, never a ranking. No bold. A browser entry of a project that
+  also has an installable entry starts "The browser version of [[Name|Page#anchor]]."
+- **Version icons.** Each vanilla version the project shows with graphics is followed by its
+  icon, such as "vanilla NetHack 5.0 ✅, NetHack 3.6.7 🕰️, and SLASH'EM", in the lead, or in
+  the `Game` bullet when it is a second version or a companion app, as "Amphitere Classic, a
+  separate app that plays NetHack 3.6.7 🕰️" is. A version shown as text only gets no icon.
+- **Fact bullets.** Everything else goes in `- **Label:** text` bullets after the lead: one
+  bullet per label, each label at most once, only the labels that apply, in the order of the
+  label table under [The Fact Bullets](#the-fact-bullets). A bullet is one or two sentences,
+  at most 400 visible characters. An entry whose facts all fit the lead has no bullets, as
+  the EvilHack, xNetHack, and GnollHack entries do. An entry holds no table and no second
+  plain paragraph.
+- **Visible characters** are counted after replacing `[[Text|Target]]` with `Text`,
+  `[[Target]]` with `Target`, and `[text](url)` with `text`, and without the `- **Label:** `
+  prefix.
+- **Warning callout.** A risk other than browser saves gets a `> ⚠️ **Warning:**` callout
+  after the fact bullets and before the `**Get it:**` line.
+- **`**Get it:**` line.** It stands on its own line before the link list of every entry,
+  with or without fact bullets. Two bullet lists separated only by a blank line render as
+  one list, so the line is what keeps the fact bullets and the links apart; its name matches
+  the Get It column of At a Glance.
 - **Art credit.** An entry whose first art icon is 🎨 or 🤖 names who made the art in one
   clause, when the project credits someone, such as "with a painted tile set by Kevin Tam in
-  64- and 128-pixel sizes". The GnollHack entry says that its graphics are hand-drawn by the
-  game's own team of artists and links [[/Credits]]; it never names an individual artist. An
-  entry whose Art field has ⚖️ ends its description with the closing sentence described in
-  [Notes for the Reader](#notes-for-the-reader).
+  64- and 128-pixel sizes". The clause goes in the lead or under `Graphics`. The GnollHack
+  entry says that its graphics are hand-drawn by the game's own team of artists and links
+  [[/Credits]]; it never names an individual artist. An entry whose Art field has ⚖️ has the
+  `Art icons` bullet described in [Notes for the Reader](#notes-for-the-reader).
 - **Link list.** One line per place to get it: `- [Site](URL): Platforms`. Use the list's
   platform names exactly, because readers and the checker rely on them:
   - `macOS` is any Mac version and means Apple silicon only.
@@ -383,7 +408,7 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
     has a native Mac app names where it is, such as
     `macOS (as the iPhone and iPad app; the native macOS version is on Steam)`.
   - Never write `Apple silicon Mac`, `macOS (Apple silicon)`, or a version requirement as the
-    platform; a requirement such as "Requires macOS 12 or later." goes in the description.
+    platform; a requirement goes in the `Requirements` bullet, such as `**Requirements:** macOS 12 or later.`
   - `Desktop and mobile web browsers` means it can be played by touch on a phone.
   - `Desktop web browsers, tablets held sideways` means tablets but not phones.
   - `Desktop web browsers` means it needs a keyboard or mouse; such an entry is marked 🖥️.
@@ -395,6 +420,51 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
     is marked on its own evidence, because signing differs between a project's downloads.
 - **No source code references, no invented facts.** Every statement comes from the project's
   own pages; see `wiki_editing`.
+
+### The Fact Bullets
+
+The labels, in the order they appear in an entry. No other label is used.
+
+| # | Label | Holds |
+| :-: | :-- | :-- |
+| 1 | `Game` | Further versions and how they are chosen, a companion app, which games a server or client shows with tiles and which as text only, the rule changes of a fork. |
+| 2 | `Graphics` | The look the game starts with, the tile sets that can be selected, views, animations, and who made the art, with its attribution ("by the project's own account", "its itch.io page discloses"). |
+| 3 | `Art icons` | The sentence that says what a ⚖️, or a later 📦 or 🤖 from a reused tile set, is for, with its link to the tile set table; see [Notes for the Reader](#notes-for-the-reader). |
+| 4 | `Features` | What the interface adds: helpers, status displays, action bars, paper dolls, bones codes, optional starts. |
+| 5 | `Sound` | What the 🎵 or 🔇 of the first line stands for here. |
+| 6 | `Languages` | Languages other than English, and how they are chosen. |
+| 7 | `Controls` | How it is played: touch, keypad, on-screen keyboard, keyboard, mouse, controller, and how a browser version plays on a phone. |
+| 8 | `Saves` | Where saves are kept, export and import, automatic saving, cloud saves. |
+| 9 | `Online play` | Accounts, and what the server offers: high scores, replays, spectating, shared bones. |
+| 10 | `Offline play` | Browser entries only: that the version plays without a connection, and how. Used only when it does. |
+| 11 | `Requirements` | System version, hardware, an account, homebrew or a flash cart, options that must be set on a server. |
+| 12 | `Install` | The form of the download, how it is started, sideloading and signing facts of this download. |
+| 13 | `Development` | Stage (alpha, beta, pre-release), last update, lineage, an untested build, an announced version. |
+| 14 | `Name` | That it is not related to a project with a similar name. |
+
+- **Wording.** Write full sentences, except where the label already is the subject: then a
+  noun phrase or a predicate may follow, such as `**Requirements:** Android 13 or later.` or
+  `**Saves:** Kept in the browser, with no export.` Start the text with a capital letter and
+  end it with a period.
+- **A fact that fits two labels** goes under the earlier one, except that anything about
+  losing or keeping saves goes under `Saves`: that a version must be uninstalled before a
+  newer one is installed, which deletes the saved games, is a `Saves` fact.
+- **Attribution stays with the fact.** A phrase such as "by its author's account", "by the
+  project's own tile set notes", or "the site says" moves with its sentence; see
+  [Evidence](#evidence).
+- **Mandatory bullets:**
+  - A browser entry has `Controls`: how it is played on a phone, or that it needs a keyboard.
+  - A browser entry marked ⚠️ or ☁️ has `Saves`: where its saves are kept and how to export
+    them.
+  - An entry marked ⌨️ has `Controls`, which says what the keypad or keyboard is.
+  - An entry whose Art field has a later ⚖️ has `Art icons`, with the tile set table link in
+    it.
+  - An installable entry marked ⚠️ that has no warning callout, as NetHack Animated is, has
+    `Saves`.
+- `Offline play` decides membership of the offline list; see
+  [List Membership](#list-membership).
+- A price is written once in an entry, as `US$5.99` is in the NetHack Browser Edition entry:
+  two `$` in one paragraph or bullet render as a formula.
 
 ## At a Glance
 
@@ -572,17 +642,18 @@ four change together with the icon they explain:
    include Nevanda or ZeldHack, what each maker says about the set, that the projects
    offering the set did not take that art from anywhere themselves, and that another tile
    set can be selected in them. It names every tile set classed ⚖️.
-3. **Each entry whose Art field has ⚖️** ends its description with one short sentence that
+3. **Each entry whose Art field has ⚖️** has an `Art icons` bullet, one short sentence that
    names the tile set and links the tile set table on Artwork and Credits, such as "⚖️ is
    for Nevanda, one of the tile sets you can select; see
    [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]]."
-   The ZeldHack entry instead states its own origin, attributed to its author.
+   The ZeldHack entry's `Art icons` bullet instead states its own origin, attributed to its
+   author.
 4. **The ⚖️ meaning** in the `### Art` icon table on the hub says that, as a later icon, it is for a
    tile set the project lets you select and not for the project's own work.
 
 A ⚖️, 📦, 🤖, or ❔, or a later icon, never appears without its explanation in the Notes
-column, and a ⚖️ never without the closing sentence in its entry. The same pattern applies
-to a later 📦 or 🤖 that comes from a reused tile set: the closing sentence names that tile
+column, and a ⚖️ never without the `Art icons` bullet in its entry. The same pattern applies
+to a later 📦 or 🤖 that comes from a reused tile set: the `Art icons` bullet names that tile
 set too, such as "📦 is for the NetHack Modern tile set and ⚖️ for Nevanda, two of its tile
 sets; see ...", and the 📦 meaning in the `### Art` icon table on the hub says what a later
 📦 is for.
@@ -652,7 +723,7 @@ screen, and one with a single column for the signs wraps them over several lines
 | Virtual reality or first-person 3D | Every project with such a view, with a note when only part of it qualifies. |
 | Playing on a public server | The public servers whose games the NetHack Scoreboard reads (its Data Sources list on `https://nethackscoreboard.org/about.html`), and the clients for them. A project that keeps games on its own server that the Scoreboard does not read, such as WebHack, is left out and named in the sentence under the list. |
 | Competing on the NetHack Scoreboard or in Junethack | The projects in the Scoreboards and Tournaments list, which is the next section of the same page. |
-| Playing without an internet connection | Every installable entry except the clients in "Playing on a public server", and every browser entry whose description says it works without a connection, with a note naming how: `(after one visit online)`, `(offline mode)`. Check the site's service worker for what it stores, not only its own claims. The sentences under the list name the clients that are left out and say that a browser version must first be opened online. |
+| Playing without an internet connection | Every installable entry except the clients in "Playing on a public server", and every browser entry with an `Offline play` bullet, with a note naming how: `(after one visit online)`, `(offline mode)`. Check the site's service worker for what it stores, not only its own claims. The sentences under the list name the clients that are left out and say that a browser version must first be opened online. |
 
 - A project appears at most once per list. In lists other than the two web browser lists, an
   item links to the project's installable entry when it has one; a project that exists only in
@@ -811,8 +882,8 @@ When the user changes how icons, order, or lists work:
    its current number, so renumber the examples when the lists change.
 5. Update `check_ports_page.py` (`expected_icons`, `order_key`, `DEVICE_LISTS`, `ART_ORDER`,
    `SIGN_MARKS`, `SIGNABLE`, `SIGN_LISTS`, `ITEM_SEPARATOR`, `ITEM_TAIL`, `PAGE_TABLE`,
-   `SECTION_PAGES`, `ENTRY_PAGES`, `NOT_ENTRIES`, or the list names) so that it checks the
-   new rule.
+   `SECTION_PAGES`, `ENTRY_PAGES`, `NOT_ENTRIES`, `ENTRY_LABELS`, `LEAD_MAX`, `BULLET_MAX`,
+   `GET_IT`, or the list names) so that it checks the new rule.
 6. Run the checker, and confirm it still catches a deliberate mistake, as described under
    [Verification](#verification).
 
@@ -841,9 +912,18 @@ and list items; it exits 1 when there is any problem. It checks:
   icons, none repeated, the later ones in the order 🎨 🤖 🧩 📦 ⚖️, ❔ only first), marks and
   their order, 🖥️ and ☁️ only on browser entries, never ☁️ with ⚠️, ⚡ only on store entries,
   and a link list.
+- Each entry's body: a lead as the first paragraph, of at most 300 visible characters; no
+  second plain paragraph, no table, and no callout other than a warning; every other bullet a
+  fact bullet or a link line; each label one of the fourteen, used once, in the order of the
+  label table, with at most 400 visible characters; one `**Get it:**` line, with every link
+  line after it and nothing but link lines after it; and the mandatory bullets: `Controls`
+  on a browser entry and on an entry marked ⌨️, `Saves` on a browser entry marked ⚠️ or ☁️
+  and on an installable entry marked ⚠️ that has no warning callout, and no `Offline play`
+  bullet on an installable entry.
 - That no two entries share an anchor, also across the three entry pages.
 - That an entry with a later ⚖️ links the tile set table on Artwork and Credits from its
-  description, and that a project's installable and browser entries have the same art icons.
+  `Art icons` bullet, and that a project's installable and browser entries have the same art
+  icons.
 - The Mac platform names: no `Apple silicon Mac` or `macOS (Apple silicon)` in a link list or a
   Runs On cell.
 - The signing marks: exactly one after each signable platform of an installable entry's link
@@ -867,8 +947,8 @@ and list items; it exits 1 when there is any problem. It checks:
   device lists.
 - The membership of the device lists and the two web browser lists, from the entries' link
   lists, that the offline list holds every installable entry except the clients in the
-  public server list, and that the "Original artwork" list holds exactly the projects whose
-  first art icon is 🎨.
+  public server list, and exactly the browser entries that have an `Offline play` bullet, and
+  that the "Original artwork" list holds exactly the projects whose first art icon is 🎨.
 - The artwork table: one row per At a Glance row of both tables, in alphabetical order and
   with the same links,
   each Art cell against its entry, and a Notes cell that is not empty when the Art cell has
@@ -882,7 +962,8 @@ and list items; it exits 1 when there is any problem. It checks:
 To confirm that the checker catches a deliberate mistake, copy the seven pages to the session
 scratch directory in the same layout (the hub in the directory itself, the subpages in a
 `Graphical NetHack Ports` folder in it), break one item, such as an icon of a list item, the
-page of an entry link, or the level of an entry heading, and run the checker with that
+page of an entry link, the level of an entry heading, or the order of two fact bullets, and
+run the checker with that
 directory as its argument:
 
 ```powershell
@@ -890,8 +971,9 @@ python -I .agents\skills\wiki_graphical_ports\check_ports_page.py <scratch direc
 ```
 
 It cannot check facts about the projects, whether a version really has tiles, whether an art
-class or a credit is right, what a Notes cell or a closing sentence says, membership of the
-other lists, Most Developed Interfaces, grammar, links to pages outside the seven, or whether
+class or a credit is right, what a Notes cell, a lead, or a fact bullet says, whether a fact
+is under the right label, membership of the version, variant, language, look, and online play
+lists, Most Developed Interfaces, grammar, links to pages outside the seven, or whether
 the pages' explanation matches the rules. After the checker passes:
 
 1. Reread every section you changed, and the "Order and Signs" section with its two tables.
