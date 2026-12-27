@@ -125,7 +125,7 @@ The first table lists the projects that have had public builds for at least nine
 | [[Nehww|/Graphical NetHack Ports/Play in a Web Browser#nehww]] | Vanilla 5.0 ✅ | 🌍 | 🟢 | 🔇 | 🧩 | Free | Desktop and mobile web browsers ⌨️ ⚠️ |
 | [[NerfHack|/Graphical NetHack Ports/Install on Your Device#nerfhack]] | Variant | 💾 | 🟢 | 🔇 | 🧩 | Free | Windows ⭕ |
 | [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, variant (SLASH'EM) | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#nethack-3d-web-version]] | 🟢 | 🔇 | 🧩 📦 ⚖️ | Free | Windows ⭕, macOS (Apple silicon and Intel) ⭕, Linux, Steam Deck, Android ⭕, Meta Quest, desktop and mobile web browsers ⚠️ |
-| [[NetHack 5.0 (official)|/Graphical NetHack Ports/Install on Your Device#nethack-5-0-official]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | 🎨 | Free | Windows ⭕, MS-DOS |
+| [[NetHack 5.0 (official)|/Graphical NetHack Ports/Install on Your Device#nethack-5-0-official]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | 🎨 | Free | Windows ❓, MS-DOS |
 | [[NetHack Browser Edition|/Graphical NetHack Ports/Play in a Web Browser#nethack-browser-edition]] | Vanilla 3.6.7 🕰️ | 🌍 | 🟢 | 🔇 | ⚖️ 🧩 | Free | Desktop and mobile web browsers ☁️ |
 | [[NetHackDS|/Graphical NetHack Ports/Install on Your Device#nethackds]] | Vanilla 3.6.7 🕰️ | 💾 | 🟡 | 🔇 | 🧩 | Free | Nintendo DS |
 | [[xNetHack|/Graphical NetHack Ports/Install on Your Device#xnethack]] | Variant | 💾 | 🟡 | 🔇 | 🧩 | Free | Windows ⭕ |

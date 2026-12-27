@@ -87,9 +87,9 @@ All of these run on Macs with Apple silicon. Only the projects noted as "also In
 
 1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] — ⭐ ⚡ 🎵 🎨 🛡️
 2. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] — ⭐ ✅ 🕰️ ⭕
-3. [[EvilHack|/Graphical NetHack Ports/Install on Your Device#evilhack]] — ⭕
-4. [[NerfHack|/Graphical NetHack Ports/Install on Your Device#nerfhack]] — ⭕
-5. [[NetHack 5.0 (official)|/Graphical NetHack Ports/Install on Your Device#nethack-5-0-official]] — ✅ 🎨 ⭕
+3. [[NetHack 5.0 (official)|/Graphical NetHack Ports/Install on Your Device#nethack-5-0-official]] — ✅ 🎨 ❓
+4. [[EvilHack|/Graphical NetHack Ports/Install on Your Device#evilhack]] — ⭕
+5. [[NerfHack|/Graphical NetHack Ports/Install on Your Device#nerfhack]] — ⭕
 6. [[xNetHack|/Graphical NetHack Ports/Install on Your Device#xnethack]] — ⭕
 7. [[ZeldHack for NetHack|/Graphical NetHack Ports/Online Stores#zeldhack-for-nethack]] — ✅ 🕰️ 🎵 ⭕
 8. [[BlissHack|/Graphical NetHack Ports/Install on Your Device#blisshack]] — ✅ ⭕

@@ -82,10 +82,10 @@ A 3D interface for vanilla NetHack 5.0 ✅, NetHack 3.6.7 🕰️, and SLASH'EM,
 
 🟢 **In active development** · Free · 🔇 · 🎨
 
-The NetHack DevTeam's current release ✅, published in May 2026. The Windows download includes both a text version and a graphical version with tiles, which plays a few sound cues but no music. The tiles are NetHack's own artwork; the original ones were provided by Warwick Allison. An MS-DOS build with an optional tiled display is also available.
+The NetHack DevTeam's current release, NetHack 5.0.1 ✅, published in December 2026. It has over 200 bug and security fixes, and games saved in NetHack 5.0.0 on the same platform continue to work. The Windows download includes both a text version and a graphical version with tiles, which plays a few sound cues but no music. The tiles are NetHack's own artwork; the original ones were provided by Warwick Allison. An MS-DOS build with an optional tiled display is also available.
 
-- [nethack.org](https://www.nethack.org/v500/ports/download-win.html): Windows (x64 and ARM64) ⭕
-- [nethack.org](https://www.nethack.org/v500/ports/download-msdos.html): MS-DOS
+- [nethack.org](https://www.nethack.org/v501/ports/download-win.html): Windows (x64 and ARM64) ❓
+- [nethack.org](https://www.nethack.org/v501/ports/download-msdos.html): MS-DOS
 
 ## NetHack 5.0 for Nintendo 3DS
 
