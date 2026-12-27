@@ -84,13 +84,13 @@ Every flavor defines `GNH_MAUI`, `GNH_AVALONIA`, `USE_SPAN_FOR_SUBSTRING` and `C
 
 - **Frame loop**: `GHAvaloniaFrameLoop` asks the window for an animation frame, again from inside each callback, and calls the shared frame handler, as WinUI 3's rendering event, Android's Choreographer and iOS's display link do on the other clients.
 - **Refresh rate**: `GHRefreshRateEstimator` measures it from recent frame intervals, and snaps it to the monitor's display-mode rate, which `GHAvaloniaMonitorRefreshRate` reads through RandR on Linux, the Windows API and CoreGraphics on macOS.
-- **Map FPS**: every client offers the display's refresh rate and its whole-number divisions of 20 FPS or more, so 90 FPS is offered on any 90 Hz display. Only the Avalonia port takes a Steam Deck OLED (DMI model Galileo) as 90 Hz whenever the estimate reads 85 Hz or more, because the estimate can read above 90 there; see `UIUtils.GetEffectiveRefreshRate`.
+- **Map FPS**: every client offers the display's refresh rate, half of it, and its other whole-number divisions of 20 FPS or more, so 90 FPS is offered on any 90 Hz display. Only the Avalonia port takes a Steam Deck OLED (DMI model Galileo) as 90 Hz whenever the estimate reads 85 Hz or more, because the estimate can read above 90 there; see `UIUtils.GetEffectiveRefreshRate`.
 
 ## ⌨️ Input
 
 - **Keyboard**: `GHAvaloniaKeyboard` gives special keys and Ctrl and Alt combinations to the game when the key goes down, with the WinUI 3 version's key tables, and characters from Avalonia's text input, so layouts, dead keys and AltGr work. The system keeps `Win`/`Super`/`Cmd` combinations, `Alt+Tab` and `Alt+F4`.
 - **Mouse**: the WinUI 3 version's desktop code, for hover, cursors and the wheel.
-- **Game controllers**: one backend per flavor, registered by `GHAvaloniaGamepad`: evdev on Linux, Apple's GameController framework on macOS, XInput on Windows. The rest is shared with the other clients; see [[/Development/Gamepad Support]].
+- **Game controllers**: one backend per flavor, registered by `GHAvaloniaGamepad`: evdev on Linux, Apple's GameController framework on macOS, XInput on Windows. The rest is shared with the other clients; see [[/Development/Design Details of Gamepad Support]].
 
 ## 🧰 Essentials
 
@@ -238,7 +238,7 @@ Avalonia, Avalonia.Controls.Maui, .NET MAUI, SkiaSharp and Sentry have defects t
 - [[/Development/Design Details of macOS Avalonia Port]]
 - [[/Development/Design Details of Windows Avalonia Port]]
 - [[/Development/Design Details of Native Crash Reporting]]
-- [[/Development/Gamepad Support]]
+- [[/Development/Design Details of Gamepad Support]]
 - [[/Development/Design Details]]
 
 ## 🔗 External Links

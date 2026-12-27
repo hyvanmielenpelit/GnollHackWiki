@@ -49,7 +49,7 @@ GnollHack runs on two or three threads, depending on the operating system, not c
 
 ### Game Controllers
 
-Game controllers work on every platform, with radial action menus. Each platform reads the controller with its own interface: XInput on Windows, evdev on Linux, Steam Input on the Steam Deck, Apple's GameController framework on macOS and iOS, and Android's own input events on Android. See [[/Development/Gamepad Support]].
+Game controllers work on every platform, with radial action menus. Each platform reads the controller with its own interface: XInput on Windows, evdev on Linux, Steam Input on the Steam Deck, Apple's GameController framework on macOS and iOS, and Android's own input events on Android. See [[/Development/Design Details of Gamepad Support]].
 
 ### Crash Reporting: Sentry
 

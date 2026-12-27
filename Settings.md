@@ -17,7 +17,8 @@ The Settings screen itself is a single scrolling page. The headings below are th
 | :----------- | :--------------: | :-----: | :---------- |
 | **GPU Acceleration** | On / Off | On | Enables and disables the GPU acceleration of the game. If disabled, the game uses CPU for rendering graphics. Note that GPU acceleration can cause crashes on some systems. |
 | **Graphics** | Tiles / ASCII | Tiles | Shows the game in 2D tile graphics or in ASCII text. |
-| **Map FPS** | Default / The display's refresh rate and its whole-number divisions of 20 FPS or more | Default | Determines the max refresh rate of the game map. A lower value saves battery, and a higher one makes the game smoother. The values depend on the display: 20, 30, and 60 FPS at 60 Hz; 30, 45, and 90 FPS at 90 Hz; 20, 24, 30, 40, 60, and 120 FPS at 120 Hz. A display below 60 Hz counts as 60 Hz. **Default** shows its value in the list: 60 FPS at 60 Hz and 120 Hz, 45 FPS at 90 Hz, and 72 FPS at 144 Hz, and at most 60 FPS when **Platform Render Loop** is off. |
+| **Map FPS** | Default / The display's refresh rate, half of it, and its other whole-number divisions of 20 FPS or more | Default | Determines the max refresh rate of the game map. A lower value saves battery, and a higher one makes the game smoother. The values depend on the display: 20, 30, and 60 FPS at 60 Hz; 30, 45, and 90 FPS at 90 Hz; 20, 24, 30, 40, 60, and 120 FPS at 120 Hz. A display below 60 Hz counts as 60 Hz. **Default** shows its value in the list: 60 FPS at 60 Hz and 120 Hz, 36 FPS at 72 Hz, 37.5 FPS at 75 Hz, 45 FPS at 90 Hz, and 48 FPS at 144 Hz, and at most 60 FPS when **Platform Render Loop** is off. |
+| **Animation Speed** | Quadruple / Triple / Double / Faster / Normal / Slower / Half | Normal | Determines how fast attacks, spells, effects and scenery play. The game waits for them accordingly: half as long at **Double**, and twice as long at **Half**. Movement and on-screen texts always keep their speed.<br>The list shows only the speeds that the selected **Map FPS** can play evenly: **Normal** and **Half** at 48 FPS or less; also **Double** and **Slower** at 60 FPS; **Triple**, **Faster**, **Normal**, **Slower**, and **Half** at 90 FPS; and all except **Triple** at 120 FPS. Tap the setting's name to see which **Map FPS** values offer the others. |
 | **Screen Resolution** | Multiple resolutions | Native | *(Windows only)* Determines the rendering resolution of the game map. |
 | **Screen Scale** | Default / 50% to 250% | Default | Custom scale to make UI components larger or smaller than normal. Default is the same as 100%. |
 | **Menu and Text Size** | 100% to 200% | 100% | Makes the text in menus, text windows and the message window larger, on top of **Screen Scale**, without enlarging the rest of the game screen. |
@@ -94,6 +95,15 @@ The Settings screen itself is a single scrolling page. The headings below are th
 | **Lighter Unlit Areas** | On / Off | On | **Off:** Unlit areas are darker.<br>**On:** Unlit areas are lighter. |
 | **Colored X-Ray Vision** | On / Off | On | Determines whether tiles and creatures seen through X-Ray Vision are highlighted with a semi-transparent blue overlay tint. |
 | **Draw Wall Ends** | On / Off | On | Determines if the game draws wall end graphics. Can be disabled to save processor time. |
+
+## ✨ Effects Settings
+
+| Setting Name | Options / Values | Default | Description |
+| :----------- | :--------------: | :-----: | :---------- |
+| **Damage Flash** | On / Off | Off | **Off:** The map edges do not flash.<br>**On:** The edges of the map flash red when you lose hit points, stronger with the share of your maximum hit points that you lose. Quick hits add up. If you lose a level, the flash is violet. The edges flash at most twice a second. |
+| **Critical Health Glow** | On / Off | On | **Off:** The map edges do not glow for critical health.<br>**On:** The edges of the map glow red for as long as the critical mark is shown. The glow slowly swells and ebbs, faster as your hit points run out, and is dark red if you have mummy rot. With more than one danger, the colors alternate. |
+| **Critical Status Glow** | On / Off | On | **Off:** The map edges do not glow for deadly conditions.<br>**On:** The edges of the map glow slowly in the color of the condition: golden for petrification, green for slime, blue for strangulation, cyan for suffocation, white for food poisoning, and crimson for terminal illness. With more than one danger, the colors alternate. |
+| **Orb Effects** | On / Off | Off | **Off:** The health orb shows only your hit points.<br>**On:** The glass of the health orb flashes red when you lose hit points, and violet when you lose a level. The orb glows red when your health is critical, and in the color of a condition that is about to kill you. With more than one danger, the colors alternate. Has no effect when the orbs are hidden. |
 | **Breathing Animations** | On / Off | On | Determines if the game shows the breathing animations of various creatures. |
 | **Item Twinkles** | On / Off | On | **Off:** Items never twinkle.<br>**On:** Wands, rings, amulets, gems, coins, items of gold, platinum, orichalcum, mithril, adamantium, or crystal, and exceptional, mythic, or elementally enchanted items twinkle now and then, less often once you have seen them up close. Weapons twinkle only when they are one of those. Keys, candles, and other small items that you have not examined twinkle a few times each. |
 
@@ -128,8 +138,6 @@ The Settings screen itself is a single scrolling page. The headings below are th
 | **Hover in Get Position** | On / Off | On *(Desktop)* / Off *(Mobile)* | **On:** In every location prompt without arrows, moving the mouse or a hovering pen moves the cursor, and a click or tap picks the square under it. Over the game's buttons, orbs and status bar the cursor stays where it is. A prompt that uses arrows (**Get Position Arrows**, **Look Arrows**) is moved with the arrows instead. Hovering works on the desktop versions; elsewhere the cursor moves with keys, the controller or the arrows.<br>**Off:** Hovering does not move the cursor. While aiming an area spell or scroll, the first click or tap moves the cursor and its preview, and a click or tap on the cursor's square casts. Holding does nothing. |
 | **Auto-Dig** | On / Off | On | Automatically attempts to dig through solid rock or walls when moving into, clicking, or tapping them if wielding a suitable digging tool (like a pick-axe or mattock). Mirrors the `autodig` option. |
 | **Ignore Stopping** | On / Off | Off | Prevents automated pathfinding travel from stopping when your character passes over items, closed doors, or engravings. Mirrors the `ignore_stopping` option. |
-| **Right Mouse Button** | Action | By Role | Configures the game command bound to a right mouse button click. The default "by role" setting triggers role-specific default actions. Mirrors the `right_click_command` option. |
-| **Middle Mouse Button** | Action | By Role | Configures the game command bound to a middle mouse button click. The default "by role" setting triggers role-specific default actions. Mirrors the `middle_click_command` option. |
 | **Quick Engrave Text** | Text String | None | The default text written when using the quick engrave command. Mirrors the `engrave_quicktext` option. The ▼ button next to the text field lists the last 20 texts you have used, newest first: select one to use it, × removes one, and **Clear History** removes them all from the device. |
 | **Quick Engrave Style** | Always ask / Always finger / Last item | Always ask | Selects which engraving method or tool is automatically chosen when executing the quick engrave command: ask every time, always use finger, or use last item. Mirrors the `engrave_quickstyle` option. |
 
@@ -143,6 +151,15 @@ The Settings screen itself is a single scrolling page. The headings below are th
 | **Disable Windows Key** | On / Off | Off | *(Windows only)* Prevents the Windows key from opening the Start menu, to avoid accidental focus loss during gameplay. |
 | **Allow Option Keys** | On / Off | Off | *(macOS only)* **Off:** Option works as Alt, so Option and a key is that key's Alt command.<br>**On:** Option and a key types the character your keyboard layout puts there when it is a regular character, such as `@` on Option+2 in the Finnish layout. Other Option combinations remain Alt commands. |
 
+## 🖱️ Mouse Settings
+
+These settings appear only on the desktop versions, including the Steam Deck. [[Desktop Features]] describes each action and the default actions of each role.
+
+| Setting Name | Options / Values | Default | Description |
+| :----------- | :--------------: | :-----: | :---------- |
+| **Right Mouse Button** | Action | By Role | Configures the game command bound to a right mouse button click. The default "by role" setting triggers role-specific default actions. Mirrors the `right_click_command` option. |
+| **Middle Mouse Button** | Action | By Role | Configures the game command bound to a middle mouse button click. The default "by role" setting triggers role-specific default actions. Mirrors the `middle_click_command` option. |
+
 ## 🎮 Controller Settings
 
 These settings appear on the Steam Deck, and on desktop Linux, macOS, Windows, Android, and iOS once a controller has been detected. See [[Steam Deck Controls]].
@@ -150,7 +167,9 @@ These settings appear on the Steam Deck, and on desktop Linux, macOS, Windows, A
 | Setting Name | Options / Values | Default | Description |
 | :----------- | :--------------: | :-----: | :---------- |
 | **Use Controller** | On / Off | On | Determines if you can play with a game controller or the Steam Deck's built-in controls. |
-| **Hide Command Bar** | On / Off | On | Hides the command bar and the OK and Cancel buttons of menus while you are using the controller. They keep their space, so nothing on the screen moves. When off, the **Bar Commands** section is also shown. |
+| **Hide Command Bar** | On / Off | On | Hides the command bar and the OK and Cancel buttons of menus while you are using the controller. They keep their space, so nothing on the screen moves. A touch outside the visible buttons, the mouse, a key, or disconnecting the controller brings them back. When off, the **Bar Commands** section is also shown. |
+| **Hide Stone Buttons** | On / Off | On | Hides the image buttons in the top-right corner of the game screen, such as Menu, Cancel, and Minimap, while you are using the controller. A touch outside the visible buttons, the mouse, a key, or disconnecting the controller brings them back. |
+| **Move Left Buttons** | On / Off | On | Available only while **Hide Stone Buttons** is on. Affects only a landscape screen, while you are using the controller.<br>**On:** The buttons below the health and mana orbs (Monster, Polearm, Effects, Wield Last, and Skills) move to the top-right corner, where the hidden stone buttons were, so that they do not cover the messages. At most four of them show there.<br>**Off:** They stay below the orbs, as they always do on a portrait screen. |
 | **Play Style** | Directional / Traditional | Directional | How you move and fight on the map with the controller.<br>**Directional:** Your character faces a direction. A attacks or talks to what is in front, holding X turns in place, and a command that asks for a direction goes the way you face. See [[Directional Play Style]].<br>**Traditional:** Walking into a monster attacks it, A does what is possible on your own square, and a radial menu asks for directions. See [[Traditional Play Style]]. |
 | **Grid While Turning** | On / Off | On | Shown only while **Play Style** is Directional.<br>**On:** While you hold X to turn, the map shows its grid, which helps you line up a direction and count squares. **Grid Opacity** sets how strong the grid is.<br>**Off:** The grid shows only when **Grid** is on.<br>The grid is not drawn in ASCII graphics. |
 | **Aim and Confirm** | On / Off | Off | Shown only while **Play Style** is Traditional.<br>**On:** Tilting the left stick aims at the square next to you in that direction without moving: a gold chevron points at it, and a hostile monster there is tinted red. A moves there, and holding A keeps moving. R1 + A, or L3 and then A, runs. With the stick centered, A works as usual, and the D-pad still moves at once.<br>**Off:** The left stick moves as soon as you tilt it. |
@@ -159,10 +178,10 @@ These settings appear on the Steam Deck, and on desktop Linux, macOS, Windows, A
 | **L2 Action** | Command | Kick | The command L2 runs when pressed alone. By Role works here too. |
 | **L1 + R2 Action** | Command | Cast | The command R2 runs while you hold L1. **By Role** picks Cast, which opens your spell list, for Healers, Monks, Priests and Wizards, and Throw for the others. |
 | **R1 + L2 Action** | Command | Throw | The command L2 runs while you hold R1. By Role works as in **L1 + R2 Action**. |
-| **Back Grip L4** | Command | None | Configures the command bound to the L4 back grip. Needs GnollHack's Steam Input layout. Appears only when the controller has back grips. |
-| **Back Grip L5** | Command | None | Configures the command bound to the L5 back grip. Needs GnollHack's Steam Input layout. Appears only when the controller has back grips. |
-| **Back Grip R4** | Command | None | Configures the command bound to the R4 back grip. Needs GnollHack's Steam Input layout. Appears only when the controller has back grips. |
-| **Back Grip R5** | Command | None | Configures the command bound to the R5 back grip. Needs GnollHack's Steam Input layout. Appears only when the controller has back grips. |
+| **Back Grip L4** | Command | None | Configures the command bound to the L4 back grip. Does nothing while you hold L1 or R1, or B in the Directional play style, to prevent accidental presses. Needs GnollHack's Steam Input layout. Appears only when the controller has back grips. |
+| **Back Grip L5** | Command | None | Configures the command bound to the L5 back grip. Does nothing while you hold L1 or R1, or B in the Directional play style, to prevent accidental presses. Needs GnollHack's Steam Input layout. Appears only when the controller has back grips. |
+| **Back Grip R4** | Command | None | Configures the command bound to the R4 back grip. Does nothing while you hold L1 or R1, or B in the Directional play style, to prevent accidental presses. Needs GnollHack's Steam Input layout. Appears only when the controller has back grips. |
+| **Back Grip R5** | Command | None | Configures the command bound to the R5 back grip. Does nothing while you hold L1 or R1, or B in the Directional play style, to prevent accidental presses. Needs GnollHack's Steam Input layout. Appears only when the controller has back grips. |
 
 ## 🔘 Quick Radials Settings
 

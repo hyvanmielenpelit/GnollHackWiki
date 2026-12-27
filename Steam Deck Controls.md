@@ -8,7 +8,7 @@
 
 Button names on this page follow the Steam Deck; see [[Button Names on Other Controllers|#button-names-on-other-controllers]]. A strip of button hints at the bottom of the screen always shows what each button does at the moment.
 
-Touching the screen, using the mouse, or pressing a keyboard key returns the game to its usual on-screen buttons until you use the controller again.
+Touching the screen, using the mouse, or pressing a keyboard key returns the game to its usual on-screen buttons until you use the controller again. The buttons drawn on the map are an exception: you can tap Skills, an action button on the right side of the map, an orb, the status bar, or a pet, and the controller's view stays.
 
 To make the button hints larger, set **Hint Size** in [[Settings]], under Controller, from 100% to 200%.
 
@@ -29,21 +29,7 @@ The back grips and the left trackpad's click need GnollHack's own Steam Input la
 
 You can also play with a game controller on the [[Modern Windows Version]], the [[Linux Version]] on a desktop computer, the [[macOS Version]] from Steam, the [[Android Version]], and the [[iOS Version]] on iPhones and iPads. On Android, USB and Bluetooth controllers work, including USB-C clip-on controllers. On iOS, the controllers that iOS supports as gamepads work. The controls are the same as on the Steam Deck. Connect the controller and press any button, and the game switches to controller mode. The Controller section of [[Settings]] appears once the game has detected a controller.
 
-| Controller | Windows | Linux | macOS | Android | iOS |
-| :--------- | :------ | :---- | :---- | :------ | :-- |
-| **Xbox and other XInput controllers** | ✅ Supported | ✅ Supported | ✅ Supported | ✅ Supported | ✅ Supported |
-| **PlayStation controllers** | Only if Steam presents them as XInput controllers; not tested | Should work; not tested | ✅ Supported | ✅ Supported | ✅ Supported |
-| **Nintendo controllers** | Only if Steam presents them as XInput controllers; not tested | Should work; not tested | Not tested | Not tested | Not tested |
-| **Other gamepads** | Only XInput controllers | Should work if the gamepad reports standard gamepad controls; not tested | Controllers that macOS supports as gamepads | Controllers that Android supports as gamepads | Controllers that iOS supports as gamepads |
-
-If a controller does nothing on Windows, it may not be an XInput controller. On Linux, your user account may not have permission to read the controller. On macOS, pair a wireless controller in System Settings → Bluetooth first. On Android and iOS, pair a wireless controller in the device's Bluetooth settings first, and check that **Use Controller** is on in [[Settings]], under Controller.
-
-Some features are not available on every platform:
-
-- **Back grips:** Only on the Steam Deck. Paddles on other controllers, such as the Xbox Elite controllers, are not read.
-- **On-screen keyboard:** On the Steam Deck, Android, and iOS. On Windows, desktop Linux, and macOS, when the game asks you to type text, such as a wish or a name, type it on a keyboard.
-
-For more details, see [[/Development/Gamepad Support]].
+Which controllers work on each platform, what each platform lacks, and what to do if a controller does nothing are described in [[Gamepad Support]].
 
 ### 🏷️ Button Names on Other Controllers
 
@@ -81,7 +67,7 @@ The triggers, the Quick radial menus, the back grips, looking with the right sti
 
 ### 🎯 Trigger Commands
 
-R2 and L2 each run a command when you press them alone, by default By Role and Kick. By Role runs Cast Quick for Healers, Monks, Priests, and Wizards, Polearm for Knights, and Fire for the other roles. Each trigger also has a second command, which runs when you press it with the other side's shoulder button held: **L1 + R2 Action**, by default Cast (`Shift+z`), and **R1 + L2 Action**, by default Throw (`t`). You can set all four to any command, or None, in [[Settings]], under Controller. To choose one, press A on the row: a radial menu of every command opens. L1 and R1 change the page, a stick selects, A sets it, and B closes. Left and Right on the row step through the commands one at a time.
+R2 and L2 each run a command when you press them alone, by default By Role and Kick. By Role runs Cast Quick for Healers, Monks, Priests, and Wizards, Polearm for Knights, and Fire for the other roles. Each trigger also has a second command, which runs when you press it with the other side's shoulder button held: **L1 + R2 Action**, by default Cast (`Shift+z`), and **R1 + L2 Action**, by default Throw (`t`). With both shoulder buttons held, the triggers do nothing. You can set all four commands to any command, or None, in [[Settings]], under Controller. To choose one, press A on the row: a radial menu of every command opens. L1 and R1 change the page, a stick selects, A sets it, and B closes. Left and Right on the row step through the commands one at a time.
 
 When a trigger's command is Cast Quick, its button hint names your quick spell, such as Cast Minor Healing. While R2 is Cast Quick, the hint strip also shows the L1 + R2 command.
 
@@ -89,7 +75,7 @@ If the command asks for a direction, it takes the direction your character faces
 
 ### ⚙️ Quick Radials
 
-Hold L1, press R1, and release either of them to open the **Right Quick** radial menu. Hold R1, press L1, and release either of them to open the **Left Quick** radial menu. Pressing another button while you hold both, such as A for the Actions radial menu, keeps the radial menu from opening. The action that you choose runs at once. If it asks for a direction, it takes the direction your character faces in the Directional play style, and the Direction radial menu opens in the Traditional play style. Pressing the shoulder button that you pressed second again closes the radial menu. You can change their eight actions in [[Settings]], under Quick Radials. You choose them the same way.
+Hold L1, press R1, and release either of them to open the **Right Quick** radial menu. Hold R1, press L1, and release either of them to open the **Left Quick** radial menu. Pressing another button while you hold both, such as A for the Actions radial menu, keeps the radial menu from opening. L2, R2, and the back grips do nothing then and do not keep it from opening. The action that you choose runs at once. If it asks for a direction, it takes the direction your character faces in the Directional play style, and the Direction radial menu opens in the Traditional play style. Pressing the shoulder button that you pressed second again closes the radial menu. You can change their eight actions in [[Settings]], under Quick Radials. You choose them the same way.
 
 ![The Left Quick and Right Quick radial menus with their default actions](/uploads/Steam%20Deck%20Controls/radial-quick.webp)
 
@@ -100,7 +86,7 @@ Hold L1, press R1, and release either of them to open the **Right Quick** radial
 
 ### 🕹️ Back Grips
 
-L4, L5, R4, and R5 run no command by default. You can set a command for each in [[Settings]], under Controller.
+L4, L5, R4, and R5 run no command by default. You can set a command for each in [[Settings]], under Controller. A back grip does nothing while you hold L1 or R1, or B in the Directional play style, so an accidental squeeze costs nothing.
 
 ![The top edge with L1, L2, R1, and R2, and the back with the back grips](/uploads/Steam%20Deck%20Controls/steam-deck-top-back-v2.webp)
 
@@ -129,6 +115,7 @@ When the game asks you to choose a position on the map:
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-l1.webp" alt="L1" height="22" style="vertical-align: middle" /> <img src="/uploads/Steam%20Deck%20Controls/glyph-r1.webp" alt="R1" height="22" style="vertical-align: middle" /> | Previous and next interesting spot |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-l2.webp" alt="L2" height="22" style="vertical-align: middle" /> <img src="/uploads/Steam%20Deck%20Controls/glyph-r2.webp" alt="R2" height="22" style="vertical-align: middle" /> | Previous and next monster |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-y.webp" alt="Y" height="22" style="vertical-align: middle" /> | Put the cursor on your character |
+| <img src="/uploads/Steam%20Deck%20Controls/glyph-l3.webp" alt="L3" height="22" style="vertical-align: middle" /> | Open the Actions radial menu, without its pages of commands |
 
 ## ⭕ Radial Menus
 
@@ -142,7 +129,7 @@ A radial menu stays open until you choose an item or close it. The exception is 
 
 The radial menus on the map are:
 
-- **Actions:** The actions available on your square, followed by pages of commands. The first of them is the **Quick Commands** page: Rest, Search 20, and Extended, followed by the buttons on the left side of the screen when they are available: Monster, Polearm, Effects, Wield Last or Unwield, and Skills. Each of these keeps its own slot, so a slot is empty while its button is not shown. Monster uses an ability of your polymorphed form or your steed, and Effects pauses, resumes, or ends your spell effects. The other commands follow in alphabetical order on the Commands pages. X goes back to the actions on your square, Y goes to the Quick Commands page, and L2 and R2 jump to the first and the last Commands page.
+- **Actions:** The actions available on your square, and in the Directional play style also those of [[the square you face|Directional Play Style#the-square-you-face]], followed by pages of commands. The first of them is the **Quick Commands** page: Rest, Search 20, and Extended, followed by these buttons of the game screen when they are available: Monster, Polearm, Effects, Wield Last or Unwield, and Skills. Each of these keeps its own slot, so a slot is empty while its button is not shown. Monster uses an ability of your polymorphed form or your steed, and Effects pauses, resumes, or ends your spell effects. The other commands follow in alphabetical order on the Commands pages. X goes back to the available actions, Y goes to the Quick Commands page, and L2 and R2 jump to the first and the last Commands page.
 - **Toggles:** Two pages. **View** has Status Screen, Auto-Center, Max Hit Points, Minimap, More Messages, Alternative Zoom, Max Mana, and Center on Hero, which centers the map on your character and closes the menu. **Map Clicks & Moving** has Travel Mode, Look Mode, Ignore Stopping, and Auto-Dig.
 
   <img src="/uploads/Steam%20Deck%20Controls/radial-toggles-v2.webp" alt="The Toggles radial menu on its View page, with Auto-Center selected" width="800" />
@@ -198,6 +185,10 @@ Favorites also show in the spell lists. The Cast, Mix Spells, View Spells, and S
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-y.webp" alt="Y" height="22" style="vertical-align: middle" /> | Select or unselect all items in menus that allow selecting several |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-l1.webp" alt="L1" height="22" style="vertical-align: middle" /> <img src="/uploads/Steam%20Deck%20Controls/glyph-r1.webp" alt="R1" height="22" style="vertical-align: middle" /> | Jump between sections in menus; page up and down in menus without sections and in text windows |
 | <img src="/uploads/Steam%20Deck%20Controls/glyph-l2.webp" alt="L2" height="22" style="vertical-align: middle" /> <img src="/uploads/Steam%20Deck%20Controls/glyph-r2.webp" alt="R2" height="22" style="vertical-align: middle" /> | First or last row in menus; top or end of a text window |
+| <img src="/uploads/Steam%20Deck%20Controls/glyph-menu.webp" alt="Menu" height="22" style="vertical-align: middle" /> **Menu** | Mark the focused item to be stashed, or unmark it, in the Pick Up, Pick Up and Stash, and Take Out menus. In an inventory menu, switch between the item list and the equipment view |
+| <img src="/uploads/Steam%20Deck%20Controls/glyph-view.webp" alt="View" height="22" style="vertical-align: middle" /> **View** | Stash all in the same menus: mark all selected items, or unmark them if all are marked. With nothing selected, select and mark every item. In an inventory menu, close it |
+
+The [[stash marks|Auto-Stashing Algorithm#stash-marks-in-menus]] show when you carry a container that can take items.
 
 In a yes/no prompt, Y answers Yes and X answers No when the prompt offers them.
 
@@ -270,4 +261,4 @@ Files can be attached and imported from Pictures, GnollHack Screenshots, Documen
 
 ## 📅 Validity
 
-As of version 3.64.
+As of the development code on `master`, December 24, 2026.

@@ -12,7 +12,7 @@ You can also play with a game controller: an Xbox or other XInput controller on 
 
 ## 🖱️ Mouse Button Quick Actions
 
-In the [[Settings]] screen, you can give the **Right Mouse Button** and the **Middle Mouse Button** each a quick action:
+In the [[Mouse section of the Settings screen|Settings#mouse-settings]], you can give the **Right Mouse Button** and the **Middle Mouse Button** each a quick action:
 
 | Quick Action Option | Description |
 | :--- | :--- |

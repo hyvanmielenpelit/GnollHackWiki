@@ -62,7 +62,7 @@ These settings are the same on every device, and all of them are in [[Settings]]
 
 ### Frame Rate
 
-The map draws at the **Map FPS** setting under **General**, which by default follows your display's refresh rate. Its list offers the refresh rate and each whole-number division of it (a half, a third, and so on) that is itself a whole number of 20 FPS or more. Pick 30 or 60 FPS when the list offers it. Otherwise, change the display's refresh rate to 60 Hz or 120 Hz.
+The map draws at the **Map FPS** setting under **General**, whose default depends on your display's refresh rate. Its list offers the refresh rate, half of it, and each other whole-number division of it (a third, a fourth, and so on) that is itself a whole number of 20 FPS or more. Pick 30 or 60 FPS when the list offers it. Otherwise, change the display's refresh rate to 60 Hz or 120 Hz.
 
 Whenever **Map FPS** is 30, 60, or 90, tile animations step 30 times per second, so a 30 FPS stream misses none of their frames. Streaming or recording at 60 FPS makes map scrolling, movement bounces, and floating combat text smoother, and it needs a higher bit rate: Twitch lists 4500 kbps for 1920×1080 at 30 FPS and 6000 kbps at 60 FPS.
 
@@ -73,7 +73,7 @@ Motion looks even when your video frame rate divides **Map FPS** evenly:
 | **60 Hz** | 60 FPS | Keep Default (60) or set **Map FPS** to 30 | Keep Default (60) |
 | **90 Hz (Steam Deck OLED and many Android phones)** | 45 FPS | Set **Map FPS** to 30 or 90 | Switch the display to 60 Hz if supported, or record at 30 FPS |
 | **120 Hz** | 60 FPS | Keep Default (60) or set **Map FPS** to 30 | Keep Default (60) or set **Map FPS** to 120 |
-| **75, 100, 144, or 165 Hz** | 75, 50, 72, or 55 FPS | Set the display to 60 Hz or 120 Hz while you stream or record | The same |
+| **72, 75, 100, 144, or 165 Hz** | 36, 37.5, 50, 48, or 55 FPS | Set the display to 60 Hz or 120 Hz while you stream or record | The same |
 | **180 Hz or 240 Hz** | 60 FPS | Keep Default (60) or set **Map FPS** to 30 | Keep Default (60) |
 
 ### Text Size, Window, and Volume

@@ -47,7 +47,7 @@ The design that every flavor shares is on [[/Development/Design Details of Avalo
 - **Steam Deck**: the player needs a Steam Input layout that outputs a gamepad; with a keyboard and mouse layout, no virtual pad exists and the controls do nothing.
 - **Back grips**: the virtual pad has no paddle buttons, so GnollHack's Steam Input layout sends the grips as F2 to F5, and the game turns them back into grips.
 - **File dialogs**: Gaming Mode has no FileChooser portal, and its GTK dialogs take no controller input, so the game draws its own dialog there.
-- **Shared controller code and testing**: [[/Development/Gamepad Support]] and [[/Development/Testing Avalonia Linux Version on Steam Deck]].
+- **Shared controller code and testing**: [[/Development/Design Details of Gamepad Support]] and [[/Development/Testing Avalonia Linux Version on Steam Deck]].
 
 ## 🔤 Fonts
 

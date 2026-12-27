@@ -11,11 +11,14 @@
      DrawGamepadFacingMarker): a chevron on the edge of the character's square, at its corner for a
      diagonal; a ring with a small ring for the character itself; the ring with a double chevron for
      up and down; the diagonal lock's white arrows while R1 is held (DrawGamepadDiagonalLockArrows),
-     with the chevron in place of the arrow at the faced corner; and the line ahead while X is held.
+     with the chevron in place of the arrow at the faced corner; the line ahead while X is held; and
+     the marker's colors while confused and stunned (GetGamepadFacingPointerColor).
      The map is schematic: a square grid and a plain token for the character, no game tiles. -->
 <svg id="figure" xmlns="http://www.w3.org/2000/svg"></svg>
 <script>
 const POINTER = "rgba(255,208,64,0.961)";       /* 255, 208, 64 at 245 */
+const CONFUSED = "rgba(255,136,24,0.961)";     /* 255, 136, 24 at 245 */
+const STUNNED = "rgba(255,56,40,0.961)";       /* 255, 56, 40 at 245 */
 const OUTLINE = "rgba(24,16,0,0.863)";          /* 24, 16, 0 at 220 */
 const LINE = "rgba(255,208,64,0.376)";          /* 255, 208, 64 at 96 */
 const ARROW = "rgba(248,248,248,0.961)";       /* 248, 248, 248 at 245 */
@@ -24,10 +27,10 @@ const DX = [0, 1, 1, 1, 0, -1, -1, -1];
 const DY = [-1, -1, 0, 1, 1, 1, 0, -1];
 
 const TILE = 66;
-const stroked = (d, width) => {
+const stroked = (d, width, color) => {
   const outline = width + Math.max(2, width * 0.6);
   const at = (w, c) => `<path d="${d}" fill="none" stroke="${c}" stroke-width="${GH.n(w)}" stroke-linecap="round"/>`;
-  return at(outline, OUTLINE) + at(width, POINTER);
+  return at(outline, OUTLINE) + at(width, color || POINTER);
 };
 const ring = (cx, cy, r, width) => {
   const outline = width + Math.max(2, width * 0.6);
@@ -37,7 +40,7 @@ const ring = (cx, cy, r, width) => {
 const P = (x, y) => GH.n(x) + " " + GH.n(y);
 
 /* The marker for a facing, on the square whose center is (cx, cy); with end, the line runs to it */
-const marker = (sector, cx, cy, end) => {
+const marker = (sector, cx, cy, end, color) => {
   const tile = TILE;
   if (sector >= SELF) {
     let s = ring(cx, cy, tile * 0.42, Math.max(2, tile * 0.05));
@@ -65,7 +68,7 @@ const marker = (sector, cx, cy, end) => {
   const backX = tipX - nx * size * 0.75, backY = tipY - ny * size * 0.75;
   const sideX = -ny * size * 0.6, sideY = nx * size * 0.6;
   const d = `M${P(backX + sideX, backY + sideY)}L${P(tipX, tipY)}L${P(backX - sideX, backY - sideY)}`;
-  return s + stroked(d, Math.max(2, size * 0.30));
+  return s + stroked(d, Math.max(2, size * 0.30), color);
 };
 
 /* The diagonal lock's arrows on the square whose center is (cx, cy), without the faced corner's */
@@ -88,7 +91,7 @@ const lockArrows = (sector, cx, cy) => {
 
 /* A piece of map of cols x rows squares with its top-left corner at (x, y) and the character at
    (hx, hy) */
-const map = (x, y, cols, rows, hx, hy, sector, line, lock) => {
+const map = (x, y, cols, rows, hx, hy, sector, line, lock, color) => {
   let s = `<rect x="${x}" y="${y}" width="${cols * TILE}" height="${rows * TILE}" rx="6" fill="#221e19"/>`;
   for (let c = 0; c <= cols; c++)
     s += `<path d="M${x + c * TILE} ${y}V${y + rows * TILE}" stroke="rgba(255,255,255,0.09)" stroke-width="2"/>`;
@@ -111,29 +114,36 @@ const map = (x, y, cols, rows, hx, hy, sector, line, lock) => {
   }
   if (lock)
     s += lockArrows(sector, h[0], h[1]);
-  return s + marker(sector, h[0], h[1], end);
+  return s + marker(sector, h[0], h[1], end, color);
 };
 
-GH.mount(860, 168, () => {
-  /* Label, columns, the character's column, facing, with the line, with the arrows */
-  const figures = [
+GH.mount(860, 316, () => {
+  /* Two rows of figures: label, columns, the character's column, facing, with the line, with the arrows,
+     the marker's color */
+  const figureRows = [[
     ["East", 3, 1, 2, false],
     ["Northeast", 3, 1, 1, false],
     ["Yourself", 3, 1, SELF, false],
     ["Up", 3, 1, UP, false],
-    ["Down", 3, 1, DOWN, false],
+    ["Down", 3, 1, DOWN, false]
+  ], [
     ["Arrows, R1 held", 3, 1, 1, false, true],
-    ["The line, X held", 4, 0, 2, true]
-  ];
-  const top = 40, rows = 3, gap = 30;
-  const total = figures.reduce((a, f) => a + f[1] * TILE, 0) + gap * (figures.length - 1);
-  let x = Math.round((1720 - total) / 2);
-  let s = GH.panel(0, 0, 1720, 336);
-  figures.forEach(f => {
-    const cols = f[1];
-    s += map(x, top, cols, rows, f[2], 1, f[3], f[4], f[5]);
-    s += GH.text(f[0], x + cols * TILE / 2, top + rows * TILE + 26 + GH.FONTS.wiki.cap * 30, GH.FONTS.wiki, 30, "#ede7db", "middle");
-    x += cols * TILE + gap;
+    ["The line, X held", 4, 0, 2, true],
+    ["Confused", 3, 1, 2, false, false, CONFUSED],
+    ["Stunned", 3, 1, 2, false, false, STUNNED]
+  ]];
+  const rows = 3, gap = 30, rowHeight = 296;
+  let s = GH.panel(0, 0, 1720, 632);
+  figureRows.forEach((figures, r) => {
+    const top = 40 + r * rowHeight;
+    const total = figures.reduce((a, f) => a + f[1] * TILE, 0) + gap * (figures.length - 1);
+    let x = Math.round((1720 - total) / 2);
+    figures.forEach(f => {
+      const cols = f[1];
+      s += map(x, top, cols, rows, f[2], 1, f[3], f[4], f[5], f[6]);
+      s += GH.text(f[0], x + cols * TILE / 2, top + rows * TILE + 26 + GH.FONTS.wiki.cap * 30, GH.FONTS.wiki, 30, "#ede7db", "middle");
+      x += cols * TILE + gap;
+    });
   });
   return s;
 });
