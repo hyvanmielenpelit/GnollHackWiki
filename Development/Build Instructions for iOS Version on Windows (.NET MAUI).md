@@ -32,19 +32,20 @@ When building the native iOS library from the GnollHack solution, the build proc
 ### Provisioning
 
 1. Create an Apple developer account if you don't already have one (already needed for the Xamarin iOS version) at [developer.apple.com](https://developer.apple.com/)
-2. Create provisioning profiles for GnollHackM at [developer.apple.com](https://developer.apple.com/)
+2. Create an App ID for GnollHack at [developer.apple.com](https://developer.apple.com/) if you do not have one, and enable the **Extended Virtual Addressing** capability for it. If you enable it later, generate your provisioning profiles again; with an older profile, the build stops with the error `MT7140`.
+3. Create provisioning profiles for GnollHackM at [developer.apple.com](https://developer.apple.com/)
     - Development profile for debugging on your device
     - If need be, distribution profile for distribution on App Store
-3. In Visual Studio > Tools > Options > Xamarin > Apple Accounts
+4. In Visual Studio > Tools > Options > Xamarin > Apple Accounts
     - Add your developer AppleID
     - Then select your team on the right-hand side box and press View Details
     - The dialog box should show all of your certificates and provisioning profiles
     - Click Download All Profiles
-4. Set the provisioning profile information in `GnollHackM.csproj` project file to your profiles
+5. Set the provisioning profile information in `GnollHackM.csproj` project file to your profiles
     - Open `GnollHackM.csproj` and update `<CodesignKey>` and `<CodesignProvision>` under the appropriate `<PropertyGroup>` for Debug and Release configurations with your Apple Developer Certificate name and Provisioning Profile name.
     - Debug configuration should use Development profile
     - Release configuration can use either Development profile (if you do not plan to distribute on App Store) or Distribution profile
-5. On Mac, open Xcode and add your Apple developer account to Xcode 26.5 in Xcode > Settings > Accounts if it is not already there
+6. On Mac, open Xcode and add your Apple developer account to Xcode 26.5 in Xcode > Settings > Accounts if it is not already there
     - Press the + in the left bottom corner of the dialog box
     - You can also download the manual profiles by clicking Download Manual Profiles and adding them then to Keychain Access, but this may not be necessary
 
