@@ -281,9 +281,8 @@ Coming from ADOM, you will recognize the kind of game at once, find a different 
 - Talents and star signs
 - Alchemy and Smithing as skills of your own, and herbs to grow
 - A monster memory
-- A tutorial mode
+- A tutorial mode (but it has contextual in-game hints at lower difficulties)
 - Steam Achievements (but it has cross-platform in-game achievements)
-- ADOM's age: GnollHack began in 2019 and was first released in 2023
 
 ### Which One to Play
 
