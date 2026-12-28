@@ -239,10 +239,6 @@ Both projects say that people make their art and audio.
 - **GnollHack:** The art, music, sound, and voices are made by people. Since summer 2026, much of the client and server code has been written with coding agents under human review, and the [[Gnoll Overseer]] answers with AI models. The illustrations of this wiki are AI-generated and do not show the game. See the [[AI Usage Policy]].
 - **ADOM:** According to the artist's post of December 2026, language models were used to analyze code and to write small internal scripts. All art and animation is drawn by hand, and the music and sounds are originals by Lucas Dieguez and licensed sound libraries, with no generated sound.
 
-### Audience
-
-ADOM is the older game and has the larger audience on Steam, with 1,256 user reviews, 86% of them positive. GnollHack, which came to Steam in 2025, has 65 user reviews, 90% of them positive.
-
 ## 💡 Summary for ADOM Players
 
 Coming from ADOM, you will recognize the kind of game at once, find a different world and a different presentation, and miss several systems that ADOM has.
