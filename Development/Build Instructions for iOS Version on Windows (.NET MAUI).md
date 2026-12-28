@@ -41,7 +41,7 @@ When building the native iOS library from the GnollHack solution, the build proc
     - Add your developer AppleID
     - Then select your team on the right-hand side box and press View Details
     - The dialog box should show all of your certificates and provisioning profiles
-    - Click Download All Profiles
+    - Click Download All Profiles. Visual Studio 2026 saves them in `%LOCALAPPDATA%\maui\iOS\Provisioning\Profiles`
 5. Set the provisioning profile information in `GnollHackM.csproj` project file to your profiles
     - Open `GnollHackM.csproj` and update `<CodesignKey>` and `<CodesignProvision>` under the appropriate `<PropertyGroup>` for Debug and Release configurations with your Apple Developer Certificate name and Provisioning Profile name.
     - Debug configuration should use Development profile

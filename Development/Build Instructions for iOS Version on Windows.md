@@ -21,7 +21,7 @@ On the Windows computer, do the following:
 4. [[/Development/Configure Visual Studio for Mobile Version Development]]
 5. Create `C:\Xamarin\iOSArchive` in File Explorer and set **Archives Location** to it in **Visual Studio → Tools → Options → Xamarin → iOS Settings**.
 6. In Windows, browse for environmental variables. Change both `TEMP` to `C:\Temp` and `TMP` to `C:\Temp`. Create the `C:\Temp` directory.
-7. Restart Visual Studio 2026 and the computer.
+7. Restart Visual Studio 2022 and the computer.
 8. **NEW** — If you are using an old version of the repository, you may need to [[/Development/delete old directories]], because we have changed some paths.
 
 ### 1.3. Software Installation and Configuration on Mac Computer
@@ -82,7 +82,7 @@ In Xcode on the Mac computer,
 3. Right-click on the certificate and **Export** it to create a **.p12** file into the `Development` directory.
 
 On the Windows computer,
-1. Copy the .p12 file to Windows and import it to Visual Studio 2026 using **Tools → Xamarin → Apple Accounts**.
+1. Copy the .p12 file to Windows and import it to Visual Studio 2022 using **Tools → Options → Xamarin → Apple Accounts**.
 2. Select first to **Add to add your apple developer account**.
 3. Then select it, and press **View Details**. (Nothing is showing up because of some bugs.)
 4. Click **Import Certificate** and select your .p12 file. Nothing is still showing up because of some bugs, but you now have the Developer Certificate installed. 
@@ -91,7 +91,7 @@ On the Windows computer,
 #### 1.5.2. Create Identifier
 
 In Visual Studio on Windows,
-- **Create a new Device** by pressing + next to the **Identifiers** title. This is the same as the BundleID for the game, e.g. `com.soundmindgames.GnollHack`, which can be set in Visual Studio 2026 in **Info.plist** in the Xamarin.iOS project's main directory.
+- **Create a new Device** by pressing + next to the **Identifiers** title. This is the same as the BundleID for the game, e.g. `com.soundmindgames.GnollHack`, which can be set in Visual Studio 2022 in **Info.plist** in the Xamarin.iOS project's main directory.
 
 #### 1.5.3. Create Device
 
@@ -114,7 +114,7 @@ On the Mac computer,
 `C:\Users\[loginname]\AppData\Local\Xamarin\iOS\Provisioning\Profiles`
     - where `[loginname]` is your login name on Windows
 
-You do *not* need to change the file name. The profile should now appear to Visual Studio 2026 in **Manual Provisioning**.
+You do *not* need to change the file name. The profile should now appear to Visual Studio 2022 in **Manual Provisioning**.
 
 #### 1.5.5 Set Manual Provisioning for Xamarin iOS Project
 
@@ -198,7 +198,7 @@ On Windows,
 1. Follow the instructions for debugging steps 1–7.
 2. Select **Release** as your solution configuration in the menu bar.
 3. **Rebuild solution**.
-4. Create an archive on Visual Studio 2026 using **right-click on the GnollHackX.iOS project** and select **Archive…**
+4. Create an archive on Visual Studio 2022 using **right-click on the GnollHackX.iOS project** and select **Archive…**
 5. Wait until the Archive process completes.
 
 On Mac,
