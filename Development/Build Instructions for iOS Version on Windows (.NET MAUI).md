@@ -36,7 +36,8 @@ When building the native iOS library from the GnollHack solution, the build proc
 3. Create provisioning profiles for GnollHackM at [developer.apple.com](https://developer.apple.com/)
     - Development profile for debugging on your device
     - If need be, distribution profile for distribution on App Store
-4. In Visual Studio > Tools > Options > Xamarin > Apple Accounts
+4. In Visual Studio 2026 > Tools > Options > .NET MAUI > Apple > Accounts, press Configure
+    - In Visual Studio 2022, go to Tools > Options > Xamarin > Apple Accounts instead
     - Add your developer AppleID
     - Then select your team on the right-hand side box and press View Details
     - The dialog box should show all of your certificates and provisioning profiles
