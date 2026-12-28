@@ -41,11 +41,15 @@ Both games show the map from above in hand-drawn 2D tiles, with the interface ar
 
 ### Underground
 
-**GnollHack:** A fight in a cave among gnomes, dwarves, and ghouls.
+#### GnollHack
+
+A fight in a cave among gnomes, dwarves, and ghouls.
 
 ![GnollHack: A fight in a cave among gnomes, dwarves, and ghouls](/uploads/GnollHack%20vs.%20ADOM/gnollhack-cave-fight-q85.webp)
 
-**ADOM:** A level 1 character and a minotaur on opposite banks of an underground river.
+#### ADOM
+
+A level 1 character and a minotaur on opposite banks of an underground river.
 
 ![ADOM: A level 1 character and a minotaur on opposite banks of an underground river](/uploads/GnollHack%20vs.%20ADOM/adom-cave-q85.webp)
 
@@ -53,11 +57,15 @@ Both games show the map from above in hand-drawn 2D tiles, with the interface ar
 
 ### Outdoors
 
-**GnollHack:** A battle on an open plain, with the companions' hit points at the top left.
+#### GnollHack
+
+A battle on an open plain, with the companions' hit points at the top left.
 
 ![GnollHack: A battle on an open plain, with the companions' hit points at the top left](/uploads/GnollHack%20vs.%20ADOM/gnollhack-plains-battle-q85.webp)
 
-**ADOM:** A level 1 character on the grass of a village, between a building stocked with food and two villagers.
+#### ADOM
+
+A level 1 character on the grass of a village, between a building stocked with food and two villagers.
 
 ![ADOM: A level 1 character on the grass of a village, between a building stocked with food and two villagers](/uploads/GnollHack%20vs.%20ADOM/adom-village-q85.webp)
 
@@ -65,11 +73,15 @@ Both games show the map from above in hand-drawn 2D tiles, with the interface ar
 
 ### A Special Room
 
-**GnollHack:** The Oracle answers a consultation among her fountains.
+#### GnollHack
+
+The Oracle answers a consultation among her fountains.
 
 ![GnollHack: The Oracle answers a consultation among her fountains](/uploads/GnollHack%20vs.%20ADOM/gnollhack-oracle-q85.webp)
 
-**ADOM:** A level 50 character in a shop on dungeon level 10. The message line gives the price of the unpaid item underfoot.
+#### ADOM
+
+A level 50 character in a shop on dungeon level 10. The message line gives the price of the unpaid item underfoot.
 
 ![ADOM: A level 50 character in a shop on dungeon level 10, with the price of an unpaid item in the message line](/uploads/GnollHack%20vs.%20ADOM/adom-shop-q85.webp)
 
@@ -123,17 +135,17 @@ ADOM gives you more to choose from when you create a character, and any of its r
 
 | System | GnollHack | ADOM |
 | :--- | :--- | :--- |
-| **Turns** | Turn-based on a square grid | Turn-based on a square grid |
+| **Turns** | Turn-based on a grid. The tiles are in the 2:3 aspect ratio. | Turn-based on a square grid |
 | **Magic** | Over 200 [[spells]] in 12 schools, prepared with material [[reagents]] and never forgotten | 47 spells in arcane and clerical schools, open to every class, and mindcraft, the mental powers of the Mindcrafter |
-| **Religion** | A god for each alignment. [[Praying]] works on a hidden timeout and depends on your Luck and alignment record. You sacrifice on altars, temple priests sell services, and a god can [[crown|Crowning]] you once | A hidden piety value with the gods of each alignment. Sacrifices on altars raise it and prayers spend it. A very pious character at the far end of an alignment can be crowned its champion, which brings an artifact and an immunity to one element |
+| **Religion** | A god for each alignment. [[Praying]] works on a hidden timeout and depends on your Luck and alignment record. You sacrifice on altars, temple priests sell services, and a god can [[crown|Crowning]] you once. | A hidden piety value with the gods of each alignment. Sacrifices on altars raise it and prayers spend it. A very pious character at the far end of an alignment can be crowned its champion, which brings an artifact and an immunity to one element. |
 | **Identification** | Many identification scrolls and wands, paid identification by shopkeepers and other NPCs, and exact item stats in the game | Scrolls of identify, which do more when blessed and less when cursed, an Identify spell, and shops: Stepping on an item in a shop identifies it |
-| **Hunger** | You become hungry over time and eat food and the corpses of the monsters you kill | A satiation value drops every turn, faster under a heavy load and much faster on the wilderness map. You eat food and corpses, and you can starve |
-| **Time Pressure** | No counterpart: GnollHack has no corruption and no time limit | Corruption. It builds up over time and mutates your character, sometimes usefully. It speeds up sharply if the Chaos gate stays open too long, and a fully corrupted character ends the game. The press kit counts 35 corruption effects |
-| **Equipment** | 22 [[equipment slots]], and items with quality tiers and mythic and legendary affixes | 896 base items by the developer's count, with random prefixes and suffixes, and 140 artifacts. Items can be damaged or destroyed |
-| **Crafting** | Spells are mixed from reagents. A Smith in a [[/Rooms/Smithy]] repairs and upgrades weapons and armor for a fee | Skills of your own: Alchemy mixes two ingredients into a potion from a known recipe, and Smithing repairs and improves metal items at a forge. Herbs grow in patterns that follow a variant of Conway's Game of Life |
-| **Companions** | You start with a pet, and you can give pets orders and equipment and hire mercenaries; see [[/Items/Manuals/Understanding Pets and Hirelings]] | Animals tamed with music or food, undead raised with Necromancy, summoned familiars, and a few named characters who join you. They take four orders: Wait, follow, move, and attack |
-| **Shops** | [[/Rooms/Shops]] run by shopkeepers, who also identify items for a fee | Seven shops that are always there, in villages, in Dwarftown, and elsewhere, and random ones in the dungeons. Prices depend on your race, your Charisma or Appearance, and the Haggling skill, and shoplifting is possible |
-| **Monster Information** | Messages show the exact damage of each hit, and the [[Gnoll Overseer]] can look up a monster's data | A monster memory records what your character has learned about each kind of monster and grows more detailed with every kill |
+| **Hunger** | You become hungry over time and eat food and the corpses of the monsters you kill | A satiation value drops every turn, faster under a heavy load and much faster on the wilderness map. You eat food and corpses, and you can starve. |
+| **Time Pressure** | No counterpart: GnollHack has no corruption and no time limit, but a slower ascension yields less score than a faster one. | Corruption. It builds up over time and mutates your character, sometimes usefully. It speeds up sharply if the Chaos gate stays open too long, and a fully corrupted character ends the game. The press kit counts 35 corruption effects |
+| **Equipment** | 22 [[equipment slots]], and items with quality tiers and mythic and legendary affixes | 896 base items by the developer's count, with random prefixes and suffixes, and 140 artifacts. Items can be damaged or destroyed. |
+| **Crafting** | Spells are mixed from reagents. A Smith in a [[/Rooms/Smithy]] repairs and upgrades weapons and armor for a fee. | Skills of your own: Alchemy mixes two ingredients into a potion from a known recipe, and Smithing repairs and improves metal items at a forge. Herbs grow in patterns that follow a variant of Conway's Game of Life. |
+| **Companions** | You start with a pet, and you can give pets orders and equipment and hire mercenaries; see [[/Items/Manuals/Understanding Pets and Hirelings]] | Animals tamed with music or food, undead raised with Necromancy, summoned familiars, and a few named characters who join you. They take four orders: Wait, follow, move, and attack. |
+| **Shops** | [[/Rooms/Shops]] run by shopkeepers, who also identify items for a fee | Seven shops that are always there, in villages, in Dwarftown, and elsewhere, and random ones in the dungeons. Prices depend on your race, your Charisma or Appearance, and the Haggling skill, and shoplifting is possible. |
+| **Monster Information** | Messages show the exact damage of each hit, and a [[/Items/wand of probing]] can be used to see monster details | A monster memory records what your character has learned about each kind of monster and grows more detailed with every kill |
 
 ## ⚰️ Death, Saving, and Difficulty
 
@@ -167,8 +179,8 @@ Both games are played alone, and both connect their players indirectly.
 | **Dead Characters** | [[Bones Sharing]]: The level where a character died in Classic Mode can appear in another player's game | Player ghosts: You can meet your earlier dead characters and fight them for their treasure. On Steam, ghosts also travel to other players' games |
 | **Scores** | Top scores are posted to an online server, and games reach the NetHack Scoreboard | The Steam edition has global and shared highscores |
 | **Events** | [[Tournaments]] such as [[Junethack]], which is held in June | The weekly challenge game of ADOM Deluxe |
-| **Achievements** | None on Steam. Achievements inside the game count toward the [[score|Scoring]] | 83 Steam Achievements. GOG lists achievements too |
-| **Saved Games on Other Devices** | [[Save File Transfer]] through the cloud between all six platforms | Steam lists no Steam Cloud for ADOM. GOG lists cloud saves |
+| **Achievements** | No Steam achievements, but the achievements inside the game count toward the [[score|Scoring]] | 83 Steam Achievements. GOG lists achievements, too. |
+| **Saved Games on Other Devices** | [[Save File Transfer]] through the cloud between all six platforms | Steam lists no Steam Cloud for ADOM. GOG lists cloud saves. |
 | **AI Advisor** | The [[Gnoll Overseer]], optional and free with the system models | None |
 
 GnollHack's online features need a free [[GnollHack Account]] and an internet connection. The game itself works without either.
@@ -188,7 +200,7 @@ GnollHack's online features need a free [[GnollHack Account]] and an internet co
 | **Linux** | ✅ Native [[Linux Version]] on [Steam](https://store.steampowered.com/app/3558190/GnollHack/?utm_source=wiki) (**free**), also available as an AppImage | ✅ ADOM Deluxe on [Steam](https://store.steampowered.com/app/333300/) and [GOG](https://www.gog.com/en/game/adom). The classic version on [IndieDB](https://www.indiedb.com/games/adom-ancient-domains-of-mystery/downloads) (**free**), in builds for Debian and Ubuntu |
 | **Steam Deck** | ✅ Native on [Steam](https://store.steampowered.com/app/3558190/GnollHack/?utm_source=wiki) (**free**), with built-in [[Steam Deck Controls]]. Valve's rating is Unknown, which means that Valve has not tested the game | ✅ On [Steam](https://store.steampowered.com/app/333300/). Valve's rating is Playable: The default controller configuration works, but the button pictures do not match the Deck's, and the on-screen keyboard has to be opened by hand |
 | **Game Controllers** | ✅ A controller interface with radial menus and on-screen button hints, on the Steam Deck, Windows, Linux, macOS, Android, and iOS | Steam lists no controller support |
-| **Cross-Device Saves** | ✅ [[Save File Transfer]] through the cloud between all six platforms, with a [[GnollHack Account]] | Steam lists no Steam Cloud. GOG lists cloud saves |
+| **Cross-Device Saves** | ✅ [[Save File Transfer]] through the cloud between all six platforms, with a [[GnollHack Account]] | Steam lists no Steam Cloud. GOG lists cloud saves. |
 
 ADOM's press kit gives the size of the download as about 550 MB for the graphical version and about 2 MB for the text-only one. In his announcement of December 2025, Thomas Biskup wrote that discounts on ADOM will be kept small from now on. [[Download]] has the details for each of GnollHack's platforms.
 
@@ -258,7 +270,7 @@ Coming from ADOM, you will recognize the kind of game at once, find a different 
 - NetHack's dungeon, with Sokoban, the Gnomish Mines, a Quest for your class, Gehennom, and the Elemental Planes
 - The [[Gnoll Overseer]], an AI advisor inside the game
 - [[Bones Sharing]] and [[Save File Transfer]] between devices
-- Current releases: The latest version came out in December 2026
+- Current releases: Development is ongoing while writing this article in December 2026
 
 ### What GnollHack Does Not Have
 
@@ -270,8 +282,7 @@ Coming from ADOM, you will recognize the kind of game at once, find a different 
 - Alchemy and Smithing as skills of your own, and herbs to grow
 - A monster memory
 - A tutorial mode
-- A switch between graphics and ASCII inside the app
-- Steam Achievements
+- Steam Achievements (but it has cross-platform in-game achievements)
 - ADOM's age: GnollHack began in 2019 and was first released in 2023
 
 ### Which One to Play
@@ -281,8 +292,6 @@ ADOM is the better fit if you want a world to travel, many quests and endings, t
 GnollHack is the better fit if you want to play on a phone, a tablet, or a controller, to hear the characters speak, to choose what death costs without buying an edition, or to play NetHack's dungeon and its item interactions with graphics and sound.
 
 Neither game replaces the other. Both can be started for free, so an ADOM player loses nothing by trying GnollHack, and a GnollHack player who wants an overworld and a story loses nothing by trying ADOM's classic version.
-
-[[Starting Guide for Beginners]] covers the first steps in GnollHack.
 
 ## 📖 See Also
 
