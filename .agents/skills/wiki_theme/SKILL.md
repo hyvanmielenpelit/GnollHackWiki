@@ -1,6 +1,6 @@
 ---
 name: wiki_theme
-description: "How the GnollHack wiki theme is built and changed: gnollhack-theme.css, its fonts and background art, Primer variable overrides, the dark color mode in layout.mustache, the cookie consent notice and its script, the full-screen image viewer, automatic content-hash versioning with {{#asset_url}}, the cache rules, and the visual and contrast checks. Read before changing the wiki's look or anything in .gollum/."
+description: "How the GnollHack wiki theme is built and changed: gnollhack-theme.css, its fonts and background art, Primer variable overrides, the dark color mode in layout.mustache, the cookie consent notice and its script, the full-screen image and table viewers, automatic content-hash versioning with {{#asset_url}}, the cache rules, and the visual and contrast checks. Read before changing the wiki's look or anything in .gollum/."
 ---
 
 # GnollHack Wiki Theme
@@ -32,6 +32,8 @@ marketing site, GnollHack Account, and Gnoll Overseer. `wiki_editing` section 4 
   after the theme `<link>`; the only place Google Tag Manager is loaded (section 10).
 - `.gollum/js/gnollhack-image-viewer.js`: the full-screen image viewer, loaded with `defer`
   right after the search script (section 11).
+- `.gollum/js/gnollhack-table-viewer.js`: the full-screen table viewer, loaded with `defer`
+  right after the image viewer script (section 12).
 
 The code that versions and caches these files is in the GnollHackWikiConfig repository
 (`lib/gnollhack_assets.rb`, `config.rb`).
@@ -154,9 +156,10 @@ is dark only; there is no light mode.
 Every theme rule except the `@font-face` rules, the `:root` tokens, and the code word-wrap
 rule is inside `@media screen`, so printing keeps Gollum's light print stylesheet. Keep new
 rules inside it. The one other exception is the `@media print` rule that hides the cookie
-consent notice, the Cookie Settings button and the image expand buttons (`.gh-consent`,
-`.gh-cookie-settings`, `.gh-image-expand`), so a notice left open is not printed, and
-neither are the buttons, which no screen rule styles there.
+consent notice, the Cookie Settings button, the image and table expand buttons, and an open
+table viewer (`.gh-consent`, `.gh-cookie-settings`, `.gh-image-expand`, `.gh-table-expand`,
+`.gh-table-viewer`), so a notice left open is not printed, and neither are the buttons,
+which no screen rule styles there. With the table viewer hidden, the page under it prints.
 
 ## 7. Accessibility and Visual Checks
 
@@ -179,15 +182,17 @@ neither are the buttons, which no screen rule styles there.
   text color.
 - Pages to check: Home, Download, an item page and a monster page, Skill Comparison
   (tables), a Development page with code, Scoring (KaTeX), Options (ingress), Key Bindings
-  (wide images and their expand buttons, section 11), search,
+  (wide images and their expand buttons, section 11), Skill Comparison and Graphical
+  NetHack Ports and Variants (wide tables and their expand buttons, section 12), search,
   overview, latest changes, history, and a missing page. Check each at 1280px and 375px
   wide, and at 375px also the phone menu, open. At 375px there is no horizontal page
   scroll; wide tables scroll inside their container.
 - Desktop browser emulation reproduces neither iOS Safari's zoom on focused fields nor iOS
   font fallback; check those on a real iPhone.
 - The `@media (forced-colors: active)` block drops the background art, keeps the menu
-  button's and the image expand button's masked icons in `ButtonText` and the heading link
-  icon in `LinkText`, and borders the image viewer; system colors apply.
+  button's and the image and table expand buttons' masked icons in `ButtonText` and the
+  heading link icon in `LinkText`, and borders the image and table viewers; system colors
+  apply.
 
 ## 8. Font Subset and Weights
 
@@ -293,3 +298,72 @@ pages; run the closing check in `wiki_editing` section 18. `.woff2` and `.webp` 
     there are none and no horizontal scroll.
   - Keyboard only, print preview (no buttons), forced colors (button border and icon
     visible, the dialog bordered).
+
+## 12. Full-Screen Table Viewer
+
+- `gnollhack-table-viewer.js` gives every page table that full screen would make wider an
+  expand button. The button opens a copy of the table in a modal
+  `<dialog class="gh-lightbox gh-table-viewer">` that fills the window and scrolls in both
+  directions, with the header row always in view. Without JavaScript nothing changes.
+- A table qualifies when all of these hold:
+  - it is in the page body (`#wiki-body .main-content > .markdown-body`) and not inside
+    another table;
+  - it needs more width: its unwrapped (`max-content`) width is at least `MIN_WIDTH_RATIO`
+    (1.1) times the width it has, or it scrolls sideways;
+  - there is room outside the text column: the window's width less `VIEWER_MARGINS` is at
+    least `MIN_WIDTH_RATIO` times the width the table has. A table that already spans the
+    window gets no button, whatever the window's size;
+  - the window matches the script's `MIN_VIEWPORT` constant, `(min-width: 1012px)`, the
+    same rule as for images.
+- `VIEWER_MARGINS` (32) repeats the 16px side margins of `.gh-table-viewer-scroll` in the
+  theme. Change the two together.
+- A long but narrow table, such as Experience Level, gets no button: full width would not
+  change it.
+- All tables are measured in one pass, at load and whenever a table changes size
+  (`ResizeObserver`), which also covers KaTeX, rendered after the script has run. A table
+  is wrapped in `<div class="gh-table-frame">`, with its button, only when it first
+  qualifies; afterwards the button is only hidden or shown. The frame must not move or
+  resize anything: compare `getBoundingClientRect()` of the page's blocks with the script
+  blocked and with it.
+- The viewer shows a copy, so the page keeps its table and does not jump. The copy drops
+  `id` attributes, which must stay unique in the document, and the image viewer's buttons
+  and `zoom-in` cursor, whose handlers a copy does not have.
+- The viewer's title is the text of the nearest heading above the table, or the page title
+  if there is none. The button's name is `View table full screen: <heading>`.
+- It differs from the image viewer (section 11) in these ways:
+  - The button sits in the gutter left of the table, not on its top-right corner, where a
+    table has header text. It is always visible, in the muted color, and sticky, so it stays
+    in view while a long table scrolls past.
+  - Only the button opens the viewer. A click on the table does nothing, because cells hold
+    links and text that people select.
+  - Close and Esc close the viewer; a click beside the table does not. A text selection that
+    ends outside the table counts as a click there and would close it.
+  - A link to a section of the same page closes the viewer, so the section shows.
+- The viewer's table uses separate borders, drawn once per edge: collapsed borders do not
+  move with a sticky header. The header's background is opaque, so rows do not show through.
+- Focus is the browser's, with the same rules as in section 11. `autofocus` puts it on the
+  scrolling area, not on Close, so the arrow keys and Page Down work at once.
+- The selector depends on Gollum's `wiki_content.mustache` structure; after a Gollum
+  upgrade, check that Skill Comparison still gets its button.
+- Checks after a change:
+  - Skill Comparison at 1440px: one button, on Combat Skills. Options at 1440px: ten
+    buttons, and every block has the same place and size as with the script blocked.
+  - Graphical NetHack Ports and Variants, Experiments table: the button stays in view while
+    the page scrolls, the viewer uses the full width, and the header row stays at the top.
+  - Keyboard only: Enter opens, Page Down scrolls the table and not the page, Tab stays
+    within the dialog and the browser, Esc closes, and focus returns to the button.
+  - GnollHack vs. ADOM: a section link in the viewer closes it and shows the section.
+  - Hit Point and Mana Regeneration Rates: the first table has a button, and its formulas
+    show in the viewer. Monster Status Symbols: the icons show in the viewer.
+  - Key Bindings: the five image buttons are still there and open the image viewer.
+  - Buttons at 1012px, none at 1000px or 375px, and no sideways page scroll.
+  - Options with `MIN_VIEWPORT` set to `"all"` in a scratch clone: no buttons at 375px,
+    although its tables scroll sideways there. Without that change, at 1012px, hiding the
+    sidebar and setting the column to full width removes the buttons, and undoing it brings
+    them back.
+  - Technological Overview of GnollBench: the table inside a list gets no button, because
+    its text fits the column. If a table in a list or quote ever qualifies, check that its
+    button, which sits over the indent, covers no text.
+  - Print preview with the viewer closed and open (no buttons, the page prints), forced
+    colors (button border and icon visible, the dialog bordered), button icon at least 3:1
+    against the panel, header text at least 4.5:1 while rows pass under it.

@@ -367,6 +367,7 @@ When referencing or comparing different games and NetHack variants, use the foll
 ## 14. Tables
 
 - **First Column**: Usually bold the values of the first column of Markdown tables, when it contains only values and no wikilinks.
+- **Full-Screen View**: On desktop, a table that needs more width than the text column, in a window that has it, gets a button that opens it full screen (`wiki_theme` section 12). The nearest heading above the table is its title there, so a wide table belongs under a heading that describes it.
 
 ## 15. Legal and Store Compliance Documents
 

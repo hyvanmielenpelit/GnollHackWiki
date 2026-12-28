@@ -1203,11 +1203,13 @@
     cursor: pointer;
   }
 
-  .gh-image-expand[hidden] {
+  .gh-image-expand[hidden],
+  .gh-table-expand[hidden] {
     display: none;
   }
 
-  .gh-image-expand::before {
+  .gh-image-expand::before,
+  .gh-table-expand::before {
     content: "";
     width: 20px;
     height: 20px;
@@ -1292,6 +1294,111 @@
     max-width: calc(100% - 32px);
     max-height: calc(100% - 16px);
     object-fit: contain;
+  }
+
+  /* -------------------------------------------------------------------------
+   * Full-screen table viewer
+   * ----------------------------------------------------------------------- */
+
+  /* gnollhack-table-viewer.js wraps a table that needs more width than the column in a
+     frame. The rail puts its expand button in the gutter left of the table, where the
+     button stays in view while a long table scrolls past. */
+  .gh-table-frame {
+    position: relative;
+  }
+
+  .gh-table-rail {
+    position: absolute;
+    top: 4px;
+    bottom: 0;
+    left: -31px;
+    width: 28px;
+  }
+
+  .gh-table-expand {
+    position: sticky;
+    top: 12px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    width: 28px;
+    height: 28px;
+    padding: 0;
+    color: var(--gh-muted);
+    background-color: transparent;
+    border: 0;
+    border-radius: 6px;
+    cursor: pointer;
+  }
+
+  .gh-table-expand::before {
+    -webkit-mask-size: 16px 16px;
+    mask-size: 16px 16px;
+  }
+
+  .gh-table-expand:is(:hover, :focus-visible) {
+    color: var(--gh-gold);
+    background-color: var(--gh-btn-bg);
+  }
+
+  /* The table viewer is opaque, so the page does not show through the rows. */
+  dialog.gh-table-viewer {
+    background-color: var(--gh-surface-solid);
+  }
+
+  .gh-table-viewer > .gh-lightbox-bar {
+    align-items: center;
+    justify-content: space-between;
+    gap: 16px;
+  }
+
+  .gh-table-viewer-title {
+    margin: 0;
+    font-size: 20px;
+    overflow-wrap: anywhere;
+  }
+
+  .gh-table-viewer-scroll {
+    margin: 0 16px 16px;
+    padding: 0;
+    overflow: auto;
+    overscroll-behavior: contain;
+  }
+
+  .gh-table-viewer-scroll:focus-visible {
+    outline: 2px solid var(--gh-gold);
+    outline-offset: 2px;
+  }
+
+  /* As wide as its text needs, up to the window. Separate borders, drawn once per edge,
+     move with the sticky header. */
+  .gh-table-viewer-scroll > table {
+    display: table;
+    width: auto;
+    max-width: none;
+    margin: 0 auto;
+    overflow: visible;
+    border-spacing: 0;
+    border-collapse: separate;
+  }
+
+  .gh-table-viewer-scroll > table :is(th, td) {
+    border-width: 0 1px 1px 0;
+  }
+
+  .gh-table-viewer-scroll > table :is(th, td):first-child {
+    border-left-width: 1px;
+  }
+
+  .gh-table-viewer-scroll > table > :first-child > tr:first-child > * {
+    border-top-width: 1px;
+  }
+
+  .gh-table-viewer-scroll > table > thead {
+    position: sticky;
+    top: 0;
+    z-index: 1;
+    background-color: var(--gh-surface-solid);
   }
 }
 
@@ -1429,11 +1536,13 @@ pre, code {
     background-color: Mark;
   }
 
-  .gh-image-expand {
+  .gh-image-expand,
+  .gh-table-expand {
     border: 1px solid ButtonText;
   }
 
-  .gh-image-expand::before {
+  .gh-image-expand::before,
+  .gh-table-expand::before {
     forced-color-adjust: none;
     background-color: ButtonText;
   }
@@ -1444,11 +1553,14 @@ pre, code {
   }
 }
 
-/* A consent notice left open and the image expand buttons are not printed. */
+/* A consent notice left open, the expand buttons and an open table viewer are not
+   printed; the page under the viewer is. */
 @media print {
   .gh-consent,
   .gh-cookie-settings,
-  .gh-image-expand {
+  .gh-image-expand,
+  .gh-table-expand,
+  .gh-table-viewer {
     display: none !important;
   }
 }
