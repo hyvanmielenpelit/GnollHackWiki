@@ -6,7 +6,7 @@ The icons in each entry's first line are explained in [[Icons Used in This List|
 
 ## Amphitere
 
-🧪 **Experiment** · Free · 🔇 · 🧩 ⚖️ · ⌨️ 👆 🎮
+🧪 **Experiment** · Free · 🔇 · 🧩 ⚖️ · 👆
 
 An Android port of vanilla NetHack 5.0 ✅, built for touch screens, gamepads, and dual-screen devices.
 
@@ -80,7 +80,7 @@ A challenging NetHack 3.6 variant. The Windows download includes a graphical ver
 
 ## EvilHack for Android
 
-🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ · 🔠 ⚠️
+🧪 **Experiment** · Free · 🔇 · 🧩 · — · 🔠 ⚠️
 
 An Android port of the EvilHack 0.9.3 variant, built on the front end of the Android port of vanilla NetHack by gurrhack.
 
@@ -98,7 +98,7 @@ An Android port of the EvilHack 0.9.3 variant, built on the front end of the And
 
 ## Mazes of Menace
 
-🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ 👆 · 🔠
+🧪 **Experiment** · Free · 🔇 · 🧩 · — · 🔠
 
 An Android port of vanilla NetHack 5.0 ✅ for phones and tablets, with DragonDePlatino's DawnHack tile set by default, and NetHack's own tiles and an ASCII mode to choose from.
 
@@ -183,7 +183,7 @@ An unofficial Russian translation of NetHack 5.0 ✅ for Windows. The download i
 
 ## NetHack Android (JodiJodington)
 
-🧪 **Experiment** · Free · 🔇 · 🧩 ⚖️ · ⌨️ · 🔠 ⚠️
+🧪 **Experiment** · Free · 🔇 · 🧩 ⚖️ · — · 🔠 ⚠️
 
 A NetHack 5.0 ✅ update of the long-standing Android port of vanilla NetHack by gurrhack, with tile graphics.
 

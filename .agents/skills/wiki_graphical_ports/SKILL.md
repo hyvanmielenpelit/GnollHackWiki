@@ -1,6 +1,6 @@
 ---
 name: wiki_graphical_ports
-description: "Required before editing Graphical NetHack Ports and Variants.md, any page under Graphical NetHack Ports/, or their scan instructions, Development/AI/Graphical NetHack Ports Scan.md. Covers the seven pages of the list (the hub and its six subpages) and their sections, the link forms between the pages, every icon and where it may appear, the entry format (first line, lead, labeled fact bullets, and the Get it line), the At a Glance tables, the input icons (⌨️, 🖱️, 👆, 🎮) that say which versions fully support keyboard, mouse, touch, and controller, the art classes that say where a project's graphics come from, the code signing marks (🛡️, ⭕, ❓) on downloads and where they go, the Artwork and Credits page with its tile set table and reader notes, the Which One to Pick lists (membership, group order, which icons each list shows, the device-only icons, the version lists, the web browser lists, the lists by controls), servers and clients that host several games and the rule that only games shown with tiles count, keeping the pages' own sign explanations and the scan page in step, and check_ports_page.py, which verifies the seven pages against their own entries."
+description: "Required before editing Graphical NetHack Ports and Variants.md, any page under Graphical NetHack Ports/, or their scan instructions, Development/AI/Graphical NetHack Ports Scan.md. Covers the seven pages of the list (the hub and its six subpages) and their sections, the link forms between the pages, every icon and where it may appear, the entry format (first line, lead, labeled fact bullets, and the Get it line), the At a Glance tables, the input icons (⌨️, 🖱️, 👆, 🎮) that say which versions fully support keyboard, mouse, touch, and controller as a primary input method of their platforms, the art classes that say where a project's graphics come from, the code signing marks (🛡️, ⭕, ❓) on downloads and where they go, the Artwork and Credits page with its tile set table and reader notes, the Which One to Pick lists (membership, group order, which icons each list shows, the device-only icons, the version lists, the web browser lists, the lists by controls), servers and clients that host several games and the rule that only games shown with tiles count, keeping the pages' own sign explanations and the scan page in step, and check_ports_page.py, which verifies the seven pages against their own entries."
 ---
 
 # Graphical NetHack Ports and Variants
@@ -85,7 +85,8 @@ On an entry page:
    is not listed, and that this is no judgment of its quality; keep it.
 3. **🔣 Icons Used in This List.** One table per At a Glance column that uses icons: Port or
    Variant, Game, Get It, Status, Audio, Art, Input, Runs On. This is where each icon is defined for
-   readers of all seven pages.
+   readers of all seven pages. The Input part holds two tables: the icon meanings, and the
+   primary input methods of each platform.
 4. **📋 At a Glance.** Two tables, In Active Development and Maintained (🟢 🟡) and
    Experiments (🧪), with one row per project.
 5. **🏆 Most Developed Interfaces.** An editorial judgment. Never add or remove a project
@@ -297,9 +298,9 @@ listed here.
 | 📦 | Generic asset pack, not made for NetHack | Same places as 🧩. |
 | ⚖️ | Borrowed art, by its maker's own account | Same places as 🧩, and in the reader notes that explain it; see [Notes for the Reader](#notes-for-the-reader). |
 | ❔ | Origin of the graphics not stated | Entry first line (fourth field, first icon only), the two Art cells. |
-| ⌨️ 🖱️ 👆 🎮 | Full support for keyboard, mouse, touch, controller; see [Input](#input) | Entry first line (fifth field), Input cell of At a Glance. Never on a list item, and never in Runs On. |
+| ⌨️ 🖱️ 👆 🎮 | Full support for keyboard, mouse, touch, controller on a platform where the method is primary; see [Input](#input) | Entry first line (fifth field), Input cell of At a Glance. Never on a list item, and never in Runs On. |
 | 📱 | Runs on a Mac only as the iPhone and iPad app | Entry first line marks, Runs On after `macOS`, the Mac list only. |
-| 🔠 | Not a full mobile port: on-screen keypad or keyboard | Entry first line marks, Runs On after the platform, the phone, tablet, mobile web browser, and Touch screen lists only. |
+| 🔠 | Not a full mobile port: on-screen keypad or keyboard; never with 👆 | Entry first line marks, Runs On after the platform, the phone, tablet, and mobile web browser lists only. |
 | 🖥️ | Browser version with no touch controls | Browser entry first line marks, Runs On after the platform, every list item that links to that browser entry. |
 | ☁️ | Browser saves can be lost, but a mode or setting keeps games on its server; replaces ⚠️ | Browser entry first line marks, Runs On after the platform, every list item that links to that entry, except in the offline list, where it becomes ⚠️. |
 | ⚠️ | Saved games can be lost | Entry first line marks, Runs On after the platform, every list item that links to that entry. |
@@ -363,15 +364,16 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
   with ` · ` (U+00B7) between fields, such as
   `⭐ ⚡ 🟢 **In active development** · Free · 🎵 · 🎨 · ⌨️ 🖱️ 👆 🎮`,
   `🟢 **In active development** · Free · 🔇 · 🧩 · ⌨️`, or
-  `🧪 **Experiment** · Free · 🔇 · 🎨 · ⌨️ 🖱️ 👆 · 🔠 ☁️`:
+  `🧪 **Experiment** · Free · 🔇 · 🎨 · ⌨️ 🖱️ · 🔠 ☁️`:
   - The status names are `**In active development**`, `Maintained`, and `**Experiment**`,
     each with its own icon.
   - ⚡ appears only on Online Stores entries.
   - The art icons are the entry's Art field: one or more art icons separated by single
     spaces, as [The Art Field](#the-art-field) defines them. The field is mandatory.
   - The input icons are the entry's Input field: those of ⌨️ 🖱️ 👆 🎮 that this version
-    fully supports, in that order, separated by single spaces, or `—` (U+2014) alone when it
-    has none of them, as [Input](#input) defines them. The field is mandatory.
+    fully supports as a primary input method of one of its platforms, in that order,
+    separated by single spaces, or `—` (U+2014) alone when it has none of them, as
+    [Input](#input) defines them. The field is mandatory.
   - The marks are 📱, 🔠, 🖥️, ☁️, and ⚠️, in that order, each once, for this entry's own
     version only: an installable entry does not get the ⚠️ of its browser version. 🖥️ and ☁️
     are only for browser entries, and an entry never has both ☁️ and ⚠️.
@@ -440,7 +442,7 @@ The labels, in the order they appear in an entry. No other label is used.
 | 4 | `Features` | What the interface adds: helpers, status displays, action bars, paper dolls, bones codes, optional starts. |
 | 5 | `Sound` | What the 🎵 or 🔇 of the first line stands for here. |
 | 6 | `Languages` | Languages other than English, and how they are chosen. |
-| 7 | `Controls` | How it is played with each input method the first line shows, what is missing where that helps the reader, the on-screen keypad or keyboard, and how a browser version plays on a phone. |
+| 7 | `Controls` | How it is played with each input method the first line shows, a secondary input method the version supports, such as a physical keyboard on Android, what is missing where that helps the reader, the on-screen keypad or keyboard, and how a browser version plays on a phone. |
 | 8 | `Saves` | Where saves are kept, export and import, automatic saving, cloud saves. |
 | 9 | `Online play` | Accounts, and what the server offers: high scores, replays, spectating, shared bones. |
 | 10 | `Offline play` | Browser entries only: that the version plays without a connection, and how. Used only when it does. |
@@ -461,8 +463,10 @@ The labels, in the order they appear in an entry. No other label is used.
   [Evidence](#evidence).
 - **Mandatory bullets:**
   - Every entry has `Controls`. It covers each input icon of the first line, and may say what is
-    missing, in neutral words: what works, not that a port is awkward. A browser entry also
-    says how it is played on a phone, or that it needs a keyboard.
+    missing, in neutral words: what works, not that a port is awkward. It may also name a
+    secondary input method the version supports, such as a physical keyboard on Android;
+    this is the only place where secondary support appears (see [Input](#input)). A browser
+    entry also says how it is played on a phone, or that it needs a keyboard.
   - A browser entry marked ⚠️ or ☁️ has `Saves`: where its saves are kept and how to export
     them.
   - In an entry marked 🔠, `Controls` says what the keypad or keyboard is.
@@ -515,7 +519,8 @@ The labels, in the order they appear in an entry. No other label is used.
 - **Art.** The Art field of the entry the row links to, with the same icons in the same
   order. The column is centered (`:-:`).
 - **Input.** Every input icon that any of the project's entries has, in the order of the field,
-  or `—` when they have none. The column is centered (`:-:`).
+  or `—` when they have none, so it shows primary input methods only. The column is centered
+  (`:-:`).
 - **Runs On.** The platforms of all the project's entries. Each platform whose version is
   marked gets its marks after it: the signing mark first, then 📱, 🔠 or 🖥️, then ☁️ or ⚠️ last,
   such as `Android 🛡️ 🔠 ⚠️` and `macOS 🛡️ 📱`. 📱 follows
@@ -528,14 +533,18 @@ The labels, in the order they appear in an entry. No other label is used.
 
 ## Input
 
-The Input field of an entry says which input methods its version fully supports. The Input
-column of At a Glance and the By Controls lists on Which One to Pick restate it.
+The Input field of an entry says which input methods its version fully supports as a
+primary input method: an entry gets an input icon only when its version fully supports the
+method on at least one of its own platforms where the method is primary, as
+[Primary and Secondary Input Methods](#primary-and-secondary-input-methods) defines it. The
+Input column of At a Glance and the By Controls lists on Which One to Pick restate the
+field.
 
 | Icon | Name | A Version Gets It When |
 | :-: | :-- | :-- |
 | ⌨️ | Keyboard | The whole game can be played with a physical keyboard alone. |
 | 🖱️ | Mouse | The interface is designed for the mouse: moving, common commands, menus, and prompts all work with it, through things such as clickable commands, context menus, or toolbars. The other hand may use some keys. Click-to-travel, menu clicks, or wheel zoom alone do not count. |
-| 👆 | Touch | The whole game can be played by touch alone, with controls made for touch: tapping, swiping, a direction pad, or command buttons. An on-screen keyboard may be needed for text, such as names and wishes, but not for common commands. |
+| 👆 | Touch | The whole game can be played by touch alone, with controls made for touch: you move by tapping or swiping the map, and commands come from menus and buttons. An on-screen keyboard may be needed for text, such as names and wishes, but not for common commands. A version marked 🔠 never gets it. |
 | 🎮 | Controller | The whole game can be played with a game controller, with controls designed for it. The built-in buttons of a handheld console count. A layout that only maps keys to buttons, such as a generic Steam Input profile, does not. |
 
 - **Full support or close to it.** Partial support gets no icon, and the `Controls` bullet may
@@ -545,14 +554,44 @@ column of At a Glance and the By Controls lists on Which One to Pick restate it.
   pages.
 - **This entry's version only.** An installable entry does not get an icon for its browser
   version, or the other way around.
-- **👆 needs a touch platform**: Android, iPhone, iPad, Nintendo DS, Nintendo 3DS, mobile web
-  browsers, or tablets. It never appears with 🖥️.
-- **👆 and 🔠 can appear together**, as on Mazes of Menace, which is played fully by touch with
-  an on-screen direction pad. A port whose common commands need an on-screen keyboard has 🔠
-  and no 👆, such as ANetHack and iNethack2.
+- **👆 is primary on mobile platforms, desktop platforms, and the Steam Deck.** It never
+  appears with 🖥️ or 🔠. On a desktop platform, it needs evidence that the desktop build itself is
+  fully playable by touch. Nintendo DS and Nintendo 3DS do not qualify for 👆.
+- **🔠 excludes 👆.** A version that shows an on-screen keypad or direction pad for moving,
+  or whose commands need an on-screen keyboard, is marked 🔠 and gets no 👆, even when the
+  whole game can be played by touch that way, as in DartHack and Mazes of Menace. Its
+  `Controls` bullet says what the keypad or keyboard is. The rule is per entry.
 - **NetHack's own Windows interface** gets ⌨️ only: its map takes clicks and its menus can be
   clicked, but its menu bar has no game commands and its prompts are answered with keys. A
   fork that uses it unchanged gets the same.
+
+### Primary and Secondary Input Methods
+
+An input method is primary on a platform that is made for it, and secondary on a platform
+where it works but is not what the platform is made for. The classes, with the platform
+names as the link lines write them:
+
+| Platform Class | Platform Names | Primary | Secondary |
+| :-- | :-- | :-- | :-- |
+| Mobile | `Android`, `iPhone`, `iPad`, the mobile half of `Desktop and mobile web browsers`, `tablets held sideways` | 👆 | ⌨️ 🖱️ 🎮 |
+| Desktop | `Windows`, `macOS` (every form), `Linux`, `MS-DOS`, `Desktop web browsers`, the desktop half of `Desktop and mobile web browsers` | ⌨️ 🖱️ 👆 🎮 | None |
+| Steam Deck | `Steam Deck`, also inside `Linux (including the Steam Deck)` | 👆 🎮 | ⌨️ 🖱️ |
+| Console | `Nintendo DS`, `Nintendo 3DS`, `Meta Quest` | 🎮 | ⌨️ 🖱️ 👆 |
+
+- **An icon needs full support on a platform of this entry where the method is primary.**
+  The tests of the icon table above do not change.
+- **A method fully supported only where it is secondary** gets no icon, is left out of the
+  At a Glance Input cell and the By Controls lists, and may be named in `Controls`.
+- **An entry whose platforms span classes**, such as GnollHack or Pixel Nethack, takes each
+  icon from the platform where it is primary: ⌨️ and 🖱️ from the desktop builds, 👆 from
+  Android.
+- **A platform new to the list** is added to this table and to `PRIMARY_INPUTS` in the
+  checker before an entry uses it.
+- **Wording.** The pages say "primary" and "secondary", and never that an input method is
+  clunky or awkward on a platform.
+- Examples: DartHack is `—` (Android only and marked 🔠; its keyboard and mouse support is
+  in `Controls`), Amphitere is `👆`, and the two NetHack Android forks and EvilHack for
+  Android are `—`.
 
 ## Artwork
 
@@ -767,12 +806,17 @@ screen, and one with a single column for the signs wraps them over several lines
 | Competing on the NetHack Scoreboard or in Junethack | The projects in the Scoreboards and Tournaments list, which is the next section of the same page. |
 | Playing without an internet connection | Every installable entry except the clients in "Playing on a public server", and every browser entry with an `Offline play` bullet, with a note naming how: `(after one visit online)`, `(offline mode)`. Check the site's service worker for what it stores, not only its own claims. The sentences under the list name the clients that are left out and say that a browser version must first be opened online. |
 
+The input icons are primary input methods only (see [Input](#input)), so a gamepad on
+Android does not put a project on the Game controller list. A version marked 🔠 has no 👆,
+so it is never on the Touch screen list, and the sentence under that list, which says where
+the ports marked 🔠 are listed, stays.
+
 - A project appears at most once per list. In lists other than the two web browser lists, an
   item links to the project's installable entry when it has one; a project that exists only in
   the browser links to its browser entry.
 - In the three By Controls lists, an item links to the installable entry when that entry has the
   list's input icon, and otherwise to the browser entry: BlissHack is on the Touch screen list
-  as `BlissHack (web version)`, because the installed version has no touch platform.
+  as `BlissHack (web version)`, because only the browser version has 👆.
 - A note in parentheses is added only when the list needs it: a version in the older-version
   list, a variant name, the languages in the non-English text list, `(web version)`,
   `(tablets held sideways, not phones)`, `(also Intel Macs)`, or how a browser version plays
@@ -793,7 +837,7 @@ within each group:
 2. Other projects that are In active development or Maintained.
 3. Experiments.
 4. Items marked 📱, **only in the Mac list**, in the same group order.
-5. Items marked 🔠, **only in the phone, tablet, mobile web browser, and Touch screen lists**,
+5. Items marked 🔠, **only in the phone, tablet, and mobile web browser lists**,
    in the same group order. An item with both 📱 and 🔠 goes here.
 6. Items marked ⚠️, in every list, in the same group order, including items that also have
    📱 or 🔠. In the offline list, the items whose entries are marked ☁️ go here too.
@@ -837,8 +881,8 @@ dash. Which of them it carries:
 - The signing mark only in the iPhone or iPad, Android phone or tablet, Mac, and Windows PC
   lists: the entry's Runs On mark for that list's platform, and in the iPhone or iPad list the
   better of the iPhone and iPad marks. Like 📱 and 🔠, it is a device-only sign.
-- 📱 only in the Mac list. 🔠 only in the iPhone or iPad, Android phone or tablet, Mobile web
-  browser, and Touch screen lists. These two matter only there.
+- 📱 only in the Mac list. 🔠 only in the iPhone or iPad, Android phone or tablet, and Mobile
+  web browser lists. These two matter only there.
 - Never an input icon, ⌨️ 🖱️ 👆 🎮, in any list: the By Controls list titles say it.
 - ☁️ when the linked entry is marked ☁️, in every list except the offline list.
 - ⚠️ when the linked entry is marked ⚠️, in every list. In the offline list, also when the
@@ -859,7 +903,7 @@ Mark an item only for the version it links to. Examples from Which One to Pick, 
 - Mobile web browser:
   `2. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] — ✅ 🌍 🎨 🔠 ☁️`
 - Touch screen:
-  `7. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] — ✅ 🌍 🎨 🔠 ☁️`
+  `5. [[BlissHack (web version)|/Graphical NetHack Ports/Play in a Web Browser#blisshack-web-version]] — ✅ 🌍 ⚠️`
 - Vanilla NetHack 5.0:
   `12. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] — ✅ 🌍 🎨 ☁️`
 - Desktop web browser:
@@ -929,7 +973,7 @@ When the user changes how icons, order, or lists work:
 4. Update the scan page's Step 5, including its examples: each example quotes a real item with
    its current number, so renumber the examples when the lists change.
 5. Update `check_ports_page.py` (`expected_icons`, `order_key`, `DEVICE_LISTS`, `ART_ORDER`,
-   `INPUT_ORDER`, `INPUT_LISTS`, `TOUCH_LISTS`, `SIGN_MARKS`, `SIGNABLE`, `SIGN_LISTS`, `ITEM_SEPARATOR`, `ITEM_TAIL`, `PAGE_TABLE`,
+   `INPUT_ORDER`, `PRIMARY_INPUTS`, `INPUT_LISTS`, `TOUCH_LISTS`, `SIGN_MARKS`, `SIGNABLE`, `SIGN_LISTS`, `ITEM_SEPARATOR`, `ITEM_TAIL`, `PAGE_TABLE`,
    `SECTION_PAGES`, `ENTRY_PAGES`, `NOT_ENTRIES`, `ENTRY_LABELS`, `LEAD_MAX`, `BULLET_MAX`,
    `GET_IT`, or the list names) so that it checks the new rule.
 6. Run the checker, and confirm it still catches a deliberate mistake, as described under
@@ -958,8 +1002,8 @@ and list items; it exits 1 when there is any problem. It checks:
   heading other than Validity is read as an entry.
 - Each entry's first line: fields, status icon and name, audio icon, the art icons (only art
   icons, none repeated, the later ones in the order 🎨 🤖 🧩 📦 ⚖️, ❔ only first), the input
-  icons (in the order ⌨️ 🖱️ 👆 🎮, once each, or `—` alone; 👆 never with 🖥️ and only with a
-  touch platform in the link list), marks and their order, 🖥️ and ☁️ only on browser entries, never ☁️ with ⚠️, ⚡ only on store entries,
+  icons (in the order ⌨️ 🖱️ 👆 🎮, once each, or `—` alone; each icon only when a link line
+  names a platform where it is primary, and 👆 never with 🖥️ or 🔠), marks and their order, 🖥️ and ☁️ only on browser entries, never ☁️ with ⚠️, ⚡ only on store entries,
   and a link list.
 - Each entry's body: a lead as the first paragraph, of at most 300 visible characters; no
   second plain paragraph, no table, and no callout other than a warning; every other bullet a
@@ -1023,7 +1067,8 @@ python -I .agents\skills\wiki_graphical_ports\check_ports_page.py <scratch direc
 ```
 
 It cannot check facts about the projects, whether a version really has tiles, whether an input
-icon, an art class, or a credit is right, what a Notes cell, a lead, or a fact bullet says, whether a fact
+icon, an art class, or a credit is right, whether a method is supported on the primary
+platform and not only on a secondary one, what a Notes cell, a lead, or a fact bullet says, whether a fact
 is under the right label, membership of the version, variant, language, look, and online play
 lists, Most Developed Interfaces, grammar, links to pages outside the seven, or whether
 the pages' explanation matches the rules. After the checker passes:

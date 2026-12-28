@@ -6,7 +6,7 @@ The icons in each entry's first line are explained in [[Icons Used in This List|
 
 ## DartHack
 
-⚡ 🧪 **Experiment** · Free, with ads · 🎵 · 🧩 ⚖️ · ⌨️ 🖱️ 👆 · 🔠
+⚡ 🧪 **Experiment** · Free, with ads · 🎵 · 🧩 ⚖️ · — · 🔠
 
 A touch-optimized Android port of vanilla NetHack 5.0.1 ✅ with a choice of tile sets, a customizable virtual gamepad, and background music.
 
@@ -14,7 +14,7 @@ A touch-optimized Android port of vanilla NetHack 5.0.1 ✅ with a choice of til
 - **Art icons:** ⚖️ is for Nevanda and ZeldHack, two of the tile sets you can select; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
 - **Sound:** Sound effects, ambient sounds, and background music that changes with the dungeon level and the room you are in.
 - **Languages:** English and Japanese text.
-- **Controls:** Its customizable virtual gamepad is an on-screen direction pad with a shortcut keypad, shown by default, which can be switched to a full on-screen keyboard. It can also be played with a physical keyboard and with a mouse, whose clicks and wheel have settings of their own.
+- **Controls:** You move with an on-screen direction pad and give commands from shortcut buttons, panels of customizable command buttons, and a menu that opens when you tap the map; the direction pad and the shortcut buttons can be switched to a full on-screen keyboard. It can also be played with a physical keyboard and with a mouse, whose clicks and wheel have settings of their own.
 
 **Get it:**
 
@@ -52,7 +52,7 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
 
 ## NetHack Android (skwidge)
 
-⚡ 🧪 **Experiment** · Free · 🔇 · 🧩 ⚖️ · ⌨️ · 🔠 ⚠️
+⚡ 🧪 **Experiment** · Free · 🔇 · 🧩 ⚖️ · — · 🔠 ⚠️
 
 A 64-bit rebuild of the long-standing Android port of vanilla NetHack by gurrhack, which plays NetHack 3.6.7 🕰️ on current Android devices, with tile graphics. It has no ads or in-app purchases.
 

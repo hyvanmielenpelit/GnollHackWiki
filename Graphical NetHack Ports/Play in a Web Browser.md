@@ -35,7 +35,7 @@ Browser play on the Hardfought public servers in North America, Europe, and Aust
 
 ## Mazes of Menace (web version)
 
-🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ 👆 · 🔠 ⚠️
+🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ · 🔠 ⚠️
 
 The browser version of [[Mazes of Menace|/Graphical NetHack Ports/Install on Your Device#mazes-of-menace]]. It plays vanilla NetHack 5.0 ✅ with the same touch interface.
 
@@ -78,7 +78,7 @@ Vanilla NetHack 5.0 ✅ in the web browser, in Japanese or English, with the sto
 
 ## neohack
 
-🧪 **Experiment** · Free · 🔇 · 🎨 · ⌨️ 🖱️ 👆 · 🔠 ☁️
+🧪 **Experiment** · Free · 🔇 · 🎨 · ⌨️ 🖱️ · 🔠 ☁️
 
 Vanilla NetHack 5.0 ✅ in the web browser, drawn with animated pixel-art sprites, with a switch to classic NetHack symbols and touch controls for phones.
 
@@ -125,7 +125,7 @@ The browser version of [[NetHack 3D|/Graphical NetHack Ports/Install on Your Dev
 
 ## NetHack Animated (web version)
 
-🧪 **Experiment** · Free · 🔇 · 🤖 · ⌨️ 👆 🎮 · 🔠 ⚠️
+🧪 **Experiment** · Free · 🔇 · 🤖 · ⌨️ 🎮 · 🔠 ⚠️
 
 The browser version of [[NetHack Animated|/Graphical NetHack Ports/Online Stores#nethack-animated]]. It plays vanilla NetHack 3.6.7 🕰️ on its itch.io page, with nothing to install.
 
@@ -176,7 +176,7 @@ An unofficial web port of vanilla NetHack 5.0 ✅ with the layout of NetHack Coc
 
 ## Rogue Archive
 
-🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ 👆 · 🔠 ⚠️
+🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ · 🔠 ⚠️
 
 Vanilla NetHack 5.0 ✅ on Rogue Archive, a site of classic roguelikes built from their source code for the browser, where NetHack is marked as experimental.
 

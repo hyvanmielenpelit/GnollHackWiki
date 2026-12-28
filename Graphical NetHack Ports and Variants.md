@@ -31,7 +31,7 @@ The list spans this overview page and six subpages:
 
 - **Pick a port for your device or preferences:** Start on [[Which One to Pick?|/Graphical NetHack Ports/Which One to Pick]] and jump to the list for your platform (such as Android, iPhone, Mac, Windows, Linux, Steam Deck, or a web browser), for how you want to play (with a game controller, a mouse, or a touch screen), or for a feature (such as current vanilla NetHack, variants, music and sound effects, original artwork, 3D or VR, scoreboard play, or offline play). Within each list, the most developed and established interfaces come first, ahead of new experiments, partial mobile ports, and builds where saved games can be lost. Within each of those groups, the lists for Windows, Mac, Android, iPhone, and iPad put signed downloads first.
 - **Compare all projects side by side:** Scan the [[At a Glance|#at-a-glance]] tables below, using [[Icons Used in This List|#icons-used-in-this-list]] right above it as a legend. Click any project's name to jump to its main entry and download links, or click its 🌍 icon to jump directly to its browser entry.
-- **Check control and save caveats before starting a long run:** Before playing on mobile or in a web browser, check the [[Input|#input]] and [[Runs On|#runs-on]] columns of [[At a Glance|#at-a-glance]] and the browser save warning on [[/Graphical NetHack Ports/Play in a Web Browser]] so you know whether a port has full touch or controller support and how it keeps saved games.
+- **Check control and save caveats before starting a long run:** Before playing on mobile or in a web browser, check the [[Input|#input]] and [[Runs On|#runs-on]] columns of [[At a Glance|#at-a-glance]] and the browser save warning on [[/Graphical NetHack Ports/Play in a Web Browser]] so you know whether a port fully supports your device's primary input method and how it keeps saved games.
 
 ### Platform Notes
 
@@ -98,14 +98,25 @@ The first icon is the look the game starts with, and further icons are for other
 
 ### Input
 
-An icon means that the whole game, or close to it, can be played that way; partial support gets no icon. In [[At a Glance|#at-a-glance]], it applies to at least one of the platforms a project runs on, and the project's entries say which version has it. A dash (—) means that none of the four is known to be fully supported.
+An icon means that the whole game, or close to it, can be played that way on a platform where that input method is primary, meaning that the platform is made for it; partial support gets no icon. An input method that works on a platform where it is secondary, such as a physical keyboard or a gamepad on an Android phone, gets no icon either; the project's entry may mention it under Controls.
 
 | Icon | Meaning |
 | :-: | :-- |
 | ⌨️ | **Keyboard**: The whole game can be played with a physical keyboard alone. |
 | 🖱️ | **Mouse**: Moving, common commands, menus, and questions all work with the mouse, though your other hand may use some keys. Moving by a click and picking from menus are not enough for the icon. |
-| 👆 | **Touch**: The whole game can be played by touch alone, with controls made for it. An on-screen keyboard may be needed to type text, such as names and wishes, but not for common commands. |
+| 👆 | **Touch**: The whole game can be played by touch alone, with controls made for it: You move by tapping or swiping the map and give commands from menus and buttons. An on-screen keyboard may be needed to type text, such as names and wishes, but not for common commands. A version marked 🔠 under [[Runs On|#runs-on]] does not get this icon. |
 | 🎮 | **Controller**: The whole game can be played with a game controller, or with the buttons of a handheld console, with controls designed for it. |
+
+The primary input methods of each platform:
+
+| Platform | Primary Input Methods |
+| :-- | :-: |
+| Phones and tablets: Android, iPhone, iPad, and mobile web browsers | 👆 |
+| Computers: Windows, macOS, Linux, MS-DOS, and desktop web browsers | ⌨️ 🖱️ 👆 🎮 |
+| Steam Deck | 👆 🎮 |
+| Consoles and headsets: Nintendo DS, Nintendo 3DS, and Meta Quest | 🎮 |
+
+In [[At a Glance|#at-a-glance]], an icon applies to at least one of the platforms a project runs on, and the project's entries say which version has it. A dash (—) means that the project has none of the four icons. A phone or tablet port marked 🔠 can still be played by touch, with its on-screen keypad or keyboard.
 
 ### Runs On
 
@@ -115,7 +126,7 @@ An icon means that the whole game, or close to it, can be played that way; parti
 | ❓ | **Not confirmed**: No evidence yet of whether the download is signed. Never used for iPhone or iPad. |
 | ⭕ | **Not signed**: The download does not pass the platform's publisher check. On Windows, Smart App Control, when it is on, blocks it, and it cannot be allowed for one program. On a Mac, Gatekeeper blocks it until you choose Open Anyway in System Settings → Privacy & Security. On Android, it is not registered, so once developer verification covers apps installed from outside stores, it installs only through Android's advanced flow (developer options, a restart, and a one-day wait) or with ADB from a computer. Never used for iPhone or iPad. |
 | 📱 | Runs on a Mac with Apple silicon only as the iPhone and iPad app, not as a native Mac app. |
-| 🔠 | Not a full mobile port: On a phone or tablet, it shows an on-screen keypad for moving, or uses an on-screen keyboard for commands. In mobile ports without this icon, you move by tapping or swiping the map and give commands from menus and buttons. |
+| 🔠 | Not a full mobile port: On a phone or tablet, it shows an on-screen keypad for moving, or uses an on-screen keyboard for commands. In mobile ports without this icon, you move by tapping or swiping the map and give commands from menus and buttons. A version with this icon does not get 👆. |
 | 🖥️ | Desktop only: A browser version that is played with a keyboard or mouse and has no touch controls for phones or tablets. |
 | ⚠️ | Saved games can be lost: Safari can delete browser saves, as explained under [[/Graphical NetHack Ports/Play in a Web Browser]]; the download of [[NetHack Animated|/Graphical NetHack Ports/Online Stores#nethack-animated]] also keeps its saves in your browser; and three Android ports built on gurrhack's port can leave a save file that cannot be loaded; see [[EvilHack for Android|/Graphical NetHack Ports/Install on Your Device#evilhack-for-android]], [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]], and [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]]. |
 | ☁️ | Saved games can be kept on a server: A browser version that keeps saves in the browser, where Safari can delete them as with ⚠️, but that also has a mode or setting that keeps your games on its server, such as an online mode or cloud saves. |
@@ -146,20 +157,20 @@ The first table lists the projects that have had public builds for at least nine
 
 | Port or Variant | Game | Get It | Status | Audio | Art | Input | Price | Runs On |
 | :-- | :-- | :-: | :-: | :-: | :-: | :-: | :-- | :-- |
-| [[Amphitere|/Graphical NetHack Ports/Install on Your Device#amphitere]] | Vanilla 5.0 ✅, 3.6.7 🕰️ | 💾 | 🧪 | 🔇 | 🧩 ⚖️ | ⌨️ 👆 🎮 | Free | Android ⭕ |
+| [[Amphitere|/Graphical NetHack Ports/Install on Your Device#amphitere]] | Vanilla 5.0 ✅, 3.6.7 🕰️ | 💾 | 🧪 | 🔇 | 🧩 ⚖️ | 👆 | Free | Android ⭕ |
 | [[ANetHack|/Graphical NetHack Ports/Install on Your Device#anethack]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🔇 | 🧩 ⚖️ | — | Free | Android ⭕ 🔠 |
 | [[Atlas for NetHack|/Graphical NetHack Ports/Install on Your Device#atlas-for-nethack]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🔇 | 🤖 🧩 | ⌨️ 🖱️ | Free | macOS (Apple silicon and Intel) ⭕ |
 | [[BlissHack|/Graphical NetHack Ports/Install on Your Device#blisshack]] | Vanilla 5.0 ✅ | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#blisshack-web-version]] | 🧪 | 🔇 | 🧩 | ⌨️ 🖱️ 👆 | Free | Windows ⭕, macOS ⭕, desktop and mobile web browsers ⚠️ |
-| [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] ⚡ | Vanilla 5.0 ✅ | 🏪 | 🧪 | 🎵 | 🧩 ⚖️ | ⌨️ 🖱️ 👆 | Free, with ads | Android 🛡️ 🔠 |
-| [[EvilHack for Android|/Graphical NetHack Ports/Install on Your Device#evilhack-for-android]] | Variant (EvilHack) | 💾 | 🧪 | 🔇 | 🧩 | ⌨️ | Free | Android ⭕ 🔠 ⚠️ |
-| [[Mazes of Menace|/Graphical NetHack Ports/Install on Your Device#mazes-of-menace]] | Vanilla 5.0 ✅ | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#mazes-of-menace-web-version]] | 🧪 | 🔇 | 🧩 | ⌨️ 👆 | Free | Android ⭕ 🔠, desktop and mobile web browsers 🔠 ⚠️ |
-| [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | 🎨 | ⌨️ 🖱️ 👆 | Free | Desktop and mobile web browsers 🔠 ☁️ |
+| [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] ⚡ | Vanilla 5.0 ✅ | 🏪 | 🧪 | 🎵 | 🧩 ⚖️ | — | Free, with ads | Android 🛡️ 🔠 |
+| [[EvilHack for Android|/Graphical NetHack Ports/Install on Your Device#evilhack-for-android]] | Variant (EvilHack) | 💾 | 🧪 | 🔇 | 🧩 | — | Free | Android ⭕ 🔠 ⚠️ |
+| [[Mazes of Menace|/Graphical NetHack Ports/Install on Your Device#mazes-of-menace]] | Vanilla 5.0 ✅ | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#mazes-of-menace-web-version]] | 🧪 | 🔇 | 🧩 | ⌨️ | Free | Android ⭕ 🔠, desktop and mobile web browsers 🔠 ⚠️ |
+| [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | 🎨 | ⌨️ 🖱️ | Free | Desktop and mobile web browsers 🔠 ☁️ |
 | [[NetHack (Vineyard Technologies)|/Graphical NetHack Ports/Play in a Web Browser#nethack-vineyard-technologies]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | 🧩 | ⌨️ | Free | Desktop and mobile web browsers 🔠 ⚠️ |
 | [[NetHack 5.0 for Nintendo 3DS|/Graphical NetHack Ports/Install on Your Device#nethack-5-0-for-nintendo-3ds]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🎵 | 🧩 | 🎮 | Free | Nintendo 3DS |
 | [[NetHack 5.0 Russian|/Graphical NetHack Ports/Install on Your Device#nethack-5-0-russian]] | Vanilla 5.0 ✅ (Russian) | 💾 | 🧪 | 🔇 | 🧩 | ⌨️ | Free | Windows ⭕ |
-| [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🔇 | 🧩 ⚖️ | ⌨️ | Free | Android ⭕ 🔠 ⚠️ |
-| [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]] ⚡ | Vanilla 3.6.7 🕰️ | 🏪 💾 | 🧪 | 🔇 | 🧩 ⚖️ | ⌨️ | Free | Android 🛡️ 🔠 ⚠️ |
-| [[NetHack Animated|/Graphical NetHack Ports/Online Stores#nethack-animated]] | Vanilla 3.6.7 🕰️ | 🏪 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#nethack-animated-web-version]] | 🧪 | 🔇 | 🤖 | ⌨️ 👆 🎮 | Free, or pay what you want | Windows ⭕ ⚠️, macOS ⭕ ⚠️, Linux ⚠️, desktop and mobile web browsers 🔠 ⚠️ |
+| [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🔇 | 🧩 ⚖️ | — | Free | Android ⭕ 🔠 ⚠️ |
+| [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]] ⚡ | Vanilla 3.6.7 🕰️ | 🏪 💾 | 🧪 | 🔇 | 🧩 ⚖️ | — | Free | Android 🛡️ 🔠 ⚠️ |
+| [[NetHack Animated|/Graphical NetHack Ports/Online Stores#nethack-animated]] | Vanilla 3.6.7 🕰️ | 🏪 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#nethack-animated-web-version]] | 🧪 | 🔇 | 🤖 | ⌨️ 🎮 | Free, or pay what you want | Windows ⭕ ⚠️, macOS ⭕ ⚠️, Linux ⚠️, desktop and mobile web browsers 🔠 ⚠️ |
 | [[NetHack Cocoa|/Graphical NetHack Ports/Install on Your Device#nethack-cocoa]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🔇 | 🎨 🧩 | ⌨️ 🖱️ | Free | macOS (Apple silicon and Intel) ⭕ |
 | [[NetHack Modern|/Graphical NetHack Ports/Install on Your Device#nethack-modern]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🎵 | 🧩 | ⌨️ | Free | Windows ⭕, Linux |
 | [[NetHack Modern Rebalance|/Graphical NetHack Ports/Install on Your Device#nethack-modern-rebalance]] | Variant | 💾 | 🧪 | 🎵 | 🧩 | ⌨️ | Free | Windows ⭕, Linux |
@@ -168,7 +179,7 @@ The first table lists the projects that have had public builds for at least nine
 | [[NetHackJP|/Graphical NetHack Ports/Install on Your Device#nethackjp]] | Vanilla 5.0 ✅ (Japanese) | 💾 | 🧪 | 🔇 | 🧩 | ⌨️ | Free | Windows ⭕, Linux |
 | [[Pixel Nethack|/Graphical NetHack Ports/Install on Your Device#pixel-nethack]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🔇 | 🎨 🧩 📦 | ⌨️ 🖱️ 👆 | Free | Windows ⭕, macOS (Apple silicon and Intel) ⭕, Linux, Android ⭕ |
 | [[Revulting|/Graphical NetHack Ports/Install on Your Device#revulting]] | Variant | 💾 | 🧪 | 🎵 | 🧩 | ⌨️ 🖱️ | Free | Windows ⭕ |
-| [[Rogue Archive|/Graphical NetHack Ports/Play in a Web Browser#rogue-archive]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | 🧩 | ⌨️ 👆 | Free | Desktop and mobile web browsers 🔠 ⚠️ |
+| [[Rogue Archive|/Graphical NetHack Ports/Play in a Web Browser#rogue-archive]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | 🧩 | ⌨️ | Free | Desktop and mobile web browsers 🔠 ⚠️ |
 | [[VectHack|/Graphical NetHack Ports/Play in a Web Browser#vecthack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | 🎨 | ⌨️ | Free | Desktop web browsers 🖥️ ⚠️ |
 | [[VoxHack|/Graphical NetHack Ports/Online Stores#voxhack]] | Vanilla 3.7 🕰️ | 🏪 💾 | 🧪 | 🎵 | 🧩 | 🖱️ | Free, or pay what you want | Windows ⭕ |
 | [[We Are Hack|/Graphical NetHack Ports/Install on Your Device#we-are-hack]] | Vanilla 3.6.7 🕰️ | 💾 | 🧪 | 🎵 | 🤖 | ⌨️ | Free | Windows ⭕ |

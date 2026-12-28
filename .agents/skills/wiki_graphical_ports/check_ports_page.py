@@ -63,9 +63,15 @@ GAMEPAD = "\U0001f3ae"
 INPUT_ORDER = (KEYBOARD, MOUSE, TOUCH, GAMEPAD)
 INPUT_ORDER_TEXT = "\u2328\ufe0f \U0001f5b1\ufe0f \U0001f446 \U0001f3ae"
 NO_INPUT = "\u2014"
-# An entry with the touch icon has a link line that names one of these platforms.
-TOUCH_PLATFORM = re.compile(
-    r"\b(Android|iPhone|iPad|Nintendo 3?DS|mobile web browsers|tablets)\b")
+# The input methods that are primary on each class of platform. An entry may show
+# an input icon only when one of its link lines names a platform of such a class.
+PRIMARY_INPUTS = (
+    (re.compile(r"\b(Android|iPhone|iPad|mobile web browsers|tablets)\b"), (TOUCH,)),
+    (re.compile(r"\b(Windows|macOS|Linux|MS-DOS)\b|\bDesktop (and mobile )?web browsers\b"),
+     INPUT_ORDER),
+    (re.compile(r"\bSteam Deck\b"), (TOUCH, GAMEPAD)),
+    (re.compile(r"\b(Nintendo 3?DS|Meta Quest)\b"), (GAMEPAD,)),
+)
 
 # The signing marks, best first: signed, not confirmed, not signed.
 SIGN_MARKS = (SIGNED, SIGN_UNKNOWN, UNSIGNED)
@@ -190,7 +196,7 @@ INPUT_LISTS = {
     TOUCH_SCREEN_LIST: TOUCH,
 }
 # The lists that show the keypad mark and sort by it.
-TOUCH_LISTS = {"iPhone or iPad", "Android phone or tablet", MOBILE_WEB_LIST, TOUCH_SCREEN_LIST}
+TOUCH_LISTS = {"iPhone or iPad", "Android phone or tablet", MOBILE_WEB_LIST}
 CURRENT_LIST = re.compile(r"^Vanilla NetHack \d")
 OLDER_LIST = "An older version of vanilla NetHack"
 VARIANT_LIST = "A NetHack variant"
@@ -410,8 +416,14 @@ def parse_entry(e):
         problem(e.page, line_no, f"Entry '{e.name}': \u2601\ufe0f replaces \u26a0\ufe0f; an entry never has both.")
     if TOUCH in e.inputs and DESKTOP in e.marks:
         problem(e.page, line_no, f"Entry '{e.name}': an entry marked \U0001f5a5\ufe0f has no touch controls, so it cannot have {TOUCH}.")
-    if TOUCH in e.inputs and not any(TOUCH_PLATFORM.search(p) for p in e.platforms):
-        problem(e.page, line_no, f"Entry '{e.name}': {TOUCH} needs a link line that names a platform with a touch screen.")
+    if TOUCH in e.inputs and KEYPAD in e.marks:
+        problem(e.page, line_no, f"Entry '{e.name}': an entry marked {KEYPAD} is not a full mobile port, so it cannot have {TOUCH}.")
+    primary = {i for p in e.platforms for pattern, icons in PRIMARY_INPUTS
+               if pattern.search(p) for i in icons}
+    for i in e.inputs:
+        if i not in primary:
+            problem(e.page, line_no, f"Entry '{e.name}': {show([i])} is not a primary input method of any platform "
+                                     "in its link list.")
     if e.bolt and e.kind != "store":
         problem(e.page, line_no, f"Entry '{e.name}': only an Online Stores entry can start with \u26a1.")
     check_entry_body(e)
