@@ -9,8 +9,8 @@ six subpages in the "Graphical NetHack Ports" folder. They are found under root,
 which defaults to the repository root, three directories above this file. Each
 problem is printed on its own line as path:line: message, and the exit code is 1
 when there is any. The script checks the pages' format and internal consistency:
-the entry headings, the entries' first lines, their bodies (the lead, the labeled
-fact bullets, and the Get it line), and the signing marks of their link lines, the
+the entry headings, the entries' first lines with their input icons, their bodies (the
+lead, the labeled fact bullets, and the Get it line), and the signing marks of their link lines, the
 two At a Glance tables, the artwork table, the lists on the Which One to Pick page, and the links between the
 seven pages. It cannot check facts about the projects.
 
@@ -35,7 +35,7 @@ DESKTOP = "\U0001f5a5"
 MUSIC = "\U0001f3b5"
 MUTED = "\U0001f507"
 MAC = "\U0001f4f1"
-KEYPAD = "\u2328"
+KEYPAD = "\U0001f520"
 CLOUD = "\u2601"
 WARNING = "\u26a0"
 GREEN = "\U0001f7e2"
@@ -53,6 +53,19 @@ INFO = "\u2139"
 SIGNED = "\U0001f6e1"
 SIGN_UNKNOWN = "\u2753"
 UNSIGNED = "\u2b55"
+KEYBOARD = "\u2328"
+MOUSE = "\U0001f5b1"
+TOUCH = "\U0001f446"
+GAMEPAD = "\U0001f3ae"
+
+# The input icons, in the order they appear in an Input field, and the field of a
+# version that has none of them.
+INPUT_ORDER = (KEYBOARD, MOUSE, TOUCH, GAMEPAD)
+INPUT_ORDER_TEXT = "\u2328\ufe0f \U0001f5b1\ufe0f \U0001f446 \U0001f3ae"
+NO_INPUT = "\u2014"
+# An entry with the touch icon has a link line that names one of these platforms.
+TOUCH_PLATFORM = re.compile(
+    r"\b(Android|iPhone|iPad|Nintendo 3?DS|mobile web browsers|tablets)\b")
 
 # The signing marks, best first: signed, not confirmed, not signed.
 SIGN_MARKS = (SIGNED, SIGN_UNKNOWN, UNSIGNED)
@@ -81,7 +94,7 @@ LABEL_BULLET = re.compile(r"^- \*\*([^*:]+):\*\* (.+)$")
 # A platform list is split at the commas that are not inside parentheses.
 PLATFORM_SPLIT = re.compile(r", (?![^(]*\))")
 
-NEEDS_VS16 = (OLDER, DESKTOP, KEYPAD, CLOUD, WARNING, ART_BORROWED, SIGNED)
+NEEDS_VS16 = (OLDER, DESKTOP, KEYBOARD, MOUSE, CLOUD, WARNING, ART_BORROWED, SIGNED)
 ITEM_ICONS = (STAR, BOLT, CURRENT, OLDER, WEB, DESKTOP, MUSIC, ART_ORIGINAL) + SIGN_MARKS + (
     MAC, KEYPAD, CLOUD, WARNING)
 MARK_ORDER = (MAC, KEYPAD, DESKTOP, CLOUD, WARNING)
@@ -169,7 +182,15 @@ MAC_LISTS = {"Mac"}
 INTEL_PLATFORM = "macOS (Apple silicon and Intel)"
 INTEL_NOTE = "also Intel Macs"
 OBSOLETE_MAC_NAMES = ("Apple silicon Mac", "macOS (Apple silicon)")
-TOUCH_LISTS = {"iPhone or iPad", "Android phone or tablet", MOBILE_WEB_LIST}
+# Each of these lists holds every project that has its input icon, once.
+TOUCH_SCREEN_LIST = "Touch screen"
+INPUT_LISTS = {
+    "Game controller": GAMEPAD,
+    "Mouse": MOUSE,
+    TOUCH_SCREEN_LIST: TOUCH,
+}
+# The lists that show the keypad mark and sort by it.
+TOUCH_LISTS = {"iPhone or iPad", "Android phone or tablet", MOBILE_WEB_LIST, TOUCH_SCREEN_LIST}
 CURRENT_LIST = re.compile(r"^Vanilla NetHack \d")
 OLDER_LIST = "An older version of vanilla NetHack"
 VARIANT_LIST = "A NetHack variant"
@@ -260,6 +281,7 @@ class Entry:
         self.status = None
         self.music = False
         self.art = []
+        self.inputs = []
         self.marks = set()
         self.versions = set()
         self.platforms = []
@@ -324,8 +346,8 @@ def parse_entry(e):
         problem(e.page, line_no, f"Entry '{e.name}': a signing mark goes after a platform in the link list, "
                                  "never on the first line.")
     fields = first.split(MIDDLE_DOT)
-    if len(fields) not in (4, 5):
-        problem(e.page, line_no, f"Entry '{e.name}': the first line needs 4 or 5 fields separated by ' \u00b7 '.")
+    if len(fields) not in (5, 6):
+        problem(e.page, line_no, f"Entry '{e.name}': the first line needs 5 or 6 fields separated by ' \u00b7 '.")
         return
     head = re.match(
         rf"^(?:({STAR}) )?(?:({BOLT}) )?({GREEN}|{YELLOW}|{EXPERIMENT}) (.+)$", plain(fields[0])
@@ -353,13 +375,20 @@ def parse_entry(e):
     later = [a for a in e.art[1:] if a in ART_ORDER]
     if later != sorted(later, key=ART_ORDER.index):
         problem(e.page, line_no, f"Entry '{e.name}': the art icons after the first must be in the order {ART_ORDER_TEXT}.")
-    if len(fields) == 5:
-        marks = plain(fields[4]).split()
+    inputs = plain(fields[4]).split()
+    e.inputs = [i for i in INPUT_ORDER if i in inputs]
+    if inputs != [NO_INPUT] and (not inputs or any(i not in INPUT_ORDER for i in inputs)):
+        problem(e.page, line_no, f"Entry '{e.name}': the fifth field must hold one or more input icons and nothing "
+                                 f"else, or '{NO_INPUT}' alone.")
+    elif inputs != [NO_INPUT] and inputs != e.inputs:
+        problem(e.page, line_no, f"Entry '{e.name}': the input icons must be in the order {INPUT_ORDER_TEXT}, once each.")
+    if len(fields) == 6:
+        marks = plain(fields[5]).split()
         if any(m not in MARK_ORDER for m in marks):
-            problem(e.page, line_no, f"Entry '{e.name}': the fifth field may hold only marks.")
+            problem(e.page, line_no, f"Entry '{e.name}': the sixth field may hold only marks.")
         known = [m for m in marks if m in MARK_ORDER]
         if known != sorted(set(known), key=MARK_ORDER.index):
-            problem(e.page, line_no, f"Entry '{e.name}': marks must be in the order \U0001f4f1 \u2328\ufe0f \U0001f5a5\ufe0f \u2601\ufe0f \u26a0\ufe0f, once each.")
+            problem(e.page, line_no, f"Entry '{e.name}': marks must be in the order \U0001f4f1 \U0001f520 \U0001f5a5\ufe0f \u2601\ufe0f \u26a0\ufe0f, once each.")
         e.marks = set(known)
     body = plain("\n".join(e.body))
     e.versions = {v for v in (CURRENT, OLDER) if v in body}
@@ -379,6 +408,10 @@ def parse_entry(e):
         problem(e.page, line_no, f"Entry '{e.name}': only a browser entry can be marked \u2601\ufe0f.")
     if CLOUD in e.marks and WARNING in e.marks:
         problem(e.page, line_no, f"Entry '{e.name}': \u2601\ufe0f replaces \u26a0\ufe0f; an entry never has both.")
+    if TOUCH in e.inputs and DESKTOP in e.marks:
+        problem(e.page, line_no, f"Entry '{e.name}': an entry marked \U0001f5a5\ufe0f has no touch controls, so it cannot have {TOUCH}.")
+    if TOUCH in e.inputs and not any(TOUCH_PLATFORM.search(p) for p in e.platforms):
+        problem(e.page, line_no, f"Entry '{e.name}': {TOUCH} needs a link line that names a platform with a touch screen.")
     if e.bolt and e.kind != "store":
         problem(e.page, line_no, f"Entry '{e.name}': only an Online Stores entry can start with \u26a1.")
     check_entry_body(e)
@@ -455,13 +488,11 @@ def check_entry_body(e):
         if name not in texts:
             problem(e.page, first_no, f"{who}: {why} needs a '{name}' bullet.")
 
+    need("Controls", "every entry")
     if e.kind == "web":
-        need("Controls", "a browser entry")
         if WARNING in e.marks or CLOUD in e.marks:
             need("Saves", "a browser entry marked \u26a0\ufe0f or \u2601\ufe0f")
     else:
-        if KEYPAD in e.marks:
-            need("Controls", "an entry marked \u2328\ufe0f")
         if WARNING in e.marks and not callout:
             need("Saves", "an entry marked \u26a0\ufe0f that has no warning callout")
         if "Offline play" in texts:
@@ -503,18 +534,20 @@ def check_runs_on_signs(line_no, name, runs_on, project):
 
 
 def check_table(rows, entries):
-    """Check the At a Glance rows and return (line number, name, anchor) of each,
-    sorted by name across both tables."""
+    """Check the At a Glance rows. Return (line number, name, anchor) of each, sorted
+    by name across both tables, and the entries of each row's project, the one the
+    row links to first."""
     table_statuses = dict(GLANCE_TABLES)
     covered = {}
     names = {}
     linked = []
+    projects = []
     for line_no, line, table in rows:
         cells = split_row(line)
-        if len(cells) != 8:
-            problem("hub", line_no, "At a Glance row must have 8 cells.")
+        if len(cells) != 9:
+            problem("hub", line_no, "At a Glance row must have 9 cells.")
             continue
-        first, game, get_it, status, audio, art, _price, runs_on = cells
+        first, game, get_it, status, audio, art, inputs, _price, runs_on = cells
         m = LINK.match(first)
         if not m:
             problem("hub", line_no, "At a Glance row must start with a link to an entry.")
@@ -538,6 +571,7 @@ def check_table(rows, entries):
                 problem("hub", line_no, f"At a Glance row '{name}': \U0001f30d links to #{web_link.group(1)}, which is not a browser entry.")
             else:
                 project.append(w)
+        projects.append(project)
         for p in project:
             if p.anchor in covered:
                 problem("hub", line_no, f"Entry '{p.name}' is in two At a Glance rows.")
@@ -570,6 +604,12 @@ def check_table(rows, entries):
         for p in project[1:]:
             if p.art != e.art:
                 problem(p.page, p.first[0], f"Entry '{p.name}': its art icons differ from those of '{e.name}', the same project.")
+        want = [i for i in INPUT_ORDER if any(i in p.inputs for p in project)] or [NO_INPUT]
+        if plain(inputs).split() != want:
+            problem("hub", line_no, f"At a Glance row '{name}': the Input cell must be '{show(want)}', the input "
+                                    "icons of the project's entries.")
+        if any(i in runs_on for i in INPUT_ORDER):
+            problem("hub", line_no, f"At a Glance row '{name}': an input icon goes in the Input cell, never in Runs On.")
         versions = set().union(*(p.versions for p in project))
         gp = plain(game)
         parts = re.split(r", (?![^(]*\))", gp)
@@ -588,7 +628,7 @@ def check_table(rows, entries):
         if cell_marks != marks:
             problem("hub", line_no, f"At a Glance row '{name}': the Runs On marks do not match the entries' marks.")
         if re.search(rf"({WARNING}|{CLOUD}) ({KEYPAD}|{DESKTOP})", plain(runs_on)):
-            problem("hub", line_no, f"At a Glance row '{name}': in Runs On, \u2601\ufe0f and \u26a0\ufe0f come after \u2328\ufe0f or \U0001f5a5\ufe0f.")
+            problem("hub", line_no, f"At a Glance row '{name}': in Runs On, \u2601\ufe0f and \u26a0\ufe0f come after \U0001f520 or \U0001f5a5\ufe0f.")
         if MAC in plain(runs_on) and not re.search(rf"macOS(?: [{''.join(SIGN_MARKS)}])? {MAC}", plain(runs_on)):
             problem("hub", line_no, f"At a Glance row '{name}': \U0001f4f1 goes only after 'macOS'.")
         check_runs_on_signs(line_no, name, runs_on, project)
@@ -610,7 +650,7 @@ def check_table(rows, entries):
         if table_names != sorted_names:
             problem("hub", table_names[0][0], f"The rows of the At a Glance table '{table}' are not in "
                     "alphabetical order: " + ", ".join(n for _, n in sorted_names))
-    return sorted(linked, key=lambda x: x[1].lower())
+    return sorted(linked, key=lambda x: x[1].lower()), projects
 
 
 def check_art_table(art_rows, linked, entries):
@@ -818,6 +858,35 @@ def check_original_art(line_no, listed, linked, entries):
                          "At a Glance rows link to and whose first art icon is \U0001f3a8.")
 
 
+def input_list_entries(icon, projects):
+    """The entry an input list links for each project with the icon: the installable
+    entry when it has the icon, and otherwise the browser entry."""
+    want = {}
+    for project in projects:
+        having = [p for p in project if icon in p.inputs]
+        if having:
+            best = min(having, key=lambda p: p.kind == "web")
+            want[best.anchor] = best
+    return want
+
+
+def check_input_list(title, line_no, listed, projects):
+    icon = INPUT_LISTS[title]
+    want = input_list_entries(icon, projects)
+    for a in sorted(want.keys() - listed):
+        problem("pick", line_no, f"[{title}] is missing '{want[a].name}', whose Input field has {show([icon])}.")
+    by_anchor = {p.anchor: project for project in projects for p in project}
+    for a in sorted(listed - want.keys()):
+        e = next((p for p in by_anchor.get(a, []) if p.anchor == a), None)
+        if e is None:
+            continue
+        better = next((p.name for p in by_anchor[a] if p.anchor in want), None)
+        if better:
+            problem("pick", line_no, f"[{title}] lists '{e.name}'; for this project it links '{better}'.")
+        else:
+            problem("pick", line_no, f"[{title}] lists '{e.name}', whose Input field has no {show([icon])}.")
+
+
 def check_membership(title, line_no, listed, entries):
     if title in DEVICE_LISTS:
         pattern = re.compile(DEVICE_LISTS[title])
@@ -996,14 +1065,14 @@ def main():
             problem(key, es[0].line_no, "The entries of this page are not in alphabetical order: "
                     + ", ".join(sorted(names, key=str.lower)))
 
-    linked = check_table(rows, entries)
+    linked, projects = check_table(rows, entries)
     if pages["art"].found:
         check_art_table(art_rows, linked, entries)
         check_tile_set_note(pages["art"].lines)
 
     titles = {t for _, t, _ in lists}
     required = set(DEVICE_LISTS) | {DESKTOP_WEB_LIST, MOBILE_WEB_LIST, OLDER_LIST, VARIANT_LIST,
-                                    PUBLIC_SERVER_LIST, OFFLINE_LIST, ORIGINAL_ART_LIST}
+                                    PUBLIC_SERVER_LIST, OFFLINE_LIST, ORIGINAL_ART_LIST} | set(INPUT_LISTS)
     if pages["pick"].found:
         for t in sorted(required - titles):
             problem("pick", 0, f"List '{t}' was not found; update DEVICE_LISTS or the list names in this script.")
@@ -1017,6 +1086,8 @@ def main():
         listed = check_list(title, items, entries)
         listed_by_title[title] = (line_no, listed)
         check_membership(title, line_no, listed, entries)
+        if title in INPUT_LISTS:
+            check_input_list(title, line_no, listed, projects)
     if OFFLINE_LIST in listed_by_title:
         line_no, listed = listed_by_title[OFFLINE_LIST]
         clients = listed_by_title.get(PUBLIC_SERVER_LIST, (0, set()))[1]

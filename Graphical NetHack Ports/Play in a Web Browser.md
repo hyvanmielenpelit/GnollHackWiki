@@ -8,11 +8,11 @@ The icons in each entry's first line are explained in [[Icons Used in This List|
 
 ## BlissHack (web version)
 
-🧪 **Experiment** · Free · 🔇 · 🧩 · ⚠️
+🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ 🖱️ 👆 · ⚠️
 
 The browser version of [[BlissHack|/Graphical NetHack Ports/Install on Your Device#blisshack]]. It plays vanilla NetHack 5.0 ✅ with tiles, and there is nothing to install.
 
-- **Controls:** On a phone, you move by tapping the map and give commands from its action bar.
+- **Controls:** On a computer, it is played with the keyboard or the mouse, like the installed version. On a phone, you move by tapping the map and give commands from its action bar.
 - **Saves:** Kept in the browser, and a save can be exported to a file and imported again.
 
 **Get it:**
@@ -21,7 +21,7 @@ The browser version of [[BlissHack|/Graphical NetHack Ports/Install on Your Devi
 
 ## Hardfought web terminal
 
-🟢 **In active development** · Free · 🔇 · 🧩 · 🖥️
+🟢 **In active development** · Free · 🔇 · 🧩 · ⌨️ · 🖥️
 
 Browser play on the Hardfought public servers in North America, Europe, and Australia, with vanilla NetHack 5.0.1 ✅ and many variants.
 
@@ -35,7 +35,7 @@ Browser play on the Hardfought public servers in North America, Europe, and Aust
 
 ## Mazes of Menace (web version)
 
-🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ ⚠️
+🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ 👆 · 🔠 ⚠️
 
 The browser version of [[Mazes of Menace|/Graphical NetHack Ports/Install on Your Device#mazes-of-menace]]. It plays vanilla NetHack 5.0 ✅ with the same touch interface.
 
@@ -48,7 +48,7 @@ The browser version of [[Mazes of Menace|/Graphical NetHack Ports/Install on You
 
 ## NAO web terminal
 
-🟢 **In active development** · Free · 🔇 · 🧩 📦 · 🖥️
+🟢 **In active development** · Free · 🔇 · 🧩 📦 · ⌨️ · 🖥️
 
 Browser play on the nethack.alt.org (NAO) public server, with vanilla NetHack 5.0.1 ✅ and a choice of tile sets.
 
@@ -63,13 +63,13 @@ Browser play on the nethack.alt.org (NAO) public server, with vanilla NetHack 5.
 
 ## Nehww
 
-🟢 **In active development** · Free · 🔇 · 🧩 · ⌨️ ⚠️
+🟢 **In active development** · Free · 🔇 · 🧩 · ⌨️ 🖱️ · 🔠 ⚠️
 
 Vanilla NetHack 5.0 ✅ in the web browser, in Japanese or English, with the stock tiles shown as a lit 3D diorama where the browser supports WebGPU, and as flat tiles or ASCII otherwise.
 
 - **Features:** It adds an equipment paper doll, helper dialogs for wishes and genocide, an adventure log of the monsters and items you have met, and a panel of suggested actions.
 - **Sound:** Synthesized sound effects.
-- **Controls:** On a phone, you move by tapping the map or with a 3×3 direction pad in its side panel, though the layout is made for a large screen.
+- **Controls:** On a computer, it can be played with the keyboard, with the mouse, or with both together. On a phone, you move by tapping the map or with a 3×3 direction pad in its side panel, though the layout is made for a large screen.
 - **Saves:** Kept in the browser, and its save manager exports them to a ZIP file and imports them again.
 
 **Get it:**
@@ -78,13 +78,13 @@ Vanilla NetHack 5.0 ✅ in the web browser, in Japanese or English, with the sto
 
 ## neohack
 
-🧪 **Experiment** · Free · 🔇 · 🎨 · ⌨️ ☁️
+🧪 **Experiment** · Free · 🔇 · 🎨 · ⌨️ 🖱️ 👆 · 🔠 ☁️
 
 Vanilla NetHack 5.0 ✅ in the web browser, drawn with animated pixel-art sprites, with a switch to classic NetHack symbols and touch controls for phones.
 
 - **Graphics:** The dungeon, monsters, and items are the project's own pixel art, and the hero characters come from LimeZu's Modern Interiors asset pack.
-- **Features:** It adds a few helpers that vanilla NetHack does not have, such as auto-explore and clicking a square to walk there, and AI agents and player-written bots can play it too.
-- **Controls:** Its touch controls for phones include an on-screen keypad for moving.
+- **Features:** It adds a few helpers that vanilla NetHack does not have, such as auto-explore and right-clicking a square to walk there, and AI agents and player-written bots can play it too.
+- **Controls:** On a computer, every action can be given with keys or with the mouse. On a phone, an on-screen keypad moves you, and a list of all actions opens from a button.
 - **Saves:** Kept in the browser, and the game can also keep a copy on its server.
 - **Offline play:** After one visit with a connection, it can be played offline, in the browser or installed as a web app.
 - **Development:** In alpha.
@@ -95,12 +95,12 @@ Vanilla NetHack 5.0 ✅ in the web browser, drawn with animated pixel-art sprite
 
 ## NetHack (Vineyard Technologies)
 
-🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ ⚠️
+🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ · 🔠 ⚠️
 
 Vanilla NetHack 5.0.1 ✅ in the web browser, laid out after the windows of gurrhack's NetHack Android port. The itch.io page plays the same site.
 
 - **Graphics:** It starts in ASCII, and NetHack's stock tiles can be selected.
-- **Controls:** On a phone, you move by tapping the map, and commands come from a row of buttons and from an on-screen keyboard that the row opens.
+- **Controls:** On a computer, it is played with the keyboard. On a phone, you move by tapping the map, and commands come from a row of buttons and from an on-screen keyboard that the row opens.
 - **Saves:** Kept in the browser, with no export.
 - **Offline play:** After one visit with a connection, it can be played offline.
 
@@ -111,12 +111,12 @@ Vanilla NetHack 5.0.1 ✅ in the web browser, laid out after the windows of gurr
 
 ## NetHack 3D (web version)
 
-⭐ 🟢 **In active development** · Free · 🔇 · 🧩 📦 ⚖️ · ⚠️
+⭐ 🟢 **In active development** · Free · 🔇 · 🧩 📦 ⚖️ · ⌨️ 🖱️ 👆 🎮 · ⚠️
 
 The browser version of [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]]. It plays vanilla NetHack 5.0 ✅, NetHack 3.6.7 🕰️, or SLASH'EM in 3D without installing anything.
 
 - **Art icons:** 📦 is for the NetHack Modern tile set, which can be selected for NetHack 3.6.7, and ⚖️ is for Nevanda, the tile set that NetHack 3.6.7 starts with, while NetHack 5.0 starts with PixelHack; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
-- **Controls:** On a phone or tablet, you move by tapping or swiping the map and give commands from a bar of buttons and an action menu.
+- **Controls:** On a computer, it is played with a keyboard and mouse or with a game controller. On a phone or tablet, you move by tapping or swiping the map and give commands from a bar of buttons and an action menu.
 - **Saves:** Kept in the browser, and the save settings can export each save to a file and import it again.
 
 **Get it:**
@@ -125,12 +125,12 @@ The browser version of [[NetHack 3D|/Graphical NetHack Ports/Install on Your Dev
 
 ## NetHack Animated (web version)
 
-🧪 **Experiment** · Free · 🔇 · 🤖 · ⌨️ ⚠️
+🧪 **Experiment** · Free · 🔇 · 🤖 · ⌨️ 👆 🎮 · 🔠 ⚠️
 
 The browser version of [[NetHack Animated|/Graphical NetHack Ports/Online Stores#nethack-animated]]. It plays vanilla NetHack 3.6.7 🕰️ on its itch.io page, with nothing to install.
 
 - **Features:** It has the same bones codes as the download.
-- **Controls:** On a phone, touching the screen brings up an on-screen gamepad, with a direction pad on the left and the controller's buttons on the right.
+- **Controls:** On a computer, it is played with a game controller or with the keyboard. On a phone, touching the screen brings up an on-screen gamepad, with a direction pad on the left and the controller's buttons on the right.
 - **Saves:** Saves, bones files, and high scores are kept in the browser, with no export. The game saves automatically at every level change.
 
 **Get it:**
@@ -139,13 +139,13 @@ The browser version of [[NetHack Animated|/Graphical NetHack Ports/Online Stores
 
 ## NetHack Browser Edition
 
-🟢 **In active development** · Free · 🔇 · ⚖️ 🧩 · ☁️
+🟢 **In active development** · Free · 🔇 · ⚖️ 🧩 · ⌨️ 🖱️ · ☁️
 
 Vanilla NetHack 3.6.7 🕰️ in the web browser, with several tile sets, a text mode, and an English or Simplified Chinese interface.
 
 - **Art icons:** ⚖️ is for Nevanda, the tile set it starts with; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
 - **Sound:** A few sound effects, but no music.
-- **Controls:** The site is made for desktop play and calls its mobile version a limited preview, but a phone can play it by touch: You move by tapping the map and give commands from a drawer of buttons.
+- **Controls:** The site is made for desktop play, with the keyboard or with the mouse, which moves you and picks commands from a list. It calls its mobile version a limited preview, but a phone can play it by touch: You move by tapping the map and give commands from a drawer of buttons.
 - **Saves:** Kept in the browser unless you sign in with a Google account to use cloud saves, and a save can be exported to a file.
 - **Development:** Its developer, Banga Studio, has announced a paid Windows version on Steam, which plays the same game without a connection or an account and adds Steam Cloud saves and achievements. It is to be released in Early Access; the studio's site gives the first quarter of 2027 and a price of US$5.99, and its Steam page lists support for NetHack 5.0 and a remade interface among the plans for Early Access.
 - **Name:** The Steam version is called WebHack. It is not related to the [[WebHack|#webhack]] entry below, although its Steam page uses that name for the browser version too.
@@ -156,7 +156,7 @@ Vanilla NetHack 3.6.7 🕰️ in the web browser, with several tile sets, a text
 
 ## nethack.app
 
-🧪 **Experiment** · Free · 🔇 · 🎨 🧩 · 🖥️ ☁️
+🧪 **Experiment** · Free · 🔇 · 🎨 🧩 · ⌨️ 🖱️ · 🖥️ ☁️
 
 An unofficial web port of vanilla NetHack 5.0 ✅ with the layout of NetHack Cocoa and Kevin Tam's painted tiles. Its online mode keeps each game on its server as you play, with public replays, high scores, and spectating.
 
@@ -164,7 +164,7 @@ An unofficial web port of vanilla NetHack 5.0 ✅ with the layout of NetHack Coc
 - **Graphics:** A choice of Kevin Tam's painted 64-pixel tiles from NetHack Cocoa, the classic tiles, the Geoduck tiles, or ASCII, with animations for walking, hits, and kills. With tiles, conditions such as being stunned, slimed, or levitating are drawn on your hero.
 - **Features:** Right-clicking a monster shows its base level, speed, armor class, and magic resistance.
 - **Sound:** You can choose the sound effects and level ambience of [[NetHack Modern|/Graphical NetHack Ports/Install on Your Device#nethack-modern]] or NetHack's own sounds, but there is no music.
-- **Controls:** It is made for a keyboard and a large screen, and phones are not supported. Touch play on a tablet held sideways is being worked on but is still unfinished.
+- **Controls:** It is made for a large screen and is played with the keyboard or with the mouse: Its menus list every command, and a click on the map walks there. Phones are not supported, and touch play on a tablet held sideways is still unfinished.
 - **Saves:** The online mode keeps each game on its server, so a closed tab or a lost connection loses nothing. The offline mode keeps its games only in the browser, with no backup.
 - **Online play:** No account is needed; signing in, with Google or an email address, lets you continue your games on any device and choose a handle for the public high scores. Finished online games get a public page with a replay, and the site has player profiles, a board of who first earned each achievement, bones files, so you may meet another player's ghost, and spectating of games in progress.
 - **Offline play:** The game runs in the browser in both modes, and the offline mode works without a connection once loaded.
@@ -176,12 +176,12 @@ An unofficial web port of vanilla NetHack 5.0 ✅ with the layout of NetHack Coc
 
 ## Rogue Archive
 
-🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ ⚠️
+🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ 👆 · 🔠 ⚠️
 
 Vanilla NetHack 5.0 ✅ on Rogue Archive, a site of classic roguelikes built from their source code for the browser, where NetHack is marked as experimental.
 
 - **Graphics:** It starts in text, and NetHack's own tiles can be selected for the map, while messages, status, and menus stay text.
-- **Controls:** On a phone, you move with an on-screen direction pad or by tapping the map, and give commands from a row of buttons that changes with the situation.
+- **Controls:** On a computer, it is played with the keyboard, and a click on the map moves you. On a phone, you move with an on-screen direction pad or by tapping the map, and give commands from a row of buttons that changes with the situation.
 - **Saves:** Kept in the browser, and they can be exported to a file and imported again; the game does not save automatically.
 - **Offline play:** After one visit with a connection, it can be played offline.
 
@@ -191,7 +191,7 @@ Vanilla NetHack 5.0 ✅ on Rogue Archive, a site of classic roguelikes built fro
 
 ## VectHack
 
-🧪 **Experiment** · Free · 🔇 · 🎨 · 🖥️ ⚠️
+🧪 **Experiment** · Free · 🔇 · 🎨 · ⌨️ · 🖥️ ⚠️
 
 Vanilla NetHack 5.0 ✅ in the web browser, drawn as glowing arcade vector graphics: Monsters are rotating letterforms and dungeons are wireframe geometry, seen through an orbital or a first-person camera.
 
@@ -206,7 +206,7 @@ Vanilla NetHack 5.0 ✅ in the web browser, drawn as glowing arcade vector graph
 
 ## WebHack
 
-🧪 **Experiment** · Free · 🔇 · ❔ · 🖥️
+🧪 **Experiment** · Free · 🔇 · ❔ · ⌨️ · 🖥️
 
 A browser interface for vanilla NetHack 5.0 ✅ that reinterprets the classic ASCII art in first-person 3D.
 
@@ -221,7 +221,7 @@ A browser interface for vanilla NetHack 5.0 ✅ that reinterprets the classic AS
 
 ## zwarfhack.org web terminal
 
-🧪 **Experiment** · Free · 🔇 · 🧩 · 🖥️
+🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ · 🖥️
 
 Browser play on the zwarfhack.org public server, which hosts one game: NetHack 5.0 Rebalance, an unofficial fork of vanilla NetHack 5.0 made for playtesting.
 

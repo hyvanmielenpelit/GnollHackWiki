@@ -6,7 +6,7 @@ The icons in each entry's first line are explained in [[Icons Used in This List|
 
 ## DartHack
 
-⚡ 🧪 **Experiment** · Free, with ads · 🎵 · 🧩 ⚖️ · ⌨️
+⚡ 🧪 **Experiment** · Free, with ads · 🎵 · 🧩 ⚖️ · ⌨️ 🖱️ 👆 · 🔠
 
 A touch-optimized Android port of vanilla NetHack 5.0.1 ✅ with a choice of tile sets, a customizable virtual gamepad, and background music.
 
@@ -14,7 +14,7 @@ A touch-optimized Android port of vanilla NetHack 5.0.1 ✅ with a choice of til
 - **Art icons:** ⚖️ is for Nevanda and ZeldHack, two of the tile sets you can select; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
 - **Sound:** Sound effects, ambient sounds, and background music that changes with the dungeon level and the room you are in.
 - **Languages:** English and Japanese text.
-- **Controls:** Its customizable virtual gamepad is an on-screen direction pad with a shortcut keypad, shown by default, which can be switched to a full on-screen keyboard.
+- **Controls:** Its customizable virtual gamepad is an on-screen direction pad with a shortcut keypad, shown by default, which can be switched to a full on-screen keyboard. It can also be played with a physical keyboard and with a mouse, whose clicks and wheel have settings of their own.
 
 **Get it:**
 
@@ -22,9 +22,11 @@ A touch-optimized Android port of vanilla NetHack 5.0.1 ✅ with a choice of til
 
 ## GnollHack
 
-⭐ ⚡ 🟢 **In active development** · Free · 🎵 · 🎨
+⭐ ⚡ 🟢 **In active development** · Free · 🎵 · 🎨 · ⌨️ 🖱️ 👆 🎮
 
 A NetHack variant with an animated, high-resolution 2D interface, voice acting, and support for touch, mouse, keyboard, and game controllers. Its graphics are hand-drawn by the game's own team of artists; see [[/Credits]].
+
+- **Controls:** You can play the whole game by touch or with a mouse, a keyboard, or a controller, and switch between them at any time; [[/Gamepad Support]] lists the supported controllers.
 
 **Get it:**
 
@@ -35,7 +37,7 @@ A NetHack variant with an animated, high-resolution 2D interface, voice acting, 
 
 ## iNethack2
 
-⚡ 🟡 Maintained · Free · 🔇 · 🧩 📦 ⚖️ · 📱 ⌨️
+⚡ 🟡 Maintained · Free · 🔇 · 🧩 📦 ⚖️ · — · 📱 🔠
 
 An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII mode.
 
@@ -50,12 +52,12 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
 
 ## NetHack Android (skwidge)
 
-⚡ 🧪 **Experiment** · Free · 🔇 · 🧩 ⚖️ · ⌨️ ⚠️
+⚡ 🧪 **Experiment** · Free · 🔇 · 🧩 ⚖️ · ⌨️ · 🔠 ⚠️
 
 A 64-bit rebuild of the long-standing Android port of vanilla NetHack by gurrhack, which plays NetHack 3.6.7 🕰️ on current Android devices, with tile graphics. It has no ads or in-app purchases.
 
 - **Art icons:** ⚖️ is for Nevanda, one of the tile sets you can select; see [[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]].
-- **Controls:** You move by tapping the map, and commands come from a row of buttons and from an on-screen keyboard that the row opens; a direction keypad appears when the game asks for a direction.
+- **Controls:** You move by tapping the map, and commands come from a row of buttons and from an on-screen keyboard that the row opens; a direction keypad appears when the game asks for a direction. A physical keyboard can be used instead.
 - **Install:** The Google Play version, released in December 2026, starts with the stock tiles and requires Android 7.0 or later. The GitHub download is an older test build, signed with a debug key, distributed as an APK file for 64-bit devices; it starts in ASCII until you choose a tile set in its settings and requires Android 5.0 or later.
 
 > ⚠️ **Warning:** This port saves games the same way as the original port by gurrhack, so a save can be lost as in [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]]: If Android closes the app in the middle of saving, the save file is cut short and cannot be loaded. It keeps no backup copy of the save.
@@ -67,14 +69,14 @@ A 64-bit rebuild of the long-standing Android port of vanilla NetHack by gurrhac
 
 ## NetHack Animated
 
-🧪 **Experiment** · Free, or pay what you want · 🔇 · 🤖 · ⚠️
+🧪 **Experiment** · Free, or pay what you want · 🔇 · 🤖 · ⌨️ 🎮 · ⚠️
 
 Vanilla NetHack 3.6.7 🕰️ with animated cartoon graphics, made to be played with a game controller in the style of Shiren the Wanderer.
 
 - **Graphics:** A paper-doll hero shows the armor, cloak, and weapon you have on, and the item art does not give away unidentified items. Its itch.io page discloses that the graphics, like the code, sounds, and text, were made with AI assistance, with design and direction by Ishmokin.
 - **Features:** When your character dies and leaves bones, you get a code that other players can paste into their own game, where your ghost, grave, and belongings may then turn up.
 - **Sound:** Synthesized sound effects, but no music.
-- **Controls:** An Interact button does the most likely action, and you choose Xbox or Nintendo button layouts; a keyboard also works.
+- **Controls:** It is made for a controller: An Interact button does the most likely action, and you choose Xbox or Nintendo button layouts. The whole game can also be played with the keyboard.
 - **Saves:** Kept in the browser that the download opens, with no export, so clearing its data deletes them. The game also saves automatically at every level change, so a crash loses only what you did on the current level.
 - **Requirements:** The Mac and Linux launchers need Python 3, which macOS offers to install.
 - **Install:** The download opens the game in your web browser: Start it with Play.bat on Windows, Play.command on a Mac, or play.sh on Linux, and keep the launcher's window open while you play.
@@ -86,9 +88,11 @@ Vanilla NetHack 3.6.7 🕰️ with animated cartoon graphics, made to be played 
 
 ## VoxHack
 
-🧪 **Experiment** · Pay what you want on itch.io, free on GitHub · 🎵 · 🧩
+🧪 **Experiment** · Pay what you want on itch.io, free on GitHub · 🎵 · 🧩 · 🖱️
 
 NetHack 3.7 🕰️ in a first-person 3D voxel world, built on the Luanti engine. In early alpha.
+
+- **Controls:** You walk with the W, A, S, and D keys and look around with the mouse, which also attacks, fires, and opens wheels of actions while you hold the right button. It cannot be played with the keyboard alone.
 
 **Get it:**
 
@@ -97,12 +101,13 @@ NetHack 3.7 🕰️ in a first-person 3D voxel world, built on the Luanti engine
 
 ## ZeldHack for NetHack
 
-🟢 **In active development** · Free · 🎵 · ⚖️
+🟢 **In active development** · Free · 🎵 · ⚖️ · ⌨️
 
 A ready-to-play Windows package of vanilla NetHack 5.0 ✅, also offered for NetHack 3.6.7 🕰️, with music, sound effects, and a 32×32 tile set inspired by the first Zelda game.
 
 - **Graphics:** It adds animations, which a key turns off, and zoom with the mouse wheel.
 - **Art icons:** By its author's account, the tiles were selected from more than 250 NES game tile sets and mostly reworked; no license is stated.
+- **Controls:** It is played with the keyboard; the mouse can move your character and pick from menus, but most commands are only on keys.
 - **Install:** It needs no setup beyond unzipping it.
 
 **Get it:**

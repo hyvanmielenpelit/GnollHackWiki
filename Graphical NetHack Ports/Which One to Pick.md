@@ -1,6 +1,6 @@
 # Which Graphical NetHack Port to Pick?
 
-> 👉 **The graphical NetHack ports and variants sorted by device, by game, by look and sound, and by online and offline play.**
+> 👉 **The graphical NetHack ports and variants sorted by device, by controls, by game, by look and sound, and by online and offline play.**
 
 ## 🔣 Order and Signs
 
@@ -10,7 +10,7 @@ The port lists below are ordered as follows:
 2. Other established projects.
 3. Experiments.
 4. Projects marked 📱, which run on a Mac only as an iPad app.
-5. Projects marked ⌨️, which use an on-screen keypad or keyboard on a phone or tablet.
+5. Projects marked 🔠, which use an on-screen keypad or keyboard on a phone or tablet.
 6. Projects marked ⚠️, whose saved games can be lost.
 
 In the lists for iPhone or iPad, Android, Mac, and Windows, the projects within each group are ordered by signing: those marked 🛡️ first, then those marked ❓, then those marked ⭕.
@@ -33,7 +33,7 @@ In each list, a dash (—) separates a project's name, and any note in parenthes
 | ⭕ | A download that does not pass it, so the device blocks it or asks you to allow it. |
 | ❓ | A download whose signature has not been confirmed. |
 | 📱 | Runs on a Mac only as an iPad app. |
-| ⌨️ | Uses an on-screen keypad or keyboard on a phone or tablet. |
+| 🔠 | Uses an on-screen keypad or keyboard on a phone or tablet. |
 | ☁️ | A browser version whose saves can be lost, but which can also keep your games on its server. |
 | ⚠️ | Its saved games can be lost. |
 
@@ -42,19 +42,19 @@ A project carries the same signs in every list it appears in, with these excepti
 | Signs | Exception |
 | :-: | :-- |
 | 📱 | Shown only in the Mac list. |
-| ⌨️ | Shown only in the lists for phones, tablets, and mobile web browsers. |
+| 🔠 | Shown only in the lists for phones, tablets, mobile web browsers, and touch screens. |
 | 🛡️ ❓ ⭕ | Shown only in the iPhone or iPad, Android, Mac, and Windows PC lists, for that device's download. |
 | ✅ 🕰️ | In the lists for one version of vanilla NetHack, a project that plays several versions shows only the sign for that version. |
 | ☁️ | In the offline list, a browser version marked ☁️ elsewhere is marked ⚠️ instead, because its server cannot keep games played offline. |
 
-Projects are ordered by 📱, ⌨️, 🛡️, ❓, and ⭕ only in the lists that show them.
+Projects are ordered by 📱, 🔠, 🛡️, ❓, and ⭕ only in the lists that show them.
 
 ## 🔌 By Device
 
 **iPhone or iPad**
 
 1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] — ⭐ ⚡ 🎵 🎨 🛡️
-2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] — ⚡ 🕰️ 🛡️ ⌨️
+2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] — ⚡ 🕰️ 🛡️ 🔠
 
 **Android phone or tablet**
 
@@ -62,12 +62,12 @@ Projects are ordered by 📱, ⌨️, 🛡️, ❓, and ⭕ only in the lists th
 2. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] — ⭐ ✅ 🕰️ ⭕
 3. [[Amphitere|/Graphical NetHack Ports/Install on Your Device#amphitere]] — ✅ 🕰️ ⭕
 4. [[Pixel Nethack|/Graphical NetHack Ports/Install on Your Device#pixel-nethack]] — ✅ 🎨 ⭕
-5. [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] — ⚡ ✅ 🎵 🛡️ ⌨️
-6. [[ANetHack|/Graphical NetHack Ports/Install on Your Device#anethack]] — ✅ ⭕ ⌨️
-7. [[Mazes of Menace|/Graphical NetHack Ports/Install on Your Device#mazes-of-menace]] — ✅ ⭕ ⌨️
-8. [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]] — ⚡ 🕰️ 🛡️ ⌨️ ⚠️
-9. [[EvilHack for Android|/Graphical NetHack Ports/Install on Your Device#evilhack-for-android]] — ⭕ ⌨️ ⚠️
-10. [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]] — ✅ ⭕ ⌨️ ⚠️
+5. [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] — ⚡ ✅ 🎵 🛡️ 🔠
+6. [[ANetHack|/Graphical NetHack Ports/Install on Your Device#anethack]] — ✅ ⭕ 🔠
+7. [[Mazes of Menace|/Graphical NetHack Ports/Install on Your Device#mazes-of-menace]] — ✅ ⭕ 🔠
+8. [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]] — ⚡ 🕰️ 🛡️ 🔠 ⚠️
+9. [[EvilHack for Android|/Graphical NetHack Ports/Install on Your Device#evilhack-for-android]] — ⭕ 🔠 ⚠️
+10. [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]] — ✅ ⭕ 🔠 ⚠️
 
 **Mac**
 
@@ -141,14 +141,56 @@ All of these run on Macs with Apple silicon. Only the projects noted as "also In
 **Mobile web browser**
 
 1. [[NetHack Browser Edition|/Graphical NetHack Ports/Play in a Web Browser#nethack-browser-edition]] — 🕰️ 🌍 ☁️
-2. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] — ✅ 🌍 🎨 ⌨️ ☁️
+2. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] — ✅ 🌍 🎨 🔠 ☁️
 3. [[NetHack 3D (web version)|/Graphical NetHack Ports/Play in a Web Browser#nethack-3d-web-version]] — ⭐ ✅ 🕰️ 🌍 ⚠️
-4. [[Nehww|/Graphical NetHack Ports/Play in a Web Browser#nehww]] — ✅ 🌍 ⌨️ ⚠️
+4. [[Nehww|/Graphical NetHack Ports/Play in a Web Browser#nehww]] — ✅ 🌍 🔠 ⚠️
 5. [[BlissHack (web version)|/Graphical NetHack Ports/Play in a Web Browser#blisshack-web-version]] — ✅ 🌍 ⚠️
-6. [[Mazes of Menace (web version)|/Graphical NetHack Ports/Play in a Web Browser#mazes-of-menace-web-version]] — ✅ 🌍 ⌨️ ⚠️
-7. [[NetHack (Vineyard Technologies)|/Graphical NetHack Ports/Play in a Web Browser#nethack-vineyard-technologies]] — ✅ 🌍 ⌨️ ⚠️
-8. [[NetHack Animated (web version)|/Graphical NetHack Ports/Play in a Web Browser#nethack-animated-web-version]] — 🕰️ 🌍 ⌨️ ⚠️
-9. [[Rogue Archive|/Graphical NetHack Ports/Play in a Web Browser#rogue-archive]] — ✅ 🌍 ⌨️ ⚠️
+6. [[Mazes of Menace (web version)|/Graphical NetHack Ports/Play in a Web Browser#mazes-of-menace-web-version]] — ✅ 🌍 🔠 ⚠️
+7. [[NetHack (Vineyard Technologies)|/Graphical NetHack Ports/Play in a Web Browser#nethack-vineyard-technologies]] — ✅ 🌍 🔠 ⚠️
+8. [[NetHack Animated (web version)|/Graphical NetHack Ports/Play in a Web Browser#nethack-animated-web-version]] — 🕰️ 🌍 🔠 ⚠️
+9. [[Rogue Archive|/Graphical NetHack Ports/Play in a Web Browser#rogue-archive]] — ✅ 🌍 🔠 ⚠️
+
+## 🕹️ By Controls
+
+Each list holds the projects that fully support its input method on at least one of the platforms they run on; see [[Icons Used in This List|/Graphical NetHack Ports and Variants#icons-used-in-this-list]].
+
+**Game controller**
+
+1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] — ⭐ ⚡ 🎵 🎨
+2. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] — ⭐ ✅ 🕰️
+3. [[NetHackDS|/Graphical NetHack Ports/Install on Your Device#nethackds]] — 🕰️
+4. [[Amphitere|/Graphical NetHack Ports/Install on Your Device#amphitere]] — ✅ 🕰️
+5. [[NetHack 5.0 for Nintendo 3DS|/Graphical NetHack Ports/Install on Your Device#nethack-5-0-for-nintendo-3ds]] — ✅ 🎵
+6. [[NetHack Animated|/Graphical NetHack Ports/Online Stores#nethack-animated]] — 🕰️ ⚠️
+
+**Mouse**
+
+1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] — ⭐ ⚡ 🎵 🎨
+2. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] — ⭐ ✅ 🕰️
+3. [[NetHack Browser Edition|/Graphical NetHack Ports/Play in a Web Browser#nethack-browser-edition]] — 🕰️ 🌍 ☁️
+4. [[Atlas for NetHack|/Graphical NetHack Ports/Install on Your Device#atlas-for-nethack]] — ✅
+5. [[BlissHack|/Graphical NetHack Ports/Install on Your Device#blisshack]] — ✅
+6. [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] — ⚡ ✅ 🎵
+7. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] — ✅ 🌍 🎨 ☁️
+8. [[NetHack Cocoa|/Graphical NetHack Ports/Install on Your Device#nethack-cocoa]] — ✅ 🎨
+9. [[nethack.app|/Graphical NetHack Ports/Play in a Web Browser#nethack-app]] — ✅ 🌍 🖥️ 🎨 ☁️
+10. [[Pixel Nethack|/Graphical NetHack Ports/Install on Your Device#pixel-nethack]] — ✅ 🎨
+11. [[Revulting|/Graphical NetHack Ports/Install on Your Device#revulting]] — 🎵
+12. [[VoxHack|/Graphical NetHack Ports/Online Stores#voxhack]] — 🕰️ 🎵
+13. [[Nehww|/Graphical NetHack Ports/Play in a Web Browser#nehww]] — ✅ 🌍 ⚠️
+
+**Touch screen**
+
+1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] — ⭐ ⚡ 🎵 🎨
+2. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] — ⭐ ✅ 🕰️
+3. [[Amphitere|/Graphical NetHack Ports/Install on Your Device#amphitere]] — ✅ 🕰️
+4. [[Pixel Nethack|/Graphical NetHack Ports/Install on Your Device#pixel-nethack]] — ✅ 🎨
+5. [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] — ⚡ ✅ 🎵 🔠
+6. [[Mazes of Menace|/Graphical NetHack Ports/Install on Your Device#mazes-of-menace]] — ✅ 🔠
+7. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] — ✅ 🌍 🎨 🔠 ☁️
+8. [[BlissHack (web version)|/Graphical NetHack Ports/Play in a Web Browser#blisshack-web-version]] — ✅ 🌍 ⚠️
+9. [[NetHack Animated (web version)|/Graphical NetHack Ports/Play in a Web Browser#nethack-animated-web-version]] — 🕰️ 🌍 🔠 ⚠️
+10. [[Rogue Archive|/Graphical NetHack Ports/Play in a Web Browser#rogue-archive]] — ✅ 🌍 🔠 ⚠️
 
 ## 🎲 By Game and Language
 

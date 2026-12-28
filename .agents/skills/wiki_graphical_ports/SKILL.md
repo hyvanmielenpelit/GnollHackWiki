@@ -1,6 +1,6 @@
 ---
 name: wiki_graphical_ports
-description: "Required before editing Graphical NetHack Ports and Variants.md, any page under Graphical NetHack Ports/, or their scan instructions, Development/AI/Graphical NetHack Ports Scan.md. Covers the seven pages of the list (the hub and its six subpages) and their sections, the link forms between the pages, every icon and where it may appear, the entry format (first line, lead, labeled fact bullets, and the Get it line), the At a Glance tables, the art classes that say where a project's graphics come from, the code signing marks (🛡️, ⭕, ❓) on downloads and where they go, the Artwork and Credits page with its tile set table and reader notes, the Which One to Pick lists (membership, group order, which icons each list shows, the device-only icons, the version lists, the web browser lists), servers and clients that host several games and the rule that only games shown with tiles count, keeping the pages' own sign explanations and the scan page in step, and check_ports_page.py, which verifies the seven pages against their own entries."
+description: "Required before editing Graphical NetHack Ports and Variants.md, any page under Graphical NetHack Ports/, or their scan instructions, Development/AI/Graphical NetHack Ports Scan.md. Covers the seven pages of the list (the hub and its six subpages) and their sections, the link forms between the pages, every icon and where it may appear, the entry format (first line, lead, labeled fact bullets, and the Get it line), the At a Glance tables, the input icons (⌨️, 🖱️, 👆, 🎮) that say which versions fully support keyboard, mouse, touch, and controller, the art classes that say where a project's graphics come from, the code signing marks (🛡️, ⭕, ❓) on downloads and where they go, the Artwork and Credits page with its tile set table and reader notes, the Which One to Pick lists (membership, group order, which icons each list shows, the device-only icons, the version lists, the web browser lists, the lists by controls), servers and clients that host several games and the rule that only games shown with tiles count, keeping the pages' own sign explanations and the scan page in step, and check_ports_page.py, which verifies the seven pages against their own entries."
 ---
 
 # Graphical NetHack Ports and Variants
@@ -37,7 +37,7 @@ results are written onto the pages.
 | `Graphical NetHack Ports/Which One to Pick.md` | The pick lists, their explanation, and Scoreboards and Tournaments. |
 | `Graphical NetHack Ports/Artwork and Credits.md` | The artwork table and the tile set table. |
 | `Graphical NetHack Ports/Unmaintained and Not Listed.md` | The Unmaintained and Not Listed table: projects that were checked and left out. |
-| `Development/AI/Graphical NetHack Ports Scan.md` | The scan procedure: listing criteria, status rules, the save risk and mobile controls tests, where to search, and the report. Its Step 5 summarizes this skill. |
+| `Development/AI/Graphical NetHack Ports Scan.md` | The scan procedure: listing criteria, status rules, the save risk, mobile controls, and input support tests, where to search, and the report. Its Step 5 summarizes this skill. |
 | `Development/AI Instructions.md` | The copiable prompt that starts a scan. |
 | `.agents/skills/wiki_graphical_ports/check_ports_page.py` | The checker. |
 
@@ -84,7 +84,7 @@ On an entry page:
    last scan. A `> ℹ️ **Note:**` callout after that paragraph says why Pathos: NetHack Codex
    is not listed, and that this is no judgment of its quality; keep it.
 3. **🔣 Icons Used in This List.** One table per At a Glance column that uses icons: Port or
-   Variant, Game, Get It, Status, Audio, Art, Runs On. This is where each icon is defined for
+   Variant, Game, Get It, Status, Audio, Art, Input, Runs On. This is where each icon is defined for
    readers of all seven pages.
 4. **📋 At a Glance.** Two tables, In Active Development and Maintained (🟢 🟡) and
    Experiments (🧪), with one row per project.
@@ -142,7 +142,8 @@ what the page holds.
 1. **Ingress.**
 2. **🔣 Order and Signs**, with `### Signs`, which holds a sentence on the dash, the Signs
    table, the exceptions table, and the sentence after them.
-3. **🔌 By Device**, **🎲 By Game and Language**, **🖼️ By Look and Sound** (which holds
+3. **🔌 By Device**, **🕹️ By Controls** (a sentence that says what its lists hold, then Game
+   controller, Mouse, and Touch screen), **🎲 By Game and Language**, **🖼️ By Look and Sound** (which holds
    "Original artwork"), and **🌐 Online Play.** The lists, each a bold title line followed
    by numbered items.
 4. **🎖️ Scoreboards and Tournaments.** Which projects' games the NetHack Scoreboard and
@@ -296,8 +297,9 @@ listed here.
 | 📦 | Generic asset pack, not made for NetHack | Same places as 🧩. |
 | ⚖️ | Borrowed art, by its maker's own account | Same places as 🧩, and in the reader notes that explain it; see [Notes for the Reader](#notes-for-the-reader). |
 | ❔ | Origin of the graphics not stated | Entry first line (fourth field, first icon only), the two Art cells. |
+| ⌨️ 🖱️ 👆 🎮 | Full support for keyboard, mouse, touch, controller; see [Input](#input) | Entry first line (fifth field), Input cell of At a Glance. Never on a list item, and never in Runs On. |
 | 📱 | Runs on a Mac only as the iPhone and iPad app | Entry first line marks, Runs On after `macOS`, the Mac list only. |
-| ⌨️ | Not a full mobile port: on-screen keypad or keyboard | Entry first line marks, Runs On after the platform, the phone, tablet, and mobile web browser lists only. |
+| 🔠 | Not a full mobile port: on-screen keypad or keyboard | Entry first line marks, Runs On after the platform, the phone, tablet, mobile web browser, and Touch screen lists only. |
 | 🖥️ | Browser version with no touch controls | Browser entry first line marks, Runs On after the platform, every list item that links to that browser entry. |
 | ☁️ | Browser saves can be lost, but a mode or setting keeps games on its server; replaces ⚠️ | Browser entry first line marks, Runs On after the platform, every list item that links to that entry, except in the offline list, where it becomes ⚠️. |
 | ⚠️ | Saved games can be lost | Entry first line marks, Runs On after the platform, every list item that links to that entry. |
@@ -305,8 +307,9 @@ listed here.
 | ❓ | Signature not confirmed | Same places as 🛡️. Never for iPhone or iPad. |
 | ⭕ | Not signed | Same places as 🛡️. Never for iPhone or iPad. |
 
-- 🕰️, ⌨️, 🖥️, ☁️, ⚠️, ⚖️, and 🛡️ are always written with the emoji variation selector, U+FE0F,
-  as they appear on the pages. Copy them from a page; the checker flags a bare one.
+- 🕰️, ⌨️, 🖱️, 🖥️, ☁️, ⚠️, ⚖️, and 🛡️ are always written with the emoji variation selector,
+  U+FE0F, as they appear on the pages. Copy them from a page; the checker flags a bare one.
+  👆, 🎮, and 🔠 have none.
 - The definitions readers see are in the Icons Used in This List tables on the hub and in
   the Signs table on Which One to Pick. When the meaning of an icon changes, change both.
 - The Unmaintained and Not Listed table and running text outside the entries' descriptions
@@ -327,7 +330,7 @@ listed here.
 ```markdown
 ## iNethack2
 
-⚡ 🟡 Maintained · Free · 🔇 · 🧩 📦 ⚖️ · 📱 ⌨️
+⚡ 🟡 Maintained · Free · 🔇 · 🧩 📦 ⚖️ · — · 📱 🔠
 
 An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII mode.
 
@@ -356,15 +359,20 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
     another store, is not a store listing: no ⚡, no 🏪, and no store link until it is
     released. The entry may say that a test is running.
 - **First line.**
-  `[⭐ ][⚡ ]<status icon> <status name> · <price> · <audio icon> · <art icons>[ · <marks>]`,
-  with ` · ` (U+00B7) between fields, such as `⭐ ⚡ 🟢 **In active development** · Free · 🎵 · 🎨`,
-  `🟢 **In active development** · Free · 🔇 · 🎨 🧩`, or `🧪 **Experiment** · Free · 🔇 · 🎨 · ⌨️ ☁️`:
+  `[⭐ ][⚡ ]<status icon> <status name> · <price> · <audio icon> · <art icons> · <input icons>[ · <marks>]`,
+  with ` · ` (U+00B7) between fields, such as
+  `⭐ ⚡ 🟢 **In active development** · Free · 🎵 · 🎨 · ⌨️ 🖱️ 👆 🎮`,
+  `🟢 **In active development** · Free · 🔇 · 🧩 · ⌨️`, or
+  `🧪 **Experiment** · Free · 🔇 · 🎨 · ⌨️ 🖱️ 👆 · 🔠 ☁️`:
   - The status names are `**In active development**`, `Maintained`, and `**Experiment**`,
     each with its own icon.
   - ⚡ appears only on Online Stores entries.
   - The art icons are the entry's Art field: one or more art icons separated by single
     spaces, as [The Art Field](#the-art-field) defines them. The field is mandatory.
-  - The marks are 📱, ⌨️, 🖥️, ☁️, and ⚠️, in that order, each once, for this entry's own
+  - The input icons are the entry's Input field: those of ⌨️ 🖱️ 👆 🎮 that this version
+    fully supports, in that order, separated by single spaces, or `—` (U+2014) alone when it
+    has none of them, as [Input](#input) defines them. The field is mandatory.
+  - The marks are 📱, 🔠, 🖥️, ☁️, and ⚠️, in that order, each once, for this entry's own
     version only: an installable entry does not get the ⚠️ of its browser version. 🖥️ and ☁️
     are only for browser entries, and an entry never has both ☁️ and ⚠️.
   - The first line never holds a signing mark.
@@ -380,9 +388,8 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
 - **Fact bullets.** Everything else goes in `- **Label:** text` bullets after the lead: one
   bullet per label, each label at most once, only the labels that apply, in the order of the
   label table under [The Fact Bullets](#the-fact-bullets). A bullet is one or two sentences,
-  at most 400 visible characters. An entry whose facts all fit the lead has no bullets, as
-  the EvilHack, xNetHack, and GnollHack entries do. An entry holds no table and no second
-  plain paragraph.
+  at most 400 visible characters. Every entry has at least the `Controls` bullet. An entry
+  holds no table and no second plain paragraph.
 - **Visible characters** are counted after replacing `[[Text|Target]]` with `Text`,
   `[[Target]]` with `Target`, and `[text](url)` with `text`, and without the `- **Label:** `
   prefix.
@@ -433,7 +440,7 @@ The labels, in the order they appear in an entry. No other label is used.
 | 4 | `Features` | What the interface adds: helpers, status displays, action bars, paper dolls, bones codes, optional starts. |
 | 5 | `Sound` | What the 🎵 or 🔇 of the first line stands for here. |
 | 6 | `Languages` | Languages other than English, and how they are chosen. |
-| 7 | `Controls` | How it is played: touch, keypad, on-screen keyboard, keyboard, mouse, controller, and how a browser version plays on a phone. |
+| 7 | `Controls` | How it is played with each input method the first line shows, what is missing where that helps the reader, the on-screen keypad or keyboard, and how a browser version plays on a phone. |
 | 8 | `Saves` | Where saves are kept, export and import, automatic saving, cloud saves. |
 | 9 | `Online play` | Accounts, and what the server offers: high scores, replays, spectating, shared bones. |
 | 10 | `Offline play` | Browser entries only: that the version plays without a connection, and how. Used only when it does. |
@@ -453,10 +460,12 @@ The labels, in the order they appear in an entry. No other label is used.
   project's own tile set notes", or "the site says" moves with its sentence; see
   [Evidence](#evidence).
 - **Mandatory bullets:**
-  - A browser entry has `Controls`: how it is played on a phone, or that it needs a keyboard.
+  - Every entry has `Controls`. It covers each input icon of the first line, and may say what is
+    missing, in neutral words: what works, not that a port is awkward. A browser entry also
+    says how it is played on a phone, or that it needs a keyboard.
   - A browser entry marked ⚠️ or ☁️ has `Saves`: where its saves are kept and how to export
     them.
-  - An entry marked ⌨️ has `Controls`, which says what the keypad or keyboard is.
+  - In an entry marked 🔠, `Controls` says what the keypad or keyboard is.
   - An entry whose Art field has a later ⚖️ has `Art icons`, with the tile set table link in
     it.
   - An installable entry marked ⚠️ that has no warning callout, as NetHack Animated is, has
@@ -469,8 +478,8 @@ The labels, in the order they appear in an entry. No other label is used.
 ## At a Glance
 
 ```markdown
-| Port or Variant | Game | Get It | Status | Audio | Art | Price | Runs On |
-| [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, variant (SLASH'EM) | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#nethack-3d-web-version]] | 🟢 | 🔇 | 🧩 📦 ⚖️ | Free | Windows ⭕, macOS (Apple silicon and Intel) ⭕, ..., desktop and mobile web browsers ⚠️ |
+| Port or Variant | Game | Get It | Status | Audio | Art | Input | Price | Runs On |
+| [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, variant (SLASH'EM) | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#nethack-3d-web-version]] | 🟢 | 🔇 | 🧩 📦 ⚖️ | ⌨️ 🖱️ 👆 🎮 | Free | Windows ⭕, macOS (Apple silicon and Intel) ⭕, ..., desktop and mobile web browsers ⚠️ |
 ```
 
 - **Two tables**, on the hub, under `## 📋 At a Glance`: `### In Active Development and
@@ -484,7 +493,7 @@ The labels, in the order they appear in an entry. No other label is used.
 - **When an experiment becomes In active development or Maintained**, its row moves to the
   first table, in its alphabetical place, with only its Status cell changed. A row never
   moves back, since a project's first public build only gets older.
-- **Both tables have the same eight columns**, Status included, although every Status cell of
+- **Both tables have the same nine columns**, Status included, although every Status cell of
   the Experiments table is 🧪: the icon definitions are grouped by column, and a row that
   moves keeps its shape.
 - **Port or Variant.** A link to the installable entry on Online Stores or Install on Your
@@ -505,15 +514,45 @@ The labels, in the order they appear in an entry. No other label is used.
 - **Status** and **Audio.** The icon only, copied from the entry the row links to.
 - **Art.** The Art field of the entry the row links to, with the same icons in the same
   order. The column is centered (`:-:`).
+- **Input.** Every input icon that any of the project's entries has, in the order of the field,
+  or `—` when they have none. The column is centered (`:-:`).
 - **Runs On.** The platforms of all the project's entries. Each platform whose version is
-  marked gets its marks after it: the signing mark first, then 📱, ⌨️ or 🖥️, then ☁️ or ⚠️ last,
-  such as `Android 🛡️ ⌨️ ⚠️` and `macOS 🛡️ 📱`. 📱 follows
+  marked gets its marks after it: the signing mark first, then 📱, 🔠 or 🖥️, then ☁️ or ⚠️ last,
+  such as `Android 🛡️ 🔠 ⚠️` and `macOS 🛡️ 📱`. 📱 follows
   `macOS` only when the project has no native Mac app. Each signable platform carries the
   **best** signing mark among the project's link lines for that platform, in the order 🛡️, then
   ❓, then ⭕: GnollHack's Windows is 🛡️ because of Steam, although its GitHub MSIX is ⭕. No
   other platform carries one. `macOS` is written
   `macOS (Apple silicon and Intel)` when any of the project's entries names it, and never with
   the parenthesis `(as the iPhone and iPad app)`.
+
+## Input
+
+The Input field of an entry says which input methods its version fully supports. The Input
+column of At a Glance and the By Controls lists on Which One to Pick restate it.
+
+| Icon | Name | A Version Gets It When |
+| :-: | :-- | :-- |
+| ⌨️ | Keyboard | The whole game can be played with a physical keyboard alone. |
+| 🖱️ | Mouse | The interface is designed for the mouse: moving, common commands, menus, and prompts all work with it, through things such as clickable commands, context menus, or toolbars. The other hand may use some keys. Click-to-travel, menu clicks, or wheel zoom alone do not count. |
+| 👆 | Touch | The whole game can be played by touch alone, with controls made for touch: tapping, swiping, a direction pad, or command buttons. An on-screen keyboard may be needed for text, such as names and wishes, but not for common commands. |
+| 🎮 | Controller | The whole game can be played with a game controller, with controls designed for it. The built-in buttons of a handheld console count. A layout that only maps keys to buttons, such as a generic Steam Input profile, does not. |
+
+- **Full support or close to it.** Partial support gets no icon, and the `Controls` bullet may
+  mention it, as the We Are Hack entry does for its gamepad.
+- **Evidence.** An icon rests on the project's own pages, its source code, or a test of the
+  browser version. Without evidence there is no icon; name the case in the report, not on the
+  pages.
+- **This entry's version only.** An installable entry does not get an icon for its browser
+  version, or the other way around.
+- **👆 needs a touch platform**: Android, iPhone, iPad, Nintendo DS, Nintendo 3DS, mobile web
+  browsers, or tablets. It never appears with 🖥️.
+- **👆 and 🔠 can appear together**, as on Mazes of Menace, which is played fully by touch with
+  an on-screen direction pad. A port whose common commands need an on-screen keyboard has 🔠
+  and no 👆, such as ANetHack and iNethack2.
+- **NetHack's own Windows interface** gets ⌨️ only: its map takes clicks and its menus can be
+  clicked, but its menu bar has no game commands and its prompts are answered with keys. A
+  fork that uses it unchanged gets the same.
 
 ## Artwork
 
@@ -714,6 +753,9 @@ screen, and one with a single column for the signs wraps them over several lines
 | iPhone or iPad, Android phone or tablet, Mac, Windows PC, Linux PC, Steam Deck | Every installable entry whose link list names that platform. Never a browser entry. |
 | Desktop web browser | Every browser entry, the Hardfought and NAO web terminals included. |
 | Mobile web browser | Every browser entry whose platforms are `Desktop and mobile web browsers` or `Desktop web browsers, tablets held sideways`; the second kind adds the note `(tablets held sideways, not phones)`. |
+| Game controller | Every project with 🎮, once. |
+| Mouse | Every project with 🖱️, once. |
+| Touch screen | Every project with 👆, once. |
 | The current-version list (now "Vanilla NetHack 5.0") | Every project that shows the current vanilla version with graphics. |
 | An older version of vanilla NetHack | Every project that shows an older vanilla version with graphics, with that version in parentheses, such as `(NetHack 3.6.7)`. |
 | A NetHack variant | Every variant, and every port or server that shows a variant with graphics, with the variant in parentheses when the project is not the variant itself. |
@@ -728,6 +770,9 @@ screen, and one with a single column for the signs wraps them over several lines
 - A project appears at most once per list. In lists other than the two web browser lists, an
   item links to the project's installable entry when it has one; a project that exists only in
   the browser links to its browser entry.
+- In the three By Controls lists, an item links to the installable entry when that entry has the
+  list's input icon, and otherwise to the browser entry: BlissHack is on the Touch screen list
+  as `BlissHack (web version)`, because the installed version has no touch platform.
 - A note in parentheses is added only when the list needs it: a version in the older-version
   list, a variant name, the languages in the non-English text list, `(web version)`,
   `(tablets held sideways, not phones)`, `(also Intel Macs)`, or how a browser version plays
@@ -748,12 +793,12 @@ within each group:
 2. Other projects that are In active development or Maintained.
 3. Experiments.
 4. Items marked 📱, **only in the Mac list**, in the same group order.
-5. Items marked ⌨️, **only in the phone, tablet, and mobile web browser lists**, in the same
-   group order. An item with both 📱 and ⌨️ goes here.
+5. Items marked 🔠, **only in the phone, tablet, mobile web browser, and Touch screen lists**,
+   in the same group order. An item with both 📱 and 🔠 goes here.
 6. Items marked ⚠️, in every list, in the same group order, including items that also have
-   📱 or ⌨️. In the offline list, the items whose entries are marked ☁️ go here too.
+   📱 or 🔠. In the offline list, the items whose entries are marked ☁️ go here too.
 
-In a list that does not show 📱 or ⌨️, an item is placed as if it did not have that mark. ⚡,
+In a list that does not show 📱 or 🔠, an item is placed as if it did not have that mark. ⚡,
 ✅, 🕰️, 🌍, 🖥️, 🎵, 🎨, and ☁️ never change an item's place.
 
 **Signing order, in the iPhone or iPad, Android phone or tablet, Mac, and Windows PC lists
@@ -763,16 +808,16 @@ group because of its mark: a ⭐ project marked ⭕ stays with the ⭐ items, ah
 experiment marked 🛡️. No other list sorts by signing.
 
 Example, the Android list: GnollHack (⭐, 🛡️) and NetHack 3D (⭐, ⭕), Amphitere and Pixel
-Nethack (Experiments, ⭕), DartHack (⌨️, 🛡️), ANetHack and Mazes of Menace (⌨️, ⭕), NetHack
-Android (skwidge) (⌨️ and ⚠️, so with the ⚠️ items, 🛡️), EvilHack for Android and NetHack
-Android (JodiJodington) (⌨️ and ⚠️, ⭕).
+Nethack (Experiments, ⭕), DartHack (🔠, 🛡️), ANetHack and Mazes of Menace (🔠, ⭕), NetHack
+Android (skwidge) (🔠 and ⚠️, so with the ⚠️ items, 🛡️), EvilHack for Android and NetHack
+Android (JodiJodington) (🔠 and ⚠️, ⭕).
 
 ### Icons on an Item
 
 An item is `N. [[Name|Page#anchor]]`, where the page is the one that holds the entry (see
 [Links Between the Pages](#links-between-the-pages)), then an optional note in parentheses,
 then ` — ` (an em dash, U+2014, with one space on each side), then its icons in this order,
-separated by single spaces: ⭐ ⚡ ✅ 🕰️ 🌍 🖥️ 🎵 🎨 🛡️/❓/⭕ 📱 ⌨️ ☁️ ⚠️. An item that carries
+separated by single spaces: ⭐ ⚡ ✅ 🕰️ 🌍 🖥️ 🎵 🎨 🛡️/❓/⭕ 📱 🔠 ☁️ ⚠️. An item that carries
 no icon, such as EvilHack in the variant list, ends after its name or its note, with no
 dash. Which of them it carries:
 
@@ -791,9 +836,10 @@ dash. Which of them it carries:
   later icon does not count, and no other art icon ever appears on a list item.
 - The signing mark only in the iPhone or iPad, Android phone or tablet, Mac, and Windows PC
   lists: the entry's Runs On mark for that list's platform, and in the iPhone or iPad list the
-  better of the iPhone and iPad marks. Like 📱 and ⌨️, it is a device-only sign.
-- 📱 only in the Mac list. ⌨️ only in the iPhone or iPad, Android phone or tablet, and Mobile
-  web browser lists. These two matter only on those devices.
+  better of the iPhone and iPad marks. Like 📱 and 🔠, it is a device-only sign.
+- 📱 only in the Mac list. 🔠 only in the iPhone or iPad, Android phone or tablet, Mobile web
+  browser, and Touch screen lists. These two matter only there.
+- Never an input icon, ⌨️ 🖱️ 👆 🎮, in any list: the By Controls list titles say it.
 - ☁️ when the linked entry is marked ☁️, in every list except the offline list.
 - ⚠️ when the linked entry is marked ⚠️, in every list. In the offline list, also when the
   linked entry is marked ☁️, because its server cannot keep games played offline.
@@ -801,17 +847,19 @@ dash. Which of them it carries:
 Mark an item only for the version it links to. Examples from Which One to Pick, each with its list:
 
 - iPhone or iPad:
-  `2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] — ⚡ 🕰️ 🛡️ ⌨️`
+  `2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] — ⚡ 🕰️ 🛡️ 🔠`
 - Mac:
   `8. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] — ⚡ 🕰️ 🛡️ 📱`
 - Android phone or tablet:
-  `5. [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] — ⚡ ✅ 🎵 🛡️ ⌨️`
+  `5. [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] — ⚡ ✅ 🎵 🛡️ 🔠`
 - An older version of vanilla NetHack:
   `2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] (NetHack 3.6.7) — ⚡ 🕰️`
 - Desktop web browser:
   `1. [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]] — ✅ 🌍 🖥️`
 - Mobile web browser:
-  `2. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] — ✅ 🌍 🎨 ⌨️ ☁️`
+  `2. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] — ✅ 🌍 🎨 🔠 ☁️`
+- Touch screen:
+  `7. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] — ✅ 🌍 🎨 🔠 ☁️`
 - Vanilla NetHack 5.0:
   `12. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] — ✅ 🌍 🎨 ☁️`
 - Desktop web browser:
@@ -833,7 +881,7 @@ parts:
 - Under `### Signs`, the sentence that says a dash separates a project's name, and any note
   in parentheses, from its signs.
 - The Signs table, `| Sign | Meaning |`: one row for each sign a list item can carry, in the
-  order ⭐ ⚡ ✅ 🕰️ 🌍 🖥️ 🎵 🎨 🛡️ ⭕ ❓ 📱 ⌨️ ☁️ ⚠️. The 🎨 row links the Artwork and Credits
+  order ⭐ ⚡ ✅ 🕰️ 🌍 🖥️ 🎵 🎨 🛡️ ⭕ ❓ 📱 🔠 ☁️ ⚠️. The 🎨 row links the Artwork and Credits
   page, and the 🛡️ row links the icon tables on the hub.
 - The exceptions table, `| Signs | Exception |`, under the sentence "A project carries the
   same signs in every list it appears in, with these exceptions:". It says which signs
@@ -881,7 +929,7 @@ When the user changes how icons, order, or lists work:
 4. Update the scan page's Step 5, including its examples: each example quotes a real item with
    its current number, so renumber the examples when the lists change.
 5. Update `check_ports_page.py` (`expected_icons`, `order_key`, `DEVICE_LISTS`, `ART_ORDER`,
-   `SIGN_MARKS`, `SIGNABLE`, `SIGN_LISTS`, `ITEM_SEPARATOR`, `ITEM_TAIL`, `PAGE_TABLE`,
+   `INPUT_ORDER`, `INPUT_LISTS`, `TOUCH_LISTS`, `SIGN_MARKS`, `SIGNABLE`, `SIGN_LISTS`, `ITEM_SEPARATOR`, `ITEM_TAIL`, `PAGE_TABLE`,
    `SECTION_PAGES`, `ENTRY_PAGES`, `NOT_ENTRIES`, `ENTRY_LABELS`, `LEAD_MAX`, `BULLET_MAX`,
    `GET_IT`, or the list names) so that it checks the new rule.
 6. Run the checker, and confirm it still catches a deliberate mistake, as described under
@@ -901,7 +949,7 @@ directory given as its one argument. It prints one line per problem, as
 and list items; it exits 1 when there is any problem. It checks:
 
 - Each page: that the file exists, no BOM, CRLF only, a final CRLF, U+FE0F after 🕰️, ⌨️,
-  🖥️, ☁️, ⚠️, ⚖️, and 🛡️, the `H1` title on the first line of each subpage and none on the hub,
+  🖱️, 🖥️, ☁️, ⚠️, ⚖️, and 🛡️, the `H1` title on the first line of each subpage and none on the hub,
   and the Last web scan line, which must be the same on all seven pages.
 - That each section it reads is on its page: At a Glance on the hub, the tile set heading
   on Artwork and Credits, and no list item outside Which One to Pick.
@@ -909,15 +957,16 @@ and list items; it exits 1 when there is any problem. It checks:
   entry left as `###` is reported, and that an entry heading has no icon. Every `##`
   heading other than Validity is read as an entry.
 - Each entry's first line: fields, status icon and name, audio icon, the art icons (only art
-  icons, none repeated, the later ones in the order 🎨 🤖 🧩 📦 ⚖️, ❔ only first), marks and
-  their order, 🖥️ and ☁️ only on browser entries, never ☁️ with ⚠️, ⚡ only on store entries,
+  icons, none repeated, the later ones in the order 🎨 🤖 🧩 📦 ⚖️, ❔ only first), the input
+  icons (in the order ⌨️ 🖱️ 👆 🎮, once each, or `—` alone; 👆 never with 🖥️ and only with a
+  touch platform in the link list), marks and their order, 🖥️ and ☁️ only on browser entries, never ☁️ with ⚠️, ⚡ only on store entries,
   and a link list.
 - Each entry's body: a lead as the first paragraph, of at most 300 visible characters; no
   second plain paragraph, no table, and no callout other than a warning; every other bullet a
   fact bullet or a link line; each label one of the fourteen, used once, in the order of the
   label table, with at most 400 visible characters; one `**Get it:**` line, with every link
   line after it and nothing but link lines after it; and the mandatory bullets: `Controls`
-  on a browser entry and on an entry marked ⌨️, `Saves` on a browser entry marked ⚠️ or ☁️
+  on every entry, `Saves` on a browser entry marked ⚠️ or ☁️
   and on an installable entry marked ⚠️ that has no warning callout, and no `Offline play`
   bullet on an installable entry.
 - That no two entries share an anchor, also across the three entry pages.
@@ -936,6 +985,7 @@ and list items; it exits 1 when there is any problem. It checks:
 - The At a Glance tables: both headings, in their order, each row under one of them, and
   each row in the table of its entry's status.
 - Each At a Glance row against its entries: ⭐, ⚡, 🏪, 💾, 🌍 and its link, Status, Audio, Art,
+  Input (the union of the project's entries, and no input icon in Runs On),
   the form of the Game cell, the ✅ and 🕰️ in it against the entries' descriptions, the Runs
   On marks and their order, 📱 only after `macOS`, and `macOS (Apple silicon and Intel)` in
   Runs On against the entries' link lists.
@@ -949,6 +999,8 @@ and list items; it exits 1 when there is any problem. It checks:
   lists, that the offline list holds every installable entry except the clients in the
   public server list, and exactly the browser entries that have an `Offline play` bullet, and
   that the "Original artwork" list holds exactly the projects whose first art icon is 🎨.
+- The Game controller, Mouse, and Touch screen lists: exactly one item per project that has the
+  list's input icon, linking the right one of its entries.
 - The artwork table: one row per At a Glance row of both tables, in alphabetical order and
   with the same links,
   each Art cell against its entry, and a Notes cell that is not empty when the Art cell has
@@ -970,8 +1022,8 @@ directory as its argument:
 python -I .agents\skills\wiki_graphical_ports\check_ports_page.py <scratch directory>
 ```
 
-It cannot check facts about the projects, whether a version really has tiles, whether an art
-class or a credit is right, what a Notes cell, a lead, or a fact bullet says, whether a fact
+It cannot check facts about the projects, whether a version really has tiles, whether an input
+icon, an art class, or a credit is right, what a Notes cell, a lead, or a fact bullet says, whether a fact
 is under the right label, membership of the version, variant, language, look, and online play
 lists, Most Developed Interfaces, grammar, links to pages outside the seven, or whether
 the pages' explanation matches the rules. After the checker passes:
