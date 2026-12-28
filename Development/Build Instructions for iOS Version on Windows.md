@@ -8,8 +8,8 @@
 
 You need the following devices to follow these instructions:
 1. **Windows computer** — Windows 10 or later, 16 GB or 32 GB RAM, 512 GB or 1 TB SSD space.
-2. **Mac computer** — macOS 26 (Tahoe) or later, M1 processor or better, 16 GB or more RAM, 512 GB or more SSD space.
-3. **iPhone or iPad** — iOS 26.5 or later, 3 GB or more RAM, 4 GB or more free storage space.
+2. **Mac computer** — macOS 13.5 (Ventura) or 14 (Sonoma), as Xcode 15.2 needs, M1 processor or better, 16 GB or more RAM, 512 GB or more SSD space.
+3. **iPhone or iPad** — iOS 15 or later, 3 GB or more RAM, 4 GB or more free storage space.
 
 ### 1.2. Software Installation and Configuration on Windows Computer
 
@@ -26,7 +26,7 @@ On the Windows computer, do the following:
 
 ### 1.3. Software Installation and Configuration on Mac Computer
 
-1. Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835) 26.5 from App Store or [xcodereleases.com](https://xcodereleases.com/).
+1. Install [Xcode](https://apps.apple.com/us/app/xcode/id497799835) 15.2 from [xcodereleases.com](https://xcodereleases.com/).
 2. [[/Development/Install Bison and Flex on Mac]].
 3. [[/Development/Enable Xamarin.iOS Connections]].
 4. [[/Development/Install vcremote for Static iOS Library Project]].
