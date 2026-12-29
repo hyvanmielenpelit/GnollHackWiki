@@ -4,9 +4,13 @@ NetHack began as a text game in a terminal, and its graphical versions are scatt
 
 ## 🧭 How to Use This List
 
-- **Pick a port for your device or preferences:** Start on [[Which One to Pick?|/Graphical NetHack Ports/Which One to Pick]] and jump to the list for your platform (such as Android, iPhone, Mac, Windows, Linux, Steam Deck, or a web browser), for how you want to play (with a game controller, a mouse, or a touch screen), or for a feature (such as current vanilla NetHack, variants, music and sound effects, original artwork, 3D or VR, scoreboard play, or offline play). Within each list, the most developed and established interfaces come first, ahead of new experiments, partial mobile ports, and builds where saved games can be lost. Within each of those groups, the lists for Windows, Mac, Android, iPhone, and iPad put signed downloads first.
-- **Compare all projects side by side:** Scan the [[At a Glance|#at-a-glance]] tables below. Each column heading links to the meaning of its icons in [[Icons Used in This List|#icons-used-in-this-list]], the legend that follows the tables. Click any project's name to jump to its main entry and download links, or click its 🌍 icon to jump directly to its browser entry.
-- **Check control and save caveats before starting a long run:** Before playing on mobile or in a web browser, check the [[Input|#input]] and [[Runs On|#runs-on]] columns of [[At a Glance|#at-a-glance]] and the browser save warning on [[/Graphical NetHack Ports/Play in a Web Browser]] so you know whether a port fully supports your device's primary input method and how it keeps saved games.
+- **Pick a port:** [[Which One to Pick?|/Graphical NetHack Ports/Which One to Pick]] ranks the projects in lists by device, controls, game, look and sound, and online or offline play. The most developed and established interfaces come first in each list.
+- **Compare all projects:** The [[At a Glance|#at-a-glance]] tables below have one row per project. Each column heading links to the meaning of its icons in [[Icons Used in This List|#icons-used-in-this-list]], the legend that follows the tables.
+- **Read about a project and get it:** Click its name in the tables to open its entry, or its 🌍 icon to open its browser version. The entries are on three pages:
+  - **[[/Graphical NetHack Ports/Online Stores]]** — The projects with a listing in an online store, such as Steam, itch.io, Google Play, or the App Store, each with its description, price, and links.
+  - **[[/Graphical NetHack Ports/Install on Your Device]]** — The projects that you download and install without a store.
+  - **[[/Graphical NetHack Ports/Play in a Web Browser]]** — The browser versions, and what can happen to their saved games.
+- **Check controls and saves before a long game:** The [[Input|#input]] and [[Runs On|#runs-on]] columns of the tables show whether a port fully supports your device's primary input method and whether its saved games can be lost.
 
 ## 📋 At a Glance
 
@@ -168,16 +172,6 @@ Counting only the work on the graphical interface itself, not gameplay changes o
 
 - **GnollHack** — Over 23,000 animated tiles, 38 music tracks, over 1,100 sound effects, and over 5,000 voiced lines, in a custom interface built for touch, mouse, keyboard, and game controllers. The interface has been developed since 2019 and runs on Android, iOS, Linux, macOS, Windows, and the Steam Deck.
 - **NetHack 3D** — A full 3D renderer with overhead, first-person, and virtual reality views, several built-in tile sets, and sound effects, developed since 2025. It runs in web browsers and on Android, Linux, macOS, Windows, and Meta Quest, and has frequent releases.
-
-## 🧙‍♂️ Individual Port and Variant Descriptions
-
-- **[[/Graphical NetHack Ports/Online Stores]]** — The projects with a listing in an online store, such as Steam, itch.io, Google Play, or the App Store, each with its description, price, and links.
-- **[[/Graphical NetHack Ports/Install on Your Device]]** — The projects that you download and install without a store.
-- **[[/Graphical NetHack Ports/Play in a Web Browser]]** — The browser versions, and what can happen to their saved games.
-
-## 💡 Which One to Pick Lists
-
-- **[[Which One to Pick?|/Graphical NetHack Ports/Which One to Pick]]** — The projects sorted by device, controls, game, look and sound, and online and offline play, and which projects' games count on the NetHack Scoreboard and in Junethack.
 
 ## 🔴 Unmaintained and Not Listed
 

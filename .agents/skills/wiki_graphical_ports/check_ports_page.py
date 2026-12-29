@@ -12,9 +12,10 @@ when there is any. The script checks the pages' format and internal consistency:
 the entry headings, the entries' first lines with their input icons, their bodies (the
 lead, the labeled fact bullets, and the Get it line), and the signing marks of their link lines, the
 two At a Glance tables with their header rows, the artwork table, the order of the sections of the
-hub and of the Which One to Pick page, the lists on the Which One to Pick page with their headings
-and the index that links them, and the links between the seven pages. It cannot check facts about
-the projects.
+hub and of the Which One to Pick page, the links from How to Use This List on the hub to the Which
+One to Pick page and the three entry pages, the lists on the Which One to Pick page with their
+headings and the index that links them, and the links between the seven pages. It cannot check
+facts about the projects.
 
 The icons are written as escapes so that this file stays ASCII.
 """
@@ -172,13 +173,16 @@ SECTION_PAGES = {
 SECTION_ORDER = {
     "hub": (
         "How to Use This List", "At a Glance", "Icons Used in This List", "Most Developed Interfaces",
-        "Individual Port and Variant Descriptions", "Which One to Pick Lists",
         "Unmaintained and Not Listed", "Artwork and Credits Details", "About This List", "Learn More",
         "Validity"),
     "pick": (
         "Jump to a List", "Order and Signs", "By Device", "By Controls", "By Game and Language",
         "By Look and Sound", "Online Play", "Scoreboards and Tournaments", "Offline Play", "Validity"),
 }
+# The section of the hub that sends a reader to the pick page and to the three entry pages.
+HOW_TO_USE = "How to Use This List"
+# The keys of the pages that section must link.
+HOW_TO_USE_LINKS = ("pick", "stores", "install", "web")
 # The section of the pick page that links every list, one bullet per group of lists.
 PICK_INDEX = "Jump to a List"
 # The third-level headings of the pick page that are not lists.
@@ -1075,6 +1079,8 @@ def main():
     list_groups = []
     index = []
     index_no = 0
+    how_to_use_no = 0
+    how_to_use_links = set()
 
     for page in pages.values():
         if not read_page(root, page):
@@ -1103,6 +1109,8 @@ def main():
                     page.headings.append((n, name))
                     if page.key == "pick" and name == PICK_INDEX:
                         index_no = n
+                    if page.key == "hub" and name == HOW_TO_USE:
+                        how_to_use_no = n
                 if page.key == "pick" and level == 3 and name not in PICK_NOT_LISTS:
                     list_title = name
                     start_list(lists, list_groups, n, list_title, section)
@@ -1130,6 +1138,8 @@ def main():
                         entry.first = (n, line)
                 else:
                     entry.body.append(line)
+            if page.key == "hub" and section == HOW_TO_USE:
+                how_to_use_links.update(m.group(2) for m in WIKILINK.finditer(line))
             if page.key == "hub" and section == GLANCE_SECTION and line.startswith("|"):
                 # A table row that stands directly above a delimiter row is a header row.
                 if TABLE_DELIMITER.match(page.lines[n] if n < len(page.lines) else ""):
@@ -1180,6 +1190,10 @@ def main():
     for key in SECTION_ORDER:
         if pages[key].found:
             check_section_order(pages[key])
+    if pages["hub"].found:
+        for key in HOW_TO_USE_LINKS:
+            if pages[key].link not in how_to_use_links:
+                problem("hub", how_to_use_no, f"'{HOW_TO_USE}' must link {pages[key].link}.")
     if pages["pick"].found:
         check_index(index_no, index, list_groups)
 

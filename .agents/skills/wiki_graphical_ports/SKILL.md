@@ -30,7 +30,7 @@ results are written onto the pages.
 
 | File | What It Holds |
 | :-- | :-- |
-| `Graphical NetHack Ports and Variants.md` | The hub: how to use the list, the At a Glance tables, the icon definitions, Most Developed Interfaces, a link to each subpage, and what the list holds. |
+| `Graphical NetHack Ports and Variants.md` | The hub: how to use the list, with a link to Which One to Pick and to each of the three entry pages, the At a Glance tables, the icon definitions, Most Developed Interfaces, a link to each of the other two subpages, and what the list holds. |
 | `Graphical NetHack Ports/Online Stores.md` | The entries of the projects that have a listing in an online store. |
 | `Graphical NetHack Ports/Install on Your Device.md` | The entries of the other projects that are installed. |
 | `Graphical NetHack Ports/Play in a Web Browser.md` | The Safari warning and the entries of the browser versions. |
@@ -79,8 +79,13 @@ On an entry page:
 
 1. **Ingress.**
 2. **One paragraph without a heading** that says what the list gathers.
-3. **🧭 How to Use This List.** Three bullets that send the reader to Which One to Pick, to
-   At a Glance, and to the Input and Runs On columns.
+3. **🧭 How to Use This List.** Four bullets, one per task, each starting with a bold label
+   and then its link: pick a port (Which One to Pick), compare all projects (At a Glance and
+   Icons Used in This List), read about a project and get it, and check controls and saves
+   (the Input and Runs On columns). The third bullet holds three nested bullets, one per
+   entry page, each a bold link to the page, a dash, and what the page holds. This is the
+   hub's only link section for Which One to Pick, Online Stores, Install on Your Device, and
+   Play in a Web Browser; keep each bullet to one or two sentences.
 4. **📋 At a Glance.** Two tables, In Active Development and Maintained (🟢 🟡) and
    Experiments (🧪), with one row per project. Every column heading except Price links its
    group in Icons Used in This List.
@@ -91,23 +96,20 @@ On an entry page:
    meaning of the Mac and browser platform names, and the signing checks.
 6. **🏆 Most Developed Interfaces.** An editorial judgment. Never add or remove a project
    without the user; suggest it instead.
-7. **🧙‍♂️ Individual Port and Variant Descriptions.** One bullet each linking Online Stores,
-   Install on Your Device, and Play in a Web Browser.
-8. **💡 Which One to Pick Lists.** One bullet linking Which One to Pick.
-9. **🔴 Unmaintained and Not Listed.** One bullet linking the Unmaintained and Not Listed
+7. **🔴 Unmaintained and Not Listed.** One bullet linking the Unmaintained and Not Listed
    page.
-10. **🎨 Artwork and Credits Details.** One bullet linking Artwork and Credits.
-11. **📖 About This List.** The listing criteria in short, under `### Listing Criteria`, and
-    which page holds which entries and how they are ordered and placed, under
-    `### Structure of the List`. The bullet list of `### Listing Criteria` holds "has been
-    updated since [Month Year]", two years before the last scan. A `> ℹ️ **Note:**` callout
-    at the end of `### Listing Criteria` says why Pathos: NetHack Codex is not listed, and
-    that this is no judgment of its quality; keep it.
-12. **📖 Learn More.**
-13. **📅 Validity.**
+8. **🎨 Artwork and Credits Details.** One bullet linking Artwork and Credits.
+9. **📖 About This List.** The listing criteria in short, under `### Listing Criteria`, and
+   which page holds which entries and how they are ordered and placed, under
+   `### Structure of the List`. The bullet list of `### Listing Criteria` holds "has been
+   updated since [Month Year]", two years before the last scan. A `> ℹ️ **Note:**` callout
+   at the end of `### Listing Criteria` says why Pathos: NetHack Codex is not listed, and
+   that this is no judgment of its quality; keep it.
+10. **📖 Learn More.**
+11. **📅 Validity.**
 
-Sections 7 to 10 are the hub's links to the subpages: a bold link to the page, a dash, and
-what the page holds.
+Sections 7 and 8 are the hub's links to the other two subpages: a bold link to the page, a
+dash, and what the page holds.
 
 ### Online Stores
 
@@ -231,7 +233,8 @@ Rules:
 - **A subpage links a page in the wiki's root with a leading slash**, such as `[[/Credits]]`
   and `[[/Junethack]]`, because the subpages are in a folder. The hub, which is in the
   root, writes `[[Credits]]`.
-- The hub links each subpage at least once, in its link sections (see [The Hub](#the-hub)).
+- The hub links each subpage at least once: Which One to Pick and the three entry pages in
+  How to Use This List, and the other two in its link sections (see [The Hub](#the-hub)).
 
 ## What Gets Listed
 
@@ -995,8 +998,8 @@ When the user changes how icons, order, or lists work:
 5. Update `check_ports_page.py` (`expected_icons`, `order_key`, `DEVICE_LISTS`, `ART_ORDER`,
    `INPUT_ORDER`, `PRIMARY_INPUTS`, `INPUT_LISTS`, `TOUCH_LISTS`, `SIGN_MARKS`, `SIGNABLE`, `SIGN_LISTS`, `ITEM_SEPARATOR`, `ITEM_TAIL`, `PAGE_TABLE`,
    `SECTION_PAGES`, `ENTRY_PAGES`, `NOT_ENTRIES`, `ENTRY_LABELS`, `LEAD_MAX`, `BULLET_MAX`,
-   `GET_IT`, `GLANCE_HEADER`, `SECTION_ORDER`, `PICK_INDEX`, `PICK_NOT_LISTS`, or the list
-   names) so that it checks the new rule.
+   `GET_IT`, `GLANCE_HEADER`, `SECTION_ORDER`, `HOW_TO_USE`, `HOW_TO_USE_LINKS`, `PICK_INDEX`,
+   `PICK_NOT_LISTS`, or the list names) so that it checks the new rule.
 6. Run the checker, and confirm it still catches a deliberate mistake, as described under
    [Verification](#verification).
 
@@ -1047,7 +1050,8 @@ and list items; it exits 1 when there is any problem. It checks:
   cell and no ❔ in a Runs On cell.
 - Alphabetical order of the entries on each entry page and of the rows of each At a Glance
   table.
-- The order of the `##` sections of the hub and of Which One to Pick.
+- The order of the `##` sections of the hub and of Which One to Pick, and that How to Use
+  This List on the hub links Which One to Pick and each of the three entry pages.
 - The At a Glance tables: both headings, in their order, the header row of each table, each
   row under one of them, and each row in the table of its entry's status.
 - Each At a Glance row against its entries: ⭐, ⚡, 🏪, 💾, 🌍 and its link, Status, Audio, Art,
