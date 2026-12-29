@@ -141,7 +141,7 @@ what the page holds.
 `# Which Graphical NetHack Port to Pick?`:
 
 1. **Ingress.**
-2. **🔣 Order and Signs**, with `### Signs`, which holds a sentence on the dash, the Signs
+2. **🔣 Order and Signs**, with `### Signs`, which holds a sentence on the dot, the Signs
    table, the exceptions table, and the sentence after them.
 3. **🔌 By Device**, **🕹️ By Controls** (a sentence that says what its lists hold, then Game
    controller, Mouse, and Touch screen), **🎲 By Game and Language**, **🖼️ By Look and Sound** (which holds
@@ -823,7 +823,7 @@ the ports marked 🔠 are listed, stays.
   offline in the offline list.
 - In the Mac list, an item whose entry names `macOS (Apple silicon and Intel)` gets the note
   `(also Intel Macs)`, such as
-  `6. [[NetHack Cocoa|/Graphical NetHack Ports/Install on Your Device#nethack-cocoa]] (also Intel Macs) — ✅ 🎨 ⭕`. The
+  `6. [[NetHack Cocoa|/Graphical NetHack Ports/Install on Your Device#nethack-cocoa]] (also Intel Macs) · ✅ 🎨 ⭕`. The
   note appears in no other list. The sentence under the Mac list, which says that every item
   runs on Macs with Apple silicon and that only the noted ones have a build for Intel Macs,
   stays.
@@ -860,10 +860,10 @@ Android (JodiJodington) (🔠 and ⚠️, ⭕).
 
 An item is `N. [[Name|Page#anchor]]`, where the page is the one that holds the entry (see
 [Links Between the Pages](#links-between-the-pages)), then an optional note in parentheses,
-then ` — ` (an em dash, U+2014, with one space on each side), then its icons in this order,
+then ` · ` (a middle dot, U+00B7, with one space on each side), then its icons in this order,
 separated by single spaces: ⭐ ⚡ ✅ 🕰️ 🌍 🖥️ 🎵 🎨 🛡️/❓/⭕ 📱 🔠 ☁️ ⚠️. An item that carries
 no icon, such as EvilHack in the variant list, ends after its name or its note, with no
-dash. Which of them it carries:
+dot. Which of them it carries:
 
 - ⭐ and ⚡ when the linked entry has them.
 - ✅ and 🕰️:
@@ -891,29 +891,29 @@ dash. Which of them it carries:
 Mark an item only for the version it links to. Examples from Which One to Pick, each with its list:
 
 - iPhone or iPad:
-  `2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] — ⚡ 🕰️ 🛡️ 🔠`
+  `2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] · ⚡ 🕰️ 🛡️ 🔠`
 - Mac:
-  `9. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] — ⚡ 🕰️ 🛡️ 📱`
+  `9. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] · ⚡ 🕰️ 🛡️ 📱`
 - Android phone or tablet:
-  `5. [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] — ⚡ ✅ 🎵 🛡️ 🔠`
+  `5. [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] · ⚡ ✅ 🎵 🛡️ 🔠`
 - An older version of vanilla NetHack:
-  `2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] (NetHack 3.6.7) — ⚡ 🕰️`
+  `2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] (NetHack 3.6.7) · ⚡ 🕰️`
 - Desktop web browser:
-  `1. [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]] — ✅ 🌍 🖥️`
+  `1. [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]] · ✅ 🌍 🖥️`
 - Mobile web browser:
-  `2. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] — ✅ 🌍 🎨 🔠 ☁️`
+  `2. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] · ✅ 🌍 🎨 🔠 ☁️`
 - Touch screen:
-  `5. [[BlissHack (web version)|/Graphical NetHack Ports/Play in a Web Browser#blisshack-web-version]] — ✅ 🌍 ⚠️`
+  `5. [[BlissHack (web version)|/Graphical NetHack Ports/Play in a Web Browser#blisshack-web-version]] · ✅ 🌍 ⚠️`
 - Vanilla NetHack 5.0:
-  `12. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] — ✅ 🌍 🎨 ☁️`
+  `12. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] · ✅ 🌍 🎨 ☁️`
 - Desktop web browser:
-  `10. [[BlissHack (web version)|/Graphical NetHack Ports/Play in a Web Browser#blisshack-web-version]] — ✅ 🌍 ⚠️`
+  `10. [[BlissHack (web version)|/Graphical NetHack Ports/Play in a Web Browser#blisshack-web-version]] · ✅ 🌍 ⚠️`
 - Playing without an internet connection:
-  `28. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] (after one visit online) — ✅ 🌍 🎨 ⚠️`
+  `28. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] (after one visit online) · ✅ 🌍 🎨 ⚠️`
 - Original artwork:
-  `1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] — ⭐ ⚡ 🎵 🎨`
+  `1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] · ⭐ ⚡ 🎵 🎨`
 - Mac:
-  `6. [[NetHack Cocoa|/Graphical NetHack Ports/Install on Your Device#nethack-cocoa]] (also Intel Macs) — ✅ 🎨 ⭕`
+  `6. [[NetHack Cocoa|/Graphical NetHack Ports/Install on Your Device#nethack-cocoa]] (also Intel Macs) · ✅ 🎨 ⭕`
 
 ### The Page's Own Explanation
 
@@ -922,7 +922,7 @@ parts:
 
 - The numbered list of the groups, and the sentence after it on the signing order within
   each group in the four device lists.
-- Under `### Signs`, the sentence that says a dash separates a project's name, and any note
+- Under `### Signs`, the sentence that says a dot separates a project's name, and any note
   in parentheses, from its signs.
 - The Signs table, `| Sign | Meaning |`: one row for each sign a list item can carry, in the
   order ⭐ ⚡ ✅ 🕰️ 🌍 🖥️ 🎵 🎨 🛡️ ⭕ ❓ 📱 🔠 ☁️ ⚠️. The 🎨 row links the Artwork and Credits
@@ -1033,7 +1033,7 @@ and list items; it exits 1 when there is any problem. It checks:
   the form of the Game cell, the ✅ and 🕰️ in it against the entries' descriptions, the Runs
   On marks and their order, 📱 only after `macOS`, and `macOS (Apple silicon and Intel)` in
   Runs On against the entries' link lists.
-- Every list item: its number, that it links to an existing entry, the dash between its name
+- Every list item: its number, that it links to an existing entry, the dot between its name
   or note and its icons, and none on an item without icons, its icons against the
   rules above (the signing mark only in the four device lists of signable platforms), the
   older-version note, the tablet note, the `(also Intel Macs)` note against the entry's link

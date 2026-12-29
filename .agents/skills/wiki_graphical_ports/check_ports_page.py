@@ -24,7 +24,7 @@ from pathlib import Path
 VS16 = "\ufe0f"
 MIDDLE_DOT = " \u00b7 "
 # Between a list item's name, with its note, and its icons.
-ITEM_SEPARATOR = "\u2014"
+ITEM_SEPARATOR = "\u00b7"
 
 STAR = "\u2b50"
 BOLT = "\u26a1"
