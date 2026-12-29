@@ -24,16 +24,25 @@ A touch-optimized Android port of vanilla NetHack 5.0.1 ✅ with a choice of til
 
 ⭐ ⚡ 🟢 **In active development** · Since 2019 · Free · 🎵 · 🎨 · ⌨️ 🖱️ 👆 🎮
 
-A NetHack variant with an animated, high-resolution 2D interface, voice acting, and support for touch, mouse, keyboard, and game controllers. Its graphics are hand-drawn by the game's own team of artists; see [[/Credits]].
+A NetHack variant with reworked rules and an app of its own, which adds an animated, high-resolution 2D interface, music, voice acting, and support for touch, mouse, keyboard, and game controllers. Its graphics are hand-drawn by the game's own team of artists; see [[/Credits]].
 
-- **Controls:** You can play the whole game by touch or with a mouse, a keyboard, or a controller, and switch between them at any time; [[/Gamepad Support]] lists the supported controllers.
+- **Game:** Built on NetHack 3.6.2 and reworked since, with 13 [[/character classes]], 5 [[/races]], over 200 [[/spells]] in 12 schools, 22 [[/equipment slots]], and new dungeon branches; see [[/How GnollHack differs from NetHack]]. It has seven [[/difficulty levels]] and four [[gameplay modes|/Choosing the Right Gameplay Mode]]; in the default [[/Modern Mode]], a character who dies comes back at the starting altar.
+- **Graphics:** Over 23,000 tiles of 64×96 pixels, drawn in several layers on each square, with monsters and dungeon features that span several squares. Characters have attack, kick, and spell casting animations, and spell effects, explosions, and traps are animated; the map can also be switched to ASCII characters.
+- **Features:** Item statistics and the damage of each hit are shown as exact numbers, games can be recorded and watched again in a replay viewer, and text size, dark mode, and motion can be changed; see [[/Accessibility]]. The optional [[/Gnoll Overseer]], an AI advisor, answers questions about the game in progress and needs a free [[/GnollHack Account]] and an internet connection.
+- **Sound:** Over 1,100 sound effects, whose loudness and direction depend on distance and obstacles, and 38 [[/music]] tracks, 14 of them composed for the game, that change with the dungeon branch and the situation. Over 5,000 [[voiced lines|/Voiceovers]] are spoken by 96 voice actors in 111 roles.
+- **Controls:** You can play the whole game by touch or with a mouse, a keyboard, or a controller, and switch between them at any time; [[/Gamepad Support]] lists the supported controllers. A controller gives commands from radial menus, with button hints on the screen, and on a computer, the keys can be rebound.
+- **Saves:** Kept on your device, with a checkpoint and a backup copy from which the game recovers after a crash or a closed app; see [[/Save Recovery System]]. [[/Save File Transfer]] moves a saved game between any two platforms through the cloud and needs a GnollHack Account.
+- **Online play:** With a [[/GnollHack Account]], the game posts your top scores to the project's own server, shares bones files with other players, and can upload replays. Finished games can count on the NetHack Scoreboard and in Junethack; see [[Competing on the NetHack Scoreboard or in Junethack|/Graphical NetHack Ports/Which One to Pick#competing-on-the-nethack-scoreboard-or-in-junethack]].
+- **Requirements:** Windows 10 or later, macOS 15 or later, or 64-bit x86 Linux. A phone or tablet needs 3 GB of RAM or more, with Android 8.0 or later or iOS 15 or later.
+- **Install:** On Steam, the game updates itself; the GitHub builds are updated by hand. They are an MSIX installer for Windows, whose certificate you install first, the [[/Legacy Windows Version]] as a ZIP file, a DMG for the Mac, and an AppImage for Linux, which needs no installation.
+- **Development:** Released for Android and iOS in March 2023 and for Windows in April 2025; the Linux, Steam Deck, and macOS versions followed in October and November 2026. New builds are frequent, and [[/GnollHack's Scale Compared]] describes the whole project, from the game to its server.
 
 **Get it:**
 
 - [Steam](https://store.steampowered.com/app/3558190/GnollHack/?utm_source=wiki): Windows 🛡️, macOS 🛡️, Linux, Steam Deck
 - [Google Play](https://play.google.com/store/apps/details?id=com.soundmindentertainment.gnollhack): Android 🛡️
 - [App Store](https://apps.apple.com/app/gnollhack/id1626979951): iPhone 🛡️, iPad 🛡️
-- [GitHub](https://github.com/hyvanmielenpelit/GnollHack/releases): Windows ⭕, macOS 🛡️, Linux, with builds that do not need a store: an MSIX installer and a legacy version for Windows, and an AppImage and an archive for Linux
+- [GitHub](https://github.com/hyvanmielenpelit/GnollHack/releases): Windows ⭕, macOS 🛡️, Linux
 
 ## iNethack2
 
