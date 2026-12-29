@@ -1,6 +1,6 @@
 # Which Graphical NetHack Port to Pick?
 
-> 👉 **The graphical NetHack ports and variants sorted by device, by controls, by game, by look and sound, and by online and offline play.**
+> 👉 **The graphical NetHack ports and variants sorted by device, by controls, by game, by language, by look and sound, and by online and offline play.**
 
 ## 🧭 Jump to a List
 
@@ -23,11 +23,14 @@
 - [[Mouse|#mouse]]
 - [[Touch screen|#touch-screen]]
 
-### [[By Game and Language|#by-game-and-language-1]]
+### [[By Game|#by-game-1]]
 
 - [[Vanilla NetHack 5.0|#vanilla-nethack-5-0]]
 - [[An older version of vanilla NetHack|#an-older-version-of-vanilla-nethack]]
 - [[A NetHack variant|#a-nethack-variant]]
+
+### [[By Language|#by-language-1]]
+
 - [[Non-English text|#non-english-text]]
 
 ### [[By Look and Sound|#by-look-and-sound-1]]
@@ -234,7 +237,7 @@ Each list holds the projects that fully support its input method on at least one
 
 Ports that are played by touch with an on-screen keypad or keyboard are marked 🔠 and are not in this list; they are in the lists for phones, tablets, and mobile web browsers under [[By Device|#by-device]].
 
-## 🎲 By Game and Language
+## 🎲 By Game
 
 ### Vanilla NetHack 5.0
 
@@ -294,6 +297,8 @@ The [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#har
 8. [[Revulting|/Graphical NetHack Ports/Install on Your Device#revulting]] · 🎵
 9. [[zwarfhack.org web terminal|/Graphical NetHack Ports/Play in a Web Browser#zwarfhack-org-web-terminal]] (NetHack 5.0 Rebalance) · 🌍 🖥️
 10. [[EvilHack for Android|/Graphical NetHack Ports/Install on Your Device#evilhack-for-android]] (EvilHack) · ⚠️
+
+## 💬 By Language
 
 ### Non-English text
 
@@ -357,16 +362,14 @@ Only servers whose games the [NetHack Scoreboard](https://nethackscoreboard.org/
 3. [[NAO web terminal|/Graphical NetHack Ports/Play in a Web Browser#nao-web-terminal]] · ✅ 🌍 🖥️
 4. [[NetHack Tiles Client|/Graphical NetHack Ports/Install on Your Device#nethack-tiles-client]] · ✅ 🕰️
 
-## 🎖️ Scoreboards and Tournaments
+The [NetHack Scoreboard](https://nethackscoreboard.org/) is the NetHack community's leaderboard across servers and variants, and [[/Junethack]] is its cross-variant tournament, held every June. Both read the game logs of a fixed list of servers, so a game counts only when it is played on one of those servers or reported to one:
 
-The [NetHack Scoreboard](https://nethackscoreboard.org/) is the NetHack community's leaderboard across servers and variants, and [[/Junethack]] is the community's cross-variant tournament, held every June. Both read the game logs of a fixed list of servers, such as the NAO and Hardfought public servers, so a game you play on your own device counts only if the port reports it to one of those servers. These projects in this list have their games counted by both:
+- **GnollHack:** Every build except the [[/Legacy Windows Version]] can post finished games to the [[/GnollHack Account]] server, which both sites track, and games on the Hardfought servers count as well. The NetHack Scoreboard needs [[/Classic Mode]] and [[/Difficulties/Expert]] difficulty or higher; Junethack needs your Junethack username linked to your GnollHack Account and [[/Tournament Mode]] turned on.
+- **Hardfought web terminal:** Games on all three Hardfought servers count, the variants with tiles included.
+- **NAO web terminal:** New games are NetHack 5.0, which both sites count. The NetHack Scoreboard also counts NetHack 3.6 games continued from older saves; Junethack 2026 counted only NetHack 5.0.
+- **NetHack Tiles Client:** Its games run on the NAO and Hardfought servers, so they count the same.
 
-- **GnollHack:** Every build except the [[/Legacy Windows Version]] can post finished games to the [[/GnollHack Account]] server, which both sites track. The NetHack Scoreboard needs [[/Classic Mode]] and [[/Difficulties/Expert]] difficulty or higher. For Junethack, link your Junethack username to your GnollHack Account and turn on [[/Tournament Mode]]. GnollHack games on the Hardfought servers are counted as well.
-- **Hardfought web terminal:** Games on all three Hardfought servers, including the variants with tiles, such as xNetHack, EvilHack, SpliceHack, and UnNetHack.
-- **NAO web terminal:** New games are NetHack 5.0, which both sites count. The NetHack Scoreboard also counts the NetHack 3.6 games that players continue from older saves; Junethack 2026 counted only NetHack 5.0.
-- **NetHack Tiles Client:** The games run on the NAO and Hardfought servers, so they count the same as games in their web terminals.
-
-The other projects in this list, including NetHack 3D, VoxHack, DartHack, and the official NetHack 5.0 download, keep their games on your own device, and neither site counts them. WebHack, the zwarfhack.org web terminal, and the online mode of nethack.app keep their games on their own servers, with high score lists that the NetHack Scoreboard does not read, and neohack keeps its own public ledger of games, which neither site reads. EvilHack and xNetHack games count only when played on Hardfought, not in their Windows downloads.
+Neither site counts the games of any other project in this list: they are kept on your own device or on the project's own server, and neohack keeps its own public ledger of games. EvilHack and xNetHack games count only when played on Hardfought, not in their Windows downloads.
 
 ## ✈️ Offline Play
 

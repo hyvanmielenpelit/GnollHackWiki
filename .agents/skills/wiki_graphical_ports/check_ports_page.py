@@ -176,8 +176,8 @@ SECTION_ORDER = {
         "Unmaintained and Not Listed", "Artwork and Credits Details", "About This List", "Learn More",
         "Validity"),
     "pick": (
-        "Jump to a List", "Order and Signs", "By Device", "By Controls", "By Game and Language",
-        "By Look and Sound", "Online Play", "Scoreboards and Tournaments", "Offline Play", "Validity"),
+        "Jump to a List", "Order and Signs", "By Device", "By Controls", "By Game", "By Language",
+        "By Look and Sound", "Online Play", "Offline Play", "Validity"),
 }
 # The section of the hub that sends a reader to the pick page and to the three entry pages.
 HOW_TO_USE = "How to Use This List"

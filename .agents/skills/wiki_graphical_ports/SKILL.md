@@ -34,7 +34,7 @@ results are written onto the pages.
 | `Graphical NetHack Ports/Online Stores.md` | The entries of the projects that have a listing in an online store. |
 | `Graphical NetHack Ports/Install on Your Device.md` | The entries of the other projects that are installed. |
 | `Graphical NetHack Ports/Play in a Web Browser.md` | The Safari warning and the entries of the browser versions. |
-| `Graphical NetHack Ports/Which One to Pick.md` | The index of the lists, their explanation, the pick lists, and Scoreboards and Tournaments. |
+| `Graphical NetHack Ports/Which One to Pick.md` | The index of the lists, their explanation, and the pick lists. |
 | `Graphical NetHack Ports/Artwork and Credits.md` | The artwork table and the tile set table. |
 | `Graphical NetHack Ports/Unmaintained and Not Listed.md` | The Unmaintained and Not Listed table: projects that were checked and left out. |
 | `Development/AI/Graphical NetHack Ports Scan.md` | The scan procedure: listing criteria, status rules, the save risk, mobile controls, and input support tests, where to search, and the report. Its Step 5 summarizes this skill. |
@@ -158,14 +158,14 @@ dash, and what the page holds.
 3. **🔣 Order and Signs**, with `### Signs`, which holds a sentence on the dot, the Signs
    table, the exceptions table, and the sentence after them.
 4. **🔌 By Device**, **🕹️ By Controls** (a sentence that says what its lists hold, then Game
-   controller, Mouse, and Touch screen), **🎲 By Game and Language**, **🖼️ By Look and Sound** (which holds
-   "Original artwork"), and **🌐 Online Play.** The lists, each a `###` heading followed
-   by numbered items.
-5. **🎖️ Scoreboards and Tournaments.** Which projects' games the NetHack Scoreboard and
-   Junethack count, and a paragraph on the others. It follows Online Play, whose
-   "Competing on the NetHack Scoreboard or in Junethack" list it explains.
-6. **✈️ Offline Play.**
-7. **📅 Validity.**
+   controller, Mouse, and Touch screen), **🎲 By Game**, **💬 By Language** (which holds only
+   "Non-English text"), **🖼️ By Look and Sound** (which holds "Original artwork"), and
+   **🌐 Online Play.** The lists, each a `###` heading followed by numbered items. The
+   "Competing on the NetHack Scoreboard or in Junethack" list is followed by a paragraph on
+   the two sites, one `- **Name:**` bullet per listed project that says how its games count,
+   and a paragraph on the other projects.
+5. **✈️ Offline Play.**
+6. **📅 Validity.**
 
 ### Artwork and Credits
 
@@ -829,7 +829,7 @@ because the checker and the scan page refer to them by name.
 | Original artwork | Every project whose first art icon is 🎨, once, linking its installable entry, or its browser entry when it has no other. The sentence under the list links the Artwork and Credits page. |
 | Virtual reality or first-person 3D | Every project with such a view, with a note when only part of it qualifies. |
 | Playing on a public server | The public servers whose games the NetHack Scoreboard reads (its Data Sources list on `https://nethackscoreboard.org/about.html`), and the clients for them. A project that keeps games on its own server that the Scoreboard does not read, such as WebHack, is left out and named in the sentence under the list. |
-| Competing on the NetHack Scoreboard or in Junethack | The projects in the Scoreboards and Tournaments list, which is the next section of the same page. |
+| Competing on the NetHack Scoreboard or in Junethack | The projects whose games the NetHack Scoreboard and Junethack count. The text under the list has one bullet per item; keep the two in step. |
 | Playing without an internet connection | Every installable entry except the clients in "Playing on a public server", and every browser entry with an `Offline play` bullet, with a note naming how: `(after one visit online)`, `(offline mode)`. Check the site's service worker for what it stores, not only its own claims. The sentences under the list name the clients that are left out and say that a browser version must first be opened online. |
 
 The input icons are primary input methods only (see [Input](#input)), so a gamepad on
@@ -981,7 +981,8 @@ update every one of these, not only the entry:
     note under it, which names the tile sets classed ⚖️.
 - On Which One to Pick:
   - Every list it fits, in its place in the order.
-  - The Scoreboards and Tournaments list and the paragraph under it.
+  - The bullets under the "Competing on the NetHack Scoreboard or in Junethack" list and the
+    paragraph after them.
 - On Play in a Web Browser: the Safari warning at its start, which names the browser versions
   that keep games on a server.
 - On every one of the seven pages: any link to the entry, when its heading changes or the
