@@ -180,6 +180,7 @@ The first table lists the projects that have had public builds for at least nine
 | [[Pixel Nethack|/Graphical NetHack Ports/Install on Your Device#pixel-nethack]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🔇 | 🎨 🧩 📦 | ⌨️ 🖱️ 👆 | Free | Windows ⭕, macOS (Apple silicon and Intel) ⭕, Linux, Android ⭕ |
 | [[Revulting|/Graphical NetHack Ports/Install on Your Device#revulting]] | Variant | 💾 | 🧪 | 🎵 | 🧩 | ⌨️ 🖱️ | Free | Windows ⭕ |
 | [[Rogue Archive|/Graphical NetHack Ports/Play in a Web Browser#rogue-archive]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | 🧩 | ⌨️ | Free | Desktop and mobile web browsers 🔠 ⚠️ |
+| [[Super-duper NetHack|/Graphical NetHack Ports/Online Stores#super-duper-nethack]] ⚡ | Vanilla 5.0 ✅ | 🏪 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#super-duper-nethack-web-version]] | 🧪 | 🔇 | 🤖 | ⌨️ 🖱️ | US$0.99, free in a web browser | Windows ⭕, macOS (Apple silicon and Intel) ⭕, desktop web browsers 🖥️ ⚠️ |
 | [[VectHack|/Graphical NetHack Ports/Play in a Web Browser#vecthack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | 🎨 | ⌨️ | Free | Desktop web browsers 🖥️ ⚠️ |
 | [[VoxHack|/Graphical NetHack Ports/Online Stores#voxhack]] | Vanilla 3.7 🕰️ | 🏪 💾 | 🧪 | 🎵 | 🧩 | 🖱️ | Free, or pay what you want | Windows ⭕ |
 | [[We Are Hack|/Graphical NetHack Ports/Install on Your Device#we-are-hack]] | Vanilla 3.6.7 🕰️ | 💾 | 🧪 | 🎵 | 🤖 | ⌨️ | Free | Windows ⭕ |

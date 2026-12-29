@@ -893,7 +893,7 @@ Mark an item only for the version it links to. Examples from Which One to Pick, 
 - iPhone or iPad:
   `2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] — ⚡ 🕰️ 🛡️ 🔠`
 - Mac:
-  `8. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] — ⚡ 🕰️ 🛡️ 📱`
+  `9. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] — ⚡ 🕰️ 🛡️ 📱`
 - Android phone or tablet:
   `5. [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] — ⚡ ✅ 🎵 🛡️ 🔠`
 - An older version of vanilla NetHack:
@@ -909,7 +909,7 @@ Mark an item only for the version it links to. Examples from Which One to Pick, 
 - Desktop web browser:
   `10. [[BlissHack (web version)|/Graphical NetHack Ports/Play in a Web Browser#blisshack-web-version]] — ✅ 🌍 ⚠️`
 - Playing without an internet connection:
-  `27. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] (after one visit online) — ✅ 🌍 🎨 ⚠️`
+  `28. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] (after one visit online) — ✅ 🌍 🎨 ⚠️`
 - Original artwork:
   `1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] — ⭐ ⚡ 🎵 🎨`
 - Mac:

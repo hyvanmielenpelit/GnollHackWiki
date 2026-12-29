@@ -189,6 +189,19 @@ Vanilla NetHack 5.0 ✅ on Rogue Archive, a site of classic roguelikes built fro
 
 - [Rogue Archive](https://jackhale98.github.io/rogue_archive/): Desktop and mobile web browsers
 
+## Super-duper NetHack (web version)
+
+🧪 **Experiment** · Free · 🔇 · 🤖 · ⌨️ 🖱️ · 🖥️ ⚠️
+
+The browser version of [[Super-duper NetHack|/Graphical NetHack Ports/Online Stores#super-duper-nethack]]. It plays vanilla NetHack 5.0.0 ✅ in the same lamplit 3D, with nothing to install.
+
+- **Controls:** It is played with the keyboard, or with the mouse and a few keys, like the installed version. It has no touch controls, and a new game asks for a name, which needs a physical keyboard.
+- **Saves:** Kept in the browser, with no export. Closing the page saves the game in progress.
+
+**Get it:**
+
+- [Super-duper NetHack](https://trailmarkshq.github.io/super-duper-nethack/): Desktop web browsers
+
 ## VectHack
 
 🧪 **Experiment** · Free · 🔇 · 🎨 · ⌨️ · 🖥️ ⚠️

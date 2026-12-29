@@ -86,6 +86,24 @@ Vanilla NetHack 3.6.7 🕰️ with animated cartoon graphics, made to be played 
 
 - [itch.io](https://ishmokin.itch.io/nethack-animated-mystery-dungeon-style): Windows ⭕, macOS ⭕, Linux
 
+## Super-duper NetHack
+
+⚡ 🧪 **Experiment** · US$0.99 · 🔇 · 🤖 · ⌨️ 🖱️
+
+Vanilla NetHack 5.0.0 ✅ drawn as a dark, lamplit 3D dungeon in coarse pixels: What your character sees is lit, and what they only remember is shown as NetHack's own letters on the floor.
+
+- **Graphics:** You look down at your character at an angle and can zoom out to the whole level. Its Steam page discloses that generative AI was used in coding the game, to assist with the 3D models, and for two sound effects, and says that it was not used to create art, music, or text.
+- **Features:** A photo mode with a free camera, and a text map that a key opens.
+- **Sound:** Ambient sound, footsteps, and the sound of blows, but no music.
+- **Controls:** The whole game can be played with the keyboard. With the mouse, you click the map to move, pick common commands from a list that opens beside your character, and click items, directions, and answers; some commands, such as praying, are only on keys.
+- **Saves:** Kept as files on your computer and synced through Steam Cloud. Closing the game saves it.
+- **Requirements:** Windows 10 or later, or macOS 12 or later. There is no Linux version; by the project's own account, Linux and the Steam Deck run the Windows version through Proton.
+- **Development:** Version 1.0.0 was released in December 2026.
+
+**Get it:**
+
+- [Steam](https://store.steampowered.com/app/5716070/): Windows ⭕, macOS (Apple silicon and Intel) ⭕
+
 ## VoxHack
 
 🧪 **Experiment** · Pay what you want on itch.io, free on GitHub · 🎵 · 🧩 · 🖱️
