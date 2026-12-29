@@ -30,11 +30,11 @@ results are written onto the pages.
 
 | File | What It Holds |
 | :-- | :-- |
-| `Graphical NetHack Ports and Variants.md` | The hub: what the list holds, the icon definitions, the At a Glance tables, Most Developed Interfaces, and a link to each subpage. |
+| `Graphical NetHack Ports and Variants.md` | The hub: how to use the list, the At a Glance tables, the icon definitions, Most Developed Interfaces, a link to each subpage, and what the list holds. |
 | `Graphical NetHack Ports/Online Stores.md` | The entries of the projects that have a listing in an online store. |
 | `Graphical NetHack Ports/Install on Your Device.md` | The entries of the other projects that are installed. |
 | `Graphical NetHack Ports/Play in a Web Browser.md` | The Safari warning and the entries of the browser versions. |
-| `Graphical NetHack Ports/Which One to Pick.md` | The pick lists, their explanation, and Scoreboards and Tournaments. |
+| `Graphical NetHack Ports/Which One to Pick.md` | The index of the lists, their explanation, the pick lists, and Scoreboards and Tournaments. |
 | `Graphical NetHack Ports/Artwork and Credits.md` | The artwork table and the tile set table. |
 | `Graphical NetHack Ports/Unmaintained and Not Listed.md` | The Unmaintained and Not Listed table: projects that were checked and left out. |
 | `Development/AI/Graphical NetHack Ports Scan.md` | The scan procedure: listing criteria, status rules, the save risk, mobile controls, and input support tests, where to search, and the report. Its Step 5 summarizes this skill. |
@@ -78,29 +78,35 @@ On an entry page:
 `Graphical NetHack Ports and Variants.md`:
 
 1. **Ingress.**
-2. **📖 About This List.** The listing criteria in short, which page holds which entries and
-   how they are ordered and placed, and the meaning of the Mac and browser platform names.
-   Its first paragraph holds "has been updated since [Month Year]", two years before the
-   last scan. A `> ℹ️ **Note:**` callout after that paragraph says why Pathos: NetHack Codex
-   is not listed, and that this is no judgment of its quality; keep it.
-3. **🔣 Icons Used in This List.** One table per At a Glance column that uses icons: Port or
+2. **One paragraph without a heading** that says what the list gathers.
+3. **🧭 How to Use This List.** Three bullets that send the reader to Which One to Pick, to
+   At a Glance, and to the Input and Runs On columns.
+4. **📋 At a Glance.** Two tables, In Active Development and Maintained (🟢 🟡) and
+   Experiments (🧪), with one row per project. Every column heading except Price links its
+   group in Icons Used in This List.
+5. **🔣 Icons Used in This List.** One table per At a Glance column that uses icons: Port or
    Variant, Game, Get It, Status, Audio, Art, Input, Runs On. This is where each icon is defined for
    readers of all seven pages. The Input part holds two tables: the icon meanings, and the
-   primary input methods of each platform.
-4. **📋 At a Glance.** Two tables, In Active Development and Maintained (🟢 🟡) and
-   Experiments (🧪), with one row per project.
-5. **🏆 Most Developed Interfaces.** An editorial judgment. Never add or remove a project
+   primary input methods of each platform. Its last subsection is `### Platform Notes`: the
+   meaning of the Mac and browser platform names, and the signing checks.
+6. **🏆 Most Developed Interfaces.** An editorial judgment. Never add or remove a project
    without the user; suggest it instead.
-6. **🧙‍♂️ Individual Port and Variant Descriptions.** One bullet each linking Online Stores,
+7. **🧙‍♂️ Individual Port and Variant Descriptions.** One bullet each linking Online Stores,
    Install on Your Device, and Play in a Web Browser.
-7. **💡 Which One to Pick Lists.** One bullet linking Which One to Pick.
-8. **🔴 Unmaintained and Not Listed.** One bullet linking the Unmaintained and Not Listed
+8. **💡 Which One to Pick Lists.** One bullet linking Which One to Pick.
+9. **🔴 Unmaintained and Not Listed.** One bullet linking the Unmaintained and Not Listed
    page.
-9. **🎨 Artwork and Credits Details.** One bullet linking Artwork and Credits.
-10. **📖 Learn More.**
-11. **📅 Validity.**
+10. **🎨 Artwork and Credits Details.** One bullet linking Artwork and Credits.
+11. **📖 About This List.** The listing criteria in short, under `### Listing Criteria`, and
+    which page holds which entries and how they are ordered and placed, under
+    `### Structure of the List`. The bullet list of `### Listing Criteria` holds "has been
+    updated since [Month Year]", two years before the last scan. A `> ℹ️ **Note:**` callout
+    at the end of `### Listing Criteria` says why Pathos: NetHack Codex is not listed, and
+    that this is no judgment of its quality; keep it.
+12. **📖 Learn More.**
+13. **📅 Validity.**
 
-Sections 6 to 9 are the hub's links to the subpages: a bold link to the page, a dash, and
+Sections 7 to 10 are the hub's links to the subpages: a bold link to the page, a dash, and
 what the page holds.
 
 ### Online Stores
@@ -141,17 +147,20 @@ what the page holds.
 `# Which Graphical NetHack Port to Pick?`:
 
 1. **Ingress.**
-2. **🔣 Order and Signs**, with `### Signs`, which holds a sentence on the dot, the Signs
+2. **🧭 Jump to a List.** One bullet per group that holds lists, each a bold link to the
+   group followed by a link to each of its lists, in page order, separated by commas, and a
+   closing sentence that links Order and Signs.
+3. **🔣 Order and Signs**, with `### Signs`, which holds a sentence on the dot, the Signs
    table, the exceptions table, and the sentence after them.
-3. **🔌 By Device**, **🕹️ By Controls** (a sentence that says what its lists hold, then Game
+4. **🔌 By Device**, **🕹️ By Controls** (a sentence that says what its lists hold, then Game
    controller, Mouse, and Touch screen), **🎲 By Game and Language**, **🖼️ By Look and Sound** (which holds
-   "Original artwork"), and **🌐 Online Play.** The lists, each a bold title line followed
+   "Original artwork"), and **🌐 Online Play.** The lists, each a `###` heading followed
    by numbered items.
-4. **🎖️ Scoreboards and Tournaments.** Which projects' games the NetHack Scoreboard and
+5. **🎖️ Scoreboards and Tournaments.** Which projects' games the NetHack Scoreboard and
    Junethack count, and a paragraph on the others. It follows Online Play, whose
    "Competing on the NetHack Scoreboard or in Junethack" list it explains.
-5. **✈️ Offline Play.**
-6. **📅 Validity.**
+6. **✈️ Offline Play.**
+7. **📅 Validity.**
 
 ### Artwork and Credits
 
@@ -192,7 +201,9 @@ page. A link to another of the seven pages has one of these forms:
   `[[Tile Sets Shared by Several Projects|/Graphical NetHack Ports/Artwork and Credits#tile-sets-shared-by-several-projects]]`
 - A hub section, such as Icons Used in This List, At a Glance, or Most Developed Interfaces:
   `[[Name|/Graphical NetHack Ports and Variants#anchor]]`
-- A section of Which One to Pick: `[[Name|/Graphical NetHack Ports/Which One to Pick#anchor]]`
+- A section of Which One to Pick: `[[Name|/Graphical NetHack Ports/Which One to Pick#anchor]]`.
+  A list is linked the same way, by its heading's anchor, such as
+  `[[Android phone or tablet|/Graphical NetHack Ports/Which One to Pick#android-phone-or-tablet]]`.
 - A whole subpage: `[[/Graphical NetHack Ports/Online Stores]]`,
   `[[/Graphical NetHack Ports/Install on Your Device]]`,
   `[[/Graphical NetHack Ports/Play in a Web Browser]]`,
@@ -323,8 +334,9 @@ listed here.
 - When the DevTeam publishes a release of a new version line, such as one after 5.0.x: every
   older version moves to 🕰️ (entries, Game cells, list items), the Game table in Icons Used
   in This List names the new version, the title of the current-version list (now "Vanilla
-  NetHack 5.0") and the ✅ row of the Signs table name it, and the projects that do not play
-  it move to the older-version list.
+  NetHack 5.0"), its link in Jump to a List, whose anchor changes with the title, and the ✅
+  row of the Signs table name it, and the projects that do not play it move to the
+  older-version list.
 
 ## Entries
 
@@ -482,7 +494,7 @@ The labels, in the order they appear in an entry. No other label is used.
 ## At a Glance
 
 ```markdown
-| Port or Variant | Game | Get It | Status | Audio | Art | Input | Price | Runs On |
+| [[Port or Variant|#port-or-variant]] | [[Game|#game]] | [[Get It|#get-it]] | [[Status|#status]] | [[Audio|#audio]] | [[Art|#art]] | [[Input|#input]] | Price | [[Runs On|#runs-on]] |
 | [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, variant (SLASH'EM) | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#nethack-3d-web-version]] | 🟢 | 🔇 | 🧩 📦 ⚖️ | ⌨️ 🖱️ 👆 🎮 | Free | Windows ⭕, macOS (Apple silicon and Intel) ⭕, ..., desktop and mobile web browsers ⚠️ |
 ```
 
@@ -500,6 +512,9 @@ The labels, in the order they appear in an entry. No other label is used.
 - **Both tables have the same nine columns**, Status included, although every Status cell of
   the Experiments table is 🧪: the icon definitions are grouped by column, and a row that
   moves keeps its shape.
+- **Header row.** Both tables have the same header row. Every column heading except `Price`
+  links the column's group in Icons Used in This List, as `[[Game|#game]]`; the checker
+  compares the row with `GLANCE_HEADER`.
 - **Port or Variant.** A link to the installable entry on Online Stores or Install on Your
   Device, or to the browser entry on Play in a Web Browser when there is no other, then
   ` ⭐` and ` ⚡` when the project has them.
@@ -781,9 +796,14 @@ distinct from ❔, which the Art field uses; the two never share a column.
 
 The lists are on `Graphical NetHack Ports/Which One to Pick.md`.
 
-Each list is a bold title line followed by a numbered list, not a table. A numbered item
-wraps on a phone screen; a table with a column for each kind of sign is wider than a phone
-screen, and one with a single column for the signs wraps them over several lines.
+Each list is a `###` heading that holds the list's name and no icon, followed by a numbered
+list, not a table. A numbered item wraps on a phone screen; a table with a column for each
+kind of sign is wider than a phone screen, and one with a single column for the signs wraps
+them over several lines.
+
+The heading gives the list its anchor, so renaming a list changes its link in Jump to a List
+and any link to it from another page. The names are written as they are, in sentence case,
+because the checker and the scan page refer to them by name.
 
 ### List Membership
 
@@ -917,8 +937,8 @@ Mark an item only for the version it links to. Examples from Which One to Pick, 
 
 ### The Page's Own Explanation
 
-"Order and Signs", at the start of Which One to Pick, tells readers these rules, in five
-parts:
+"Order and Signs", after Jump to a List on Which One to Pick, tells readers these rules, in
+five parts:
 
 - The numbered list of the groups, and the sentence after it on the signing order within
   each group in the four device lists.
@@ -975,7 +995,8 @@ When the user changes how icons, order, or lists work:
 5. Update `check_ports_page.py` (`expected_icons`, `order_key`, `DEVICE_LISTS`, `ART_ORDER`,
    `INPUT_ORDER`, `PRIMARY_INPUTS`, `INPUT_LISTS`, `TOUCH_LISTS`, `SIGN_MARKS`, `SIGNABLE`, `SIGN_LISTS`, `ITEM_SEPARATOR`, `ITEM_TAIL`, `PAGE_TABLE`,
    `SECTION_PAGES`, `ENTRY_PAGES`, `NOT_ENTRIES`, `ENTRY_LABELS`, `LEAD_MAX`, `BULLET_MAX`,
-   `GET_IT`, or the list names) so that it checks the new rule.
+   `GET_IT`, `GLANCE_HEADER`, `SECTION_ORDER`, `PICK_INDEX`, `PICK_NOT_LISTS`, or the list
+   names) so that it checks the new rule.
 6. Run the checker, and confirm it still catches a deliberate mistake, as described under
    [Verification](#verification).
 
@@ -1026,13 +1047,16 @@ and list items; it exits 1 when there is any problem. It checks:
   cell and no ❔ in a Runs On cell.
 - Alphabetical order of the entries on each entry page and of the rows of each At a Glance
   table.
-- The At a Glance tables: both headings, in their order, each row under one of them, and
-  each row in the table of its entry's status.
+- The order of the `##` sections of the hub and of Which One to Pick.
+- The At a Glance tables: both headings, in their order, the header row of each table, each
+  row under one of them, and each row in the table of its entry's status.
 - Each At a Glance row against its entries: ⭐, ⚡, 🏪, 💾, 🌍 and its link, Status, Audio, Art,
   Input (the union of the project's entries, and no input icon in Runs On),
   the form of the Game cell, the ✅ and 🕰️ in it against the entries' descriptions, the Runs
   On marks and their order, 📱 only after `macOS`, and `macOS (Apple silicon and Intel)` in
   Runs On against the entries' link lists.
+- That every list of Which One to Pick starts with a `###` heading, and that Jump to a List
+  links every list once, under its group, in page order, each with the anchor of its heading.
 - Every list item: its number, that it links to an existing entry, the dot between its name
   or note and its icons, and none on an item without icons, its icons against the
   rules above (the signing mark only in the four device lists of signable platforms), the

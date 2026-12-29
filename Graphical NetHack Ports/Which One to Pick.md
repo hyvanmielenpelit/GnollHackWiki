@@ -2,6 +2,17 @@
 
 > 👉 **The graphical NetHack ports and variants sorted by device, by controls, by game, by look and sound, and by online and offline play.**
 
+## 🧭 Jump to a List
+
+- **[[By Device|#by-device]]:** [[iPhone or iPad|#iphone-or-ipad]], [[Android phone or tablet|#android-phone-or-tablet]], [[Mac|#mac]], [[Windows PC|#windows-pc]], [[Linux PC|#linux-pc]], [[Steam Deck|#steam-deck]], [[Desktop web browser|#desktop-web-browser]], [[Mobile web browser|#mobile-web-browser]]
+- **[[By Controls|#by-controls]]:** [[Game controller|#game-controller]], [[Mouse|#mouse]], [[Touch screen|#touch-screen]]
+- **[[By Game and Language|#by-game-and-language]]:** [[Vanilla NetHack 5.0|#vanilla-nethack-5-0]], [[An older version of vanilla NetHack|#an-older-version-of-vanilla-nethack]], [[A NetHack variant|#a-nethack-variant]], [[Non-English text|#non-english-text]]
+- **[[By Look and Sound|#by-look-and-sound]]:** [[Both music and sound effects|#both-music-and-sound-effects]], [[Original artwork|#original-artwork]], [[Virtual reality or first-person 3D|#virtual-reality-or-first-person-3d]]
+- **[[Online Play|#online-play]]:** [[Playing on a public server|#playing-on-a-public-server]], [[Competing on the NetHack Scoreboard or in Junethack|#competing-on-the-nethack-scoreboard-or-in-junethack]]
+- **[[Offline Play|#offline-play]]:** [[Playing without an internet connection|#playing-without-an-internet-connection]]
+
+[[Order and Signs|#order-and-signs]] explains how the lists are ordered and what the signs after each name mean.
+
 ## 🔣 Order and Signs
 
 The port lists below are ordered as follows:
@@ -51,12 +62,12 @@ Projects are ordered by 📱, 🔠, 🛡️, ❓, and ⭕ only in the lists that
 
 ## 🔌 By Device
 
-**iPhone or iPad**
+### iPhone or iPad
 
 1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] · ⭐ ⚡ 🎵 🎨 🛡️
 2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] · ⚡ 🕰️ 🛡️ 🔠
 
-**Android phone or tablet**
+### Android phone or tablet
 
 1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] · ⭐ ⚡ 🎵 🎨 🛡️
 2. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] · ⭐ ✅ 🕰️ ⭕
@@ -69,7 +80,7 @@ Projects are ordered by 📱, 🔠, 🛡️, ❓, and ⭕ only in the lists that
 9. [[EvilHack for Android|/Graphical NetHack Ports/Install on Your Device#evilhack-for-android]] · ⭕ 🔠 ⚠️
 10. [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]] · ✅ ⭕ 🔠 ⚠️
 
-**Mac**
+### Mac
 
 1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] · ⭐ ⚡ 🎵 🎨 🛡️
 2. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] (also Intel Macs) · ⭐ ✅ 🕰️ ⭕
@@ -84,7 +95,7 @@ Projects are ordered by 📱, 🔠, 🛡️, ❓, and ⭕ only in the lists that
 
 All of these run on Macs with Apple silicon. Only the projects noted as "also Intel Macs" have a build for Intel Macs.
 
-**Windows PC**
+### Windows PC
 
 1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] · ⭐ ⚡ 🎵 🎨 🛡️
 2. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] · ⭐ ✅ 🕰️ ⭕
@@ -106,7 +117,7 @@ All of these run on Macs with Apple silicon. Only the projects noted as "also In
 18. [[We Are Hack|/Graphical NetHack Ports/Install on Your Device#we-are-hack]] · 🕰️ 🎵 ⭕
 19. [[NetHack Animated|/Graphical NetHack Ports/Online Stores#nethack-animated]] · 🕰️ ⭕ ⚠️
 
-**Linux PC**
+### Linux PC
 
 1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] · ⭐ ⚡ 🎵 🎨
 2. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] · ⭐ ✅ 🕰️
@@ -117,12 +128,12 @@ All of these run on Macs with Apple silicon. Only the projects noted as "also In
 7. [[Pixel Nethack|/Graphical NetHack Ports/Install on Your Device#pixel-nethack]] · ✅ 🎨
 8. [[NetHack Animated|/Graphical NetHack Ports/Online Stores#nethack-animated]] · 🕰️ ⚠️
 
-**Steam Deck**
+### Steam Deck
 
 1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] · ⭐ ⚡ 🎵 🎨
 2. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] · ⭐ ✅ 🕰️
 
-**Desktop web browser**
+### Desktop web browser
 
 1. [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]] · ✅ 🌍 🖥️
 2. [[NAO web terminal|/Graphical NetHack Ports/Play in a Web Browser#nao-web-terminal]] · ✅ 🌍 🖥️
@@ -141,7 +152,7 @@ All of these run on Macs with Apple silicon. Only the projects noted as "also In
 15. [[Super-duper NetHack (web version)|/Graphical NetHack Ports/Play in a Web Browser#super-duper-nethack-web-version]] · ✅ 🌍 🖥️ ⚠️
 16. [[VectHack|/Graphical NetHack Ports/Play in a Web Browser#vecthack]] · ✅ 🌍 🖥️ 🎨 ⚠️
 
-**Mobile web browser**
+### Mobile web browser
 
 1. [[NetHack Browser Edition|/Graphical NetHack Ports/Play in a Web Browser#nethack-browser-edition]] · 🕰️ 🌍 ☁️
 2. [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] · ✅ 🌍 🎨 🔠 ☁️
@@ -157,7 +168,7 @@ All of these run on Macs with Apple silicon. Only the projects noted as "also In
 
 Each list holds the projects that fully support its input method on at least one platform where that method is primary: a game controller on computers, the Steam Deck, and consoles, a mouse on computers, and a touch screen on phones, tablets, computers, and the Steam Deck; see [[Input|/Graphical NetHack Ports and Variants#input]].
 
-**Game controller**
+### Game controller
 
 1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] · ⭐ ⚡ 🎵 🎨
 2. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] · ⭐ ✅ 🕰️
@@ -165,7 +176,7 @@ Each list holds the projects that fully support its input method on at least one
 4. [[NetHack 5.0 for Nintendo 3DS|/Graphical NetHack Ports/Install on Your Device#nethack-5-0-for-nintendo-3ds]] · ✅ 🎵
 5. [[NetHack Animated|/Graphical NetHack Ports/Online Stores#nethack-animated]] · 🕰️ ⚠️
 
-**Mouse**
+### Mouse
 
 1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] · ⭐ ⚡ 🎵 🎨
 2. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] · ⭐ ✅ 🕰️
@@ -181,7 +192,7 @@ Each list holds the projects that fully support its input method on at least one
 12. [[VoxHack|/Graphical NetHack Ports/Online Stores#voxhack]] · 🕰️ 🎵
 13. [[Nehww|/Graphical NetHack Ports/Play in a Web Browser#nehww]] · ✅ 🌍 ⚠️
 
-**Touch screen**
+### Touch screen
 
 1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] · ⭐ ⚡ 🎵 🎨
 2. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] · ⭐ ✅ 🕰️
@@ -193,7 +204,7 @@ Ports that are played by touch with an on-screen keypad or keyboard are marked �
 
 ## 🎲 By Game and Language
 
-**Vanilla NetHack 5.0**
+### Vanilla NetHack 5.0
 
 1. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] · ⭐ ✅
 2. [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]] · ✅ 🌍 🖥️
@@ -223,7 +234,7 @@ Ports that are played by touch with an on-screen keypad or keyboard are marked �
 26. [[Rogue Archive|/Graphical NetHack Ports/Play in a Web Browser#rogue-archive]] · ✅ 🌍 ⚠️
 27. [[VectHack|/Graphical NetHack Ports/Play in a Web Browser#vecthack]] · ✅ 🌍 🖥️ 🎨 ⚠️
 
-**An older version of vanilla NetHack**
+### An older version of vanilla NetHack
 
 1. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] (NetHack 3.6.7) · ⭐ 🕰️
 2. [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] (NetHack 3.6.7) · ⚡ 🕰️
@@ -239,7 +250,7 @@ Ports that are played by touch with an on-screen keypad or keyboard are marked �
 
 The [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]] also hosts NetHack 3.6 and 3.4.3, but it has no tile sets for them and shows them as text only, so it is not listed here. The [[NAO web terminal|/Graphical NetHack Ports/Play in a Web Browser#nao-web-terminal]] keeps NetHack 3.6 only for continuing games saved before May 2026, so it is not listed here either.
 
-**A NetHack variant**
+### A NetHack variant
 
 1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] · ⭐ ⚡ 🎵 🎨
 2. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] (SLASH'EM) · ⭐
@@ -252,7 +263,7 @@ The [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#har
 9. [[zwarfhack.org web terminal|/Graphical NetHack Ports/Play in a Web Browser#zwarfhack-org-web-terminal]] (NetHack 5.0 Rebalance) · 🌍 🖥️
 10. [[EvilHack for Android|/Graphical NetHack Ports/Install on Your Device#evilhack-for-android]] (EvilHack) · ⚠️
 
-**Non-English text**
+### Non-English text
 
 1. [[NetHack Browser Edition|/Graphical NetHack Ports/Play in a Web Browser#nethack-browser-edition]] (Simplified Chinese interface) · 🕰️ 🌍 ☁️
 2. [[ANetHack|/Graphical NetHack Ports/Install on Your Device#anethack]] (Simplified Chinese) · ✅
@@ -265,7 +276,7 @@ The [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#har
 
 ## 🖼️ By Look and Sound
 
-**Both music and sound effects**
+### Both music and sound effects
 
 1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] · ⭐ ⚡ 🎵 🎨
 2. [[ZeldHack for NetHack|/Graphical NetHack Ports/Online Stores#zeldhack-for-nethack]] · ✅ 🕰️ 🎵
@@ -277,7 +288,7 @@ The [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#har
 8. [[VoxHack|/Graphical NetHack Ports/Online Stores#voxhack]] · 🕰️ 🎵
 9. [[We Are Hack|/Graphical NetHack Ports/Install on Your Device#we-are-hack]] · 🕰️ 🎵
 
-**Original artwork**
+### Original artwork
 
 1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] · ⭐ ⚡ 🎵 🎨
 2. [[NetHack 5.0 (official)|/Graphical NetHack Ports/Install on Your Device#nethack-5-0-official]] · ✅ 🎨
@@ -289,7 +300,7 @@ The [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#har
 
 These projects start with graphics that were made for them; [[/Graphical NetHack Ports/Artwork and Credits]] names the makers.
 
-**Virtual reality or first-person 3D**
+### Virtual reality or first-person 3D
 
 1. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] (virtual reality on Meta Quest) · ⭐ ✅ 🕰️
 2. [[VoxHack|/Graphical NetHack Ports/Online Stores#voxhack]] · 🕰️ 🎵
@@ -299,7 +310,7 @@ These projects start with graphics that were made for them; [[/Graphical NetHack
 
 ## 🌐 Online Play
 
-**Playing on a public server**
+### Playing on a public server
 
 1. [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]] · ✅ 🌍 🖥️
 2. [[NAO web terminal|/Graphical NetHack Ports/Play in a Web Browser#nao-web-terminal]] · ✅ 🌍 🖥️
@@ -307,7 +318,7 @@ These projects start with graphics that were made for them; [[/Graphical NetHack
 
 Only servers whose games the [NetHack Scoreboard](https://nethackscoreboard.org/) reads, and the clients for them, are listed here. [[WebHack|/Graphical NetHack Ports/Play in a Web Browser#webhack]], the [[zwarfhack.org web terminal|/Graphical NetHack Ports/Play in a Web Browser#zwarfhack-org-web-terminal]], and the online mode of [[nethack.app|/Graphical NetHack Ports/Play in a Web Browser#nethack-app]] keep their games on their own servers, which the Scoreboard does not read.
 
-**Competing on the NetHack Scoreboard or in Junethack**
+### Competing on the NetHack Scoreboard or in Junethack
 
 1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] · ⭐ ⚡ 🎵 🎨
 2. [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]] · ✅ 🌍 🖥️
@@ -327,7 +338,7 @@ The other projects in this list, including NetHack 3D, VoxHack, DartHack, and th
 
 ## ✈️ Offline Play
 
-**Playing without an internet connection**
+### Playing without an internet connection
 
 1. [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] · ⭐ ⚡ 🎵 🎨
 2. [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] · ⭐ ✅ 🕰️

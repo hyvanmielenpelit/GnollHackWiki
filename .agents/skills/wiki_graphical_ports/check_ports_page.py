@@ -11,8 +11,10 @@ problem is printed on its own line as path:line: message, and the exit code is 1
 when there is any. The script checks the pages' format and internal consistency:
 the entry headings, the entries' first lines with their input icons, their bodies (the
 lead, the labeled fact bullets, and the Get it line), and the signing marks of their link lines, the
-two At a Glance tables, the artwork table, the lists on the Which One to Pick page, and the links between the
-seven pages. It cannot check facts about the projects.
+two At a Glance tables with their header rows, the artwork table, the order of the sections of the
+hub and of the Which One to Pick page, the lists on the Which One to Pick page with their headings
+and the index that links them, and the links between the seven pages. It cannot check facts about
+the projects.
 
 The icons are written as escapes so that this file stays ASCII.
 """
@@ -151,15 +153,39 @@ GLANCE_TABLES = (
     ("In Active Development and Maintained", (GREEN, YELLOW)),
     ("Experiments", (EXPERIMENT,)),
 )
+# The header row of both At a Glance tables: every column heading except Price links its icon group.
+GLANCE_HEADER = (
+    "| [[Port or Variant|#port-or-variant]] | [[Game|#game]] | [[Get It|#get-it]] | [[Status|#status]] "
+    "| [[Audio|#audio]] | [[Art|#art]] | [[Input|#input]] | Price | [[Runs On|#runs-on]] |")
+# The row under a table's header row.
+TABLE_DELIMITER = re.compile(r"^\|\s*:?-")
 TILE_SET_HEADING = "Tile Sets Shared by Several Projects"
 TILE_SET_ANCHOR = "tile-sets-shared-by-several-projects"
 # The page each section the checker reads must be on. The lists are read from
-# the pick page under any heading, and the artwork rows from the art page before
-# the tile set heading.
+# the third-level headings of the pick page, and the artwork rows from the art
+# page before the tile set heading.
 SECTION_PAGES = {
     GLANCE_SECTION: "hub",
     TILE_SET_HEADING: "art",
 }
+# The second-level sections of the hub and of the pick page, in order, without their icons.
+SECTION_ORDER = {
+    "hub": (
+        "How to Use This List", "At a Glance", "Icons Used in This List", "Most Developed Interfaces",
+        "Individual Port and Variant Descriptions", "Which One to Pick Lists",
+        "Unmaintained and Not Listed", "Artwork and Credits Details", "About This List", "Learn More",
+        "Validity"),
+    "pick": (
+        "Jump to a List", "Order and Signs", "By Device", "By Controls", "By Game and Language",
+        "By Look and Sound", "Online Play", "Scoreboards and Tournaments", "Offline Play", "Validity"),
+}
+# The section of the pick page that links every list, one bullet per group of lists.
+PICK_INDEX = "Jump to a List"
+# The third-level headings of the pick page that are not lists.
+PICK_NOT_LISTS = {"Signs"}
+# A bullet of the index: a bold link to the group, a colon, and the links to its lists.
+INDEX_BULLET = re.compile(r"^- \*\*\[\[([^|\]]+)\|#([^\]]+)\]\]:\*\* (.+)$")
+INDEX_LINK = re.compile(r"\[\[([^|\]]+)\|#([^\]]+)\]\]")
 # The entry pages and the kind of entry each holds. On an entry page, every
 # second-level heading is an entry, named for its project, except the headings
 # named in NOT_ENTRIES, and no heading is deeper than the second level.
@@ -242,6 +268,8 @@ class Page:
         self.lines = []
         self.anchors = set()
         self.sections = set()
+        # The second-level headings, as (line number, name without its icon).
+        self.headings = []
         self.scan = None
 
 
@@ -917,6 +945,61 @@ def check_membership(title, line_no, listed, entries):
         problem("pick", line_no, f"[{title}] lists '{entries[a].name}', whose links do not name that platform.")
 
 
+def check_section_order(page):
+    """The second-level sections of the hub and of the pick page are fixed, in a fixed order."""
+    want = list(SECTION_ORDER[page.key])
+    found = [name for _, name in page.headings]
+    if found == want:
+        return
+    line_no = next((n for (n, name), w in zip(page.headings, want) if name != w), 0)
+    problem(page.key, line_no, "The '## ' sections of this page must be exactly these, in this order: "
+            + ", ".join(want) + ".")
+
+
+def check_index(heading_no, index, groups):
+    """The index of the pick page links every list once, under its group, in page order.
+    The index is (line number, group, list names) for each bullet, and the groups are
+    (section, list names) for each section of the page that holds a list."""
+    if not index:
+        problem("pick", heading_no, f"'{PICK_INDEX}' was not found, or it has no bullet that links a group "
+                                    "and its lists.")
+        return
+    want_groups = [g for g, _ in groups]
+    if [g for _, g, _ in index] != want_groups:
+        problem("pick", heading_no, f"[{PICK_INDEX}] must have one bullet for each group that holds lists, "
+                                    "in this order: " + ", ".join(want_groups) + ".")
+    page_lists = dict(groups)
+    for line_no, group, names in index:
+        if group in page_lists and names != page_lists[group]:
+            problem("pick", line_no, f"[{PICK_INDEX}] '{group}' must link each of its lists once, in page "
+                                     "order: " + ", ".join(page_lists[group]) + ".")
+
+
+def read_index_bullet(line_no, line):
+    """Check one bullet of the index, and return its group and the names of the lists it links."""
+    m = INDEX_BULLET.match(line)
+    if not m:
+        problem("pick", line_no, f"[{PICK_INDEX}] a bullet is '- **[[Group|#anchor]]:** [[List|#anchor]], ...'.")
+        return None
+    group, group_anchor, rest = m.groups()
+    links = [(group, group_anchor)] + INDEX_LINK.findall(rest)
+    if rest != ", ".join(f"[[{text}|#{anchor}]]" for text, anchor in links[1:]):
+        problem("pick", line_no, f"[{PICK_INDEX}] '{group}': the links to the lists are separated by ', ', "
+                                 "with nothing else after the colon.")
+    for text, anchor in links:
+        if anchor != slug(text):
+            problem("pick", line_no, f"[{PICK_INDEX}] the link '{text}' must have the anchor #{slug(text)}.")
+    return line_no, group, [text for text, _ in links[1:]]
+
+
+def start_list(lists, groups, line_no, title, section):
+    """Record a list of the pick page, and its name under its second-level section."""
+    lists.append((line_no, title, []))
+    if not groups or groups[-1][0] != section:
+        groups.append((section, []))
+    groups[-1][1].append(title)
+
+
 def read_page(root, page):
     """Read one page and check its encoding. Return False when the file is missing."""
     path = root / page.path
@@ -986,8 +1069,12 @@ def main():
     page_entries = {}
     rows = []
     glance_headings = []
+    glance_headers = []
     art_rows = []
     lists = []
+    list_groups = []
+    index = []
+    index_no = 0
 
     for page in pages.values():
         if not read_page(root, page):
@@ -1013,6 +1100,12 @@ def main():
                     tile_sets = True
                 if level == 2:
                     section = name
+                    page.headings.append((n, name))
+                    if page.key == "pick" and name == PICK_INDEX:
+                        index_no = n
+                if page.key == "pick" and level == 3 and name not in PICK_NOT_LISTS:
+                    list_title = name
+                    start_list(lists, list_groups, n, list_title, section)
                 glance_table = None
                 if (page.key == "hub" and section == GLANCE_SECTION and level == 3
                         and name in dict(GLANCE_TABLES)):
@@ -1037,15 +1130,28 @@ def main():
                         entry.first = (n, line)
                 else:
                     entry.body.append(line)
-            if page.key == "hub" and section == GLANCE_SECTION and line.startswith("| [["):
-                rows.append((n, line, glance_table))
+            if page.key == "hub" and section == GLANCE_SECTION and line.startswith("|"):
+                # A table row that stands directly above a delimiter row is a header row.
+                if TABLE_DELIMITER.match(page.lines[n] if n < len(page.lines) else ""):
+                    glance_headers.append(glance_table)
+                    if line != GLANCE_HEADER:
+                        problem(page.key, n, "The header row of an At a Glance table must be exactly: "
+                                             + GLANCE_HEADER)
+                elif line.startswith("| [["):
+                    rows.append((n, line, glance_table))
             if page.key == "art" and not tile_sets and line.startswith("| [["):
                 art_rows.append((n, line))
             if page.key == "pick":
                 t = re.match(r"^\*\*(.+)\*\*$", line)
                 if t:
+                    # Read as the list it titles, so that its items are still checked.
+                    problem(page.key, n, f"'{line}': A list title is a '### ' heading.")
                     list_title = t.group(1)
-                    lists.append((n, list_title, []))
+                    start_list(lists, list_groups, n, list_title, section)
+                elif section == PICK_INDEX and line.startswith("- "):
+                    bullet = read_index_bullet(n, line)
+                    if bullet:
+                        index.append(bullet)
                 elif ITEM.match(line):
                     if list_title is None:
                         problem(page.key, n, "List item outside a list.")
@@ -1068,6 +1174,14 @@ def main():
         if set(found_tables) == set(table_order) and found_tables != table_order:
             problem("hub", glance_headings[0][0], "The At a Glance table headings must appear once each, in "
                     "this order: " + ", then ".join(f"'### {t}'" for t in table_order) + ".")
+        for line_no, t in glance_headings:
+            if t not in glance_headers:
+                problem("hub", line_no, f"The At a Glance table '{t}' has no header row.")
+    for key in SECTION_ORDER:
+        if pages[key].found:
+            check_section_order(pages[key])
+    if pages["pick"].found:
+        check_index(index_no, index, list_groups)
 
     for e in entries.values():
         parse_entry(e)
