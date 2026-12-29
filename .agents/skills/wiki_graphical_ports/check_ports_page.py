@@ -9,9 +9,9 @@ six subpages in the "Graphical NetHack Ports" folder. They are found under root,
 which defaults to the repository root, three directories above this file. Each
 problem is printed on its own line as path:line: message, and the exit code is 1
 when there is any. The script checks the pages' format and internal consistency:
-the entry headings, the entries' first lines with their input icons, their bodies (the
+the entry headings, the entries' first lines with their Since years and input icons, their bodies (the
 lead, the labeled fact bullets, and the Get it line), and the signing marks of their link lines, the
-two At a Glance tables with their header rows, the artwork table, the order of the sections of the
+two At a Glance tables with their header rows and Since cells, the artwork table, the order of the sections of the
 hub and of the Which One to Pick page, the links from How to Use This List on the hub to the Which
 One to Pick page and the three entry pages, the lists on the Which One to Pick page with their
 headings and the index that links them, and the links between the seven pages. It cannot check
@@ -20,6 +20,7 @@ facts about the projects.
 The icons are written as escapes so that this file stays ASCII.
 """
 
+import datetime
 import re
 import sys
 from pathlib import Path
@@ -120,6 +121,10 @@ STATUS_NAMES = {
     EXPERIMENT: "**Experiment**",
 }
 STATUS_GROUP = {GREEN: 1, YELLOW: 1, EXPERIMENT: 2}
+# The second field of an entry's first line: the year work on the project began.
+SINCE_FIELD = re.compile(r"^Since (\d{4})$")
+# The year of NetHack's first release; no project on the list began earlier.
+SINCE_MIN = 1987
 
 # The seven pages: key, path under the root, wikilink path, and the H1 on the first
 # line. The hub takes its title from its file name and has no H1.
@@ -154,10 +159,11 @@ GLANCE_TABLES = (
     ("In Active Development and Maintained", (GREEN, YELLOW)),
     ("Experiments", (EXPERIMENT,)),
 )
-# The header row of both At a Glance tables: every column heading except Price links its icon group.
+# The header row of both At a Glance tables: every column heading except Price links its group in
+# Icons Used in This List, so Price is the only unlinked heading.
 GLANCE_HEADER = (
     "| [[Port or Variant|#port-or-variant]] | [[Game|#game]] | [[Get It|#get-it]] | [[Status|#status]] "
-    "| [[Audio|#audio]] | [[Art|#art]] | [[Input|#input]] | Price | [[Runs On|#runs-on]] |")
+    "| [[Since|#since]] | [[Audio|#audio]] | [[Art|#art]] | [[Input|#input]] | Price | [[Runs On|#runs-on]] |")
 # The row under a table's header row.
 TABLE_DELIMITER = re.compile(r"^\|\s*:?-")
 TILE_SET_HEADING = "Tile Sets Shared by Several Projects"
@@ -325,6 +331,8 @@ class Entry:
         self.star = False
         self.bolt = False
         self.status = None
+        # The year of the Since field, or None when the field is not a year.
+        self.since = None
         self.music = False
         self.art = []
         self.inputs = []
@@ -392,8 +400,8 @@ def parse_entry(e):
         problem(e.page, line_no, f"Entry '{e.name}': a signing mark goes after a platform in the link list, "
                                  "never on the first line.")
     fields = first.split(MIDDLE_DOT)
-    if len(fields) not in (5, 6):
-        problem(e.page, line_no, f"Entry '{e.name}': the first line needs 5 or 6 fields separated by ' \u00b7 '.")
+    if len(fields) not in (6, 7):
+        problem(e.page, line_no, f"Entry '{e.name}': the first line needs 6 or 7 fields separated by ' \u00b7 '.")
         return
     head = re.match(
         rf"^(?:({STAR}) )?(?:({BOLT}) )?({GREEN}|{YELLOW}|{EXPERIMENT}) (.+)$", plain(fields[0])
@@ -406,13 +414,23 @@ def parse_entry(e):
         e.status = head.group(3)
         if head.group(4) != STATUS_NAMES[e.status]:
             problem(e.page, line_no, f"Entry '{e.name}': status icon and name '{head.group(4)}' do not match.")
-    audio = fields[2].strip()
+    since = SINCE_FIELD.match(fields[1])
+    if not since:
+        problem(e.page, line_no, f"Entry '{e.name}': the second field must be 'Since' and a four-digit year, "
+                                 "such as 'Since 2019'.")
+    else:
+        e.since = int(since.group(1))
+        this_year = datetime.date.today().year
+        if not SINCE_MIN <= e.since <= this_year:
+            problem(e.page, line_no, f"Entry '{e.name}': the Since year {e.since} is not between {SINCE_MIN} "
+                                     f"and {this_year}.")
+    audio = fields[3].strip()
     if audio not in (MUSIC, MUTED):
-        problem(e.page, line_no, f"Entry '{e.name}': the third field must be the audio icon alone.")
+        problem(e.page, line_no, f"Entry '{e.name}': the fourth field must be the audio icon alone.")
     e.music = audio == MUSIC
-    art = plain(fields[3]).split()
+    art = plain(fields[4]).split()
     if not art or any(a not in ART_ICONS for a in art):
-        problem(e.page, line_no, f"Entry '{e.name}': the fourth field must hold one or more art icons and nothing else.")
+        problem(e.page, line_no, f"Entry '{e.name}': the fifth field must hold one or more art icons and nothing else.")
     e.art = [a for a in art if a in ART_ICONS]
     if len(set(e.art)) != len(e.art):
         problem(e.page, line_no, f"Entry '{e.name}': an art icon is repeated.")
@@ -421,17 +439,17 @@ def parse_entry(e):
     later = [a for a in e.art[1:] if a in ART_ORDER]
     if later != sorted(later, key=ART_ORDER.index):
         problem(e.page, line_no, f"Entry '{e.name}': the art icons after the first must be in the order {ART_ORDER_TEXT}.")
-    inputs = plain(fields[4]).split()
+    inputs = plain(fields[5]).split()
     e.inputs = [i for i in INPUT_ORDER if i in inputs]
     if inputs != [NO_INPUT] and (not inputs or any(i not in INPUT_ORDER for i in inputs)):
-        problem(e.page, line_no, f"Entry '{e.name}': the fifth field must hold one or more input icons and nothing "
+        problem(e.page, line_no, f"Entry '{e.name}': the sixth field must hold one or more input icons and nothing "
                                  f"else, or '{NO_INPUT}' alone.")
     elif inputs != [NO_INPUT] and inputs != e.inputs:
         problem(e.page, line_no, f"Entry '{e.name}': the input icons must be in the order {INPUT_ORDER_TEXT}, once each.")
-    if len(fields) == 6:
-        marks = plain(fields[5]).split()
+    if len(fields) == 7:
+        marks = plain(fields[6]).split()
         if any(m not in MARK_ORDER for m in marks):
-            problem(e.page, line_no, f"Entry '{e.name}': the sixth field may hold only marks.")
+            problem(e.page, line_no, f"Entry '{e.name}': the seventh field may hold only marks.")
         known = [m for m in marks if m in MARK_ORDER]
         if known != sorted(set(known), key=MARK_ORDER.index):
             problem(e.page, line_no, f"Entry '{e.name}': marks must be in the order \U0001f4f1 \U0001f520 \U0001f5a5\ufe0f \u2601\ufe0f \u26a0\ufe0f, once each.")
@@ -596,10 +614,10 @@ def check_table(rows, entries):
     projects = []
     for line_no, line, table in rows:
         cells = split_row(line)
-        if len(cells) != 9:
-            problem("hub", line_no, "At a Glance row must have 9 cells.")
+        if len(cells) != 10:
+            problem("hub", line_no, "At a Glance row must have 10 cells.")
             continue
-        first, game, get_it, status, audio, art, inputs, _price, runs_on = cells
+        first, game, get_it, status, since, audio, art, inputs, _price, runs_on = cells
         m = LINK.match(first)
         if not m:
             problem("hub", line_no, "At a Glance row must start with a link to an entry.")
@@ -649,6 +667,12 @@ def check_table(rows, entries):
             other = next(t for t, s in GLANCE_TABLES if e.status in s)
             problem("hub", line_no, f"At a Glance row '{name}' is {STATUS_NAMES[e.status].strip('*')}; "
                                     f"it belongs in the '{other}' table.")
+        if e.since is not None and since != str(e.since):
+            problem("hub", line_no, f"At a Glance row '{name}': the Since cell must be '{e.since}', the year of "
+                                    "the entry, and nothing else.")
+        for p in project[1:]:
+            if None not in (p.since, e.since) and p.since != e.since:
+                problem(p.page, p.first[0], f"Entry '{p.name}': its Since year differs from that of '{e.name}', the same project.")
         if (plain(audio) == MUSIC) != e.music:
             problem("hub", line_no, f"At a Glance row '{name}': the Audio cell does not match the entry.")
         if plain(art).split() != e.art:

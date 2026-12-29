@@ -6,7 +6,7 @@ The icons in each entry's first line are explained in [[Icons Used in This List|
 
 ## Amphitere
 
-🧪 **Experiment** · Free · 🔇 · 🧩 ⚖️ · 👆
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🧩 ⚖️ · 👆
 
 An Android port of vanilla NetHack 5.0 ✅, built for touch screens, gamepads, and dual-screen devices.
 
@@ -24,7 +24,7 @@ An Android port of vanilla NetHack 5.0 ✅, built for touch screens, gamepads, a
 
 ## ANetHack
 
-🧪 **Experiment** · Free · 🔇 · 🧩 ⚖️ · — · 🔠
+🧪 **Experiment** · Since 2023 · Free · 🔇 · 🧩 ⚖️ · — · 🔠
 
 An Android port of vanilla NetHack 5.0 ✅ with its own interface, in English and in a separate Simplified Chinese edition.
 
@@ -40,7 +40,7 @@ An Android port of vanilla NetHack 5.0 ✅ with its own interface, in English an
 
 ## Atlas for NetHack
 
-🧪 **Experiment** · Free · 🔇 · 🤖 🧩 · ⌨️ 🖱️
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🤖 🧩 · ⌨️ 🖱️
 
 A native Mac app for vanilla NetHack 5.0 ✅ that keeps NetHack's rules and adds optional starts.
 
@@ -56,7 +56,7 @@ A native Mac app for vanilla NetHack 5.0 ✅ that keeps NetHack's rules and adds
 
 ## BlissHack
 
-🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ 🖱️
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🧩 · ⌨️ 🖱️
 
 A newcomer-friendly version of vanilla NetHack 5.0 ✅, with the official tiles by default, an ASCII mode, a graphical status display, and a customizable action bar. In alpha.
 
@@ -68,7 +68,7 @@ A newcomer-friendly version of vanilla NetHack 5.0 ✅, with the official tiles 
 
 ## EvilHack
 
-🟢 **In active development** · Free · 🔇 · 🧩 · ⌨️
+🟢 **In active development** · Since 2018 · Free · 🔇 · 🧩 · ⌨️
 
 A challenging NetHack 3.6 variant. The Windows download includes a graphical version with tiles, and a custom tile set is offered alongside it.
 
@@ -80,7 +80,7 @@ A challenging NetHack 3.6 variant. The Windows download includes a graphical ver
 
 ## EvilHack for Android
 
-🧪 **Experiment** · Free · 🔇 · 🧩 · — · 🔠 ⚠️
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🧩 · — · 🔠 ⚠️
 
 An Android port of the EvilHack 0.9.3 variant, built on the front end of the Android port of vanilla NetHack by gurrhack.
 
@@ -98,7 +98,7 @@ An Android port of the EvilHack 0.9.3 variant, built on the front end of the And
 
 ## Mazes of Menace
 
-🧪 **Experiment** · Free · 🔇 · 🧩 · — · 🔠
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🧩 · — · 🔠
 
 An Android port of vanilla NetHack 5.0 ✅ for phones and tablets, with DragonDePlatino's DawnHack tile set by default, and NetHack's own tiles and an ASCII mode to choose from.
 
@@ -112,7 +112,7 @@ An Android port of vanilla NetHack 5.0 ✅ for phones and tablets, with DragonDe
 
 ## NerfHack
 
-🟢 **In active development** · Free · 🔇 · 🧩 · ⌨️
+🟢 **In active development** · Since 2023 · Free · 🔇 · 🧩 · ⌨️
 
 A NetHack variant built on NetHack 5.0, which succeeds Hack'EM by the same developer. The Windows download includes a graphical version with tiles, and the tile sheet also comes enlarged to 32, 64, and 128 pixels.
 
@@ -124,7 +124,7 @@ A NetHack variant built on NetHack 5.0, which succeeds Hack'EM by the same devel
 
 ## NetHack 3D
 
-⭐ 🟢 **In active development** · Free · 🔇 · 🧩 📦 ⚖️ · ⌨️ 🖱️ 👆 🎮
+⭐ 🟢 **In active development** · Since 2025 · Free · 🔇 · 🧩 📦 ⚖️ · ⌨️ 🖱️ 👆 🎮
 
 A 3D interface for vanilla NetHack 5.0 ✅, NetHack 3.6.7 🕰️, and SLASH'EM, with overhead, first-person, and virtual reality views, several built-in tile sets, and sound effects but no music.
 
@@ -137,7 +137,7 @@ A 3D interface for vanilla NetHack 5.0 ✅, NetHack 3.6.7 🕰️, and SLASH'EM,
 
 ## NetHack 5.0 (official)
 
-🟢 **In active development** · Free · 🔇 · 🎨 · ⌨️
+🟢 **In active development** · Since 1987 · Free · 🔇 · 🎨 · ⌨️
 
 The NetHack DevTeam's current release, NetHack 5.0.1 ✅. The Windows download includes both a text version and a graphical version with tiles.
 
@@ -154,7 +154,7 @@ The NetHack DevTeam's current release, NetHack 5.0.1 ✅. The Windows download i
 
 ## NetHack 5.0 for Nintendo 3DS
 
-🧪 **Experiment** · Free · 🎵 · 🧩 · 🎮
+🧪 **Experiment** · Since 2026 · Free · 🎵 · 🧩 · 🎮
 
 A Nintendo 3DS port of vanilla NetHack 5.0 ✅, with the map on the top screen and the status, message log, a soft keyboard, and command buttons on the touch screen.
 
@@ -171,7 +171,7 @@ A Nintendo 3DS port of vanilla NetHack 5.0 ✅, with the map on the top screen a
 
 ## NetHack 5.0 Russian
 
-🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🧩 · ⌨️
 
 An unofficial Russian translation of NetHack 5.0 ✅ for Windows. The download includes both the text version and the graphical version with tiles.
 
@@ -183,7 +183,7 @@ An unofficial Russian translation of NetHack 5.0 ✅ for Windows. The download i
 
 ## NetHack Android (JodiJodington)
 
-🧪 **Experiment** · Free · 🔇 · 🧩 ⚖️ · — · 🔠 ⚠️
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🧩 ⚖️ · — · 🔠 ⚠️
 
 A NetHack 5.0 ✅ update of the long-standing Android port of vanilla NetHack by gurrhack, with tile graphics.
 
@@ -200,7 +200,7 @@ A NetHack 5.0 ✅ update of the long-standing Android port of vanilla NetHack by
 
 ## NetHack Cocoa
 
-🧪 **Experiment** · Free · 🔇 · 🎨 🧩 · ⌨️ 🖱️
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🎨 🧩 · ⌨️ 🖱️
 
 A native Mac app for vanilla NetHack 5.0 ✅, with a painted tile set by Kevin Tam in 64- and 128-pixel sizes and the classic tiles.
 
@@ -216,7 +216,7 @@ A native Mac app for vanilla NetHack 5.0 ✅, with a painted tile set by Kevin T
 
 ## NetHack Modern
 
-🧪 **Experiment** · Free · 🎵 · 🧩 · ⌨️
+🧪 **Experiment** · Since 2026 · Free · 🎵 · 🧩 · ⌨️
 
 A fork of vanilla NetHack 5.0 ✅ that keeps the rules and saves unchanged and adds a dark interface, animations, effects, sound effects, and music.
 
@@ -231,7 +231,7 @@ A fork of vanilla NetHack 5.0 ✅ that keeps the rules and saves unchanged and a
 
 ## NetHack Modern Rebalance
 
-🧪 **Experiment** · Free · 🎵 · 🧩 · ⌨️
+🧪 **Experiment** · Since 2026 · Free · 🎵 · 🧩 · ⌨️
 
 [[NetHack Modern|#nethack-modern]] with the rules of NetHack 5.0 Rebalance, the unofficial fork played on the [[zwarfhack.org web terminal|/Graphical NetHack Ports/Play in a Web Browser#zwarfhack-org-web-terminal]], which takes some of NetHack 5.0's changes back toward NetHack 3.6.7.
 
@@ -247,7 +247,7 @@ A fork of vanilla NetHack 5.0 ✅ that keeps the rules and saves unchanged and a
 
 ## NetHack Tiles Client
 
-🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🧩 · ⌨️
 
 A desktop client that connects to the NAO and Hardfought public servers and draws the game with tiles instead of text.
 
@@ -261,9 +261,9 @@ A desktop client that connects to the NAO and Hardfought public servers and draw
 
 ## NetHackDS
 
-🟡 Maintained · Free · 🔇 · 🧩 · 🎮
+🟡 Maintained · Since 2007 · Free · 🔇 · 🧩 · 🎮
 
-A Nintendo DS port of vanilla NetHack 3.6.7 🕰️, developed since 2007, which shows the map with the stock tiles or as text.
+A Nintendo DS port of vanilla NetHack 3.6.7 🕰️ that shows the map with the stock tiles or as text.
 
 - **Controls:** It can be played with the buttons alone: You move with the direction pad, and a button opens a window of commands to pick from, or a virtual keyboard. You can also tap the map to move and tap commands and menu items, but the command window opens only with a button.
 - **Requirements:** It runs from a flash cart, and some carts need the game file patched with DLDI.
@@ -274,7 +274,7 @@ A Nintendo DS port of vanilla NetHack 3.6.7 🕰️, developed since 2007, which
 
 ## NetHackJP
 
-🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🧩 · ⌨️
 
 An unofficial Japanese translation of NetHack 5.0.1 ✅, with a graphical interface on Windows and Qt and X11 interfaces on Linux.
 
@@ -286,7 +286,7 @@ An unofficial Japanese translation of NetHack 5.0.1 ✅, with a graphical interf
 
 ## Pixel Nethack
 
-🧪 **Experiment** · Free · 🔇 · 🎨 🧩 📦 · ⌨️ 🖱️ 👆
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🎨 🧩 📦 · ⌨️ 🖱️ 👆
 
 A Godot client for vanilla NetHack 5.0 ✅ that can be played entirely by tapping or with a mouse, with English, Chinese, Korean, and Japanese text.
 
@@ -302,7 +302,7 @@ A Godot client for vanilla NetHack 5.0 ✅ that can be played entirely by tappin
 
 ## Revulting
 
-🧪 **Experiment** · Free · 🎵 · 🧩 · ⌨️ 🖱️
+🧪 **Experiment** · Since 2026 · Free · 🎵 · 🧩 · ⌨️ 🖱️
 
 An unofficial fan-made port of the Vulture isometric interface to NetHack 5.0, with gameplay changes of its own.
 
@@ -318,7 +318,7 @@ An unofficial fan-made port of the Vulture isometric interface to NetHack 5.0, w
 
 ## We Are Hack
 
-🧪 **Experiment** · Free · 🎵 · 🤖 · ⌨️
+🧪 **Experiment** · Since 2026 · Free · 🎵 · 🤖 · ⌨️
 
 Vanilla NetHack 3.6.7 🕰️, Rogue, and Hack shown as a first-person 3D dungeon, on a monitor or in virtual reality through OpenXR.
 
@@ -332,7 +332,7 @@ Vanilla NetHack 3.6.7 🕰️, Rogue, and Hack shown as a first-person 3D dungeo
 
 ## xNetHack
 
-🟡 Maintained · Free · 🔇 · 🧩 · ⌨️
+🟡 Maintained · Since 2017 · Free · 🔇 · 🧩 · ⌨️
 
 A NetHack variant that refines and expands the vanilla game. The Windows download includes a graphical version with tiles.
 

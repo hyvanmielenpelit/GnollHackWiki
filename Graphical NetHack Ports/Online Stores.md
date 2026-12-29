@@ -6,7 +6,7 @@ The icons in each entry's first line are explained in [[Icons Used in This List|
 
 ## DartHack
 
-⚡ 🧪 **Experiment** · Free, with ads · 🎵 · 🧩 ⚖️ · — · 🔠
+⚡ 🧪 **Experiment** · Since 2026 · Free, with ads · 🎵 · 🧩 ⚖️ · — · 🔠
 
 A touch-optimized Android port of vanilla NetHack 5.0.1 ✅ with a choice of tile sets, a customizable virtual gamepad, and background music.
 
@@ -22,7 +22,7 @@ A touch-optimized Android port of vanilla NetHack 5.0.1 ✅ with a choice of til
 
 ## GnollHack
 
-⭐ ⚡ 🟢 **In active development** · Free · 🎵 · 🎨 · ⌨️ 🖱️ 👆 🎮
+⭐ ⚡ 🟢 **In active development** · Since 2019 · Free · 🎵 · 🎨 · ⌨️ 🖱️ 👆 🎮
 
 A NetHack variant with an animated, high-resolution 2D interface, voice acting, and support for touch, mouse, keyboard, and game controllers. Its graphics are hand-drawn by the game's own team of artists; see [[/Credits]].
 
@@ -37,7 +37,7 @@ A NetHack variant with an animated, high-resolution 2D interface, voice acting, 
 
 ## iNethack2
 
-⚡ 🟡 Maintained · Free · 🔇 · 🧩 📦 ⚖️ · — · 📱 🔠
+⚡ 🟡 Maintained · Since 2015 · Free · 🔇 · 🧩 📦 ⚖️ · — · 📱 🔠
 
 An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII mode.
 
@@ -52,7 +52,7 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
 
 ## NetHack Android (skwidge)
 
-⚡ 🧪 **Experiment** · Free · 🔇 · 🧩 ⚖️ · — · 🔠 ⚠️
+⚡ 🧪 **Experiment** · Since 2026 · Free · 🔇 · 🧩 ⚖️ · — · 🔠 ⚠️
 
 A 64-bit rebuild of the long-standing Android port of vanilla NetHack by gurrhack, which plays NetHack 3.6.7 🕰️ on current Android devices, with tile graphics. It has no ads or in-app purchases.
 
@@ -69,7 +69,7 @@ A 64-bit rebuild of the long-standing Android port of vanilla NetHack by gurrhac
 
 ## NetHack Animated
 
-🧪 **Experiment** · Free, or pay what you want · 🔇 · 🤖 · ⌨️ 🎮 · ⚠️
+🧪 **Experiment** · Since 2026 · Free, or pay what you want · 🔇 · 🤖 · ⌨️ 🎮 · ⚠️
 
 Vanilla NetHack 3.6.7 🕰️ with animated cartoon graphics, made to be played with a game controller in the style of Shiren the Wanderer.
 
@@ -88,7 +88,7 @@ Vanilla NetHack 3.6.7 🕰️ with animated cartoon graphics, made to be played 
 
 ## Super-duper NetHack
 
-⚡ 🧪 **Experiment** · US$0.99 · 🔇 · 🤖 · ⌨️ 🖱️
+⚡ 🧪 **Experiment** · Since 2026 · US$0.99 · 🔇 · 🤖 · ⌨️ 🖱️
 
 Vanilla NetHack 5.0.0 ✅ drawn as a dark, lamplit 3D dungeon in coarse pixels: What your character sees is lit, and what they only remember is shown as NetHack's own letters on the floor.
 
@@ -106,7 +106,7 @@ Vanilla NetHack 5.0.0 ✅ drawn as a dark, lamplit 3D dungeon in coarse pixels: 
 
 ## VoxHack
 
-🧪 **Experiment** · Pay what you want on itch.io, free on GitHub · 🎵 · 🧩 · 🖱️
+🧪 **Experiment** · Since 2026 · Pay what you want on itch.io, free on GitHub · 🎵 · 🧩 · 🖱️
 
 NetHack 3.7 🕰️ in a first-person 3D voxel world, built on the Luanti engine. In early alpha.
 
@@ -119,7 +119,7 @@ NetHack 3.7 🕰️ in a first-person 3D voxel world, built on the Luanti engine
 
 ## ZeldHack for NetHack
 
-🟢 **In active development** · Free · 🎵 · ⚖️ · ⌨️
+🟢 **In active development** · Since 2025 · Free · 🎵 · ⚖️ · ⌨️
 
 A ready-to-play Windows package of vanilla NetHack 5.0 ✅, also offered for NetHack 3.6.7 🕰️, with music, sound effects, and a 32×32 tile set inspired by the first Zelda game.
 

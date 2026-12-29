@@ -8,7 +8,7 @@ The icons in each entry's first line are explained in [[Icons Used in This List|
 
 ## BlissHack (web version)
 
-🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ 🖱️ 👆 · ⚠️
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🧩 · ⌨️ 🖱️ 👆 · ⚠️
 
 The browser version of [[BlissHack|/Graphical NetHack Ports/Install on Your Device#blisshack]]. It plays vanilla NetHack 5.0 ✅ with tiles, and there is nothing to install.
 
@@ -21,7 +21,7 @@ The browser version of [[BlissHack|/Graphical NetHack Ports/Install on Your Devi
 
 ## Hardfought web terminal
 
-🟢 **In active development** · Free · 🔇 · 🧩 · ⌨️ · 🖥️
+🟢 **In active development** · Since 2017 · Free · 🔇 · 🧩 · ⌨️ · 🖥️
 
 Browser play on the Hardfought public servers in North America, Europe, and Australia, with vanilla NetHack 5.0.1 ✅ and many variants.
 
@@ -35,7 +35,7 @@ Browser play on the Hardfought public servers in North America, Europe, and Aust
 
 ## Mazes of Menace (web version)
 
-🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ · 🔠 ⚠️
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🧩 · ⌨️ · 🔠 ⚠️
 
 The browser version of [[Mazes of Menace|/Graphical NetHack Ports/Install on Your Device#mazes-of-menace]]. It plays vanilla NetHack 5.0 ✅ with the same touch interface.
 
@@ -48,7 +48,7 @@ The browser version of [[Mazes of Menace|/Graphical NetHack Ports/Install on You
 
 ## NAO web terminal
 
-🟢 **In active development** · Free · 🔇 · 🧩 📦 · ⌨️ · 🖥️
+🟢 **In active development** · Since 2015 · Free · 🔇 · 🧩 📦 · ⌨️ · 🖥️
 
 Browser play on the nethack.alt.org (NAO) public server, with vanilla NetHack 5.0.1 ✅ and a choice of tile sets.
 
@@ -63,7 +63,7 @@ Browser play on the nethack.alt.org (NAO) public server, with vanilla NetHack 5.
 
 ## Nehww
 
-🟢 **In active development** · Free · 🔇 · 🧩 · ⌨️ 🖱️ · 🔠 ⚠️
+🟢 **In active development** · Since 2026 · Free · 🔇 · 🧩 · ⌨️ 🖱️ · 🔠 ⚠️
 
 Vanilla NetHack 5.0 ✅ in the web browser, in Japanese or English, with the stock tiles shown as a lit 3D diorama where the browser supports WebGPU, and as flat tiles or ASCII otherwise.
 
@@ -78,7 +78,7 @@ Vanilla NetHack 5.0 ✅ in the web browser, in Japanese or English, with the sto
 
 ## neohack
 
-🧪 **Experiment** · Free · 🔇 · 🎨 · ⌨️ 🖱️ · 🔠 ☁️
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🎨 · ⌨️ 🖱️ · 🔠 ☁️
 
 Vanilla NetHack 5.0 ✅ in the web browser, drawn with animated pixel-art sprites, with a switch to classic NetHack symbols and touch controls for phones.
 
@@ -95,7 +95,7 @@ Vanilla NetHack 5.0 ✅ in the web browser, drawn with animated pixel-art sprite
 
 ## NetHack (Vineyard Technologies)
 
-🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ · 🔠 ⚠️
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🧩 · ⌨️ · 🔠 ⚠️
 
 Vanilla NetHack 5.0.1 ✅ in the web browser, laid out after the windows of gurrhack's NetHack Android port. The itch.io page plays the same site.
 
@@ -111,7 +111,7 @@ Vanilla NetHack 5.0.1 ✅ in the web browser, laid out after the windows of gurr
 
 ## NetHack 3D (web version)
 
-⭐ 🟢 **In active development** · Free · 🔇 · 🧩 📦 ⚖️ · ⌨️ 🖱️ 👆 🎮 · ⚠️
+⭐ 🟢 **In active development** · Since 2025 · Free · 🔇 · 🧩 📦 ⚖️ · ⌨️ 🖱️ 👆 🎮 · ⚠️
 
 The browser version of [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]]. It plays vanilla NetHack 5.0 ✅, NetHack 3.6.7 🕰️, or SLASH'EM in 3D without installing anything.
 
@@ -125,7 +125,7 @@ The browser version of [[NetHack 3D|/Graphical NetHack Ports/Install on Your Dev
 
 ## NetHack Animated (web version)
 
-🧪 **Experiment** · Free · 🔇 · 🤖 · ⌨️ 🎮 · 🔠 ⚠️
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🤖 · ⌨️ 🎮 · 🔠 ⚠️
 
 The browser version of [[NetHack Animated|/Graphical NetHack Ports/Online Stores#nethack-animated]]. It plays vanilla NetHack 3.6.7 🕰️ on its itch.io page, with nothing to install.
 
@@ -139,7 +139,7 @@ The browser version of [[NetHack Animated|/Graphical NetHack Ports/Online Stores
 
 ## NetHack Browser Edition
 
-🟢 **In active development** · Free · 🔇 · ⚖️ 🧩 · ⌨️ 🖱️ · ☁️
+🟢 **In active development** · Since 2025 · Free · 🔇 · ⚖️ 🧩 · ⌨️ 🖱️ · ☁️
 
 Vanilla NetHack 3.6.7 🕰️ in the web browser, with several tile sets, a text mode, and an English or Simplified Chinese interface.
 
@@ -156,7 +156,7 @@ Vanilla NetHack 3.6.7 🕰️ in the web browser, with several tile sets, a text
 
 ## nethack.app
 
-🧪 **Experiment** · Free · 🔇 · 🎨 🧩 · ⌨️ 🖱️ · 🖥️ ☁️
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🎨 🧩 · ⌨️ 🖱️ · 🖥️ ☁️
 
 An unofficial web port of vanilla NetHack 5.0 ✅ with the layout of NetHack Cocoa and Kevin Tam's painted tiles. Its online mode keeps each game on its server as you play, with public replays, high scores, and spectating.
 
@@ -176,7 +176,7 @@ An unofficial web port of vanilla NetHack 5.0 ✅ with the layout of NetHack Coc
 
 ## Rogue Archive
 
-🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ · 🔠 ⚠️
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🧩 · ⌨️ · 🔠 ⚠️
 
 Vanilla NetHack 5.0 ✅ on Rogue Archive, a site of classic roguelikes built from their source code for the browser, where NetHack is marked as experimental.
 
@@ -191,7 +191,7 @@ Vanilla NetHack 5.0 ✅ on Rogue Archive, a site of classic roguelikes built fro
 
 ## Super-duper NetHack (web version)
 
-🧪 **Experiment** · Free · 🔇 · 🤖 · ⌨️ 🖱️ · 🖥️ ⚠️
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🤖 · ⌨️ 🖱️ · 🖥️ ⚠️
 
 The browser version of [[Super-duper NetHack|/Graphical NetHack Ports/Online Stores#super-duper-nethack]]. It plays vanilla NetHack 5.0.0 ✅ in the same lamplit 3D, with nothing to install.
 
@@ -204,7 +204,7 @@ The browser version of [[Super-duper NetHack|/Graphical NetHack Ports/Online Sto
 
 ## VectHack
 
-🧪 **Experiment** · Free · 🔇 · 🎨 · ⌨️ · 🖥️ ⚠️
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🎨 · ⌨️ · 🖥️ ⚠️
 
 Vanilla NetHack 5.0 ✅ in the web browser, drawn as glowing arcade vector graphics: Monsters are rotating letterforms and dungeons are wireframe geometry, seen through an orbital or a first-person camera.
 
@@ -219,7 +219,7 @@ Vanilla NetHack 5.0 ✅ in the web browser, drawn as glowing arcade vector graph
 
 ## WebHack
 
-🧪 **Experiment** · Free · 🔇 · ❔ · ⌨️ · 🖥️
+🧪 **Experiment** · Since 2026 · Free · 🔇 · ❔ · ⌨️ · 🖥️
 
 A browser interface for vanilla NetHack 5.0 ✅ that reinterprets the classic ASCII art in first-person 3D.
 
@@ -234,7 +234,7 @@ A browser interface for vanilla NetHack 5.0 ✅ that reinterprets the classic AS
 
 ## zwarfhack.org web terminal
 
-🧪 **Experiment** · Free · 🔇 · 🧩 · ⌨️ · 🖥️
+🧪 **Experiment** · Since 2026 · Free · 🔇 · 🧩 · ⌨️ · 🖥️
 
 Browser play on the zwarfhack.org public server, which hosts one game: NetHack 5.0 Rebalance, an unofficial fork of vanilla NetHack 5.0 made for playtesting.
 

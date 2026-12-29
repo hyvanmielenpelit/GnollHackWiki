@@ -18,55 +18,55 @@ The first table lists the projects that have had public builds for at least nine
 
 ### In Active Development and Maintained
 
-| [[Port or Variant|#port-or-variant]] | [[Game|#game]] | [[Get It|#get-it]] | [[Status|#status]] | [[Audio|#audio]] | [[Art|#art]] | [[Input|#input]] | Price | [[Runs On|#runs-on]] |
-| :-- | :-- | :-: | :-: | :-: | :-: | :-: | :-- | :-- |
-| [[EvilHack|/Graphical NetHack Ports/Install on Your Device#evilhack]] | Variant | 💾 | 🟢 | 🔇 | 🧩 | ⌨️ | Free | Windows ⭕ |
-| [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] ⭐ ⚡ | Variant | 🏪 💾 | 🟢 | 🎵 | 🎨 | ⌨️ 🖱️ 👆 🎮 | Free | Windows 🛡️, macOS 🛡️, Linux, Steam Deck, Android 🛡️, iPhone 🛡️, iPad 🛡️ |
-| [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]] | Vanilla 5.0 ✅, variants | 🌍 | 🟢 | 🔇 | 🧩 | ⌨️ | Free | Desktop web browsers 🖥️ |
-| [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] ⚡ | Vanilla 3.6.7 🕰️ | 🏪 | 🟡 | 🔇 | 🧩 📦 ⚖️ | — | Free | iPhone 🛡️ 🔠, iPad 🛡️ 🔠, macOS 🛡️ 📱 |
-| [[NAO web terminal|/Graphical NetHack Ports/Play in a Web Browser#nao-web-terminal]] | Vanilla 5.0 ✅ | 🌍 | 🟢 | 🔇 | 🧩 📦 | ⌨️ | Free | Desktop web browsers 🖥️ |
-| [[Nehww|/Graphical NetHack Ports/Play in a Web Browser#nehww]] | Vanilla 5.0 ✅ | 🌍 | 🟢 | 🔇 | 🧩 | ⌨️ 🖱️ | Free | Desktop and mobile web browsers 🔠 ⚠️ |
-| [[NerfHack|/Graphical NetHack Ports/Install on Your Device#nerfhack]] | Variant | 💾 | 🟢 | 🔇 | 🧩 | ⌨️ | Free | Windows ⭕ |
-| [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, variant (SLASH'EM) | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#nethack-3d-web-version]] | 🟢 | 🔇 | 🧩 📦 ⚖️ | ⌨️ 🖱️ 👆 🎮 | Free | Windows ⭕, macOS (Apple silicon and Intel) ⭕, Linux, Steam Deck, Android ⭕, Meta Quest, desktop and mobile web browsers ⚠️ |
-| [[NetHack 5.0 (official)|/Graphical NetHack Ports/Install on Your Device#nethack-5-0-official]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 🔇 | 🎨 | ⌨️ | Free | Windows ❓, MS-DOS |
-| [[NetHack Browser Edition|/Graphical NetHack Ports/Play in a Web Browser#nethack-browser-edition]] | Vanilla 3.6.7 🕰️ | 🌍 | 🟢 | 🔇 | ⚖️ 🧩 | ⌨️ 🖱️ | Free | Desktop and mobile web browsers ☁️ |
-| [[NetHackDS|/Graphical NetHack Ports/Install on Your Device#nethackds]] | Vanilla 3.6.7 🕰️ | 💾 | 🟡 | 🔇 | 🧩 | 🎮 | Free | Nintendo DS |
-| [[xNetHack|/Graphical NetHack Ports/Install on Your Device#xnethack]] | Variant | 💾 | 🟡 | 🔇 | 🧩 | ⌨️ | Free | Windows ⭕ |
-| [[ZeldHack for NetHack|/Graphical NetHack Ports/Online Stores#zeldhack-for-nethack]] | Vanilla 5.0 ✅, 3.6.7 🕰️ | 🏪 | 🟢 | 🎵 | ⚖️ | ⌨️ | Free | Windows ⭕ |
+| [[Port or Variant|#port-or-variant]] | [[Game|#game]] | [[Get It|#get-it]] | [[Status|#status]] | [[Since|#since]] | [[Audio|#audio]] | [[Art|#art]] | [[Input|#input]] | Price | [[Runs On|#runs-on]] |
+| :-- | :-- | :-: | :-: | :-: | :-: | :-: | :-: | :-- | :-- |
+| [[EvilHack|/Graphical NetHack Ports/Install on Your Device#evilhack]] | Variant | 💾 | 🟢 | 2018 | 🔇 | 🧩 | ⌨️ | Free | Windows ⭕ |
+| [[GnollHack|/Graphical NetHack Ports/Online Stores#gnollhack]] ⭐ ⚡ | Variant | 🏪 💾 | 🟢 | 2019 | 🎵 | 🎨 | ⌨️ 🖱️ 👆 🎮 | Free | Windows 🛡️, macOS 🛡️, Linux, Steam Deck, Android 🛡️, iPhone 🛡️, iPad 🛡️ |
+| [[Hardfought web terminal|/Graphical NetHack Ports/Play in a Web Browser#hardfought-web-terminal]] | Vanilla 5.0 ✅, variants | 🌍 | 🟢 | 2017 | 🔇 | 🧩 | ⌨️ | Free | Desktop web browsers 🖥️ |
+| [[iNethack2|/Graphical NetHack Ports/Online Stores#inethack2]] ⚡ | Vanilla 3.6.7 🕰️ | 🏪 | 🟡 | 2015 | 🔇 | 🧩 📦 ⚖️ | — | Free | iPhone 🛡️ 🔠, iPad 🛡️ 🔠, macOS 🛡️ 📱 |
+| [[NAO web terminal|/Graphical NetHack Ports/Play in a Web Browser#nao-web-terminal]] | Vanilla 5.0 ✅ | 🌍 | 🟢 | 2015 | 🔇 | 🧩 📦 | ⌨️ | Free | Desktop web browsers 🖥️ |
+| [[Nehww|/Graphical NetHack Ports/Play in a Web Browser#nehww]] | Vanilla 5.0 ✅ | 🌍 | 🟢 | 2026 | 🔇 | 🧩 | ⌨️ 🖱️ | Free | Desktop and mobile web browsers 🔠 ⚠️ |
+| [[NerfHack|/Graphical NetHack Ports/Install on Your Device#nerfhack]] | Variant | 💾 | 🟢 | 2023 | 🔇 | 🧩 | ⌨️ | Free | Windows ⭕ |
+| [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, variant (SLASH'EM) | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#nethack-3d-web-version]] | 🟢 | 2025 | 🔇 | 🧩 📦 ⚖️ | ⌨️ 🖱️ 👆 🎮 | Free | Windows ⭕, macOS (Apple silicon and Intel) ⭕, Linux, Steam Deck, Android ⭕, Meta Quest, desktop and mobile web browsers ⚠️ |
+| [[NetHack 5.0 (official)|/Graphical NetHack Ports/Install on Your Device#nethack-5-0-official]] | Vanilla 5.0 ✅ | 💾 | 🟢 | 1987 | 🔇 | 🎨 | ⌨️ | Free | Windows ❓, MS-DOS |
+| [[NetHack Browser Edition|/Graphical NetHack Ports/Play in a Web Browser#nethack-browser-edition]] | Vanilla 3.6.7 🕰️ | 🌍 | 🟢 | 2025 | 🔇 | ⚖️ 🧩 | ⌨️ 🖱️ | Free | Desktop and mobile web browsers ☁️ |
+| [[NetHackDS|/Graphical NetHack Ports/Install on Your Device#nethackds]] | Vanilla 3.6.7 🕰️ | 💾 | 🟡 | 2007 | 🔇 | 🧩 | 🎮 | Free | Nintendo DS |
+| [[xNetHack|/Graphical NetHack Ports/Install on Your Device#xnethack]] | Variant | 💾 | 🟡 | 2017 | 🔇 | 🧩 | ⌨️ | Free | Windows ⭕ |
+| [[ZeldHack for NetHack|/Graphical NetHack Ports/Online Stores#zeldhack-for-nethack]] | Vanilla 5.0 ✅, 3.6.7 🕰️ | 🏪 | 🟢 | 2025 | 🎵 | ⚖️ | ⌨️ | Free | Windows ⭕ |
 
 ### Experiments
 
-| [[Port or Variant|#port-or-variant]] | [[Game|#game]] | [[Get It|#get-it]] | [[Status|#status]] | [[Audio|#audio]] | [[Art|#art]] | [[Input|#input]] | Price | [[Runs On|#runs-on]] |
-| :-- | :-- | :-: | :-: | :-: | :-: | :-: | :-- | :-- |
-| [[Amphitere|/Graphical NetHack Ports/Install on Your Device#amphitere]] | Vanilla 5.0 ✅, 3.6.7 🕰️ | 💾 | 🧪 | 🔇 | 🧩 ⚖️ | 👆 | Free | Android ⭕ |
-| [[ANetHack|/Graphical NetHack Ports/Install on Your Device#anethack]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🔇 | 🧩 ⚖️ | — | Free | Android ⭕ 🔠 |
-| [[Atlas for NetHack|/Graphical NetHack Ports/Install on Your Device#atlas-for-nethack]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🔇 | 🤖 🧩 | ⌨️ 🖱️ | Free | macOS (Apple silicon and Intel) ⭕ |
-| [[BlissHack|/Graphical NetHack Ports/Install on Your Device#blisshack]] | Vanilla 5.0 ✅ | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#blisshack-web-version]] | 🧪 | 🔇 | 🧩 | ⌨️ 🖱️ 👆 | Free | Windows ⭕, macOS ⭕, desktop and mobile web browsers ⚠️ |
-| [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] ⚡ | Vanilla 5.0 ✅ | 🏪 | 🧪 | 🎵 | 🧩 ⚖️ | — | Free, with ads | Android 🛡️ 🔠 |
-| [[EvilHack for Android|/Graphical NetHack Ports/Install on Your Device#evilhack-for-android]] | Variant (EvilHack) | 💾 | 🧪 | 🔇 | 🧩 | — | Free | Android ⭕ 🔠 ⚠️ |
-| [[Mazes of Menace|/Graphical NetHack Ports/Install on Your Device#mazes-of-menace]] | Vanilla 5.0 ✅ | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#mazes-of-menace-web-version]] | 🧪 | 🔇 | 🧩 | ⌨️ | Free | Android ⭕ 🔠, desktop and mobile web browsers 🔠 ⚠️ |
-| [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | 🎨 | ⌨️ 🖱️ | Free | Desktop and mobile web browsers 🔠 ☁️ |
-| [[NetHack (Vineyard Technologies)|/Graphical NetHack Ports/Play in a Web Browser#nethack-vineyard-technologies]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | 🧩 | ⌨️ | Free | Desktop and mobile web browsers 🔠 ⚠️ |
-| [[NetHack 5.0 for Nintendo 3DS|/Graphical NetHack Ports/Install on Your Device#nethack-5-0-for-nintendo-3ds]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🎵 | 🧩 | 🎮 | Free | Nintendo 3DS |
-| [[NetHack 5.0 Russian|/Graphical NetHack Ports/Install on Your Device#nethack-5-0-russian]] | Vanilla 5.0 ✅ (Russian) | 💾 | 🧪 | 🔇 | 🧩 | ⌨️ | Free | Windows ⭕ |
-| [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🔇 | 🧩 ⚖️ | — | Free | Android ⭕ 🔠 ⚠️ |
-| [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]] ⚡ | Vanilla 3.6.7 🕰️ | 🏪 💾 | 🧪 | 🔇 | 🧩 ⚖️ | — | Free | Android 🛡️ 🔠 ⚠️ |
-| [[NetHack Animated|/Graphical NetHack Ports/Online Stores#nethack-animated]] | Vanilla 3.6.7 🕰️ | 🏪 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#nethack-animated-web-version]] | 🧪 | 🔇 | 🤖 | ⌨️ 🎮 | Free, or pay what you want | Windows ⭕ ⚠️, macOS ⭕ ⚠️, Linux ⚠️, desktop and mobile web browsers 🔠 ⚠️ |
-| [[NetHack Cocoa|/Graphical NetHack Ports/Install on Your Device#nethack-cocoa]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🔇 | 🎨 🧩 | ⌨️ 🖱️ | Free | macOS (Apple silicon and Intel) ⭕ |
-| [[NetHack Modern|/Graphical NetHack Ports/Install on Your Device#nethack-modern]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🎵 | 🧩 | ⌨️ | Free | Windows ⭕, Linux |
-| [[NetHack Modern Rebalance|/Graphical NetHack Ports/Install on Your Device#nethack-modern-rebalance]] | Variant | 💾 | 🧪 | 🎵 | 🧩 | ⌨️ | Free | Windows ⭕, Linux |
-| [[NetHack Tiles Client|/Graphical NetHack Ports/Install on Your Device#nethack-tiles-client]] | Vanilla 5.0 ✅, 3.6 🕰️ | 💾 | 🧪 | 🔇 | 🧩 | ⌨️ | Free | Windows ⭕, macOS (Apple silicon and Intel) 🛡️, Linux |
-| [[nethack.app|/Graphical NetHack Ports/Play in a Web Browser#nethack-app]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | 🎨 🧩 | ⌨️ 🖱️ | Free | Desktop web browsers 🖥️ ☁️ |
-| [[NetHackJP|/Graphical NetHack Ports/Install on Your Device#nethackjp]] | Vanilla 5.0 ✅ (Japanese) | 💾 | 🧪 | 🔇 | 🧩 | ⌨️ | Free | Windows ⭕, Linux |
-| [[Pixel Nethack|/Graphical NetHack Ports/Install on Your Device#pixel-nethack]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 🔇 | 🎨 🧩 📦 | ⌨️ 🖱️ 👆 | Free | Windows ⭕, macOS (Apple silicon and Intel) ⭕, Linux, Android ⭕ |
-| [[Revulting|/Graphical NetHack Ports/Install on Your Device#revulting]] | Variant | 💾 | 🧪 | 🎵 | 🧩 | ⌨️ 🖱️ | Free | Windows ⭕ |
-| [[Rogue Archive|/Graphical NetHack Ports/Play in a Web Browser#rogue-archive]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | 🧩 | ⌨️ | Free | Desktop and mobile web browsers 🔠 ⚠️ |
-| [[Super-duper NetHack|/Graphical NetHack Ports/Online Stores#super-duper-nethack]] ⚡ | Vanilla 5.0 ✅ | 🏪 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#super-duper-nethack-web-version]] | 🧪 | 🔇 | 🤖 | ⌨️ 🖱️ | US$0.99, free in a web browser | Windows ⭕, macOS (Apple silicon and Intel) ⭕, desktop web browsers 🖥️ ⚠️ |
-| [[VectHack|/Graphical NetHack Ports/Play in a Web Browser#vecthack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | 🎨 | ⌨️ | Free | Desktop web browsers 🖥️ ⚠️ |
-| [[VoxHack|/Graphical NetHack Ports/Online Stores#voxhack]] | Vanilla 3.7 🕰️ | 🏪 💾 | 🧪 | 🎵 | 🧩 | 🖱️ | Free, or pay what you want | Windows ⭕ |
-| [[We Are Hack|/Graphical NetHack Ports/Install on Your Device#we-are-hack]] | Vanilla 3.6.7 🕰️ | 💾 | 🧪 | 🎵 | 🤖 | ⌨️ | Free | Windows ⭕ |
-| [[WebHack|/Graphical NetHack Ports/Play in a Web Browser#webhack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 🔇 | ❔ | ⌨️ | Free | Desktop web browsers 🖥️ |
-| [[zwarfhack.org web terminal|/Graphical NetHack Ports/Play in a Web Browser#zwarfhack-org-web-terminal]] | Variant | 🌍 | 🧪 | 🔇 | 🧩 | ⌨️ | Free | Desktop web browsers 🖥️ |
+| [[Port or Variant|#port-or-variant]] | [[Game|#game]] | [[Get It|#get-it]] | [[Status|#status]] | [[Since|#since]] | [[Audio|#audio]] | [[Art|#art]] | [[Input|#input]] | Price | [[Runs On|#runs-on]] |
+| :-- | :-- | :-: | :-: | :-: | :-: | :-: | :-: | :-- | :-- |
+| [[Amphitere|/Graphical NetHack Ports/Install on Your Device#amphitere]] | Vanilla 5.0 ✅, 3.6.7 🕰️ | 💾 | 🧪 | 2026 | 🔇 | 🧩 ⚖️ | 👆 | Free | Android ⭕ |
+| [[ANetHack|/Graphical NetHack Ports/Install on Your Device#anethack]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 2023 | 🔇 | 🧩 ⚖️ | — | Free | Android ⭕ 🔠 |
+| [[Atlas for NetHack|/Graphical NetHack Ports/Install on Your Device#atlas-for-nethack]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 2026 | 🔇 | 🤖 🧩 | ⌨️ 🖱️ | Free | macOS (Apple silicon and Intel) ⭕ |
+| [[BlissHack|/Graphical NetHack Ports/Install on Your Device#blisshack]] | Vanilla 5.0 ✅ | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#blisshack-web-version]] | 🧪 | 2026 | 🔇 | 🧩 | ⌨️ 🖱️ 👆 | Free | Windows ⭕, macOS ⭕, desktop and mobile web browsers ⚠️ |
+| [[DartHack|/Graphical NetHack Ports/Online Stores#darthack]] ⚡ | Vanilla 5.0 ✅ | 🏪 | 🧪 | 2026 | 🎵 | 🧩 ⚖️ | — | Free, with ads | Android 🛡️ 🔠 |
+| [[EvilHack for Android|/Graphical NetHack Ports/Install on Your Device#evilhack-for-android]] | Variant (EvilHack) | 💾 | 🧪 | 2026 | 🔇 | 🧩 | — | Free | Android ⭕ 🔠 ⚠️ |
+| [[Mazes of Menace|/Graphical NetHack Ports/Install on Your Device#mazes-of-menace]] | Vanilla 5.0 ✅ | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#mazes-of-menace-web-version]] | 🧪 | 2026 | 🔇 | 🧩 | ⌨️ | Free | Android ⭕ 🔠, desktop and mobile web browsers 🔠 ⚠️ |
+| [[neohack|/Graphical NetHack Ports/Play in a Web Browser#neohack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 2026 | 🔇 | 🎨 | ⌨️ 🖱️ | Free | Desktop and mobile web browsers 🔠 ☁️ |
+| [[NetHack (Vineyard Technologies)|/Graphical NetHack Ports/Play in a Web Browser#nethack-vineyard-technologies]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 2026 | 🔇 | 🧩 | ⌨️ | Free | Desktop and mobile web browsers 🔠 ⚠️ |
+| [[NetHack 5.0 for Nintendo 3DS|/Graphical NetHack Ports/Install on Your Device#nethack-5-0-for-nintendo-3ds]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 2026 | 🎵 | 🧩 | 🎮 | Free | Nintendo 3DS |
+| [[NetHack 5.0 Russian|/Graphical NetHack Ports/Install on Your Device#nethack-5-0-russian]] | Vanilla 5.0 ✅ (Russian) | 💾 | 🧪 | 2026 | 🔇 | 🧩 | ⌨️ | Free | Windows ⭕ |
+| [[NetHack Android (JodiJodington)|/Graphical NetHack Ports/Install on Your Device#nethack-android-jodijodington]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 2026 | 🔇 | 🧩 ⚖️ | — | Free | Android ⭕ 🔠 ⚠️ |
+| [[NetHack Android (skwidge)|/Graphical NetHack Ports/Online Stores#nethack-android-skwidge]] ⚡ | Vanilla 3.6.7 🕰️ | 🏪 💾 | 🧪 | 2026 | 🔇 | 🧩 ⚖️ | — | Free | Android 🛡️ 🔠 ⚠️ |
+| [[NetHack Animated|/Graphical NetHack Ports/Online Stores#nethack-animated]] | Vanilla 3.6.7 🕰️ | 🏪 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#nethack-animated-web-version]] | 🧪 | 2026 | 🔇 | 🤖 | ⌨️ 🎮 | Free, or pay what you want | Windows ⭕ ⚠️, macOS ⭕ ⚠️, Linux ⚠️, desktop and mobile web browsers 🔠 ⚠️ |
+| [[NetHack Cocoa|/Graphical NetHack Ports/Install on Your Device#nethack-cocoa]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 2026 | 🔇 | 🎨 🧩 | ⌨️ 🖱️ | Free | macOS (Apple silicon and Intel) ⭕ |
+| [[NetHack Modern|/Graphical NetHack Ports/Install on Your Device#nethack-modern]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 2026 | 🎵 | 🧩 | ⌨️ | Free | Windows ⭕, Linux |
+| [[NetHack Modern Rebalance|/Graphical NetHack Ports/Install on Your Device#nethack-modern-rebalance]] | Variant | 💾 | 🧪 | 2026 | 🎵 | 🧩 | ⌨️ | Free | Windows ⭕, Linux |
+| [[NetHack Tiles Client|/Graphical NetHack Ports/Install on Your Device#nethack-tiles-client]] | Vanilla 5.0 ✅, 3.6 🕰️ | 💾 | 🧪 | 2026 | 🔇 | 🧩 | ⌨️ | Free | Windows ⭕, macOS (Apple silicon and Intel) 🛡️, Linux |
+| [[nethack.app|/Graphical NetHack Ports/Play in a Web Browser#nethack-app]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 2026 | 🔇 | 🎨 🧩 | ⌨️ 🖱️ | Free | Desktop web browsers 🖥️ ☁️ |
+| [[NetHackJP|/Graphical NetHack Ports/Install on Your Device#nethackjp]] | Vanilla 5.0 ✅ (Japanese) | 💾 | 🧪 | 2026 | 🔇 | 🧩 | ⌨️ | Free | Windows ⭕, Linux |
+| [[Pixel Nethack|/Graphical NetHack Ports/Install on Your Device#pixel-nethack]] | Vanilla 5.0 ✅ | 💾 | 🧪 | 2026 | 🔇 | 🎨 🧩 📦 | ⌨️ 🖱️ 👆 | Free | Windows ⭕, macOS (Apple silicon and Intel) ⭕, Linux, Android ⭕ |
+| [[Revulting|/Graphical NetHack Ports/Install on Your Device#revulting]] | Variant | 💾 | 🧪 | 2026 | 🎵 | 🧩 | ⌨️ 🖱️ | Free | Windows ⭕ |
+| [[Rogue Archive|/Graphical NetHack Ports/Play in a Web Browser#rogue-archive]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 2026 | 🔇 | 🧩 | ⌨️ | Free | Desktop and mobile web browsers 🔠 ⚠️ |
+| [[Super-duper NetHack|/Graphical NetHack Ports/Online Stores#super-duper-nethack]] ⚡ | Vanilla 5.0 ✅ | 🏪 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#super-duper-nethack-web-version]] | 🧪 | 2026 | 🔇 | 🤖 | ⌨️ 🖱️ | US$0.99, free in a web browser | Windows ⭕, macOS (Apple silicon and Intel) ⭕, desktop web browsers 🖥️ ⚠️ |
+| [[VectHack|/Graphical NetHack Ports/Play in a Web Browser#vecthack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 2026 | 🔇 | 🎨 | ⌨️ | Free | Desktop web browsers 🖥️ ⚠️ |
+| [[VoxHack|/Graphical NetHack Ports/Online Stores#voxhack]] | Vanilla 3.7 🕰️ | 🏪 💾 | 🧪 | 2026 | 🎵 | 🧩 | 🖱️ | Free, or pay what you want | Windows ⭕ |
+| [[We Are Hack|/Graphical NetHack Ports/Install on Your Device#we-are-hack]] | Vanilla 3.6.7 🕰️ | 💾 | 🧪 | 2026 | 🎵 | 🤖 | ⌨️ | Free | Windows ⭕ |
+| [[WebHack|/Graphical NetHack Ports/Play in a Web Browser#webhack]] | Vanilla 5.0 ✅ | 🌍 | 🧪 | 2026 | 🔇 | ❔ | ⌨️ | Free | Desktop web browsers 🖥️ |
+| [[zwarfhack.org web terminal|/Graphical NetHack Ports/Play in a Web Browser#zwarfhack-org-web-terminal]] | Variant | 🌍 | 🧪 | 2026 | 🔇 | 🧩 | ⌨️ | Free | Desktop web browsers 🖥️ |
 
 ## 🔣 Icons Used in This List
 
@@ -102,6 +102,10 @@ The icons are grouped by the column of the [[At a Glance|#at-a-glance]] tables a
 | 🧪 | **Experiment**: A new project whose first public build is less than nine months old. It may grow into an established project or be abandoned quickly; experiments that keep getting updates move to In active development after nine months. |
 | 🟡 | **Maintained**: Updated within the last two years, but only occasionally, such as bug fix releases. |
 | 🔴 | **Unmaintained**: No update in over two years. Such ports are listed only on [[/Graphical NetHack Ports/Unmaintained and Not Listed]]. |
+
+### Since
+
+This is the year in which work on the project began, according to the project's own pages. A fork by another developer counts from the year the fork began, and a project that its developer has moved to a new repository or a new NetHack version keeps its first year. The year can be earlier than the project's first public build, which the [[Status|#status]] icons go by.
 
 ### Audio
 

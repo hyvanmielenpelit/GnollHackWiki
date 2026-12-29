@@ -88,9 +88,11 @@ On an entry page:
    Play in a Web Browser; keep each bullet to one or two sentences.
 4. **📋 At a Glance.** Two tables, In Active Development and Maintained (🟢 🟡) and
    Experiments (🧪), with one row per project. Every column heading except Price links its
-   group in Icons Used in This List.
-5. **🔣 Icons Used in This List.** One table per At a Glance column that uses icons: Port or
-   Variant, Game, Get It, Status, Audio, Art, Input, Runs On. This is where each icon is defined for
+   group in Icons Used in This List; Price is the only unlinked heading.
+5. **🔣 Icons Used in This List.** One group per linked At a Glance column: Port or Variant,
+   Game, Get It, Status, Since, Audio, Art, Input, Runs On. Each group holds a table of its
+   icons, except Since, which has no icons: it is one paragraph, without a table, that says
+   what the year means (see [Since](#since)). This is where each icon is defined for
    readers of all seven pages. The Input part holds two tables: the icon meanings, and the
    primary input methods of each platform. Its last subsection is `### Platform Notes`: the
    meaning of the Mac and browser platform names, and the signing checks.
@@ -308,14 +310,14 @@ listed here.
 | 🏪 💾 🌍 | Store listing, download without a store, browser version | Get It cell. 🌍 also on list items that link to a browser entry. |
 | 🟢 🟡 🧪 | In active development, Maintained, Experiment | Entry first line with the status name, Status cell. |
 | 🔴 | Unmaintained | The Unmaintained and Not Listed table only. |
-| 🎵 🔇 | Music and sound effects; anything less | Entry first line (third field), Audio cell. 🎵 also on list items. |
-| 🎨 | Original artwork: made for the project | Entry first line (fourth field), Art cells of At a Glance and of the artwork table. As the first art icon, also on every list item. |
-| 🤖 | AI-made artwork, as the project states | Entry first line (fourth field), the two Art cells. |
-| 🧩 | Existing tile sets, stock or community | Entry first line (fourth field), the two Art cells, Art cell of the tile set table. |
+| 🎵 🔇 | Music and sound effects; anything less | Entry first line (fourth field), Audio cell. 🎵 also on list items. |
+| 🎨 | Original artwork: made for the project | Entry first line (fifth field), Art cells of At a Glance and of the artwork table. As the first art icon, also on every list item. |
+| 🤖 | AI-made artwork, as the project states | Entry first line (fifth field), the two Art cells. |
+| 🧩 | Existing tile sets, stock or community | Entry first line (fifth field), the two Art cells, Art cell of the tile set table. |
 | 📦 | Generic asset pack, not made for NetHack | Same places as 🧩. |
 | ⚖️ | Borrowed art, by its maker's own account | Same places as 🧩, and in the reader notes that explain it; see [Notes for the Reader](#notes-for-the-reader). |
-| ❔ | Origin of the graphics not stated | Entry first line (fourth field, first icon only), the two Art cells. |
-| ⌨️ 🖱️ 👆 🎮 | Full support for keyboard, mouse, touch, controller on a platform where the method is primary; see [Input](#input) | Entry first line (fifth field), Input cell of At a Glance. Never on a list item, and never in Runs On. |
+| ❔ | Origin of the graphics not stated | Entry first line (fifth field, first icon only), the two Art cells. |
+| ⌨️ 🖱️ 👆 🎮 | Full support for keyboard, mouse, touch, controller on a platform where the method is primary; see [Input](#input) | Entry first line (sixth field), Input cell of At a Glance. Never on a list item, and never in Runs On. |
 | 📱 | Runs on a Mac only as the iPhone and iPad app | Entry first line marks, Runs On after `macOS`, the Mac list only. |
 | 🔠 | Not a full mobile port: on-screen keypad or keyboard; never with 👆 | Entry first line marks, Runs On after the platform, the phone, tablet, and mobile web browser lists only. |
 | 🖥️ | Browser version with no touch controls | Browser entry first line marks, Runs On after the platform, every list item that links to that browser entry. |
@@ -349,7 +351,7 @@ listed here.
 ```markdown
 ## iNethack2
 
-⚡ 🟡 Maintained · Free · 🔇 · 🧩 📦 ⚖️ · — · 📱 🔠
+⚡ 🟡 Maintained · Since 2015 · Free · 🔇 · 🧩 📦 ⚖️ · — · 📱 🔠
 
 An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII mode.
 
@@ -378,13 +380,16 @@ An iOS port of vanilla NetHack 3.6.7 🕰️ with several tile sets and an ASCII
     another store, is not a store listing: no ⚡, no 🏪, and no store link until it is
     released. The entry may say that a test is running.
 - **First line.**
-  `[⭐ ][⚡ ]<status icon> <status name> · <price> · <audio icon> · <art icons> · <input icons>[ · <marks>]`,
+  `[⭐ ][⚡ ]<status icon> <status name> · Since <year> · <price> · <audio icon> · <art icons> · <input icons>[ · <marks>]`,
   with ` · ` (U+00B7) between fields, such as
-  `⭐ ⚡ 🟢 **In active development** · Free · 🎵 · 🎨 · ⌨️ 🖱️ 👆 🎮`,
-  `🟢 **In active development** · Free · 🔇 · 🧩 · ⌨️`, or
-  `🧪 **Experiment** · Free · 🔇 · 🎨 · ⌨️ 🖱️ · 🔠 ☁️`:
+  `⭐ ⚡ 🟢 **In active development** · Since 2019 · Free · 🎵 · 🎨 · ⌨️ 🖱️ 👆 🎮`,
+  `🟢 **In active development** · Since 2018 · Free · 🔇 · 🧩 · ⌨️`, or
+  `🧪 **Experiment** · Since 2026 · Free · 🔇 · 🎨 · ⌨️ 🖱️ · 🔠 ☁️`:
   - The status names are `**In active development**`, `Maintained`, and `**Experiment**`,
     each with its own icon.
+  - `Since <year>` is the entry's Since field: the word `Since`, in plain text and never
+    bold, and the four-digit year work on the project began, as [Since](#since) defines it.
+    The field is mandatory.
   - ⚡ appears only on Online Stores entries.
   - The art icons are the entry's Art field: one or more art icons separated by single
     spaces, as [The Art Field](#the-art-field) defines them. The field is mandatory.
@@ -500,8 +505,8 @@ The labels, in the order they appear in an entry. No other label is used.
 ## At a Glance
 
 ```markdown
-| [[Port or Variant|#port-or-variant]] | [[Game|#game]] | [[Get It|#get-it]] | [[Status|#status]] | [[Audio|#audio]] | [[Art|#art]] | [[Input|#input]] | Price | [[Runs On|#runs-on]] |
-| [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, variant (SLASH'EM) | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#nethack-3d-web-version]] | 🟢 | 🔇 | 🧩 📦 ⚖️ | ⌨️ 🖱️ 👆 🎮 | Free | Windows ⭕, macOS (Apple silicon and Intel) ⭕, ..., desktop and mobile web browsers ⚠️ |
+| [[Port or Variant|#port-or-variant]] | [[Game|#game]] | [[Get It|#get-it]] | [[Status|#status]] | [[Since|#since]] | [[Audio|#audio]] | [[Art|#art]] | [[Input|#input]] | Price | [[Runs On|#runs-on]] |
+| [[NetHack 3D|/Graphical NetHack Ports/Install on Your Device#nethack-3d]] ⭐ | Vanilla 5.0 ✅, 3.6.7 🕰️, variant (SLASH'EM) | 💾 [[🌍|/Graphical NetHack Ports/Play in a Web Browser#nethack-3d-web-version]] | 🟢 | 2025 | 🔇 | 🧩 📦 ⚖️ | ⌨️ 🖱️ 👆 🎮 | Free | Windows ⭕, macOS (Apple silicon and Intel) ⭕, ..., desktop and mobile web browsers ⚠️ |
 ```
 
 - **Two tables**, on the hub, under `## 📋 At a Glance`: `### In Active Development and
@@ -515,12 +520,12 @@ The labels, in the order they appear in an entry. No other label is used.
 - **When an experiment becomes In active development or Maintained**, its row moves to the
   first table, in its alphabetical place, with only its Status cell changed. A row never
   moves back, since a project's first public build only gets older.
-- **Both tables have the same nine columns**, Status included, although every Status cell of
+- **Both tables have the same ten columns**, Status included, although every Status cell of
   the Experiments table is 🧪: the icon definitions are grouped by column, and a row that
   moves keeps its shape.
 - **Header row.** Both tables have the same header row. Every column heading except `Price`
-  links the column's group in Icons Used in This List, as `[[Game|#game]]`; the checker
-  compares the row with `GLANCE_HEADER`.
+  links the column's group in Icons Used in This List, as `[[Game|#game]]` and
+  `[[Since|#since]]`; the checker compares the row with `GLANCE_HEADER`.
 - **Port or Variant.** A link to the installable entry on Online Stores or Install on Your
   Device, or to the browser entry on Play in a Web Browser when there is no other, then
   ` ⭐` and ` ⚡` when the project has them.
@@ -537,6 +542,8 @@ The labels, in the order they appear in an entry. No other label is used.
   and a browser entry, the 🌍 links to the browser entry:
   `[[🌍|/Graphical NetHack Ports/Play in a Web Browser#name-web-version]]`.
 - **Status** and **Audio.** The icon only, copied from the entry the row links to.
+- **Since.** The bare year of the entry the row links to, such as `2019`, directly after the
+  Status cell. The column is centered (`:-:`).
 - **Art.** The Art field of the entry the row links to, with the same icons in the same
   order. The column is centered (`:-:`).
 - **Input.** Every input icon that any of the project's entries has, in the order of the field,
@@ -551,6 +558,48 @@ The labels, in the order they appear in an entry. No other label is used.
   other platform carries one. `macOS` is written
   `macOS (Apple silicon and Intel)` when any of the project's entries names it, and never with
   the parenthesis `(as the iPhone and iPad app)`.
+
+## Since
+
+The Since year is the year work on the project began, taken from the project's own pages.
+It stands in the second field of every entry's first line, as `Since 2019`, and in the
+Since column of At a Glance, as the bare year. The `### Since` paragraph in Icons Used in
+This List on the hub tells readers what it means.
+
+- **Evidence**, in order of preference; the earliest year they show is used:
+  1. The project's own statement of when work began: README, website, store page, release
+     notes, developer blog.
+  2. The first commit of its own in its repository. A GitHub repository's creation date is
+     only a lead: NetHackDS's repository dates from 2018, while its developer's older
+     repository and release notes start in 2007.
+  3. The first public build, which the scan already establishes for the status rules. Every
+     listed project has one, so every project has a year, and there is no "unknown" value.
+- **A third party's claim** (NetHackWiki, a forum post, a review) never sets the year. It
+  goes in the report to the user.
+- **Dated only by its first public build.** A project whose pages suggest longer development
+  without giving a year gets the year of its first public build. Name it in the report.
+- **Forks and moves** follow the status rule under [What Gets Listed](#what-gets-listed). A
+  fork by someone other than the original developer counts from the fork's own start:
+  NetHack Android (skwidge) is 2026, not the year of gurrhack's port. A project that its
+  original developer moved to a new repository or a new NetHack version keeps its first
+  year.
+- **One year per project.** A project's installable entry and its browser entry carry the
+  same year, the project's, as they carry the same Art field.
+- **Special cases:**
+  - `NetHack 5.0 (official)` is 1987, the year of NetHack's first release, by the Guidebook
+    on nethack.org, and not the year its tiled interface first shipped.
+  - A web terminal of a public server (Hardfought, NAO, zwarfhack.org) takes the year the
+    web terminal itself began, not the year the server was founded, because the entry is
+    the terminal. When the server's pages do not date the terminal, its first public build
+    applies.
+  - A variant's own entry (EvilHack, NerfHack, xNetHack, GnollHack) takes the year the
+    variant's development began. A port of a variant by someone else, such as EvilHack for
+    Android, takes its own.
+- **Written once in an entry.** The year is in the first line only. Neither the lead nor
+  the `Development` bullet repeats it with a phrase such as "developed since 2007".
+- **Most Developed Interfaces** on the hub says "developed since" and a year for each of
+  its projects. Those clauses must agree with the Since year; the checker does not read
+  them.
 
 ## Input
 
@@ -973,6 +1022,8 @@ update every one of these, not only the entry:
   - The At a Glance row.
   - The ⚠️ row of the Runs On icon table, which names the Android ports whose saves can be
     cut short and the download that keeps its saves in the browser.
+  - The "developed since" clauses under Most Developed Interfaces, which restate the Since
+    year of each project named there.
 - On Unmaintained and Not Listed: the table, when the project leaves or returns, in the form
   of its existing rows, and any row that links the project's entry.
 - On Artwork and Credits:
@@ -1002,7 +1053,7 @@ When the user changes how icons, order, or lists work:
 5. Update `check_ports_page.py` (`expected_icons`, `order_key`, `DEVICE_LISTS`, `ART_ORDER`,
    `INPUT_ORDER`, `PRIMARY_INPUTS`, `INPUT_LISTS`, `TOUCH_LISTS`, `SIGN_MARKS`, `SIGNABLE`, `SIGN_LISTS`, `ITEM_SEPARATOR`, `ITEM_TAIL`, `PAGE_TABLE`,
    `SECTION_PAGES`, `ENTRY_PAGES`, `NOT_ENTRIES`, `ENTRY_LABELS`, `LEAD_MAX`, `BULLET_MAX`,
-   `GET_IT`, `GLANCE_HEADER`, `SECTION_ORDER`, `HOW_TO_USE`, `HOW_TO_USE_LINKS`, `PICK_INDEX`,
+   `GET_IT`, `SINCE_FIELD`, `SINCE_MIN`, `GLANCE_HEADER`, `SECTION_ORDER`, `HOW_TO_USE`, `HOW_TO_USE_LINKS`, `PICK_INDEX`,
    `PICK_NOT_LISTS`, or the list names) so that it checks the new rule.
 6. Run the checker, and confirm it still catches a deliberate mistake, as described under
    [Verification](#verification).
@@ -1028,7 +1079,8 @@ and list items; it exits 1 when there is any problem. It checks:
 - The headings of the three entry pages: that every heading is a `##` heading, so that an
   entry left as `###` is reported, and that an entry heading has no icon. Every `##`
   heading other than Validity is read as an entry.
-- Each entry's first line: fields, status icon and name, audio icon, the art icons (only art
+- Each entry's first line: fields, status icon and name, the Since field (`Since` and a
+  four-digit year, from 1987 to the current year), audio icon, the art icons (only art
   icons, none repeated, the later ones in the order 🎨 🤖 🧩 📦 ⚖️, ❔ only first), the input
   icons (in the order ⌨️ 🖱️ 👆 🎮, once each, or `—` alone; each icon only when a link line
   names a platform where it is primary, and 👆 never with 🖥️ or 🔠), marks and their order, 🖥️ and ☁️ only on browser entries, never ☁️ with ⚠️, ⚡ only on store entries,
@@ -1044,7 +1096,7 @@ and list items; it exits 1 when there is any problem. It checks:
 - That no two entries share an anchor, also across the three entry pages.
 - That an entry with a later ⚖️ links the tile set table on Artwork and Credits from its
   `Art icons` bullet, and that a project's installable and browser entries have the same art
-  icons.
+  icons and the same Since year.
 - The Mac platform names: no `Apple silicon Mac` or `macOS (Apple silicon)` in a link list or a
   Runs On cell.
 - The signing marks: exactly one after each signable platform of an installable entry's link
@@ -1058,7 +1110,8 @@ and list items; it exits 1 when there is any problem. It checks:
   This List on the hub links Which One to Pick and each of the three entry pages.
 - The At a Glance tables: both headings, in their order, the header row of each table, each
   row under one of them, and each row in the table of its entry's status.
-- Each At a Glance row against its entries: ⭐, ⚡, 🏪, 💾, 🌍 and its link, Status, Audio, Art,
+- Each At a Glance row against its entries: ⭐, ⚡, 🏪, 💾, 🌍 and its link, Status, Since (the
+  bare year of the entry the row links to), Audio, Art,
   Input (the union of the project's entries, and no input icon in Runs On),
   the form of the Game cell, the ✅ and 🕰️ in it against the entries' descriptions, the Runs
   On marks and their order, 📱 only after `macOS`, and `macOS (Apple silicon and Intel)` in
@@ -1100,7 +1153,7 @@ python -I .agents\skills\wiki_graphical_ports\check_ports_page.py <scratch direc
 ```
 
 It cannot check facts about the projects, whether a version really has tiles, whether an input
-icon, an art class, or a credit is right, whether a method is supported on the primary
+icon, an art class, a credit, or a Since year is right, whether a method is supported on the primary
 platform and not only on a secondary one, what a Notes cell, a lead, or a fact bullet says, whether a fact
 is under the right label, membership of the version, variant, language, look, and online play
 lists, Most Developed Interfaces, grammar, links to pages outside the seven, or whether
