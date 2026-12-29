@@ -4,7 +4,7 @@
 
 You should have Visual Studio 2026 installed for GnollHack mobile version development.
 
-- [[/Development/Visual Studio Installation for Mobile Version Development]]
+- [[/Development/Install Visual Studio 2026 for .NET MAUI Development]]
 
 In addition to the workloads installed in the above instructions, you need to install the following workload:
 

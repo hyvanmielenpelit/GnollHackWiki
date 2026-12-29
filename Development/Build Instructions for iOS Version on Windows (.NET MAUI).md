@@ -24,7 +24,7 @@ You need the following devices to follow these instructions:
 ### Software Installation for .NET MAUI
 
 1. On Windows, install the latest Visual Studio version with up-to-date support for .NET MAUI.
-2. On Mac, install [Xcode](https://apps.apple.com/us/app/xcode/id497799835) 26.5 (as of .NET 10.0.10, SDK 10.0.302 — the required Xcode version depends on the .NET SDK version) from App Store or from [xcodereleases.com](https://xcodereleases.com/).
+2. On Mac, install [Xcode](https://apps.apple.com/us/app/xcode/id497799835) 27.2 (as of .NET 11.0.1, SDK 11.0.101 — the required Xcode version depends on the .NET SDK version) from App Store or from [xcodereleases.com](https://xcodereleases.com/).
     - You can do this just by drag-and-dropping the downloaded Xcode from Downloads or where it is unpacked to Applications folder
 
 When building the native iOS library from the GnollHack solution, the build process copies the tile sets and sound banks to the appropriate `GnollHackM` directories (see [[/Development/Install Tile Sets and FMOD Sound Banks]]). Also, you must copy the secrets file separately (see [[/Development/Install Secrets File]]).
@@ -32,19 +32,21 @@ When building the native iOS library from the GnollHack solution, the build proc
 ### Provisioning
 
 1. Create an Apple developer account if you don't already have one (already needed for the Xamarin iOS version) at [developer.apple.com](https://developer.apple.com/)
-2. Create provisioning profiles for GnollHackM at [developer.apple.com](https://developer.apple.com/)
+2. Create an App ID for GnollHack at [developer.apple.com](https://developer.apple.com/) if you do not have one, and enable the **Extended Virtual Addressing** capability for it. If you enable it later, generate your provisioning profiles again; with an older profile, the build stops with the error `MT7140`.
+3. Create provisioning profiles for GnollHackM at [developer.apple.com](https://developer.apple.com/)
     - Development profile for debugging on your device
     - If need be, distribution profile for distribution on App Store
-3. In Visual Studio > Tools > Options > Xamarin > Apple Accounts
+4. In Visual Studio 2026 > Tools > Options > .NET MAUI > Apple > Accounts, press Configure
+    - In Visual Studio 2022, go to Tools > Options > Xamarin > Apple Accounts instead
     - Add your developer AppleID
     - Then select your team on the right-hand side box and press View Details
     - The dialog box should show all of your certificates and provisioning profiles
-    - Click Download All Profiles
-4. Set the provisioning profile information in `GnollHackM.csproj` project file to your profiles
+    - Click Download All Profiles. Visual Studio 2026 saves them in `%LOCALAPPDATA%\maui\iOS\Provisioning\Profiles`
+5. Set the provisioning profile information in `GnollHackM.csproj` project file to your profiles
     - Open `GnollHackM.csproj` and update `<CodesignKey>` and `<CodesignProvision>` under the appropriate `<PropertyGroup>` for Debug and Release configurations with your Apple Developer Certificate name and Provisioning Profile name.
     - Debug configuration should use Development profile
     - Release configuration can use either Development profile (if you do not plan to distribute on App Store) or Distribution profile
-5. On Mac, open Xcode and add your Apple developer account to Xcode 26.5 in Xcode > Settings > Accounts if it is not already there
+6. On Mac, open Xcode and add your Apple developer account to Xcode 27.2 in Xcode > Settings > Accounts if it is not already there
     - Press the + in the left bottom corner of the dialog box
     - You can also download the manual profiles by clicking Download Manual Profiles and adding them then to Keychain Access, but this may not be necessary
 
@@ -77,5 +79,5 @@ If you run into trouble, you can try any of the following:
 2. On Windows, run `dotnet restore` command via Tools > Command Line > Developer PowerShell
 3. On Windows, Visual Studio > Build > Clean Solution
 4. On Windows, Visual Studio > Build > Rebuild Solution
-5. On Mac, delete `Users/[username]/Library/Caches/mtbs` directory
-6. On Mac, if the build tools are broken, then deleting some directories under `Users/[username]/Library/Caches/XMA` directory can help, too.
+5. On Mac, delete `Users/[username]/Library/Caches/maui/PairToMac/Builds` directory
+6. On Mac, if the build tools are broken, then deleting some directories under `Users/[username]/Library/Caches/maui/PairToMac/SDKs` directory can help, too.

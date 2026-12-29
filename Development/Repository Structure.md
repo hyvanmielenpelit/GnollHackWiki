@@ -1,6 +1,6 @@
 This document outlines the organization of the GnollHack repository, including its build solutions, component projects, and directory layout.
 
-> 📢 **Important:** The Visual Studio 2026 IDE is used for compiling all versions of GnollHack on Windows.
+> 📢 **Important:** The Visual Studio 2026 IDE is used for compiling GnollHack on Windows. Only the legacy Xamarin projects need Visual Studio 2022.
 
 ## Solutions
 
