@@ -149,9 +149,12 @@ dash, and what the page holds.
 `# Which Graphical NetHack Port to Pick?`:
 
 1. **Ingress.**
-2. **🧭 Jump to a List.** One bullet per group that holds lists, each a bold link to the
-   group followed by a link to each of its lists, in page order, separated by commas, and a
-   closing sentence that links Order and Signs.
+2. **🧭 Jump to a List.** One `###` heading per group that holds lists, in page order, with
+   no icon, whose text is a link to the group, such as `### [[By Device|#by-device-1]]`.
+   Under it, one bullet per list of the group, in page order, each a link to the list and
+   nothing else. The heading here comes first on the page and takes the plain anchor, so
+   the anchor of the group's own `##` heading ends in `-1`. The section starts with a
+   `> ℹ️ **Note:**` callout that links Order and Signs.
 3. **🔣 Order and Signs**, with `### Signs`, which holds a sentence on the dot, the Signs
    table, the exceptions table, and the sentence after them.
 4. **🔌 By Device**, **🕹️ By Controls** (a sentence that says what its lists hold, then Game
@@ -1060,7 +1063,8 @@ and list items; it exits 1 when there is any problem. It checks:
   On marks and their order, 📱 only after `macOS`, and `macOS (Apple silicon and Intel)` in
   Runs On against the entries' link lists.
 - That every list of Which One to Pick starts with a `###` heading, and that Jump to a List
-  links every list once, under its group, in page order, each with the anchor of its heading.
+  has one linked `###` heading per group and links every list once, under its group, in page
+  order, each with the anchor of its heading.
 - Every list item: its number, that it links to an existing entry, the dot between its name
   or note and its icons, and none on an item without icons, its icons against the
   rules above (the signing mark only in the four device lists of signable platforms), the

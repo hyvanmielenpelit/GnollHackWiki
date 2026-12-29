@@ -183,13 +183,13 @@ SECTION_ORDER = {
 HOW_TO_USE = "How to Use This List"
 # The keys of the pages that section must link.
 HOW_TO_USE_LINKS = ("pick", "stores", "install", "web")
-# The section of the pick page that links every list, one bullet per group of lists.
+# The section of the pick page that links every list, under one heading per group of lists.
 PICK_INDEX = "Jump to a List"
 # The third-level headings of the pick page that are not lists.
 PICK_NOT_LISTS = {"Signs"}
-# A bullet of the index: a bold link to the group, a colon, and the links to its lists.
-INDEX_BULLET = re.compile(r"^- \*\*\[\[([^|\]]+)\|#([^\]]+)\]\]:\*\* (.+)$")
-INDEX_LINK = re.compile(r"\[\[([^|\]]+)\|#([^\]]+)\]\]")
+# The text of a group heading of the index, and a bullet under it: a link and nothing else.
+INDEX_GROUP = re.compile(r"^\[\[([^|\]]+)\|#([^\]]+)\]\]$")
+INDEX_BULLET = re.compile(r"^- \[\[([^|\]]+)\|#([^\]]+)\]\]$")
 # The entry pages and the kind of entry each holds. On an entry page, every
 # second-level heading is an entry, named for its project, except the headings
 # named in NOT_ENTRIES, and no heading is deeper than the second level.
@@ -275,6 +275,14 @@ class Page:
         # The second-level headings, as (line number, name without its icon).
         self.headings = []
         self.scan = None
+
+    def add_anchor(self, anchor):
+        """Record a heading's anchor. Gollum numbers a repeated one: -1 for the second, then -2."""
+        name, number = anchor, 0
+        while name in self.anchors:
+            number += 1
+            name = f"{anchor}-{number}"
+        self.anchors.add(name)
 
 
 def problem(key, line_no, message):
@@ -962,15 +970,15 @@ def check_section_order(page):
 
 def check_index(heading_no, index, groups):
     """The index of the pick page links every list once, under its group, in page order.
-    The index is (line number, group, list names) for each bullet, and the groups are
+    The index is (line number, group, list names) for each group heading, and the groups are
     (section, list names) for each section of the page that holds a list."""
     if not index:
-        problem("pick", heading_no, f"'{PICK_INDEX}' was not found, or it has no bullet that links a group "
-                                    "and its lists.")
+        problem("pick", heading_no, f"'{PICK_INDEX}' was not found, or it has no '### ' heading that "
+                                    "links a group.")
         return
     want_groups = [g for g, _ in groups]
     if [g for _, g, _ in index] != want_groups:
-        problem("pick", heading_no, f"[{PICK_INDEX}] must have one bullet for each group that holds lists, "
+        problem("pick", heading_no, f"[{PICK_INDEX}] must have one heading for each group that holds lists, "
                                     "in this order: " + ", ".join(want_groups) + ".")
     page_lists = dict(groups)
     for line_no, group, names in index:
@@ -979,21 +987,32 @@ def check_index(heading_no, index, groups):
                                      "order: " + ", ".join(page_lists[group]) + ".")
 
 
-def read_index_bullet(line_no, line):
-    """Check one bullet of the index, and return its group and the names of the lists it links."""
+def read_index_group(line_no, title):
+    """Check one group heading of the index, and return its group with an empty list of names."""
+    m = INDEX_GROUP.match(title)
+    if not m:
+        problem("pick", line_no, f"[{PICK_INDEX}] a group heading is '### [[Group|#anchor]]'.")
+        return line_no, title, []
+    group, anchor = m.groups()
+    # The index heading comes first on the page, so the group's own heading is the second one.
+    if anchor != slug(group) + "-1":
+        problem("pick", line_no, f"[{PICK_INDEX}] the link '{group}' must have the anchor #{slug(group)}-1.")
+    return line_no, group, []
+
+
+def read_index_bullet(line_no, line, index):
+    """Check one bullet of the index, and add the list it links to the last group."""
     m = INDEX_BULLET.match(line)
     if not m:
-        problem("pick", line_no, f"[{PICK_INDEX}] a bullet is '- **[[Group|#anchor]]:** [[List|#anchor]], ...'.")
-        return None
-    group, group_anchor, rest = m.groups()
-    links = [(group, group_anchor)] + INDEX_LINK.findall(rest)
-    if rest != ", ".join(f"[[{text}|#{anchor}]]" for text, anchor in links[1:]):
-        problem("pick", line_no, f"[{PICK_INDEX}] '{group}': the links to the lists are separated by ', ', "
-                                 "with nothing else after the colon.")
-    for text, anchor in links:
-        if anchor != slug(text):
-            problem("pick", line_no, f"[{PICK_INDEX}] the link '{text}' must have the anchor #{slug(text)}.")
-    return line_no, group, [text for text, _ in links[1:]]
+        problem("pick", line_no, f"[{PICK_INDEX}] a bullet is '- [[List|#anchor]]'.")
+        return
+    name, anchor = m.groups()
+    if anchor != slug(name):
+        problem("pick", line_no, f"[{PICK_INDEX}] the link '{name}' must have the anchor #{slug(name)}.")
+    if not index:
+        problem("pick", line_no, f"[{PICK_INDEX}] '{name}' is not under a group heading.")
+        return
+    index[-1][2].append(name)
 
 
 def start_list(lists, groups, line_no, title, section):
@@ -1095,7 +1114,7 @@ def main():
             if heading:
                 level, title = len(heading.group(1)), heading.group(2).strip()
                 name = section_name(title)
-                page.anchors.add(slug(title))
+                page.add_anchor(slug(visible(title)))
                 entry = None
                 list_title = None
                 if name in SECTION_PAGES:
@@ -1111,7 +1130,9 @@ def main():
                         index_no = n
                     if page.key == "hub" and name == HOW_TO_USE:
                         how_to_use_no = n
-                if page.key == "pick" and level == 3 and name not in PICK_NOT_LISTS:
+                if page.key == "pick" and level == 3 and section == PICK_INDEX:
+                    index.append(read_index_group(n, title))
+                elif page.key == "pick" and level == 3 and name not in PICK_NOT_LISTS:
                     list_title = name
                     start_list(lists, list_groups, n, list_title, section)
                 glance_table = None
@@ -1159,9 +1180,7 @@ def main():
                     list_title = t.group(1)
                     start_list(lists, list_groups, n, list_title, section)
                 elif section == PICK_INDEX and line.startswith("- "):
-                    bullet = read_index_bullet(n, line)
-                    if bullet:
-                        index.append(bullet)
+                    read_index_bullet(n, line, index)
                 elif ITEM.match(line):
                     if list_title is None:
                         problem(page.key, n, "List item outside a list.")

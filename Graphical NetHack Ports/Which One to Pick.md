@@ -4,14 +4,46 @@
 
 ## 🧭 Jump to a List
 
-- **[[By Device|#by-device]]:** [[iPhone or iPad|#iphone-or-ipad]], [[Android phone or tablet|#android-phone-or-tablet]], [[Mac|#mac]], [[Windows PC|#windows-pc]], [[Linux PC|#linux-pc]], [[Steam Deck|#steam-deck]], [[Desktop web browser|#desktop-web-browser]], [[Mobile web browser|#mobile-web-browser]]
-- **[[By Controls|#by-controls]]:** [[Game controller|#game-controller]], [[Mouse|#mouse]], [[Touch screen|#touch-screen]]
-- **[[By Game and Language|#by-game-and-language]]:** [[Vanilla NetHack 5.0|#vanilla-nethack-5-0]], [[An older version of vanilla NetHack|#an-older-version-of-vanilla-nethack]], [[A NetHack variant|#a-nethack-variant]], [[Non-English text|#non-english-text]]
-- **[[By Look and Sound|#by-look-and-sound]]:** [[Both music and sound effects|#both-music-and-sound-effects]], [[Original artwork|#original-artwork]], [[Virtual reality or first-person 3D|#virtual-reality-or-first-person-3d]]
-- **[[Online Play|#online-play]]:** [[Playing on a public server|#playing-on-a-public-server]], [[Competing on the NetHack Scoreboard or in Junethack|#competing-on-the-nethack-scoreboard-or-in-junethack]]
-- **[[Offline Play|#offline-play]]:** [[Playing without an internet connection|#playing-without-an-internet-connection]]
+> ℹ️ **Note:** [[Order and Signs|#order-and-signs]] explains how the lists are ordered and what the signs after each name mean.
 
-[[Order and Signs|#order-and-signs]] explains how the lists are ordered and what the signs after each name mean.
+### [[By Device|#by-device-1]]
+
+- [[iPhone or iPad|#iphone-or-ipad]]
+- [[Android phone or tablet|#android-phone-or-tablet]]
+- [[Mac|#mac]]
+- [[Windows PC|#windows-pc]]
+- [[Linux PC|#linux-pc]]
+- [[Steam Deck|#steam-deck]]
+- [[Desktop web browser|#desktop-web-browser]]
+- [[Mobile web browser|#mobile-web-browser]]
+
+### [[By Controls|#by-controls-1]]
+
+- [[Game controller|#game-controller]]
+- [[Mouse|#mouse]]
+- [[Touch screen|#touch-screen]]
+
+### [[By Game and Language|#by-game-and-language-1]]
+
+- [[Vanilla NetHack 5.0|#vanilla-nethack-5-0]]
+- [[An older version of vanilla NetHack|#an-older-version-of-vanilla-nethack]]
+- [[A NetHack variant|#a-nethack-variant]]
+- [[Non-English text|#non-english-text]]
+
+### [[By Look and Sound|#by-look-and-sound-1]]
+
+- [[Both music and sound effects|#both-music-and-sound-effects]]
+- [[Original artwork|#original-artwork]]
+- [[Virtual reality or first-person 3D|#virtual-reality-or-first-person-3d]]
+
+### [[Online Play|#online-play-1]]
+
+- [[Playing on a public server|#playing-on-a-public-server]]
+- [[Competing on the NetHack Scoreboard or in Junethack|#competing-on-the-nethack-scoreboard-or-in-junethack]]
+
+### [[Offline Play|#offline-play-1]]
+
+- [[Playing without an internet connection|#playing-without-an-internet-connection]]
 
 ## 🔣 Order and Signs
 
