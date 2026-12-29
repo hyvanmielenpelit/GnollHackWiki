@@ -313,8 +313,8 @@ pages; run the closing check in `wiki_editing` section 18. `.woff2` and `.webp` 
   - there is room outside the text column: the window's width less `VIEWER_MARGINS` is at
     least `MIN_WIDTH_RATIO` times the width the table has. A table that already spans the
     window gets no button, whatever the window's size;
-  - the window matches the script's `MIN_VIEWPORT` constant, `(min-width: 1012px)`, the
-    same rule as for images.
+  - the window matches the script's `MIN_VIEWPORT` constant, `(min-width: 768px)`, the
+    width from which the sidebar is beside the text. Images use 1012px (section 11).
 - `VIEWER_MARGINS` (32) repeats the 16px side margins of `.gh-table-viewer-scroll` in the
   theme. Change the two together.
 - A long but narrow table, such as Experience Level, gets no button: full width would not
@@ -333,7 +333,9 @@ pages; run the closing check in `wiki_editing` section 18. `.woff2` and `.webp` 
 - It differs from the image viewer (section 11) in these ways:
   - The button sits in the gutter left of the table, not on its top-right corner, where a
     table has header text. It is always visible, in the muted color, and sticky, so it stays
-    in view while a long table scrolls past.
+    in view while a long table scrolls past. Below 1012px, where the gutter is 16px, the
+    button is 24px wide with a 12px icon in the gutter, and reaches over the first cell's
+    padding, short of its text.
   - Only the button opens the viewer. A click on the table does nothing, because cells hold
     links and text that people select.
   - Close and Esc close the viewer; a click beside the table does not. A text selection that
@@ -356,7 +358,8 @@ pages; run the closing check in `wiki_editing` section 18. `.woff2` and `.webp` 
   - Hit Point and Mana Regeneration Rates: the first table has a button, and its formulas
     show in the viewer. Monster Status Symbols: the icons show in the viewer.
   - Key Bindings: the five image buttons are still there and open the image viewer.
-  - Buttons at 1012px, none at 1000px or 375px, and no sideways page scroll.
+  - Buttons at 768px, 1011px and 1012px, none at 767px or 375px, and no sideways page
+    scroll. At 768px and 1011px no button covers cell text.
   - Options with `MIN_VIEWPORT` set to `"all"` in a scratch clone: no buttons at 375px,
     although its tables scroll sideways there. Without that change, at 1012px, hiding the
     sidebar and setting the column to full width removes the buttons, and undoing it brings

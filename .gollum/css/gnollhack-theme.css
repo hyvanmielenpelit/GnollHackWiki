@@ -1341,6 +1341,37 @@
     background-color: var(--gh-btn-bg);
   }
 
+  /* Below 1012px the gutter is 16px wide: a 12px icon fits in it, and the rest of the
+     button reaches over the first cell's padding, short of its text. */
+  @media (max-width: 1011.98px) {
+    .gh-table-rail {
+      left: -16px;
+      width: 24px;
+    }
+
+    .gh-table-expand {
+      justify-content: flex-start;
+      width: 24px;
+      padding-left: 2px;
+    }
+
+    .gh-table-expand::before {
+      width: 12px;
+      height: 12px;
+      -webkit-mask-size: 12px 12px;
+      mask-size: 12px 12px;
+    }
+
+    .gh-table-expand:is(:hover, :focus-visible) {
+      background-color: transparent;
+    }
+
+    /* Inside the button, which starts at the window's edge. */
+    .gh-table-expand:focus-visible {
+      outline-offset: -2px;
+    }
+  }
+
   /* The table viewer is opaque, so the page does not show through the rows. */
   dialog.gh-table-viewer {
     background-color: var(--gh-surface-solid);

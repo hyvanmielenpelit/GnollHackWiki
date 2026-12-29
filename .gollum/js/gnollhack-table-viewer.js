@@ -2,8 +2,9 @@
 (function () {
   "use strict";
 
-  // The theme's desktop breakpoint; narrower windows get no expand buttons
-  const MIN_VIEWPORT = "(min-width: 1012px)";
+  // The width from which the sidebar is beside the text; narrower windows, where it is
+  // below the text, get no expand buttons
+  const MIN_VIEWPORT = "(min-width: 768px)";
 
   // A table qualifies when both its unwrapped width and the room in the viewer are at
   // least this many times the width it has on the page
