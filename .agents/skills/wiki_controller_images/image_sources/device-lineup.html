@@ -1,0 +1,48 @@
+<!doctype html>
+<html>
+<head>
+<meta charset="utf-8">
+<title>Device lineup</title>
+<link rel="stylesheet" href="common.css">
+<script src="gh.js"></script>
+<script src="deck.js"></script>
+<script src="devices.js"></script>
+</head>
+<body>
+<!-- The game on a monitor, a laptop, a tablet, a phone and a Steam Deck, with a controller -->
+<svg id="figure" xmlns="http://www.w3.org/2000/svg"></svg>
+<script>
+const KIT = "file:///C:/hmp/GnollHackPressKit/screenshots/";
+const SHOTS = {
+  monitor: KIT + "gnollhack-screenshot-01-dragons.png",
+  laptop: KIT + "gnollhack-screenshot-05-plains-battle.png",
+  tablet: "screens/gnollhack-ipad-landscape.png",
+  phone: KIT + "gnollhack-android-01.jpg",
+  deck: KIT + "gnollhack-steam-deck-02.jpg"
+};
+const BACK = 600, FRONT = 680;      /* the heights the two rows stand on */
+
+/* The Steam Deck with a 16:10 screenshot centered on the drawing's slightly wider screen */
+function steamDeck(x, width) {
+  const y = FRONT - DECK.H * width / DECK.W;
+  const deck = DECK.front({ id: "deck", x, y, width, shoulders: true });
+  const [sx, sy] = deck.at(247, 56);
+  const w = 506 * deck.k, h = 302 * deck.k, shot = h * 1.6;
+  return DEV.ground(x + width / 2, FRONT + 1, width * 0.45) + deck.svg +
+    `<rect x="${GH.n(sx)}" y="${GH.n(sy)}" width="${GH.n(w)}" height="${GH.n(h)}" fill="${DECK.COLORS.bezel}"/>` +
+    DEV.screen("shot-deck", SHOTS.deck, sx + (w - shot) / 2, sy, shot, h, 2);
+}
+
+GH.mount(860, 350, () => {
+  let s = DEV.defs();
+  s += DEV.monitor({ id: "shot-monitor", href: SHOTS.monitor, x: 500, y: 50, w: 600, h: 338, ground: BACK });
+  s += DEV.laptop({ id: "shot-laptop", href: SHOTS.laptop, x: 60, y: BACK - 34 - 225, w: 400, h: 225, lip: 28 });
+  s += DEV.tablet({ id: "shot-tablet", href: SHOTS.tablet, x: 1166, y: BACK - 16 - 240, w: 345, h: 240 });
+  s += DEV.phone({ id: "shot-phone", href: SHOTS.phone, x: 1572, y: BACK - 7 - 267, w: 120, h: 267 });
+  s += steamDeck(472, 440);
+  s += DEV.gamepad({ x: 920, y: FRONT - 200 * 230 / 300, width: 230 });
+  return s;
+});
+</script>
+</body>
+</html>

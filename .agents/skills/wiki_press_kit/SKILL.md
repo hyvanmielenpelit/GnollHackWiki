@@ -110,6 +110,9 @@ never upscaled, and named `<original name>-w<width>.webp`. The banner is
 the script's tables and run it, as its `tools/README.md` describes. The script takes the
 folders of the source files as arguments; ask the user for them.
 
+The Home page's device lineup, `uploads/Home/gnollhack-devices.webp`, shows four screenshots of the
+kit: when one of them is replaced, rebuild it with the `wiki_controller_images` skill.
+
 A change to the kit's files is one round in both repositories:
 
 1. Run the script and look at every image it wrote.

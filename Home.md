@@ -24,6 +24,8 @@ It achieves all this while preserving most of NetHack's core mechanics and compl
 - **Switch devices:** Move your saved games between supported devices (e.g., from a phone to the Steam Deck)
 - **Play your way:** Full touch, mouse, keyboard, and gamepad support, including Steam Deck controls
 
+![GnollHack on a desktop monitor, a laptop, a tablet, a phone, and a Steam Deck, with a game controller](/uploads/Home/gnollhack-devices.webp)
+
 Developed and funded by [[Sound Mind Games|Developer]], a Finnish nonprofit, GnollHack is **100% free on Steam, Google Play, and the App Store with no monetization at all**.
 
 > ### ⭐⭐⭐⭐⭐

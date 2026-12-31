@@ -1,6 +1,6 @@
 ---
 name: wiki_controller_images
-description: "Required before editing Steam Deck Controls.md, Directional Play Style.md, Traditional Play Style.md, Key Bindings.md, Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer.md, or any image under uploads/Steam Deck Controls/, uploads/Key Bindings/, or uploads/Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer/: those images are rendered from HTML templates in this skill with headless Chrome and Pillow, never edited by hand. Covers rebuilding them, the keyboard data generator, the -vN file naming that keeps caches fresh, and updating a template when the game's controls, play styles, defaults, hint strip, facing marker, radial menus, default keys, key binding presets, or Key Bindings screen change, or when the comparison page's layouts of Caves of Qud or Shiren the Wanderer change."
+description: "Required before editing Steam Deck Controls.md, Directional Play Style.md, Traditional Play Style.md, Key Bindings.md, Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer.md, the image uploads/Home/gnollhack-devices.webp, or any image under uploads/Steam Deck Controls/, uploads/Key Bindings/, or uploads/Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer/: those images are rendered from HTML templates in this skill with headless Chrome and Pillow, never edited by hand. Covers rebuilding them, the Home page's device lineup, the keyboard data generator, the -vN file naming that keeps caches fresh, and updating a template when the game's controls, play styles, defaults, hint strip, facing marker, radial menus, default keys, key binding presets, or Key Bindings screen change, or when the comparison page's layouts of Caves of Qud or Shiren the Wanderer change."
 ---
 
 # Controller Images
@@ -10,7 +10,9 @@ The templates in `image_sources\` draw every image under `uploads/Steam Deck Con
 `uploads/Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer/`: the Steam Deck drawings, the map-control diagrams, the hint strips, the
 facing marker, the radial menus, the button badges, the drawn keyboards of the Key Bindings screen, the labeled
 drawing of that screen, and the Steam Deck drawings of the two other games on
-`Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer.md`. Each template is an HTML page with an inline SVG that headless Chrome
+`Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer.md`. They also draw
+`uploads/Home/gnollhack-devices.webp`, the Home page's device lineup: real screenshots of the game on a
+monitor, a laptop, a tablet, a phone, and a Steam Deck. Each template is an HTML page with an inline SVG that headless Chrome
 renders at device scale factor 2; Pillow crops the result and saves it as WebP. Never edit or
 replace one of those images by hand.
 
@@ -33,6 +35,8 @@ Use this skill when one of these changes in the game or on `Steam Deck Controls.
 - The Key Bindings screen's layout or captions: its pickers, buttons, selectors, details bar,
   Actions panel or footer.
 - The default controls of Caves of Qud or Shiren, as the comparison page states them.
+- The platforms or input methods of `Home.md`'s Other Highlights list, or a screenshot that the
+  device lineup shows.
 
 `Gamepad Support.md` restates, in its Play Styles table, what the buttons of each play style do
 with no button held; update it when either "Controls on the Map" table changes.
@@ -45,7 +49,9 @@ PNG under `<output directory>\png\` before copying the WebP files.
 Needs Google Chrome at `C:\Program Files\Google\Chrome\Application\chrome.exe`, Python 3 with
 Pillow, a clone of `hyvanmielenpelit/GnollHack` at `C:\hmp\GnollHack` (game fonts and icons),
 a clone of `hyvanmielenpelit/GnollHackTileSet` at `C:\hmp\GnollHackTileSet` (spell and command
-tiles of the Spells radial), and the wiki at `C:\hmp\GnollHackWiki` (wiki fonts). Run it from this skill's directory, with an
+tiles of the Spells radial), a clone of `hyvanmielenpelit/GnollHackPressKit` at
+`C:\hmp\GnollHackPressKit` (four screenshots of the device lineup; a missing one leaves an empty
+screen without an error), and the wiki at `C:\hmp\GnollHackWiki` (wiki fonts). Run it from this skill's directory, with an
 output directory outside every repository, such as the session scratch directory:
 
 ```powershell
@@ -56,7 +62,8 @@ The WebP files land in `<output directory>\webp\<upload folder>\`; copy those un
 `webp\Steam Deck Controls\` to `C:\hmp\GnollHackWiki\uploads\Steam Deck Controls\`, those
 under `webp\Key Bindings\` to `C:\hmp\GnollHackWiki\uploads\Key Bindings\`, and those under
 `webp\Controller Support in GnollHack, Caves of Qud, and Shiren the Wanderer\` to the folder of
-the same name under `C:\hmp\GnollHackWiki\uploads\`. Extra arguments
+the same name under `C:\hmp\GnollHackWiki\uploads\`, and those under `webp\Home\` to
+`C:\hmp\GnollHackWiki\uploads\Home\`. Extra arguments
 limit the run to the outputs whose file name contains one of them, for example
 `python image_sources\build_images.py <output directory> radial-`. A rebuild from unchanged
 sources gives byte-identical files on the same machine, except `radial-spells-favorites.webp`
@@ -103,10 +110,13 @@ purged by hand, so an image whose content changes gets a new name instead:
 
 | File | Draws | Follows in `C:\hmp\GnollHack` |
 |------|-------|-------------------------------|
-| `build_images.py` | Runs every template and writes the WebP files into a folder per upload folder: glyphs, diagrams and `key-anatomy.webp` lossless; radial renders, the Key Bindings screen and the three keyboards at quality 90, which keeps their text clean and their files near or under 100 KB | |
+| `build_images.py` | Runs every template and writes the WebP files into a folder per upload folder: glyphs, diagrams and `key-anatomy.webp` lossless; radial renders, the Key Bindings screen, the three keyboards and the Home page's device lineup at quality 90, which keeps their text clean and their files near or under 100 KB, the lineup under 200 KB | |
 | `common.css` | Font faces (wiki Lato and Cinzel, game Immortal, Lato, Underwood, Diablo and DejaVu Sans Mono) and the wiki theme tokens | |
 | `gh.js` | Badges, hint rows and radial menus, ported to SVG | `win\win32\xpl\GnollHackX\GnollHackX\Gamepad\GHGamepadHintRenderer.cs`, `Gamepad\GHGamepadGlyphs.cs`, `Radial\GHRadialMenuRenderer.cs`, `Radial\GHRadialGeometry.cs`, `Radial\GHRadialTuning.cs` |
 | `deck.js` | The Steam Deck drawing (front, top edge, back), with held controls in gold, and the leader-line callouts | An original drawing; proportions checked against Valve's tech-specs page |
+| `devices.js` | The monitor, laptop, tablet, phone and game controller of the device lineup, and the helper that puts a screenshot on a screen | Original drawings in the colors of `deck.js`, without logos or a product's trade dress |
+| `device-lineup.html` | `gnollhack-devices.webp`, in the Home page's upload folder; the table at the top names the screenshot of each device | Not a game file: four screenshots of `C:\hmp\GnollHackPressKit\screenshots\` and the tablet's below; the devices must match the Other Highlights list of `Home.md` |
+| `screens\gnollhack-ipad-landscape.png` | The tablet's screen in the device lineup: an iPad screenshot, stored without metadata | The press kit has no tablet screenshot. If it ever gets one, point `device-lineup.html` at that file and delete this copy |
 | `glyph.html` | One button badge, `?name=` from `GH.BUTTONS`; 41 glyphs | `GHGamepadHintRenderer.cs`, `GHGamepadGlyphs.cs` |
 | `steam-deck-front.html` | `steam-deck-front.webp` | |
 | `steam-deck-top-back.html` | `steam-deck-top-back-v2.webp`; the back grips have no default commands | `GHApp.Gamepad.cs`, `DefaultGamepadGripCommand` |
